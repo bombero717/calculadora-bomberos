@@ -2587,6 +2587,15 @@ const HUB_PROFESIONES = [
     "alias": "inspector de seguridad aérea, inspectora de seguridad aérea, inspector de AESA, inspectora de AESA, AESA, Agencia Estatal de Seguridad Aérea, inspector aeronáutico, inspectora aeronáutica, inspector de aviación civil, inspección aeronáutica, inspector de operadores aéreos, inspector de operaciones aéreas, inspector de aeronavegabilidad, inspector en rampa, inspector de navegación aérea"
   },
   {
+    "nombre": "Inspectores de Buques",
+    "slug": "inspectores-buques",
+    "propia": false,
+    "categoria": "Administración, Gestión y Asesoría",
+    "color": "slate",
+    "cotizacion": "Empleado",
+    "alias": "inspector de buques, inspectora de buques, inspector de seguridad marítima, inspectora de seguridad marítima, inspector marítimo, inspector naval, inspector de capitanía marítima, capitanía marítima, Cuerpo Especial Facultativo de Marina Civil, Marina Civil, Port State Control, inspector de sociedad de clasificación, sociedad de clasificación, surveyor, perito naval"
+  },
+  {
     "nombre": "Funcionarios de la Unión Europea",
     "slug": "funcionarios-union-europea",
     "propia": false,

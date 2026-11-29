@@ -2578,6 +2578,15 @@ const HUB_PROFESIONES = [
     "alias": "examinador de tráfico, examinadora de tráfico, examinador de la DGT, examinadora de la DGT, examinador de conducir, examinador del carné, examinador del carnet de conducir, examinador de autoescuela, funcionario de la DGT, funcionario de Tráfico, Dirección General de Tráfico, jefatura de tráfico, examen de conducir, examen práctico"
   },
   {
+    "nombre": "Inspectores de Seguridad Aérea (AESA)",
+    "slug": "inspectores-seguridad-aerea",
+    "propia": false,
+    "categoria": "Administración, Gestión y Asesoría",
+    "color": "slate",
+    "cotizacion": "Empleado",
+    "alias": "inspector de seguridad aérea, inspectora de seguridad aérea, inspector de AESA, inspectora de AESA, AESA, Agencia Estatal de Seguridad Aérea, inspector aeronáutico, inspectora aeronáutica, inspector de aviación civil, inspección aeronáutica, inspector de operadores aéreos, inspector de operaciones aéreas, inspector de aeronavegabilidad, inspector en rampa, inspector de navegación aérea"
+  },
+  {
     "nombre": "Funcionarios de la Unión Europea",
     "slug": "funcionarios-union-europea",
     "propia": false,

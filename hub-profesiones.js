@@ -464,7 +464,7 @@ const HUB_PROFESIONES = [
     "categoria": "Sanidad",
     "color": "red",
     "cotizacion": "Mixto",
-    "alias": "médico, facultativo, médico de familia, médico especialista, FEA, médico de urgencias, médico de atención primaria, médico estatutario, MIR, médico residente, doctor"
+    "alias": "médico, facultativo, médico de familia, médico especialista, FEA, médico de urgencias, médico de atención primaria, médico estatutario, médico residente, doctor"
   },
   {
     "nombre": "Médicos Internos Residentes (MIR)",
@@ -473,7 +473,7 @@ const HUB_PROFESIONES = [
     "categoria": "Sanidad",
     "color": "red",
     "cotizacion": "Empleado",
-    "alias": "médicos residentes, médico interno residente, médicos internos residentes, interno residente, residente de medicina, residencia médica, residencia hospitalaria, formación sanitaria especializada, FSE, R1, R2, R3, R4, R5, especialista en formación, MIR de familia, MIR de pediatría, residente de primer año, examen MIR, plaza MIR, guardias de residente, contrato de residente, relación laboral de residencia, médico en formación"
+    "alias": "médicos residentes, médico interno residente, médicos internos residentes, interno residente, residente de medicina, residencia médica, residencia hospitalaria, formación sanitaria especializada, FSE, R1, R2, R3, R4, R5, especialista en formación, MIR de familia, MIR de pediatría, residente de primer año, examen MIR, plaza MIR, guardias de residente, contrato de residente, relación laboral de residencia, médico en formación, MIR"
   },
   {
     "nombre": "Enfermeros Internos Residentes (EIR)",
@@ -536,7 +536,7 @@ const HUB_PROFESIONES = [
     "categoria": "Sanidad",
     "color": "red",
     "cotizacion": "Mixto",
-    "alias": "cirujano, cirugía, traumatólogo, neurocirujano, médico especialista quirúrgico, quirófano, MIR"
+    "alias": "cirujano, cirugía, neurocirujano, médico especialista quirúrgico, quirófano"
   },
   {
     "nombre": "Dentistas",
@@ -658,7 +658,7 @@ const HUB_PROFESIONES = [
     "categoria": "Administración, Gestión y Asesoría",
     "color": "slate",
     "cotizacion": "Mixto",
-    "alias": "economista, economista colegiado, auditor, auditora, consultor financiero, analista económico, asesor económico, licenciado en económicas, analista financiero"
+    "alias": "economista, economista colegiado, auditora, consultor financiero, analista económico, asesor económico, licenciado en económicas, analista financiero"
   },
   {
     "nombre": "Contables",
@@ -1000,7 +1000,7 @@ const HUB_PROFESIONES = [
     "categoria": "Industria, Metal y Mantenimiento",
     "color": "zinc",
     "cotizacion": "Empleado",
-    "alias": "técnicos de mantenimiento, técnico de mantenimiento, mantenimiento industrial, mantenimiento de edificios, mantenedor, electromecánico, retén, guardias"
+    "alias": "técnicos de mantenimiento, técnico de mantenimiento, mantenimiento industrial, mantenimiento de edificios, mantenedor, retén, guardias"
   },
   {
     "nombre": "Gestores Administrativos",
@@ -1450,7 +1450,7 @@ const HUB_PROFESIONES = [
     "categoria": "Belleza y Estética",
     "color": "pink",
     "cotizacion": "Mixto",
-    "alias": "esteticista, técnico de estética, estética, depilación, uñas, micropigmentación, centro de estética, spa, técnico en depilación y tratamientos corporales, empleado de centro termal, empleado de salón de belleza, especialista de centro de bronceado, estilista personal"
+    "alias": "esteticista, técnico de estética, estética, depilación, micropigmentación, centro de estética, spa, técnico en depilación y tratamientos corporales, empleado de centro termal, empleado de salón de belleza, especialista de centro de bronceado, estilista personal"
   },
   {
     "nombre": "Manicuristas",
@@ -1567,7 +1567,7 @@ const HUB_PROFESIONES = [
     "categoria": "Artesanía y Oficios Tradicionales",
     "color": "amber",
     "cotizacion": "Mixto",
-    "alias": "orfebre, orfebrería, platería, arte sacro, cincelador, repujado, joyero, joyería, metales preciosos"
+    "alias": "orfebre, orfebrería, platería, arte sacro, cincelador, repujado, joyería, metales preciosos"
   },
   {
     "nombre": "Tallistas",
@@ -2329,7 +2329,7 @@ const HUB_PROFESIONES = [
     "nombre": "Deportistas Profesionales",
     "slug": "deportistas-profesionales",
     "propia": false,
-    "alias": "futbolistas, baloncestistas, balonmanistas, ciclistas, golfistas, atletas, gimnastas, nadadores, deportista de alto nivel, DAN",
+    "alias": "baloncestistas, balonmanistas, ciclistas, golfistas, atletas, gimnastas, nadadores, deportista de alto nivel, DAN",
     "categoria": "Deporte",
     "color": "red",
     "cotizacion": "Mixto"
@@ -3409,7 +3409,7 @@ const HUB_PROFESIONES = [
     "nombre": "Preparadores de Pedidos y Pickers",
     "slug": "preparadores-pedidos",
     "propia": false,
-    "alias": "preparador de pedidos, preparadores de pedidos, picker, pickers, preparación de pedidos, picking, voice picking, operario de almacén, operarios de almacén, mozo de almacén, clasificador de paquetería, e-commerce, fulfillment, logística, almacén",
+    "alias": "preparador de pedidos, preparadores de pedidos, picker, pickers, preparación de pedidos, picking, voice picking, operario de almacén, operarios de almacén, clasificador de paquetería, e-commerce, fulfillment, logística, almacén",
     "categoria": "Transporte y Automoción",
     "color": "sky",
     "cotizacion": "Empleado"

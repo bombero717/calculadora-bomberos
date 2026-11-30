@@ -2659,6 +2659,15 @@ const HUB_PROFESIONES = [
     "alias": "orientador educativo, orientadora educativa, orientador, orientadora, orientador escolar, departamento de orientación, psicopedagogo, psicopedagoga, orientación educativa, equipo de orientación, EOEP, docente de orientación, orientador de instituto, orientador laboral"
   },
   {
+    "nombre": "Maestros de Educación Especial",
+    "slug": "maestros-educacion-especial",
+    "propia": false,
+    "categoria": "Educación y Formación",
+    "color": "indigo",
+    "cotizacion": "Empleado",
+    "alias": "maestro de educación especial, maestra de educación especial, pedagogía terapéutica, maestro de pedagogía terapéutica, maestra de pedagogía terapéutica, maestra de PT, maestro de PT, audición y lenguaje, maestra de audición y lenguaje, maestro de AL, profesor de educación especial, profesora de educación especial, profesora de apoyo, aula específica, centro de educación especial, CEE, necesidades educativas especiales"
+  },
+  {
     "nombre": "Sociólogos e Investigadores Sociales",
     "slug": "sociologos",
     "propia": false,

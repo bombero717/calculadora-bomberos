@@ -856,7 +856,7 @@ const HUB_PROFESIONES = [
     "categoria": "Técnicos y Auxiliares Sanitarios",
     "color": "red",
     "cotizacion": "Empleado",
-    "alias": "auxiliar de enfermería, TCAE atención primaria, auxiliar de enfermería de centro de salud, técnico en cuidados auxiliares de enfermería, auxiliar de atención primaria, auxiliar de consultorio"
+    "alias": "auxiliar de enfermería, TCAE atención primaria, auxiliar de enfermería de centro de salud, auxiliar de atención primaria, auxiliar de consultorio"
   },
   {
     "nombre": "Peones Agrícolas",

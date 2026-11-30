@@ -274,6 +274,7 @@ def norm(x):
     return re.sub(r'[\W_]+', '', html.unescape(re.sub(r'<[^>]+>', ' ', x)).lower())
 STD_H2 = {'calcula tu jubilación', 'preguntas frecuentes', 'profesiones relacionadas', 'normativa de referencia',
           '¿nos falta algo? cuéntanoslo'}
+PAIS_OK = re.compile(r'883/2004|totaliz|se suman|se acumulan|prorrata|convenio bilateral|convenios? de Seguridad Social|acuerdo UE-Reino Unido|Espacio Económico Europeo|\bEEE\b|cotiza|resides y trabajas|carencia', re.I)
 PAISES = re.compile(r'\b(Alemania|Francia|Reino Unido|Italia|Portugal|Estados Unidos|EE\.? ?UU\.?|Países Bajos|Holanda|Bélgica|Suiza|Japón|China|Argentina)\b')
 t_sin, t_largo, m_largo, pais, h2_pag, alt_vacio, cat_mal, faq_mal, fecha_mal = [], [], [], [], [], [], [], [], []
 h2_glob = collections.defaultdict(set)
@@ -291,7 +292,10 @@ for d in sorted(fichas):
     if len(me) > 155: m_largo.append(f'{arch}: meta {len(me)} car.')
     vis = visible(h)
     # otros países (la web es para España)
+    # se ignoran las menciones que explican cómo se suman las cotizaciones de fuera (Reglamento 883/2004, convenios)
     for m in PAISES.finditer(vis):
+        ctx = vis[max(0, m.start()-250):m.end()+250]
+        if PAIS_OK.search(ctx) or 'Medicina Tradicional China' in ctx: continue
         pais.append(f'{arch}: «…{vis[max(0, m.start()-40):m.end()+40]}…»'); break
     # H2
     h2s = [re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', x))).strip() for x in re.findall(r'<h2[^>]*>(.*?)</h2>', h, re.S)]

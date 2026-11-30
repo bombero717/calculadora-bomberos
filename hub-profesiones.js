@@ -3532,6 +3532,15 @@ const HUB_PROFESIONES = [
     "cotizacion": "Empleado"
   },
   {
+    "nombre": "Técnicos de Protección Radiológica",
+    "slug": "tecnicos-proteccion-radiologica",
+    "propia": false,
+    "alias": "técnico de protección radiológica, técnicos de protección radiológica, técnica de protección radiológica, técnico experto en protección radiológica, técnico de radioprotección, técnico de dosimetría, dosimetrista, jefe de protección radiológica, técnico de UTPR, técnico de SPR",
+    "categoria": "Industria, Metal y Mantenimiento",
+    "color": "zinc",
+    "cotizacion": "Empleado"
+  },
+  {
     "nombre": "Curtidores de Piel",
     "slug": "curtidores-piel",
     "propia": false,

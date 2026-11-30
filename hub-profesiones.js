@@ -2677,6 +2677,15 @@ const HUB_PROFESIONES = [
     "alias": "auxiliar de educación especial, auxiliar técnico educativo, auxiliar técnica educativa, ATE, educador de educación especial, educadora de educación especial, PTIS, técnico de integración social en colegio, cuidador de educación especial, cuidadora de educación especial, auxiliar de aula específica, monitor de educación especial, vetlladora, cuidadora escolar"
   },
   {
+    "nombre": "Auxiliares de Conversación",
+    "slug": "auxiliares-conversacion",
+    "propia": false,
+    "categoria": "Educación y Formación",
+    "color": "indigo",
+    "cotizacion": "Empleado",
+    "alias": "auxiliar de conversación, auxiliares de conversación, auxiliar de conversación extranjero, language assistant, conversation assistant, auxiliar lingüístico, auxiliar de idiomas, auxiliar de inglés, auxiliar de francés, auxiliar de alemán, programa de auxiliares de conversación"
+  },
+  {
     "nombre": "Sociólogos e Investigadores Sociales",
     "slug": "sociologos",
     "propia": false,

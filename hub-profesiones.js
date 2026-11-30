@@ -491,7 +491,7 @@ const HUB_PROFESIONES = [
     "categoria": "Sanidad",
     "color": "red",
     "cotizacion": "Empleado",
-    "alias": "médico forense, médica forense, forense, forenses, medicina legal, medicina forense, Cuerpo de Médicos Forenses, Instituto de Medicina Legal, IMLCF, autopsias, necropsias, levantamiento de cadáveres, peritaje médico, perito médico judicial, anatomía forense"
+    "alias": "médico forense, médica forense, forense, forenses, Cuerpo de Médicos Forenses, perito médico judicial"
   },
   {
     "nombre": "Enfermeros",
@@ -509,7 +509,7 @@ const HUB_PROFESIONES = [
     "categoria": "Educación y Formación",
     "color": "indigo",
     "cotizacion": "Mixto",
-    "alias": "profesor de academia, profesora de academia, profesor particular, profesor de clases particulares, academia, enseñanza no reglada, formador, docente de academia, clases particulares, titular de academia"
+    "alias": "profesor de academia, profesora de academia, profesor particular, profesor de clases particulares, docente de academia, titular de academia"
   },
   {
     "nombre": "Abogados",
@@ -2539,7 +2539,7 @@ const HUB_PROFESIONES = [
     "categoria": "Administración, Gestión y Asesoría",
     "color": "slate",
     "cotizacion": "Empleado",
-    "alias": "funcionario de tramitación procesal, funcionaria de tramitación procesal, tramitación procesal, tramitación procesal y administrativa, cuerpo de tramitación procesal, tramitador procesal, tramitadora procesal, tramitador de justicia, tramitador judicial, oficial de juzgado, oficial de la administración de justicia, oficial de justicia, funcionario de juzgado, personal de justicia"
+    "alias": "funcionario de tramitación procesal, funcionaria de tramitación procesal, tramitación procesal, tramitación procesal y administrativa, cuerpo de tramitación procesal, tramitador procesal, tramitadora procesal, tramitador de justicia, tramitador judicial, funcionario de juzgado, personal de justicia"
   },
   {
     "nombre": "Funcionarios de Gestión Procesal y Administrativa",
@@ -2548,7 +2548,7 @@ const HUB_PROFESIONES = [
     "categoria": "Administración, Gestión y Asesoría",
     "color": "slate",
     "cotizacion": "Empleado",
-    "alias": "funcionario de gestión procesal, funcionaria de gestión procesal, gestión procesal, gestión procesal y administrativa, cuerpo de gestión procesal, gestor procesal, gestora procesal, gestor de justicia, gestor judicial, funcionario de juzgado, personal de justicia"
+    "alias": "funcionario de gestión procesal, funcionaria de gestión procesal, gestión procesal, gestión procesal y administrativa, cuerpo de gestión procesal, gestor procesal, gestora procesal, gestor de justicia, gestor judicial, oficial de juzgado, oficial de la administración de justicia, oficial de justicia, funcionario de juzgado, personal de justicia"
   },
   {
     "nombre": "Funcionarios del Registro Civil",
@@ -2980,7 +2980,7 @@ const HUB_PROFESIONES = [
     "categoria": "Administración, Gestión y Asesoría",
     "color": "slate",
     "cotizacion": "Empleado",
-    "alias": "inspector de hacienda, inspectora de hacienda, inspector de Hacienda del Estado, inspector tributario, inspector de la Agencia Tributaria, inspección tributaria, cuerpo superior de inspectores, funcionario de Hacienda, técnico de Hacienda, agente tributario"
+    "alias": "inspector de hacienda, inspectora de hacienda, inspector de Hacienda del Estado, inspector tributario, inspector de la Agencia Tributaria, cuerpo superior de inspectores de Hacienda"
   },
   {
     "nombre": "Protésicos Dentales",
@@ -3139,7 +3139,7 @@ const HUB_PROFESIONES = [
     "nombre": "Diplomáticos",
     "slug": "diplomaticos",
     "propia": false,
-    "alias": "diplomático, diplomática, carrera diplomática, embajadores, cónsules, servicio exterior, ministerio de asuntos exteriores, agregado de embajada",
+    "alias": "diplomático, diplomática, carrera diplomática, embajador, embajadores, cónsul, cónsules",
     "categoria": "Administración, Gestión y Asesoría",
     "color": "slate",
     "cotizacion": "Empleado"

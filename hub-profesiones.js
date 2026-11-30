@@ -2575,7 +2575,7 @@ const HUB_PROFESIONES = [
     "categoria": "Administración, Gestión y Asesoría",
     "color": "slate",
     "cotizacion": "Empleado",
-    "alias": "examinador de tráfico, examinadora de tráfico, examinador de la DGT, examinadora de la DGT, examinador de conducir, examinador del carné, examinador del carnet de conducir, examinador de autoescuela, funcionario de la DGT, funcionario de Tráfico, Dirección General de Tráfico, jefatura de tráfico, examen de conducir, examen práctico"
+    "alias": "examinador de tráfico, examinadora de tráfico, examinador de la DGT, examinadora de la DGT, examinador de conducir, examinador del carné, examinador del carnet de conducir, examinador de autoescuela, funcionario de la DGT, funcionario de Tráfico"
   },
   {
     "nombre": "Inspectores de Seguridad Aérea (AESA)",
@@ -2665,7 +2665,7 @@ const HUB_PROFESIONES = [
     "categoria": "Educación y Formación",
     "color": "indigo",
     "cotizacion": "Empleado",
-    "alias": "maestro de educación especial, maestra de educación especial, pedagogía terapéutica, maestro de pedagogía terapéutica, maestra de pedagogía terapéutica, maestra de PT, maestro de PT, audición y lenguaje, maestra de audición y lenguaje, maestro de AL, profesor de educación especial, profesora de educación especial, profesora de apoyo, aula específica, centro de educación especial, CEE, necesidades educativas especiales"
+    "alias": "maestro de educación especial, maestra de educación especial, pedagogía terapéutica, maestro de pedagogía terapéutica, maestra de pedagogía terapéutica, maestra de PT, maestro de PT, audición y lenguaje, maestra de audición y lenguaje, maestro de AL, profesor de educación especial, profesora de educación especial, profesora de apoyo"
   },
   {
     "nombre": "Auxiliares de Educación Especial",
@@ -3535,7 +3535,7 @@ const HUB_PROFESIONES = [
     "nombre": "Técnicos de Protección Radiológica",
     "slug": "tecnicos-proteccion-radiologica",
     "propia": false,
-    "alias": "técnico de protección radiológica, técnicos de protección radiológica, técnica de protección radiológica, técnico experto en protección radiológica, técnico de radioprotección, técnico de dosimetría, dosimetrista, jefe de protección radiológica, técnico de UTPR, técnico de SPR",
+    "alias": "técnico de protección radiológica, técnicos de protección radiológica, técnica de protección radiológica, técnico experto en protección radiológica, técnico de radioprotección, técnico de dosimetría, jefe de protección radiológica, técnico de UTPR, técnico de SPR",
     "categoria": "Industria, Metal y Mantenimiento",
     "color": "zinc",
     "cotizacion": "Empleado"

@@ -248,7 +248,7 @@ const HUB_PROFESIONES = [
     "categoria": "Hostelería y Turismo",
     "color": "rose",
     "cotizacion": "Empleado",
-    "alias": "camareras de piso, camarera de piso, kellys, las kellys, limpieza de habitaciones, hotel"
+    "alias": "camareras de piso, camarera de piso, kellys, las kellys, limpieza de habitaciones"
   },
   {
     "nombre": "Limpiadoras",
@@ -275,7 +275,7 @@ const HUB_PROFESIONES = [
     "categoria": "Comercio y Venta",
     "color": "violet",
     "cotizacion": "Empleado",
-    "alias": "dependiente, dependienta, dependiente de tienda, vendedor de tienda, personal de tienda, retail, personal de retail, auxiliar de comercio, comercio minorista, dependiente de supermercado, dependiente de ropa, tienda de ropa, asistente de tienda, vendedor de electrodomésticos, vendedor de libros, vendedor de piezas de repuesto de automóviles"
+    "alias": "dependiente, dependienta, dependiente de tienda, vendedor de tienda, personal de tienda, personal de retail, auxiliar de comercio, comercio minorista, dependiente de supermercado, dependiente de ropa, tienda de ropa, asistente de tienda, vendedor de electrodomésticos, vendedor de libros, vendedor de piezas de repuesto de automóviles"
   },
   {
     "nombre": "Camareros",
@@ -284,7 +284,7 @@ const HUB_PROFESIONES = [
     "categoria": "Hostelería y Turismo",
     "color": "rose",
     "cotizacion": "Empleado",
-    "alias": "camareros, camareras, camarero, camarera, hostelería, bar, restaurante, sala, ayudante de camarero"
+    "alias": "camareros, camareras, camarero, camarera, hostelería, bar, ayudante de camarero"
   },
   {
     "nombre": "Cocineros",
@@ -374,7 +374,7 @@ const HUB_PROFESIONES = [
     "categoria": "Construcción y Reformas",
     "color": "orange",
     "cotizacion": "Mixto",
-    "alias": "fontanero, fontanería, calefactor, calefacción, instalador de agua, instalador térmico, RITE, saneamiento, caldera, instalador de riego"
+    "alias": "fontanero, fontanería, calefactor, instalador de agua, instalador térmico, RITE, caldera, instalador de riego"
   },
   {
     "nombre": "Albañiles",
@@ -518,7 +518,7 @@ const HUB_PROFESIONES = [
     "categoria": "Administración, Gestión y Asesoría",
     "color": "slate",
     "cotizacion": "Mixto",
-    "alias": "abogado, letrado, jurista, asesor jurídico, abogado de oficio, turno de oficio, abogado in-house, mutualista, pasarela al RETA"
+    "alias": "abogado, letrado, jurista, asesor jurídico, abogado de oficio, turno de oficio, abogado in-house"
   },
   {
     "nombre": "Pediatras",
@@ -527,7 +527,7 @@ const HUB_PROFESIONES = [
     "categoria": "Sanidad",
     "color": "red",
     "cotizacion": "Mixto",
-    "alias": "pediatra, neonatólogo, médico de niños, atención primaria, pediatría, guardias"
+    "alias": "pediatra, neonatólogo, médico de niños, atención primaria, pediatría"
   },
   {
     "nombre": "Cirujanos",
@@ -572,7 +572,7 @@ const HUB_PROFESIONES = [
     "categoria": "Sanidad",
     "color": "red",
     "cotizacion": "Mixto",
-    "alias": "fisioterapeuta, fisio, fisioterapia, rehabilitación, fisioterapeuta deportivo, fisioterapeuta a domicilio, physiotherapist, auxiliar de fisioterapia"
+    "alias": "fisioterapeuta, fisio, fisioterapia, fisioterapeuta deportivo, fisioterapeuta a domicilio, physiotherapist, auxiliar de fisioterapia"
   },
   {
     "nombre": "Psicólogos",
@@ -703,7 +703,7 @@ const HUB_PROFESIONES = [
     "categoria": "Ingeniería y Arquitectura Técnica",
     "color": "cyan",
     "cotizacion": "Mixto",
-    "alias": "ingeniero industrial, ingenieros industriales, ingeniería industrial, proyectista industrial, director de planta, project manager, consultor de ingeniería, visado, colegio de ingenieros industriales, mutualidad de la ingeniería, MUPITI, pasarela al RETA, ingeniero biomédico, ingeniero de materiales, ingeniero de energías renovables, ingeniero de logística, ingeniero robótico, ingeniero de mantenimiento, ingeniero de soldadura, ingeniero mecatrónico, ingeniero de procesos industriales, ingeniero de producción, ingeniero eléctrico, ingeniero del petróleo, ingeniero mecánico"
+    "alias": "ingeniero industrial, ingenieros industriales, ingeniería industrial, proyectista industrial, director de planta, project manager, consultor de ingeniería, visado, colegio de ingenieros industriales, mutualidad de la ingeniería, MUPITI, ingeniero biomédico, ingeniero de materiales, ingeniero de energías renovables, ingeniero de logística, ingeniero robótico, ingeniero de mantenimiento, ingeniero de soldadura, ingeniero mecatrónico, ingeniero de procesos industriales, ingeniero de producción, ingeniero eléctrico, ingeniero del petróleo, ingeniero mecánico"
   },
   {
     "nombre": "Ingenieros de Caminos",
@@ -739,7 +739,7 @@ const HUB_PROFESIONES = [
     "categoria": "Ingeniería y Arquitectura Técnica",
     "color": "cyan",
     "cotizacion": "Mixto",
-    "alias": "arquitecto, arquitecta, arquitectura, estudio de arquitectura, arquitecto colegiado, arquitecto autónomo, director de obra, proyectista, hNA, mutualidad de arquitectos, arquitecto superior, técnico de ordenación del territorio, urbanista, mutualista, pasarela al RETA"
+    "alias": "arquitecto, arquitecta, arquitectura, estudio de arquitectura, arquitecto colegiado, arquitecto autónomo, director de obra, proyectista, hNA, mutualidad de arquitectos, arquitecto superior, técnico de ordenación del territorio, urbanista"
   },
   {
     "nombre": "Aparejadores",
@@ -748,7 +748,7 @@ const HUB_PROFESIONES = [
     "categoria": "Ingeniería y Arquitectura Técnica",
     "color": "cyan",
     "cotizacion": "Mixto",
-    "alias": "aparejador, aparejadora, arquitecto técnico, arquitecta técnica, ingeniero de edificación, ingeniería de edificación, director de ejecución de obra, PREMAAT, coordinador de seguridad y salud, tasador, técnico de inspección técnica de edificios, mutualista, pasarela al RETA"
+    "alias": "aparejador, aparejadora, arquitecto técnico, arquitecta técnica, ingeniero de edificación, ingeniería de edificación, director de ejecución de obra, PREMAAT, coordinador de seguridad y salud, tasador, técnico de inspección técnica de edificios"
   },
   {
     "nombre": "Administradores de Sistemas",
@@ -784,7 +784,7 @@ const HUB_PROFESIONES = [
     "categoria": "Agrario y Ganadero",
     "color": "green",
     "cotizacion": "Autónomo",
-    "alias": "agricultor, agricultora, agricultura, titular de explotación agraria, explotación agrícola, sistema especial agrario, SETA, labrador, labradora, cultivos, horticultor, gestor de explotación agrícola"
+    "alias": "agricultor, agricultora, agricultura, titular de explotación agraria, explotación agrícola, sistema especial agrario, labrador, labradora, cultivos, horticultor, gestor de explotación agrícola"
   },
   {
     "nombre": "Ganaderos",
@@ -793,7 +793,7 @@ const HUB_PROFESIONES = [
     "categoria": "Agrario y Ganadero",
     "color": "green",
     "cotizacion": "Autónomo",
-    "alias": "ganadero, ganadera, ganadería, explotación ganadera, titular de explotación ganadera, vacuno, porcino, ovino, granja, ganadero autónomo, SETA, peón ganadero, ordeño, mayorales de ganadería, asesor ganadero, avicultor, criador de caballos, criador de cerdos, criador de ovinos"
+    "alias": "ganadero, ganadera, ganadería, explotación ganadera, titular de explotación ganadera, vacuno, porcino, ovino, granja, ganadero autónomo, peón ganadero, ordeño, mayorales de ganadería, asesor ganadero, avicultor, criador de caballos, criador de cerdos, criador de ovinos"
   },
   {
     "nombre": "Tractoristas",
@@ -802,7 +802,7 @@ const HUB_PROFESIONES = [
     "categoria": "Agrario y Ganadero",
     "color": "green",
     "cotizacion": "Mixto",
-    "alias": "tractorista, tractoristas, tractor, maquinista agrícola, operador de maquinaria agrícola, cosechadora, sulfatar, fitosanitarios, jornadas reales, SETA, campo, vuelco de tractor"
+    "alias": "tractorista, tractoristas, tractor, maquinista agrícola, operador de maquinaria agrícola, cosechadora, sulfatar, fitosanitarios, jornadas reales, campo, vuelco de tractor"
   },
   {
     "nombre": "Periodistas",
@@ -901,7 +901,7 @@ const HUB_PROFESIONES = [
     "categoria": "Cuidados y Servicio Doméstico",
     "color": "fuchsia",
     "cotizacion": "Empleado",
-    "alias": "trabajador social, trabajadora social, asistente social, servicios sociales, mediador familiar, perito social, intervención social, ONG, tercer sector, burnout, técnico de atención a víctimas, auxiliar de trabajo social"
+    "alias": "trabajador social, trabajadora social, asistente social, servicios sociales, mediador familiar, perito social, intervención social, burnout, técnico de atención a víctimas, auxiliar de trabajo social"
   },
   {
     "nombre": "Técnicos de Laboratorio Sanitario",
@@ -1000,7 +1000,7 @@ const HUB_PROFESIONES = [
     "categoria": "Industria, Metal y Mantenimiento",
     "color": "zinc",
     "cotizacion": "Empleado",
-    "alias": "técnicos de mantenimiento, técnico de mantenimiento, mantenimiento industrial, mantenimiento de edificios, mantenedor, retén, guardias"
+    "alias": "técnicos de mantenimiento, técnico de mantenimiento, mantenimiento industrial, mantenimiento de edificios, mantenedor, retén"
   },
   {
     "nombre": "Gestores Administrativos",
@@ -1126,7 +1126,7 @@ const HUB_PROFESIONES = [
     "categoria": "Construcción y Reformas",
     "color": "orange",
     "cotizacion": "Mixto",
-    "alias": "frigoristas, aire acondicionado, calefacción, aerotermia, bomba de calor, instaladores térmicos, RITE, gases fluorados, climatización"
+    "alias": "frigoristas, aire acondicionado, aerotermia, bomba de calor, instaladores térmicos, RITE, gases fluorados, climatización"
   },
   {
     "nombre": "Cerrajeros",
@@ -1153,7 +1153,7 @@ const HUB_PROFESIONES = [
     "categoria": "Transporte y Automoción",
     "color": "sky",
     "cotizacion": "Empleado",
-    "alias": "mozo de almacén, operario logístico, carretillero, picking, almacenero, logística"
+    "alias": "mozo de almacén, operario logístico, carretillero, picking, almacenero"
   },
   {
     "nombre": "Peones Forestales",
@@ -1216,7 +1216,7 @@ const HUB_PROFESIONES = [
     "categoria": "Limpieza y Servicios Urbanos",
     "color": "teal",
     "cotizacion": "Mixto",
-    "alias": "limpiador de fosas sépticas, limpiadora de fosas sépticas, fosa séptica, fosas sépticas, pozos negros, pozo negro, vaciado de fosas, vaciador de fosas, camión cuba, camión cisterna de saneamiento, depósitos de aguas residuales, separador de grasas, limpieza de fosas, desatascos, saneamiento, aguas fecales"
+    "alias": "limpiador de fosas sépticas, limpiadora de fosas sépticas, fosa séptica, fosas sépticas, pozos negros, pozo negro, vaciado de fosas, vaciador de fosas, camión cuba, camión cisterna de saneamiento, depósitos de aguas residuales, separador de grasas, limpieza de fosas, desatascos, aguas fecales"
   },
   {
     "nombre": "Operarios de Plantas de Reciclaje",
@@ -1270,7 +1270,7 @@ const HUB_PROFESIONES = [
     "categoria": "Industria, Metal y Mantenimiento",
     "color": "zinc",
     "cotizacion": "Empleado",
-    "alias": "técnico de prevención, prevencionista, técnico PRL, PRL, coordinador de seguridad, servicio de prevención ajeno, SPA, riesgos laborales, ergonomista, inspector de seguridad e higiene, ingeniero en salud y seguridad"
+    "alias": "técnico de prevención, prevencionista, técnico PRL, PRL, coordinador de seguridad, servicio de prevención ajeno, riesgos laborales, ergonomista, inspector de seguridad e higiene, ingeniero en salud y seguridad"
   },
   {
     "nombre": "Técnicos Medioambientales",
@@ -1423,7 +1423,7 @@ const HUB_PROFESIONES = [
     "categoria": "Sanidad",
     "color": "red",
     "cotizacion": "Empleado",
-    "alias": "terapeuta ocupacional, terapia ocupacional, TO, rehabilitación, atención temprana, auxiliar de terapia ocupacional"
+    "alias": "terapeuta ocupacional, terapia ocupacional, TO, atención temprana, auxiliar de terapia ocupacional"
   },
   {
     "nombre": "Técnicos de Anatomía Patológica",
@@ -1450,7 +1450,7 @@ const HUB_PROFESIONES = [
     "categoria": "Belleza y Estética",
     "color": "pink",
     "cotizacion": "Mixto",
-    "alias": "esteticista, técnico de estética, estética, depilación, micropigmentación, centro de estética, spa, técnico en depilación y tratamientos corporales, empleado de centro termal, empleado de salón de belleza, especialista de centro de bronceado, estilista personal"
+    "alias": "esteticista, técnico de estética, estética, depilación, micropigmentación, centro de estética, técnico en depilación y tratamientos corporales, empleado de centro termal, empleado de salón de belleza, especialista de centro de bronceado, estilista personal"
   },
   {
     "nombre": "Manicuristas",
@@ -1468,7 +1468,7 @@ const HUB_PROFESIONES = [
     "categoria": "Belleza y Estética",
     "color": "pink",
     "cotizacion": "Mixto",
-    "alias": "masajista, quiromasajista, masoterapeuta, masaje deportivo, masaje relajante, spa"
+    "alias": "masajista, quiromasajista, masoterapeuta, masaje deportivo, masaje relajante"
   },
   {
     "nombre": "Tatuadores",
@@ -1504,7 +1504,7 @@ const HUB_PROFESIONES = [
     "categoria": "Industria, Metal y Mantenimiento",
     "color": "zinc",
     "cotizacion": "Mixto",
-    "alias": "tornero, torno, torno paralelo, torno CNC, torneado, mecanizado, arranque de viruta, taladrina, plato de garras, tornero fresador, operador de torno metalúrgico"
+    "alias": "tornero, torno, torno paralelo, torno CNC, torneado, mecanizado, arranque de viruta, plato de garras, tornero fresador, operador de torno metalúrgico"
   },
   {
     "nombre": "Fresadores",
@@ -1612,7 +1612,7 @@ const HUB_PROFESIONES = [
     "categoria": "Hostelería y Turismo",
     "color": "rose",
     "cotizacion": "Empleado",
-    "alias": "maîtres, maitre, jefe de sala, jefe de comedor, restaurante, sala"
+    "alias": "maîtres, maitre, jefe de sala, jefe de comedor"
   },
   {
     "nombre": "Recepcionistas de Hotel",
@@ -1630,7 +1630,7 @@ const HUB_PROFESIONES = [
     "categoria": "Hostelería y Turismo",
     "color": "rose",
     "cotizacion": "Empleado",
-    "alias": "animadores turísticos, animador turístico, animación turística, animadora, miniclub, hotel, resort, crucero"
+    "alias": "animadores turísticos, animador turístico, animación turística, animadora, miniclub, resort, crucero"
   },
   {
     "nombre": "Personal de Crucero",
@@ -1648,7 +1648,7 @@ const HUB_PROFESIONES = [
     "categoria": "Comercio y Venta",
     "color": "violet",
     "cotizacion": "Empleado",
-    "alias": "encargado de tienda, store manager, director de tienda, responsable de tienda, jefe de sección, retail"
+    "alias": "encargado de tienda, store manager, director de tienda, responsable de tienda, jefe de sección"
   },
   {
     "nombre": "Dependientes de Farmacia",
@@ -1720,7 +1720,7 @@ const HUB_PROFESIONES = [
     "categoria": "Administración, Gestión y Asesoría",
     "color": "slate",
     "cotizacion": "Autónomo",
-    "alias": "procurador, procurador de los tribunales, procuradora, procura, mutualidad de procuradores, mutualista, pasarela al RETA, LexNET, representación procesal, J2"
+    "alias": "procurador, procurador de los tribunales, procuradora, procura, mutualidad de procuradores, LexNET, representación procesal, J2"
   },
   {
     "nombre": "Notarios",
@@ -1801,7 +1801,7 @@ const HUB_PROFESIONES = [
     "categoria": "Audiovisual, Medios y Creativo",
     "color": "purple",
     "cotizacion": "Mixto",
-    "alias": "DJ, DJs, dj, pinchadiscos, pinchadiscos de discoteca, disc jockey, disc-jockey, discjockey, dj de discoteca, dj de bodas, dj de festivales, dj de eventos, productor de música electrónica, música electrónica, mesa de mezclas, cabina, bolos, sesiones, sala de fiestas, discoteca"
+    "alias": "DJ, DJs, dj, pinchadiscos, pinchadiscos de discoteca, disc jockey, disc-jockey, discjockey, dj de discoteca, dj de bodas, dj de festivales, dj de eventos, productor de música electrónica, música electrónica, sala de fiestas"
   },
   {
     "nombre": "Iluminadores",
@@ -1936,7 +1936,7 @@ const HUB_PROFESIONES = [
     "categoria": "Industria, Metal y Mantenimiento",
     "color": "zinc",
     "cotizacion": "Empleado",
-    "alias": "operador cnc, operador de máquinas cnc, control numérico, mecanizado cnc, centro de mecanizado, torno cnc, fresadora cnc, taladrina, mecanizado, operador de cortadora, operador de esmeriladora, operador de mecanizado por electroerosión, operador de sierra mecánica para metal"
+    "alias": "operador cnc, operador de máquinas cnc, control numérico, mecanizado cnc, centro de mecanizado, torno cnc, fresadora cnc, mecanizado, operador de cortadora, operador de esmeriladora, operador de mecanizado por electroerosión, operador de sierra mecánica para metal"
   },
   {
     "nombre": "Electromecánicos",
@@ -2035,7 +2035,7 @@ const HUB_PROFESIONES = [
     "categoria": "Artesanía y Oficios Tradicionales",
     "color": "amber",
     "cotizacion": "Mixto",
-    "alias": "guarnicionero, albardero, talabartero, guadarnés, monturas, sillas de montar, arreos, cuero, lezna, enganche, marroquinería"
+    "alias": "guarnicionero, albardero, talabartero, guadarnés, monturas, sillas de montar, arreos, lezna, enganche, marroquinería"
   },
   {
     "nombre": "Encuadernadores",
@@ -2350,7 +2350,7 @@ const HUB_PROFESIONES = [
     "categoria": "Educación y Formación",
     "color": "indigo",
     "cotizacion": "Empleado",
-    "alias": "educador social, educadora social, educación social, centro de menores, piso tutelado, CRAE, mediador socioeducativo, intervención socioeducativa, ONG, tercer sector, técnico en integración social"
+    "alias": "educador social, educadora social, educación social, centro de menores, piso tutelado, CRAE, mediador socioeducativo, intervención socioeducativa, técnico en integración social"
   },
   {
     "nombre": "Agentes Forestales y Medioambientales",
@@ -2755,7 +2755,7 @@ const HUB_PROFESIONES = [
     "categoria": "Agrario y Ganadero",
     "color": "green",
     "cotizacion": "Mixto",
-    "alias": "redera, rederas, neskatila, neskatilas, empacadora, empacadoras, empacadora de conservas, arreglo de redes, redes de pesca, rederas y neskatillas, remendar redes, trabajadoras del mar, Régimen del Mar, puerto"
+    "alias": "redera, rederas, neskatila, neskatilas, empacadora, empacadoras, empacadora de conservas, arreglo de redes, redes de pesca, rederas y neskatillas, remendar redes, trabajadoras del mar, puerto"
   },
   {
     "nombre": "Sacerdotes y Religiosos",
@@ -2863,7 +2863,7 @@ const HUB_PROFESIONES = [
     "categoria": "Transporte y Automoción",
     "color": "sky",
     "cotizacion": "Mixto",
-    "alias": "práctico de puerto, práctica de puerto, práctico, prácticos, practicaje, servicio de practicaje, corporación de prácticos, capitán de practicaje, piloto de puerto, piloto de puerto marítimo, harbour pilot, maritime pilot, pilot boat, lancha de prácticos, escala de práctico, estación de practicaje, régimen del mar"
+    "alias": "práctico de puerto, práctica de puerto, práctico, prácticos, practicaje, servicio de practicaje, corporación de prácticos, capitán de practicaje, piloto de puerto, piloto de puerto marítimo, harbour pilot, maritime pilot, pilot boat, lancha de prácticos, escala de práctico, estación de practicaje"
   },
   {
     "nombre": "Amarradores de Puerto",
@@ -3409,7 +3409,7 @@ const HUB_PROFESIONES = [
     "nombre": "Preparadores de Pedidos y Pickers",
     "slug": "preparadores-pedidos",
     "propia": false,
-    "alias": "preparador de pedidos, preparadores de pedidos, picker, pickers, preparación de pedidos, picking, voice picking, operario de almacén, operarios de almacén, clasificador de paquetería, e-commerce, fulfillment, logística, almacén",
+    "alias": "preparador de pedidos, preparadores de pedidos, picker, pickers, preparación de pedidos, picking, voice picking, operario de almacén, operarios de almacén, clasificador de paquetería, e-commerce, fulfillment, almacén",
     "categoria": "Transporte y Automoción",
     "color": "sky",
     "cotizacion": "Empleado"
@@ -3490,7 +3490,7 @@ const HUB_PROFESIONES = [
     "nombre": "Operadores de Refinería",
     "slug": "operadores-refineria",
     "propia": false,
-    "alias": "operador de refinería, operadores de refinería, refinería, petroquímica, planta química, panelista, operador de planta, refino, correturnos, turnos, industria química",
+    "alias": "operador de refinería, operadores de refinería, refinería, petroquímica, planta química, panelista, operador de planta, refino, correturnos, industria química",
     "categoria": "Industria, Metal y Mantenimiento",
     "color": "zinc",
     "cotizacion": "Empleado"
@@ -3499,7 +3499,7 @@ const HUB_PROFESIONES = [
     "nombre": "Operadores de Planta Química",
     "slug": "operadores-planta-quimica",
     "propia": false,
-    "alias": "operador de planta química, operadores de planta química, planta química, industria química, panelista, operador de reactores, reactores, fertilizantes, farmacéutica, plásticos, turnos, toxicidad, correturnos, quinto turno",
+    "alias": "operador de planta química, operadores de planta química, planta química, industria química, panelista, operador de reactores, reactores, fertilizantes, farmacéutica, plásticos, toxicidad, correturnos, quinto turno",
     "categoria": "Industria, Metal y Mantenimiento",
     "color": "zinc",
     "cotizacion": "Empleado"
@@ -3517,7 +3517,7 @@ const HUB_PROFESIONES = [
     "nombre": "Operadores de Caldera",
     "slug": "operadores-caldera",
     "propia": false,
-    "alias": "operador de caldera, operadores de caldera, operador de calderas, operadores de calderas, fogonero, fogoneros, caldera industrial, calderas industriales, operador industrial de calderas, carné de calderas, sala de calderas, sala de máquinas, generador de vapor, vapor, central térmica, planta térmica, cogeneración, calefacción, turnos rotativos, ITC EP-1, equipos a presión, encargado de calderas",
+    "alias": "operador de caldera, operadores de caldera, operador de calderas, operadores de calderas, fogonero, fogoneros, caldera industrial, calderas industriales, operador industrial de calderas, carné de calderas, sala de calderas, sala de máquinas, generador de vapor, vapor, central térmica, planta térmica, cogeneración, turnos rotativos, ITC EP-1, equipos a presión, encargado de calderas",
     "categoria": "Industria, Metal y Mantenimiento",
     "color": "zinc",
     "cotizacion": "Empleado"
@@ -3544,7 +3544,7 @@ const HUB_PROFESIONES = [
     "nombre": "Curtidores de Piel",
     "slug": "curtidores-piel",
     "propia": false,
-    "alias": "curtidor, curtidores, curtidor de pieles, curtidores de pieles, curtidor de piel, tenería, tenerías, curtiduría, curtidurías, trabajador de tenería, adobador, adobadores, adobo de pieles, cuero, industria del cuero, curtido al cromo, curtido vegetal, ribera, pelambre, descarnado, rebajado, bombos de curtido, acabado de pieles, tintado de pieles, marroquinería, peletería",
+    "alias": "curtidor, curtidores, curtidor de pieles, curtidores de pieles, curtidor de piel, tenería, tenerías, curtiduría, curtidurías, trabajador de tenería, adobador, adobadores, adobo de pieles, industria del cuero, curtido al cromo, curtido vegetal, ribera, pelambre, descarnado, rebajado, bombos de curtido, acabado de pieles, tintado de pieles, marroquinería, peletería",
     "categoria": "Industria, Metal y Mantenimiento",
     "color": "zinc",
     "cotizacion": "Empleado"

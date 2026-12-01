@@ -2965,6 +2965,15 @@ const HUB_PROFESIONES = [
     "alias": "ingeniero electrónico, ingeniera electrónica, ingeniero de automatización, ingeniero de automática, ingeniería electrónica industrial, automatización industrial, ingeniero de control, ingeniero de PLC, ingeniero de instrumentación, robótica industrial, ingeniero de electrónica, integrador de sistemas"
   },
   {
+    "nombre": "Ingenieros Nucleares",
+    "slug": "ingenieros-nucleares",
+    "propia": false,
+    "categoria": "Ingeniería y Arquitectura Técnica",
+    "color": "cyan",
+    "cotizacion": "Mixto",
+    "alias": "ingeniero nuclear, ingeniera nuclear, ingenieros nucleares, ingeniería nuclear, ingeniero de seguridad nuclear, ingeniero de central nuclear, ingeniera de central nuclear, ingeniero del CSN, Consejo de Seguridad Nuclear, CSN, tecnología nuclear, ingeniero de reactores, análisis de seguridad nuclear, desmantelamiento nuclear, residuos radiactivos, supervisor de sala de control"
+  },
+  {
     "nombre": "Gobernantas y Gobernantes de Hotel",
     "slug": "gobernantas-hotel",
     "propia": false,

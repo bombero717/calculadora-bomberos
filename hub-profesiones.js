@@ -3541,6 +3541,15 @@ const HUB_PROFESIONES = [
     "cotizacion": "Empleado"
   },
   {
+    "nombre": "Técnicos de Central Nuclear",
+    "slug": "tecnicos-central-nuclear",
+    "propia": false,
+    "alias": "técnico de central nuclear, técnicos de centrales nucleares, técnica de central nuclear, operador de central nuclear, operadores de central nuclear, operadores de centrales nucleares, operador de sala de control, supervisor de sala de control, licencia de operador, licencia de supervisor, técnico de operación nuclear, técnico de mantenimiento nuclear, personal de central nuclear, trabajador de central nuclear, recarga de combustible, parada de recarga, energía nuclear, nuclear",
+    "categoria": "Industria, Metal y Mantenimiento",
+    "color": "zinc",
+    "cotizacion": "Empleado"
+  },
+  {
     "nombre": "Curtidores de Piel",
     "slug": "curtidores-piel",
     "propia": false,

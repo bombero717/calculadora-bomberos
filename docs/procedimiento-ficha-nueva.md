@@ -15,7 +15,7 @@ Antes de nada: leer `CLAUDE.md` y `docs/decisiones.md`; `git config core.hooksPa
 - Cada párrafo, con origen (pregunta del archivo o artículo) y que enseñe algo propio del oficio.
 
 ## 3. Registrar
-Tarjeta en su `categoria-*.html` y contador de categoría y de la home; entrada en `hub-profesiones.js` (alias, también de 2 letras: la búsqueda ya los admite); `sitemap.xml` a mano; enlaces de entrada desde 2-4 fichas hermanas; `?v=` del hub (lo actualiza `build-css.yml` al subir; comprobar que cambia, hash con `sha256sum hub-profesiones.js | cut -c1-8`); `faqs-source.json` (ids `nbNN_xxxx`, siguiente `nb43_`).
+Tarjeta en su `categoria-*.html` y contador de categoría y de la home; entrada en `hub-profesiones.js` (alias, también de 2 letras: la búsqueda ya los admite); `sitemap.xml` a mano; enlaces de entrada desde 2-4 fichas hermanas; `?v=` del hub (lo actualiza `build-css.yml` al subir; comprobar que cambia, hash con `sha256sum hub-profesiones.js | cut -c1-8`); `faqs-source.json` (ids `nbNN_xxxx`, siguiente `nb43_`). Después, `python3 generar-profesiones-a-z.py` (antes, poner la ficha nueva la primera en `RECIENTES` y quitar la última) para regenerar `/profesiones-a-z.html`.
 
 ## 4. Verificar
 ```

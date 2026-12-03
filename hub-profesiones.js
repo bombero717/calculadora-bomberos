@@ -1237,6 +1237,15 @@ const HUB_PROFESIONES = [
     "alias": "operario de planta de tratamiento de aguas, operaria de planta de tratamiento de aguas, operario de depuradora, operaria de depuradora, operarios de depuradoras, operario de potabilizadora, operario de EDAR, operario de ETAP, operador de EDAR, operador de ETAP, operador de planta de aguas, operador de planta de tratamiento de aguas, estación depuradora de aguas residuales, estación de tratamiento de agua potable, depuradora, depuradoras, potabilizadora, potabilizadoras, EDAR, ETAP, tratamiento de aguas, aguas residuales, depuración de aguas, potabilización, ciclo integral del agua, gestión del agua, empresa de aguas, fangos, lodos, decantador, reactor biológico, cloración, SCADA, planta de agua, técnico de planta desaladora"
   },
   {
+    "nombre": "Operarios de Descontaminación",
+    "slug": "operarios-descontaminacion",
+    "propia": false,
+    "categoria": "Limpieza y Servicios Urbanos",
+    "color": "teal",
+    "cotizacion": "Empleado",
+    "alias": "operario de descontaminación, operaria de descontaminación, operarios de descontaminación, descontaminación, descontaminación industrial, residuos peligrosos, gestión de residuos peligrosos, limpieza de tanques, desgasificación de tanques, suelos contaminados, descontaminación radiactiva, descontaminación nuclear, descontaminación biológica, traje estanco, técnico de descontaminación"
+  },
+  {
     "nombre": "Recogedores de Residuos",
     "slug": "recogedores-residuos",
     "propia": false,

@@ -633,7 +633,7 @@
 </head>
 <body class="bg-slate-50 text-slate-800">
 
-    <header class="bg-slate-900 text-white relative">
+    <header class="bg-slate-900 text-white relative border-b-4 border-sky-600">
 <button id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="menuPanel" class="absolute top-2 right-2 z-30 w-11 h-11 flex items-center justify-center rounded-lg hover:bg-slate-800 transition-colors">
     <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
 </button>
@@ -780,20 +780,26 @@
     })();
 </script>
 
-        <div class="max-w-5xl mx-auto px-6 py-7">
-            <nav aria-label="Miga de pan" class="mb-4">
-                <ol class="flex items-center flex-wrap gap-1.5 text-sm text-slate-400">
-                    <li><a href="/" class="hover:text-white transition-colors">Inicio</a></li>
-                    <li aria-hidden="true">›</li>
-                    <li class="text-slate-300" aria-current="page">Preguntas Frecuentes</li>
-                </ol>
-            </nav>
-            <h1 class="text-3xl md:text-4xl font-bold">Preguntas Frecuentes sobre tu Jubilación</h1>
-            <p class="mt-3 text-slate-300 max-w-3xl">
-                Qué tipos de jubilación existen, cuál te corresponde, y las
-                dudas más habituales sobre trámites y cotización — válido
-                para cualquier profesión, tengas o no coeficiente reductor.
-            </p>
+        <div class="max-w-5xl mx-auto px-6 py-7 flex items-center gap-6">
+            <div class="flex-1 min-w-0">
+                <a href="/" class="inline-block text-base md:text-lg font-semibold uppercase tracking-widest mb-3 no-underline"><span class="text-white">calculatujubilacion</span><span class="text-slate-400">.es</span></a>
+                <nav aria-label="Miga de pan" class="mb-3">
+                    <ol class="flex items-center flex-wrap gap-1.5 text-lg text-slate-300">
+                        <li><a href="/" class="hover:text-white transition-colors">Inicio</a></li>
+                        <li aria-hidden="true">›</li>
+                        <li class="text-slate-300" aria-current="page">Preguntas Frecuentes</li>
+                    </ol>
+                </nav>
+                <h1 class="text-3xl md:text-4xl font-bold">Preguntas Frecuentes sobre tu Jubilación</h1>
+                <p class="mt-3 text-base md:text-lg text-slate-300 max-w-3xl">
+                    Qué tipos de jubilación existen, cuál te corresponde, y las
+                    dudas más habituales sobre trámites y cotización — válido
+                    para cualquier profesión, tengas o no coeficiente reductor.
+                </p>
+            </div>
+            <a href="/" aria-label="Ir a la página de inicio de calculatujubilacion.es" class="hidden min-[850px]:block flex-shrink-0">
+                <img src="/logo-calculatujubilacion.webp" alt="calculatujubilacion.es" width="224" height="224" style="width:224px;height:224px;">
+            </a>
         </div>
     </header>
 
@@ -809,7 +815,19 @@
             </a>
         </section>
 
-        <section class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+        <nav class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6" aria-label="En esta página">
+            <h2 class="text-xl font-bold text-slate-900 mb-4">En esta página</h2>
+            <ul class="grid sm:grid-cols-2 gap-3">
+                <li><a href="#tipo-jubilacion" class="flex items-center justify-between gap-3 h-full rounded-xl border-2 border-sky-200 bg-sky-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-sky-500 transition-colors"><span>¿Qué tipo de jubilación te corresponde?</span><span class="text-sky-600" aria-hidden="true">→</span></a></li>
+                <li><a href="#anticipada" class="flex items-center justify-between gap-3 h-full rounded-xl border-2 border-sky-200 bg-sky-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-sky-500 transition-colors"><span>Jubilación anticipada</span><span class="text-sky-600" aria-hidden="true">→</span></a></li>
+                <li><a href="#parcial" class="flex items-center justify-between gap-3 h-full rounded-xl border-2 border-sky-200 bg-sky-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-sky-500 transition-colors"><span>Jubilación parcial</span><span class="text-sky-600" aria-hidden="true">→</span></a></li>
+                <li><a href="#demorada-activa" class="flex items-center justify-between gap-3 h-full rounded-xl border-2 border-sky-200 bg-sky-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-sky-500 transition-colors"><span>Jubilación demorada, activa y flexible</span><span class="text-sky-600" aria-hidden="true">→</span></a></li>
+                <li><a href="#situaciones-especificas" class="flex items-center justify-between gap-3 h-full rounded-xl border-2 border-sky-200 bg-sky-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-sky-500 transition-colors"><span>Situaciones específicas</span><span class="text-sky-600" aria-hidden="true">→</span></a></li>
+                <li><a href="#tramites-dudas" class="flex items-center justify-between gap-3 h-full rounded-xl border-2 border-sky-200 bg-sky-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-sky-500 transition-colors"><span>Trámites y dudas prácticas</span><span class="text-sky-600" aria-hidden="true">→</span></a></li>
+            </ul>
+        </nav>
+
+        <section id="tipo-jubilacion" class="scroll-mt-6 bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
             <h2 class="text-2xl md:text-3xl font-bold text-slate-900 mb-5">¿Qué tipo de jubilación te corresponde?</h2>
             <div class="space-y-3">
 
@@ -1408,7 +1426,7 @@
             </script>
         </section>
 
-        <section class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+        <section id="situaciones-especificas" class="scroll-mt-6 bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
             <h2 class="text-2xl md:text-3xl font-bold text-slate-900 mb-5">Situaciones específicas</h2>
             <div class="space-y-3">
 
@@ -1636,7 +1654,7 @@
             </div>
         </section>
 
-        <section class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+        <section id="tramites-dudas" class="scroll-mt-6 bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
             <h2 class="text-2xl md:text-3xl font-bold text-slate-900 mb-5">Trámites y dudas prácticas</h2>
             <div class="space-y-3">
 

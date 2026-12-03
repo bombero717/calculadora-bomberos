@@ -3604,6 +3604,15 @@ const HUB_PROFESIONES = [
     "alias": "radiólogo, radióloga, médico radiólogo, médica radióloga, radiología, especialista en radiodiagnóstico, teleradiología, radiología intervencionista, ecografista"
   },
   {
+    "nombre": "Radiofísicos Hospitalarios",
+    "slug": "radiofisicos-hospitalarios",
+    "propia": false,
+    "categoria": "Sanidad",
+    "color": "red",
+    "cotizacion": "Mixto",
+    "alias": "radiofísico, radiofísica, radiofísicos, radiofísico hospitalario, radiofísica hospitalaria, especialista en radiofísica hospitalaria, facultativo especialista en radiofísica, físico médico, física médica, físicos médicos, RFIR, residente de radiofísica, servicio de radiofísica, radiofísico de radioterapia, dosimetría clínica, planificación de radioterapia"
+  },
+  {
     "nombre": "Médicos Psiquiatras",
     "slug": "medicos-psiquiatras",
     "propia": false,

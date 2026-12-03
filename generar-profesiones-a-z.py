@@ -162,5 +162,11 @@ cab = cab.replace('<h1 class="text-3xl md:text-4xl font-bold">Cómo Tramitar tu 
 cab = re.sub(r'(<p class="mt-3 text-base md:text-lg text-slate-300 max-w-3xl">)[^<]*(</p>)', r'\1Busca tu oficio por letra o filtra por los que tienen coeficiente reductor o por cómo se cotiza.\2', cab, count=1)
 assert 'Profesiones de la A a la Z</h1>' in cab and URL in cab
 pie = pie.replace('</body>', js + '</body>')
+# Comentarios (Waline): mismo bloque que las páginas de categoría, con el texto de esta página
+_cat = open(os.path.join(ROOT, 'categoria-sanidad.html'), encoding='utf-8').read()
+_i = _cat.find('id="waline"'); _a = _cat.rfind('<section', 0, _i); _b = _cat.find('</section>', _i) + 10
+_com = _cat[_a:_b].replace('en esta categoría?', 'en esta lista?')
+assert 'en esta lista?' in _com
+pie = '    ' + _com + '\n\n' + pie
 open(os.path.join(ROOT, 'profesiones-a-z.html'), 'w', encoding='utf-8').write(cab + main + '\n' + pie)
 print('profesiones-a-z.html:', total, 'profesiones,', len(letras), 'letras')

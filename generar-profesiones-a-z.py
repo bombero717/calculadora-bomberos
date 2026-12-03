@@ -17,6 +17,16 @@ HEX = {"green": "#16a34a", "orange": "#ea580c", "sky": "#0284c7", "red": "#dc262
        "slate": "#475569", "blue": "#2563eb", "cyan": "#0891b2", "zinc": "#52525b", "amber": "#d97706", "yellow": "#ca8a04",
        "lime": "#65a30d", "rose": "#e11d48", "indigo": "#4f46e5", "fuchsia": "#c026d3", "stone": "#57534e", "teal": "#0d9488",
        "purple": "#9333ea", "emerald": "#059669"}
+# Color de cada calculadora propia, el de su tarjeta en la portada (se lee de index.html).
+TW = {'slate-600': '#475569', 'slate-700': '#334155', 'teal-600': '#0d9488', 'red-600': '#dc2626', 'yellow-400': '#facc15',
+      'blue-700': '#1d4ed8', 'blue-900': '#1e3a8a', 'emerald-700': '#047857', 'rose-600': '#e11d48', 'rose-900': '#881337',
+      'amber-600': '#d97706', 'violet-600': '#7c3aed', 'neutral-900': '#171717', 'cyan-600': '#0891b2', 'cyan-800': '#155e75',
+      'indigo-600': '#4f46e5', 'green-700': '#15803d', 'sky-700': '#0369a1', 'zinc-600': '#52525b'}
+COLOR_PORTADA = {}
+for _m in re.finditer(r'<a href="(/[^"$]+/)"[^>]*class="(profession-card[^"]*)"', open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read()):
+    _c = re.search(r'border-t-([a-z]+-\d+)', _m.group(2))
+    if 'category-tile' not in _m.group(2) and _c:
+        COLOR_PORTADA[_m.group(1)] = TW[_c.group(1)]
 COTIZ = {"Autónomo": "bg-sky-600", "Empleado": "bg-orange-600", "Mixto": "bg-violet-600"}
 URL = 'https://calculatujubilacion.es/profesiones-a-z.html'
 
@@ -45,7 +55,7 @@ total = len(datos)
 
 
 def item(p):
-    color = HEX.get(p.get('color', ''), '#0f172a')
+    color = COLOR_PORTADA.get(url_de(p)) or HEX.get(p.get('color', ''), '#0f172a')
     cat = p.get('categoria') or 'Calculadora propia'
     etiquetas = ''
     if coeficiente(p):

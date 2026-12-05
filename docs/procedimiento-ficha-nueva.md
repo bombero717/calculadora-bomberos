@@ -17,6 +17,8 @@ Antes de nada: leer `CLAUDE.md` y `docs/decisiones.md`; `git config core.hooksPa
 ## 3. Registrar
 Tarjeta en su `categoria-*.html` y contador de categoría y de la home; entrada en `hub-profesiones.js` (alias, también de 2 letras: la búsqueda ya los admite); `sitemap.xml` a mano; enlaces de entrada desde 2-4 fichas hermanas; `?v=` del hub (lo actualiza `build-css.yml` al subir; comprobar que cambia, hash con `sha256sum hub-profesiones.js | cut -c1-8`); `faqs-source.json` (ids `nbNN_xxxx`, siguiente `nb43_`). Después, `python3 generar-profesiones-a-z.py` (antes, poner la ficha nueva la primera en `RECIENTES` y quitar la última) para regenerar `/profesiones-a-z.html`.
 
+Si la profesión ya aparecía en otra ficha (alias del buscador, título, meta, H1 o subtítulo), quitar allí esa mención y dejar solo el enlace a la nueva en «Profesiones relacionadas» (`decisiones.md`, 2026-12-05).
+
 ## 4. Verificar
 ```
 python3 verificar-ficha.py <carpeta> --palabras "nombre popular,…" --fuente <archivo.md> --navegador [--mostradas "cifra1;cifra2"]

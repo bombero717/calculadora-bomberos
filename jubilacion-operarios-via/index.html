@@ -348,6 +348,7 @@
   ]
 }
     </script>
+    <link rel="stylesheet" href="/calc-sino.css">
 </head>
 <body class="bg-slate-50 text-slate-800">
 
@@ -529,27 +530,14 @@
             <div class="mt-5 mb-4 border-l-4 border-orange-400 bg-orange-50 p-4 text-lg text-slate-600 leading-7"><strong>Solo la maquinaria de vía tiene coeficiente.</strong> El Real Decreto 2621/1986 (art. 3.1) rebaja la edad de jubilación con un coeficiente de 0,10 por año trabajado para cuatro categorías de vía: Operador Principal de Maquinaria de Vía, Operador Maquinaria de Vía, Ayudante de Maquinaria de Vía y Ayudante de Maquinaria de Vía Autorizado. Los peones, montadores y capataces de brigada no están en la lista y se jubilan con las reglas generales.</div>
         </section>
 
-        <section class="bg-slate-900 rounded-2xl p-6 md:p-8 mb-6 text-center">
-            <h2 class="text-xl font-bold text-white mb-2">Calcula tu jubilación</h2>
-            <p class="text-slate-300 text-base mb-6">Elige según tu categoría y pon tu fecha de nacimiento y tus años cotizados.</p>
-            <div class="grid md:grid-cols-2 gap-4">
-                <div class="bg-white rounded-xl p-5 shadow-sm">
-                    <p class="text-slate-900 font-bold text-lg mb-1">Si has sido operador o ayudante de maquinaria de vía</p>
-                    <p class="text-slate-600 text-base mb-4">Coeficiente ferroviario del art. 3 del Real Decreto 2621/1986.</p>
-                    <a href="/ferroviarios/" class="inline-flex items-center justify-center gap-2 text-white font-bold px-6 py-3 rounded-xl transition-colors bg-orange-700 hover:bg-orange-800">
-                        Calculadora de ferroviarios
-                        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
-                    </a>
-                </div>
-                <div class="bg-white rounded-xl p-5 shadow-sm">
-                    <p class="text-slate-900 font-bold text-lg mb-1">Si eres peón, montador o capataz de brigada</p>
-                    <p class="text-slate-600 text-base mb-4">Jubilación ordinaria del Régimen General.</p>
-                    <a href="/jubilacion-ordinaria/" class="inline-flex items-center justify-center gap-2 text-white font-bold px-6 py-3 rounded-xl transition-colors bg-slate-900 hover:bg-slate-700">
-                        Calculadora general
-                        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
-                    </a>
-                </div>
+        <section class="calc-sino" id="calcula">
+            <h2>Calcula tu jubilación</h2>
+            <p class="pregunta">¿Has sido operador o ayudante de maquinaria de vía?</p>
+            <div class="opciones">
+                <a class="opcion" href="/ferroviarios/?coef=0.10"><span><span class="resp">Sí</span><span class="dest"><strong>Calculadora de ferroviarios</strong> (con el coeficiente 0,10 ya elegido)</span></span><span class="ir" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span></a>
+                <a class="opcion" href="/jubilacion-ordinaria/"><span><span class="resp">No</span><span class="dest"><strong>Calculadora general</strong> (peón, montador o capataz de brigada)</span></span><span class="ir" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span></a>
             </div>
+            <p class="nota">Tienen coeficiente el operador principal, el operador, el ayudante y el ayudante autorizado de maquinaria de vía. En el periodo con coeficiente de la calculadora pones solo los años en esas categorías.</p>
         </section>
 
         <section id="coeficiente" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">

@@ -856,7 +856,15 @@
             input.addEventListener('change', calculate);
         });
 
-        addTramoRow();
+        (function () {
+            let nivel;
+            try {
+                const c = new URLSearchParams(location.search).get('coef');
+                const v = c ? parseFloat(c.replace(',', '.')) : NaN;
+                nivel = NIVELES.find(n => Math.abs(n.valor - v) < 1e-9);
+            } catch (e) { nivel = undefined; }
+            addTramoRow(nivel ? { nivel: String(nivel.valor), years: '', months: '' } : undefined);
+        })();
 
         function openPdfModal() {
             const birthDateVal = document.getElementById('birthDate').value;

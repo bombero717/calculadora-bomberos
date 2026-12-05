@@ -812,7 +812,7 @@
             const realMonths = result.realMonths;
             const reduccionTeoricaMonths = result.reduccionTeoricaMonths;
 
-            const rawEffectiveReductionMonths = Math.max(0, completeMonthsBetween(accessDate, ordinaryDate));
+            const rawEffectiveReductionMonths = Math.max(0, completeMonthsBetween(accessDate, result.ordinaryDate)); // el adelanto real se mide con la edad ordinaria que rige el día de acceso
             // La reducción efectiva nunca puede superar la teórica (su límite
             // matemático por definición) — se usa Math.floor, no Math.round, para
             // que la garantía sea real incluso con residuos de redondeo.

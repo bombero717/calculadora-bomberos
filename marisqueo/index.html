@@ -709,7 +709,7 @@
             const realMonths = result.realMonths;
             const reduccionTeoricaYears = result.reduccionTeoricaYears;
 
-            const rawEffectiveMonths = Math.max(0, completeMonthsBetween(accessDate, ordinaryDate));
+            const rawEffectiveMonths = Math.max(0, completeMonthsBetween(accessDate, result.ordinaryDate)); // el adelanto real se mide con la edad ordinaria que rige el día de acceso
             const effectiveMonths = Math.min(rawEffectiveMonths, Math.floor(reduccionTeoricaYears * 12));
             const meetsCarencia = realMonths >= 180;
             const totalComputable = realMonths + effectiveMonths;

@@ -3478,6 +3478,15 @@ const HUB_PROFESIONES = [
     "cotizacion": "Empleado"
   },
   {
+    "nombre": "Sondistas",
+    "slug": "sondistas",
+    "propia": false,
+    "alias": "sondista, sondistas, operador de sonda, operadores de sonda, sondeador, sondeadores, perforista de sondeos, sondeos geotécnicos, geotecnia, sondeos mineros, prospección minera, perforación de pozos, pozos de agua, oficial sondista, ayudante de sondista, testigos de sondeo, cimentaciones especiales",
+    "categoria": "Construcción y Reformas",
+    "color": "orange",
+    "cotizacion": "Empleado"
+  },
+  {
     "nombre": "Operadores de Tuneladora",
     "slug": "operadores-tuneladora",
     "propia": false,

@@ -575,6 +575,25 @@
         }
 
         // Edad ordinaria vigente según años cotizados (art. 205.1.a + D.T. 7ª LGSS).
+        function primeraEdadOrdinaria(birthDate, calcDate, initialRealMonths, continueWorking) {
+                // Primer día, desde hoy, en que ya se cumple la edad ordinaria con lo
+                // cotizado hasta ese día (salta de un mes cotizado al siguiente). Sirve
+                // aunque la edad salte de 67 a 65 al llegar a 38 años y 6 meses.
+                const limite = addYearsAndMonths(birthDate, 75, 0);
+                let d = new Date(calcDate);
+                while (d <= limite) {
+                    const rm = initialRealMonths + (continueWorking ? completeMonthsBetween(calcDate, d) : 0);
+                    const o = ordinaryAgeDate(birthDate, d.getFullYear(), rm);
+                    if (d >= o) return +d === +calcDate ? o : d;
+                    let sig = addNaturalMonths(calcDate, completeMonthsBetween(calcDate, d) + 1);
+                    const enero = new Date(d.getFullYear() + 1, 0, 1);
+                    if (enero < sig) sig = enero;
+                    if (o < sig) return startOfDay(o);
+                    d = sig;
+                }
+                return ordinaryAgeDate(birthDate, limite.getFullYear(), initialRealMonths);
+            }
+
         function ordinaryAgeDate(birthDate, evalYear, realMonths) {
             const req38y6m = evalYear >= 2027 ? 462 : 459; // DT 7ª LGSS: 38a3m (459) en 2025-2026, 38a6m (462) desde 2027
             if (realMonths >= req38y6m) {
@@ -669,11 +688,11 @@
             if (age60Date < calcDate) age60Date = calcDate; // Protección de causalidad.
             const realMonthsAt60 = initialRealMonths + (continueWorking ? completeMonthsBetween(calcDate, age60Date) : 0);
 
-            const ordinaryDateProvisional = ordinaryAgeDate(birthDate, age60Date.getFullYear(),
-                initialRealMonths + (continueWorking ? completeMonthsBetween(calcDate, addYearsAndMonths(birthDate, 66, 10)) : 0));
-            // Segunda pasada para fijar el año de evaluación de la edad ordinaria con precisión.
-            let ordinaryDate = ordinaryAgeDate(birthDate, ordinaryDateProvisional.getFullYear(), initialRealMonths +
-                (continueWorking ? completeMonthsBetween(calcDate, ordinaryDateProvisional) : 0));
+            // Escenario 2: primer día en que podrías jubilarte por la edad ordinaria.
+            let ordinaryDate = primeraEdadOrdinaria(birthDate, calcDate, initialRealMonths, continueWorking);
+            // Recorte del retiro a los 60: años que faltan para la edad ordinaria que te
+            // corresponde con lo cotizado el día en que te retiras (ese día dejas de cotizar).
+            const ordinariaAlRetirarte = ordinaryAgeDate(birthDate, age60Date.getFullYear(), realMonthsAt60);
             if (ordinaryDate < calcDate) ordinaryDate = calcDate;
             const realMonthsAtOrdinary = initialRealMonths + (continueWorking ? completeMonthsBetween(calcDate, ordinaryDate) : 0);
 
@@ -692,7 +711,7 @@
 
             // ESCENARIO 1: 60 años.
             const basePercentAt60 = meetsCarenciaAt60 ? computePensionPercent(realMonthsAt60, age60Date.getFullYear()) : 0;
-            const monthsMissingToOrdinary = completeMonthsBetween(age60Date, ordinaryDate);
+            const monthsMissingToOrdinary = Math.max(0, completeMonthsBetween(age60Date, ordinariaAlRetirarte));
             // El art. 11 RD 2621/1986 habla de «cada año que falte»: solo cuentan los años completos.
             const yearsMissingToOrdinary = Math.floor(monthsMissingToOrdinary / 12);
             const penalty = isExempt ? 0 : 8 * yearsMissingToOrdinary;
@@ -816,7 +835,9 @@
         const specialtyYears = isSpecialGroup ? (parseInt(document.getElementById('specialtyYears').value) || 0) : 0;
         const isExempt = isSpecialGroup && specialtyYears >= 8;
         function mesesEn(fecha) { return initialRealMonths + (continueWorking ? completeMonthsBetween(calcDate, fecha) : 0); }
-        function recorteEn(fecha) { return isExempt ? 0 : 8 * Math.floor(completeMonthsBetween(fecha, ordinaryDate) / 12); }
+        // Edad ordinaria con lo cotizado el día en que te retirarías (ese día dejas de cotizar).
+        function ordinariaEn(fecha) { return ordinaryAgeDate(birthDate, fecha.getFullYear(), mesesEn(fecha)); }
+        function recorteEn(fecha) { return isExempt ? 0 : 8 * Math.floor(Math.max(0, completeMonthsBetween(fecha, ordinariaEn(fecha))) / 12); }
         function pctEn(fecha) {
             const meses = mesesEn(fecha);
             return meses >= 180 ? Math.max(0, Number((computePensionPercent(meses, fecha.getFullYear()) - recorteEn(fecha)).toFixed(2))) : null;
@@ -843,11 +864,12 @@
                 if (f > inicio) puntos.push({ fecha: f });
             }
         } else {
-            // Un tramo por cada año completo menos: empieza el primer día en que el recorte baja.
-            for (let n = 8; n >= 1; n--) {
-                let f = diaSiguiente(addYearsAndMonths(ordinaryDate, -n, 0));
-                for (let k = 0; k < 5 && recorteEn(f) > 8 * (n - 1); k++) f = diaSiguiente(f);
-                if (f > inicio && f < ordinaryDate) puntos.push({ fecha: f, tramo: true });
+            // Un tramo cada vez que cambia el recorte (un año completo menos que falta, o
+            // el día en que llegarías a 38 años y 6 meses cotizados y tu edad pasa a 65).
+            let previo = recorteEn(inicio);
+            for (let f = diaSiguiente(inicio); f < ordinaryDate; f = diaSiguiente(f)) {
+                const r = recorteEn(f);
+                if (r !== previo) { puntos.push({ fecha: f, tramo: true }); previo = r; }
             }
         }
         let desdeSinRecorte = null;
@@ -898,6 +920,13 @@
             (continueWorking ? 'Es el del primer día de cada fila; si esperas más, sube con lo que sigas cotizando.'
                 : 'Como ya no cotizas, de una fila a otra solo cambia el recorte' + (inicio.getFullYear() === 2026 ? ' y, de 2026 a 2027, la escala legal del porcentaje.' : '.')) +
             (filas.some(function (f) { return f.indexOf('sin derecho') !== -1; }) ? ' «Sin derecho»: a esa fecha aún no llegarías a 15 años cotizados.' : '');
+        // Si al retirarte antes aún no tendrías los años cotizados de los 65, tu edad
+        // ordinaria sería más tardía y el recorte se cuenta hasta ella: decirlo.
+        const ordInicio = ordinariaEn(inicio);
+        if (!isExempt && ordInicio > ordinaryDate) {
+            note.innerText += ' Si te jubilas antes de tener los años cotizados que permiten la jubilación a los 65, tu edad ordinaria es la del ' +
+                formatDate(ordInicio) + ' y el recorte se cuenta hasta esa fecha.';
+        }
         card.classList.remove('hidden');
     }
     const obs = new MutationObserver(renderAgeTable);

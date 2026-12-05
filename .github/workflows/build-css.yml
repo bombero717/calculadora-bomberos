@@ -66,6 +66,14 @@ jobs:
           grep -rlE 'src="/selector-fecha\.js(\?v=[a-f0-9]+)?"' --include="*.html" . \
             | xargs sed -i -E "s#src=\"/selector-fecha\.js(\?v=[a-f0-9]+)?\"#src=\"/selector-fecha.js?v=${HASH}\"#"
 
+      - name: Sincronizar el hash de caché (?v=) de calc-sino.css
+        run: |
+          # Hoja del bloque de dos calculadoras: sin paso de build, hash real siempre (idempotente).
+          HASH=$(sha256sum calc-sino.css | cut -c1-8)
+          echo "calc-sino.css hash actual: $HASH"
+          grep -rlE 'href="/calc-sino\.css(\?v=[a-f0-9]+)?"' --include="*.html" . \
+            | xargs sed -i -E "s#href=\"/calc-sino\.css(\?v=[a-f0-9]+)?\"#href=\"/calc-sino.css?v=${HASH}\"#"
+
       - name: Commitear cambios si los hay
         run: |
           if ! git diff --quiet; then

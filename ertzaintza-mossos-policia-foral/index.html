@@ -1351,43 +1351,32 @@
                     '37.0 años desde 2027';
             }
 
-            // REFERENCIA SIN REDUCCIÓN
-            const dateAt65 = addYearsAndMonths(birthDate, 65, 0);
-
-            let realMonthsAt65 = initialRealMonths;
-
-            if (continueActive && dateAt65 > calcDate) {
-                realMonthsAt65 += completeMonthsBetween(
-                    calcDate,
-                    dateAt65
-                );
-            }
-
-            const thresholdAt65 =
-                dateAt65.getFullYear() >= 2027 ? 462 : 459;
-
-            let referenceOrdDate;
-            let referenceLabel;
-
-            if (realMonthsAt65 >= thresholdAt65) {
-
-                referenceOrdDate = dateAt65;
-                referenceLabel = '65 años';
-
-            } else if (dateAt65.getFullYear() >= 2027) {
-
-                referenceOrdDate =
-                    addYearsAndMonths(birthDate, 67, 0);
-
-                referenceLabel = '67 años';
-
-            } else {
-
-                referenceOrdDate =
-                    addYearsAndMonths(birthDate, 66, 10);
-
-                referenceLabel = '66 años y 10 meses';
-            }
+            // REFERENCIA SIN REDUCCIÓN: primer día en que podrías jubilarte por la
+            // edad ordinaria con lo cotizado hasta ese día (también si llegas a
+            // 38 años y 6 meses entre los 65 y los 67, o si cumples 66 años y
+            // 10 meses ya en 2027, cuando la edad es 67).
+            const referenceOrdDate = (function () {
+                const limite = addYearsAndMonths(birthDate, 75, 0);
+                let d = new Date(calcDate);
+                while (d <= limite) {
+                    const rm = initialRealMonths + (continueActive ? completeMonthsBetween(calcDate, d) : 0);
+                    const o = ordinaryAgeDate(birthDate, d.getFullYear(), rm);
+                    if (d >= o) return +d === +calcDate ? o : d;
+                    let sig = addNaturalMonths(calcDate, completeMonthsBetween(calcDate, d) + 1);
+                    const enero = new Date(d.getFullYear() + 1, 0, 1);
+                    if (enero < sig) sig = enero;
+                    if (o < sig) return startOfDay(o);
+                    d = sig;
+                }
+                return addYearsAndMonths(birthDate, 67, 0);
+            })();
+            const edadRef = ageAtDate(birthDate, referenceOrdDate);
+            let referenceLabel = `${edadRef.years} años`;
+            const txtMeses = `${edadRef.months} ${edadRef.months === 1 ? 'mes' : 'meses'}`;
+            const txtDias = `${edadRef.days} ${edadRef.days === 1 ? 'día' : 'días'}`;
+            if (edadRef.months > 0 && edadRef.days > 0) referenceLabel += `, ${txtMeses} y ${txtDias}`;
+            else if (edadRef.months > 0) referenceLabel += ` y ${txtMeses}`;
+            else if (edadRef.days > 0) referenceLabel += ` y ${txtDias}`;
 
             document.getElementById('ordDate').innerText =
                 formatDate(referenceOrdDate);

@@ -315,6 +315,7 @@
   ]
 }
     </script>
+    <link rel="stylesheet" href="/calc-sino.css">
 </head>
 <body class="bg-slate-50 text-slate-800">
 
@@ -495,27 +496,25 @@
             <div class="mt-5 mb-4 border-l-4 border-rose-400 bg-rose-50 p-4 text-lg text-slate-600 leading-7"><strong>Con bandera extranjera, compruébalo.</strong> Todo esto vale cuando tu contrato cotiza en España. En un buque con bandera de otro país, que cotice aquí depende de dónde residas y de dónde tenga su sede la empresa que te paga (Ley 47/2015, art. 6); más abajo te explicamos los casos.</div>
         </section>
 
-        <section class="bg-slate-900 rounded-2xl p-6 md:p-8 mb-6 text-center">
-            <h2 class="text-xl font-bold text-white mb-2">Calcula tu jubilación</h2>
-            <p class="text-slate-300 text-base mb-6">Elige según dónde trabajes e introduce tu fecha de nacimiento y tu cotización real acreditada.</p>
-            <div class="grid md:grid-cols-2 gap-4">
-                <div class="bg-white rounded-xl p-5 shadow-sm">
-                    <p class="text-slate-900 font-bold text-lg mb-1">Si embarcas</p>
-                    <p class="text-slate-600 text-sm mb-4">Régimen del Mar: cada año embarcado rebaja tu edad.</p>
-                    <a href="/marina-mercante/" class="inline-flex items-center justify-center gap-2 text-white font-bold px-6 py-3 rounded-xl transition-colors bg-marina-600 hover:bg-marina-700">
-                        Calculadora del Régimen del Mar
-                        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
-                    </a>
+        <section class="calc-sino" id="calcula">
+            <h2>Calcula tu jubilación</h2>
+            <p class="pregunta">¿Trabajas embarcado en el crucero?</p>
+            <div class="opciones">
+                <div class="grupo">
+                    <button type="button" class="opcion" aria-expanded="false" aria-controls="lista-barco"><span><span class="resp">Sí</span><span class="dest"><strong>Calculadora de marina mercante</strong> (con coeficiente)</span></span><span class="ir" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span></button>
+                    <div class="puestos" id="lista-barco" hidden>
+                        <p><strong>¿Cuánto arqueo tiene tu barco?</strong> Pulsa el tuyo y la calculadora se abre con tu coeficiente ya elegido.</p>
+                        <a class="puesto" href="/marina-mercante/?coef=0.25"><span class="coef">0,25</span><span class="puesto-txt"><strong>Más de 1.500 GT</strong><span>Buque de pasaje grande</span></span><span class="ir" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span></a>
+                        <a class="puesto" href="/marina-mercante/?coef=0.20"><span class="coef">0,20</span><span class="puesto-txt"><strong>1.500 GT o menos</strong><span>Buque de pasaje pequeño</span></span><span class="ir" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span></a>
+                        <p class="pie">Si no sabes el arqueo de tu barco, pídeselo a la naviera.</p>
+                    </div>
                 </div>
-                <div class="bg-white rounded-xl p-5 shadow-sm">
-                    <p class="text-slate-900 font-bold text-lg mb-1">Si trabajas en tierra</p>
-                    <p class="text-slate-600 text-sm mb-4">Oficina de la naviera, puerto o contrata sin enrolarte.</p>
-                    <a href="/jubilacion-ordinaria/" class="inline-flex items-center justify-center gap-2 text-white font-bold px-6 py-3 rounded-xl transition-colors bg-slate-900 hover:bg-slate-700">
-                        Calculadora general
-                        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
-                    </a>
-                </div>
+                <a class="opcion" href="/jubilacion-ordinaria/"><span><span class="resp">No</span><span class="dest"><strong>Calculadora general</strong> (oficina de la naviera, puerto o contrata sin enrolarte)</span></span><span class="ir" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span></a>
             </div>
+            <p class="nota">El coeficiente no depende de tu puesto a bordo, sino del tipo de buque.</p>
+            <script>
+                (function(){var b=document.querySelector('#calcula button.opcion'),d=document.getElementById('lista-barco'),g=b.parentNode;b.addEventListener('click',function(){var a=b.getAttribute('aria-expanded')!=='true';b.setAttribute('aria-expanded',a?'true':'false');d.hidden=!a;g.classList.toggle('abierto',a);});})();
+            </script>
         </section>
 
         <section id="coeficiente" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">

@@ -919,7 +919,18 @@
             input.addEventListener('change', calculate);
         });
 
-        addTramoRow();
+        // ?coef=0.35 abre el primer periodo con ese coeficiente (los valores del
+        // desplegable son la posición en NIVELES); sin parámetro o con uno que no
+        // existe, se abre como siempre.
+        (function () {
+            let i = -1;
+            try {
+                const c = new URLSearchParams(location.search).get('coef');
+                const v = c ? parseFloat(c.replace(',', '.')) : NaN;
+                i = NIVELES.findIndex(n => Math.abs(n.valor - v) < 1e-9);
+            } catch (e) { i = -1; }
+            addTramoRow(i >= 0 ? { nivel: String(i), years: '', months: '' } : undefined);
+        })();
 
         function openPdfModal() {
             const birthDateVal = document.getElementById('birthDate').value;

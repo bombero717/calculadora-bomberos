@@ -348,6 +348,7 @@
   ]
 }
     </script>
+    <link rel="stylesheet" href="/calc-sino.css">
 </head>
 <body class="bg-slate-50 text-slate-800">
 
@@ -529,33 +530,25 @@
             <div class="mt-5 mb-4 border-l-4 border-orange-400 bg-orange-50 p-4 text-lg text-slate-600 leading-7"><strong>En la mina sí hay coeficiente; en la obra, no.</strong> La escala del Real Decreto 2366/1984 rebaja la edad de jubilación al <strong>sondista de interior</strong> (0,30 por año trabajado) y al <strong>oficial sondista inyectador</strong> que trabaja en los frentes de arranque (0,50); quien perfora desde la superficie es personal de exterior, con 0,10 o 0,05. Para la geotecnia, la obra pública y los pozos de agua no consta ningún coeficiente: te jubilas con las reglas generales.</div>
         </section>
 
-        <section class="bg-slate-900 rounded-2xl p-6 md:p-8 mb-6 text-center">
-            <h2 class="text-xl font-bold text-white mb-2">Calcula tu jubilación</h2>
-            <p class="text-slate-300 text-base mb-6">Elige según dónde has trabajado y pon tu fecha de nacimiento y tus años cotizados.</p>
-            <div class="grid md:grid-cols-2 gap-4">
-                <div class="bg-white rounded-xl p-5 shadow-sm flex flex-col">
-                    <p class="text-slate-900 font-bold text-lg mb-1">Si has perforado para la minería</p>
-                    <p class="text-slate-600 text-base mb-2">La lista no nombra al sondista. Al añadir cada periodo de mina, elige:</p>
-                    <ul class="text-left text-slate-700 text-base space-y-1 list-disc pl-5 mb-2">
-                        <li><strong>Sondista de interior:</strong> «0,30 — Interior, mantenimiento/vigilancia».</li>
-                        <li><strong>Oficial sondista inyectador en frente de arranque:</strong> «0,50 — Interior, arranque directo».</li>
-                        <li><strong>Desde la superficie, con polvo:</strong> «0,10 — Exterior, labores mineras directas…»; sin polvo, «0,05 — Resto de trabajadores de exterior».</li>
-                    </ul>
-                    <p class="text-slate-600 text-base mb-4">Los años de geotecnia u obra no se añaden como periodo.</p>
-                    <a href="/mineria/" style="margin-top:auto;align-self:center" class="inline-flex items-center justify-center gap-2 text-white font-bold px-6 py-3 rounded-xl transition-colors bg-orange-700 hover:bg-orange-800">
-                        Calculadora de minería
-                        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
-                    </a>
-                </div>
-                <div class="bg-white rounded-xl p-5 shadow-sm flex flex-col">
-                    <p class="text-slate-900 font-bold text-lg mb-1">Si trabajas en geotecnia, obra pública o pozos</p>
-                    <p class="text-slate-600 text-base mb-4">Jubilación ordinaria del Régimen General: no hay coeficiente, solo cuentan tu edad y tus años cotizados.</p>
-                    <a href="/jubilacion-ordinaria/" style="margin-top:auto;align-self:center" class="inline-flex items-center justify-center gap-2 text-white font-bold px-6 py-3 rounded-xl transition-colors bg-slate-900 hover:bg-slate-700">
-                        Calculadora general
-                        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
-                    </a>
-                </div>
+        <section class="calc-sino" id="calcula">
+            <h2>Calcula tu jubilación</h2>
+            <p class="pregunta">¿Has trabajado de sondista en minas?</p>
+            <div class="opciones">
+                <button type="button" class="opcion" aria-expanded="false" aria-controls="puestos-mina"><span><span class="resp">Sí</span><span class="dest"><strong>Calculadora de minería</strong> (con coeficiente)</span></span><span class="ir" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span></button>
+                <a class="opcion" href="/jubilacion-ordinaria/"><span><span class="resp">No</span><span class="dest"><strong>Calculadora general</strong> (obra, geotecnia o pozos)</span></span><span class="ir" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span></a>
             </div>
+            <div class="puestos" id="puestos-mina" hidden>
+                <p><strong>¿Cuál era tu puesto?</strong> Pulsa el tuyo y la calculadora se abre con tu coeficiente ya elegido.</p>
+                <a class="puesto" href="/mineria/?coef=0.30"><span class="coef">0,30</span><span class="puesto-txt"><strong>Sondista de interior</strong><span>Dentro de la mina</span></span><span class="ir" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span></a>
+                <a class="puesto" href="/mineria/?coef=0.50"><span class="coef">0,50</span><span class="puesto-txt"><strong>Oficial sondista inyectador</strong><span>En frentes de arranque</span></span><span class="ir" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span></a>
+                <a class="puesto" href="/mineria/?coef=0.10"><span class="coef">0,10</span><span class="puesto-txt"><strong>Exterior con polvo</strong><span>Desde la superficie, con riesgo de polvo</span></span><span class="ir" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span></a>
+                <a class="puesto" href="/mineria/?coef=0.05"><span class="coef">0,05</span><span class="puesto-txt"><strong>Exterior sin polvo</strong><span>Desde la superficie, sin ese riesgo</span></span><span class="ir" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span></a>
+                <p class="pie">Si has tenido varios puestos, en la calculadora añades un periodo por cada uno. Los años de obra o geotecnia no se añaden: ya van en tu cotización total.</p>
+            </div>
+            <p class="nota">La minería del carbón tiene su propio régimen y no entra en esta calculadora.</p>
+            <script>
+                (function(){var b=document.querySelector('#calcula button.opcion'),d=document.getElementById('puestos-mina');b.addEventListener('click',function(){var a=b.getAttribute('aria-expanded')!=='true';b.setAttribute('aria-expanded',a?'true':'false');d.hidden=!a;});})();
+            </script>
         </section>
 
         <section id="mineria" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">

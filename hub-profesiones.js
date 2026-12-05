@@ -1342,7 +1342,16 @@ const HUB_PROFESIONES = [
     "categoria": "Construcción y Reformas",
     "color": "orange",
     "cotizacion": "Empleado",
-    "alias": "encofrador, encofradores, ferrallista, ferralla, estructurista, encofrado, oficial de encofrados, encofrador ferrallista, hormigón, desencofrar"
+    "alias": "encofrador, encofradores, estructurista, encofrado, oficial de encofrados, hormigón, desencofrar"
+  },
+  {
+    "nombre": "Ferrallistas",
+    "slug": "ferrallistas",
+    "propia": false,
+    "alias": "ferrallista, ferrallistas, ferralla, armador de ferralla, armadores de ferralla, montador de ferralla, oficial ferrallista, ayudante de ferrallista, ferralla en obra, taller de ferralla, armaduras de acero, atado de ferralla, encofrador ferrallista",
+    "categoria": "Construcción y Reformas",
+    "color": "orange",
+    "cotizacion": "Mixto"
   },
   {
     "nombre": "Techadores",

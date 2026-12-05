@@ -355,6 +355,7 @@
   ]
 }
     </script>
+    <link rel="stylesheet" href="/calc-sino.css">
 </head>
 <body class="bg-slate-50 text-slate-800">
 
@@ -534,35 +535,23 @@
             <div class="mt-5 mb-4 border-l-4 border-sky-400 bg-sky-50 p-4 text-lg text-slate-600 leading-7"><strong>Lo que manda es el rol, no la propiedad.</strong> Ser dueño del barco no te da por sí solo el régimen del mar ni sus coeficientes: los da el tiempo que vas embarcado. Tu informe de vida laboral dice en qué régimen y en qué grupo estás.</div>
         </section>
 
-        <section class="bg-slate-900 rounded-2xl p-6 md:p-8 mb-6 text-center">
-            <h2 class="text-xl font-bold text-white mb-2">Calcula tu jubilación</h2>
-            <p class="text-slate-300 text-base mb-6">Elige según dónde trabajes e introduce tu fecha de nacimiento y tu cotización real acreditada.</p>
-            <div class="grid md:grid-cols-3 gap-4">
-                <div class="bg-white rounded-xl p-5 shadow-sm flex flex-col items-center">
-                    <p class="text-slate-900 font-bold text-lg mb-1">Si vas enrolado en un pesquero</p>
-                    <p class="text-slate-600 text-base mb-4">Régimen del Mar, con el coeficiente según el tonelaje del barco.</p>
-                    <a href="/pesca/" style="margin-top:auto" class="inline-flex items-center justify-center gap-2 text-white font-bold px-6 py-3 rounded-xl transition-colors bg-sky-600 hover:bg-sky-700">
-                        Calculadora de pesca
-                        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
-                    </a>
+        <section class="calc-sino" id="calcula">
+            <h2>Calcula tu jubilación</h2>
+            <p class="pregunta">¿Vas o has ido enrolado en tu barco?</p>
+            <div class="opciones">
+                <div class="grupo">
+                    <button type="button" class="opcion" aria-expanded="false" aria-controls="lista-barco"><span><span class="resp">Sí</span><span class="dest"><strong>Calculadora del Régimen del Mar</strong> (con coeficiente)</span></span><span class="ir" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span></button>
+                    <div class="puestos" id="lista-barco" hidden>
+                        <p><strong>¿En qué barco?</strong> Pulsa el tuyo; en la calculadora eliges el coeficiente.</p>
+                        <a class="puesto" href="/pesca/"><span class="puesto-txt"><strong>Pesquero</strong><span>Calculadora de pesca: coeficiente según el tonelaje</span></span><span class="ir" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span></a>
+                        <a class="puesto" href="/marina-mercante/"><span class="puesto-txt"><strong>Mercante</strong><span>Calculadora de marina mercante: coeficiente según el tipo de buque</span></span><span class="ir" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span></a>
+                    </div>
                 </div>
-                <div class="bg-white rounded-xl p-5 shadow-sm flex flex-col items-center">
-                    <p class="text-slate-900 font-bold text-lg mb-1">Si vas enrolado en un mercante</p>
-                    <p class="text-slate-600 text-base mb-4">Régimen del Mar, con la escala de la marina mercante.</p>
-                    <a href="/marina-mercante/" style="margin-top:auto" class="inline-flex items-center justify-center gap-2 text-white font-bold px-6 py-3 rounded-xl transition-colors bg-sky-600 hover:bg-sky-700">
-                        Calculadora de marina mercante
-                        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
-                    </a>
-                </div>
-                <div class="bg-white rounded-xl p-5 shadow-sm flex flex-col items-center">
-                    <p class="text-slate-900 font-bold text-lg mb-1">Si gestionas desde tierra</p>
-                    <p class="text-slate-600 text-base mb-4">Si nunca has navegado, tu edad es la ordinaria; si ya embarcaste, usa la de pesca o la de mercante.</p>
-                    <a href="/jubilacion-ordinaria/" style="margin-top:auto" class="inline-flex items-center justify-center gap-2 text-white font-bold px-6 py-3 rounded-xl transition-colors bg-slate-900 hover:bg-slate-700">
-                        Calculadora general
-                        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
-                    </a>
-                </div>
+                <a class="opcion" href="/jubilacion-ordinaria/"><span><span class="resp">No</span><span class="dest"><strong>Calculadora general</strong> (gestionas desde tierra y nunca has navegado)</span></span><span class="ir" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span></a>
             </div>
+            <script>
+                (function(){var b=document.querySelector('#calcula button.opcion'),d=document.getElementById('lista-barco'),g=b.parentNode;b.addEventListener('click',function(){var a=b.getAttribute('aria-expanded')!=='true';b.setAttribute('aria-expanded',a?'true':'false');d.hidden=!a;g.classList.toggle('abierto',a);});})();
+            </script>
         </section>
 
         <section id="cotizacion" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">

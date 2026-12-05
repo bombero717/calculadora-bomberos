@@ -3568,6 +3568,15 @@ const HUB_PROFESIONES = [
     "cotizacion": "Empleado"
   },
   {
+    "nombre": "Pirotécnicos",
+    "slug": "pirotecnicos",
+    "propia": false,
+    "alias": "pirotécnico, pirotécnica, pirotécnicos, pirotécnicas, maestro pirotécnico, maestra pirotécnica, maestros pirotécnicos, experto pirotécnico, aprendiz pirotécnico, artesano pirotécnico, operario de pirotecnia, operaria de pirotecnia, disparador de fuegos artificiales, fabricante de fuegos artificiales, polvorista, coetero, cohetero, pirotecnia, fuegos artificiales",
+    "categoria": "Industria, Metal y Mantenimiento",
+    "color": "zinc",
+    "cotizacion": "Mixto"
+  },
+  {
     "nombre": "Curtidores de Piel",
     "slug": "curtidores-piel",
     "propia": false,

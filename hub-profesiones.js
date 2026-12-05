@@ -3451,6 +3451,15 @@ const HUB_PROFESIONES = [
     "cotizacion": "Empleado"
   },
   {
+    "nombre": "Operarios de Vía",
+    "slug": "operarios-via",
+    "propia": false,
+    "alias": "operario de vía, operaria de vía, operarios de vía, operario de vía y obras, montador de vía, montadores de vía, peón de vía, peones de vía, peón ferroviario, brigadista de vía, brigada de vía, capataz de vía, mantenimiento de vía, mantenimiento ferroviario, mantenimiento de infraestructura ferroviaria, operador de maquinaria de vía, ayudante de maquinaria de vía, bateadora, soldador aluminotérmico, renovación de vía",
+    "categoria": "Construcción y Reformas",
+    "color": "orange",
+    "cotizacion": "Empleado"
+  },
+  {
     "nombre": "Artilleros y Barrenistas",
     "slug": "artilleros-voladuras",
     "propia": false,

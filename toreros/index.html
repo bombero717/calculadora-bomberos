@@ -555,6 +555,25 @@
             return Math.min(100, Number(percent.toFixed(4)));
         }
 
+        function primeraEdadOrdinaria(birthDate, calcDate, initialRealMonths, continueWorking) {
+                // Primer día, desde hoy, en que ya se cumple la edad ordinaria con lo
+                // cotizado hasta ese día (salta de un mes cotizado al siguiente). Sirve
+                // aunque la edad salte de 67 a 65 al llegar a 38 años y 6 meses.
+                const limite = addYearsAndMonths(birthDate, 75, 0);
+                let d = new Date(calcDate);
+                while (d <= limite) {
+                    const rm = initialRealMonths + (continueWorking ? completeMonthsBetween(calcDate, d) : 0);
+                    const o = ordinaryAgeDate(birthDate, d.getFullYear(), rm);
+                    if (d >= o) return +d === +calcDate ? o : d;
+                    let sig = addNaturalMonths(calcDate, completeMonthsBetween(calcDate, d) + 1);
+                    const enero = new Date(d.getFullYear() + 1, 0, 1);
+                    if (enero < sig) sig = enero;
+                    if (o < sig) return startOfDay(o);
+                    d = sig;
+                }
+                return ordinaryAgeDate(birthDate, limite.getFullYear(), initialRealMonths);
+            }
+
         function ordinaryAgeDate(birthDate, evalYear, realMonths) {
             const req38y6m = evalYear >= 2027 ? 462 : 459; // DT 7ª LGSS: 38a3m (459) en 2025-2026, 38a6m (462) desde 2027
             if (realMonths >= req38y6m) {
@@ -664,14 +683,7 @@
             } else {
                 // Edad ordinaria general LGSS — necesita converger igual que en otras calculadoras
                 // del proyecto porque depende de tus meses reales, que a su vez dependen de la fecha.
-                let guess = calcDate;
-                let ordDate = ordinaryAgeDate(birthDate, guess.getFullYear(), initialRealMonths + (continueWorking ? completeMonthsBetween(calcDate, guess) : 0));
-                for (let i = 0; i < 10; i++) {
-                    const rm = initialRealMonths + (continueWorking ? completeMonthsBetween(calcDate, ordDate) : 0);
-                    const next = ordinaryAgeDate(birthDate, ordDate.getFullYear(), rm);
-                    if (+next === +ordDate) break;
-                    ordDate = next;
-                }
+                const ordDate = primeraEdadOrdinaria(birthDate, calcDate, initialRealMonths, continueWorking);
                 escenario2Date = ordDate < calcDate ? calcDate : ordDate;
                 document.getElementById('escenario2Title').innerText = 'Jubilación ordinaria general';
                 document.getElementById('escenario2Description').innerText = 'Edad ordinaria general (65-67 según tu cotización) — sin penalización, aplicable aunque no cumplas el mínimo de festejos.';

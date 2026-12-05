@@ -679,19 +679,33 @@
                 return { realMonths, reduccionTeoricaYears, ordinaryDate, accessDate };
             }
 
-            let guess = calcDate;
-            let result = evaluateAt(guess);
-            for (let i = 0; i < 60; i++) {
-                let nextGuess = result.accessDate < calcDate ? calcDate : result.accessDate;
-                if (+nextGuess === +guess) break;
-                guess = nextGuess;
-                result = evaluateAt(guess);
+            // Primera fecha posible, mirando día a día desde hoy: el primer día en
+            // que ya se cumple la edad calculada con lo cotizado hasta ese día.
+            // Así no se pierde ningún caso aunque la edad ordinaria salte de golpe
+            // (de 67 a 65 al llegar a 38 años y 6 meses cotizados, DT 7.ª LGSS).
+            const limiteBusqueda = addYearsAndMonths(birthDate, 75, 0);
+            // El cálculo solo cambia cuando se cumple un mes más cotizado (contado
+            // desde hoy) o cambia el año, así que se salta de un cambio al siguiente
+            // en vez de mirar los días uno a uno; el resultado es el mismo.
+            function primeraFecha(desde, campo) {
+                let d = new Date(desde);
+                while (d <= limiteBusqueda) {
+                    const objetivo = evaluateAt(d)[campo];
+                    if (d >= objetivo) return d;
+                    let siguiente = addNaturalMonths(calcDate, completeMonthsBetween(calcDate, d) + 1);
+                    const enero = new Date(d.getFullYear() + 1, 0, 1);
+                    if (enero < siguiente) siguiente = enero;
+                    if (objetivo < siguiente) return startOfDay(objetivo);
+                    d = siguiente;
+                }
+                return evaluateAt(limiteBusqueda)[campo];
             }
-            let accessDate = result.accessDate < calcDate ? calcDate : result.accessDate;
-            result = evaluateAt(accessDate);
-            if (accessDate < calcDate) accessDate = calcDate;
-
-            const ordinaryDate = result.ordinaryDate;
+            const accessDate = primeraFecha(calcDate, 'accessDate');
+            const result = evaluateAt(accessDate);
+            // Si en la fecha de acceso ya se ha pasado la edad ordinaria, se muestra
+            // esa edad ordinaria (como antes), no el propio día de acceso.
+            let ordinaryDate = primeraFecha(accessDate, 'ordinaryDate');
+            if (+ordinaryDate === +accessDate && result.ordinaryDate < ordinaryDate) ordinaryDate = result.ordinaryDate;
             const realMonths = result.realMonths;
             const reduccionTeoricaYears = result.reduccionTeoricaYears;
 

@@ -633,6 +633,13 @@
             result.setDate(Math.min(originalDay, daysInMonth(result.getFullYear(), result.getMonth())));
             return result;
         }
+        // Edad en la fecha de jubilación: «60 años, 0 meses y 23 días».
+        function fmtEdad(age) {
+            return (age.years === 1 ? '1 año' : age.years + ' años') + ', ' +
+                (age.months === 1 ? '1 mes' : age.months + ' meses') + ' y ' +
+                (age.days === 1 ? '1 día' : age.days + ' días');
+        }
+
         function ageAtDate(birthDate, targetDate) {
             const totalMonths = completeMonthsBetween(birthDate, targetDate);
             const years = Math.floor(totalMonths / 12);
@@ -668,22 +675,38 @@
                 const entryDate = new Date(entryVal + 'T00:00:00');
                 const today = startOfDay(new Date());
                 if (isNaN(entryDate.getTime()) || entryDate > today) return 0;
-                const realDays = Math.round((today - entryDate) / 86400000);
-                return Math.round(realDays / 30.41666667);
+                // Solo meses completos: los años de servicio se cuentan completos,
+                // así que los días sueltos no se redondean hacia arriba.
+                return completeMonthsBetween(entryDate, today);
             }
             const y = parseInt(document.getElementById('serviceYears').value) || 0;
             const m = parseInt(document.getElementById('serviceMonths').value) || 0;
-            const d = parseInt(document.getElementById('serviceDays').value) || 0;
-            return y * 12 + m + Math.round(d / 30.41666667);
+            return y * 12 + m;
+        }
+
+        // Fecha desde la que se cuenta el servicio, para proyectarlo al día exacto.
+        function getServiceStartDate() {
+            const today = startOfDay(new Date());
+            if (serviceInputMode === 'entry') {
+                const v = document.getElementById('entryDate').value;
+                if (!v) return null;
+                const d = new Date(v + 'T00:00:00');
+                return (isNaN(d.getTime()) || d > today) ? null : d;
+            }
+            const y = parseInt(document.getElementById('serviceYears').value) || 0;
+            const m = parseInt(document.getElementById('serviceMonths').value) || 0;
+            const dd = parseInt(document.getElementById('serviceDays').value) || 0;
+            const start = addNaturalMonths(today, -(y * 12 + m));
+            start.setDate(start.getDate() - dd);
+            return start;
         }
 
         // Clases Pasivas: sin escala de edad ordinaria progresiva como la LGSS.
         // Dos vías fijas: voluntaria (60 años + 30 de servicio) y forzosa (65 años,
         // con prórroga automática si a esa edad no se alcanzan los 15 años mínimos).
         function evaluateDate(birthDate, calcDate, evalDate, initialServiceMonths, continueActive) {
-            const elapsedMonths = completeMonthsBetween(calcDate, evalDate);
-            const futureServiceMonths = continueActive ? elapsedMonths : 0;
-            const serviceMonths = initialServiceMonths + futureServiceMonths;
+            const serviceStart = continueActive ? getServiceStartDate() : null;
+            const serviceMonths = serviceStart ? completeMonthsBetween(serviceStart, evalDate) : initialServiceMonths;
             const serviceYears = Math.floor(serviceMonths / 12);
             const meetsCarencia = serviceYears >= 15;
             const percentage = computePensionPercent(serviceMonths, evalDate.getFullYear());
@@ -815,7 +838,7 @@
             if (voluntaria) {
                 const age = ageAtDate(birthDate, voluntaria.evalDate);
                 document.getElementById('voluntariaDate').innerText = formatDate(voluntaria.evalDate);
-                document.getElementById('voluntariaAgeExact').innerText = `${age.years} años y ${age.months} ${age.months === 1 ? 'mes' : 'meses'}`;
+                document.getElementById('voluntariaAgeExact').innerText = fmtEdad(age);
                 document.getElementById('voluntariaPercent').innerText = fmtPct(voluntaria.percentage);
                 document.getElementById('voluntariaServicio').innerText = fmtAnios(voluntaria.serviceMonths);
             } else {
@@ -828,7 +851,7 @@
             if (forzosa) {
                 const age = ageAtDate(birthDate, forzosa.evalDate);
                 document.getElementById('forzosaDate').innerText = formatDate(forzosa.evalDate);
-                document.getElementById('forzosaAgeExact').innerText = `${age.years} años y ${age.months} ${age.months === 1 ? 'mes' : 'meses'}`;
+                document.getElementById('forzosaAgeExact').innerText = fmtEdad(age);
                 document.getElementById('forzosaPercent').innerText = fmtPct(forzosa.percentage);
                 document.getElementById('forzosaServicio').innerText = fmtAnios(forzosa.serviceMonths);
                 document.getElementById('forzosaDescription').innerText = (+forzosa.evalDate === +forzosaBase)

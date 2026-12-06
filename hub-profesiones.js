@@ -1387,7 +1387,7 @@ const HUB_PROFESIONES = [
     "categoria": "Construcción y Reformas",
     "color": "orange",
     "cotizacion": "Empleado",
-    "alias": "montadores de andamios, andamios, estructuras tubulares, cimbras, trabajos en altura, montadores de andamiaje"
+    "alias": "montadores de andamios, andamios, estructuras tubulares, cimbras, montadores de andamiaje"
   },
   {
     "nombre": "Pintores de Coches",
@@ -1540,7 +1540,7 @@ const HUB_PROFESIONES = [
     "categoria": "Industria, Metal y Mantenimiento",
     "color": "zinc",
     "cotizacion": "Mixto",
-    "alias": "tornero, torno, torno paralelo, torno CNC, torneado, mecanizado, arranque de viruta, plato de garras, tornero fresador, operador de torno metalúrgico"
+    "alias": "tornero, torno, torno paralelo, torno CNC, torneado, arranque de viruta, plato de garras, tornero fresador, operador de torno metalúrgico"
   },
   {
     "nombre": "Fresadores",
@@ -1549,7 +1549,7 @@ const HUB_PROFESIONES = [
     "categoria": "Industria, Metal y Mantenimiento",
     "color": "zinc",
     "cotizacion": "Empleado",
-    "alias": "fresador, fresadora, tornero fresador, torneros fresadores, mecanizado, mecanizado CNC, operador de fresadora, centro de mecanizado, arranque de viruta, programador CNC"
+    "alias": "fresador, fresadora, tornero fresador, torneros fresadores, mecanizado CNC, operador de fresadora, centro de mecanizado, arranque de viruta, programador CNC"
   },
   {
     "nombre": "Montadores Industriales",
@@ -1819,7 +1819,7 @@ const HUB_PROFESIONES = [
     "categoria": "Audiovisual, Medios y Creativo",
     "color": "purple",
     "cotizacion": "Mixto",
-    "alias": "actor, actriz, actor de teatro, actriz de teatro, actor de cine, actriz de cine, actor de televisión, actriz de series, actor de series, intérprete, artista de espectáculos públicos, comediante, cómico"
+    "alias": "actor, actriz, actor de teatro, actriz de teatro, actor de cine, actriz de cine, actor de televisión, actriz de series, actor de series, artista de espectáculos públicos, comediante, cómico"
   },
   {
     "nombre": "Músicos Instrumentistas",
@@ -1918,7 +1918,7 @@ const HUB_PROFESIONES = [
     "categoria": "Sanidad",
     "color": "red",
     "cotizacion": "Mixto",
-    "alias": "ortopeda, médico ortopeda, ortopeda médico, cirujano ortopédico, cirujana ortopédica, cirugía ortopédica, artrosis, prótesis de cadera y rodilla, discopatía"
+    "alias": "ortopeda, médico ortopeda, ortopeda médico, cirujano ortopédico, cirujana ortopédica, cirugía ortopédica, prótesis de cadera y rodilla, discopatía"
   },
   {
     "nombre": "Técnicos Ortoprotésicos",
@@ -1972,7 +1972,7 @@ const HUB_PROFESIONES = [
     "categoria": "Industria, Metal y Mantenimiento",
     "color": "zinc",
     "cotizacion": "Empleado",
-    "alias": "operador cnc, operador de máquinas cnc, control numérico, mecanizado cnc, centro de mecanizado, torno cnc, fresadora cnc, mecanizado, operador de cortadora, operador de esmeriladora, operador de mecanizado por electroerosión, operador de sierra mecánica para metal"
+    "alias": "operador cnc, operador de máquinas cnc, control numérico, mecanizado cnc, centro de mecanizado, torno cnc, fresadora cnc, operador de cortadora, operador de esmeriladora, operador de mecanizado por electroerosión, operador de sierra mecánica para metal"
   },
   {
     "nombre": "Electromecánicos",
@@ -2593,7 +2593,7 @@ const HUB_PROFESIONES = [
     "categoria": "Administración, Gestión y Asesoría",
     "color": "slate",
     "cotizacion": "Empleado",
-    "alias": "funcionario de gestión procesal, funcionaria de gestión procesal, gestión procesal, gestión procesal y administrativa, cuerpo de gestión procesal, gestor procesal, gestora procesal, gestor de justicia, gestor judicial, oficial de juzgado, oficial de la administración de justicia, oficial de justicia, funcionario de juzgado, personal de justicia"
+    "alias": "funcionario de gestión procesal, funcionaria de gestión procesal, gestión procesal, gestión procesal y administrativa, cuerpo de gestión procesal, gestor procesal, gestora procesal, gestor de justicia, gestor judicial, oficial de juzgado, oficial de la administración de justicia, oficial de justicia"
   },
   {
     "nombre": "Funcionarios del Registro Civil",
@@ -2665,7 +2665,7 @@ const HUB_PROFESIONES = [
     "categoria": "Administración, Gestión y Asesoría",
     "color": "slate",
     "cotizacion": "Empleado",
-    "alias": "funcionario de auxilio judicial, funcionaria de auxilio judicial, auxilio judicial, cuerpo de auxilio judicial, auxiliar judicial, auxiliar de justicia, notificador judicial, lanzamientos y embargos judiciales, funcionario de juzgado, personal de justicia"
+    "alias": "funcionario de auxilio judicial, funcionaria de auxilio judicial, auxilio judicial, cuerpo de auxilio judicial, auxiliar judicial, auxiliar de justicia, notificador judicial, lanzamientos y embargos judiciales"
   },
   {
     "nombre": "Profesores Universitarios",
@@ -3025,7 +3025,7 @@ const HUB_PROFESIONES = [
     "categoria": "Ingeniería y Arquitectura Técnica",
     "color": "cyan",
     "cotizacion": "Mixto",
-    "alias": "ingeniero nuclear, ingeniera nuclear, ingenieros nucleares, ingeniería nuclear, ingeniero de seguridad nuclear, ingeniero de central nuclear, ingeniera de central nuclear, ingeniero del CSN, Consejo de Seguridad Nuclear, CSN, tecnología nuclear, ingeniero de reactores, análisis de seguridad nuclear, desmantelamiento nuclear, residuos radiactivos, supervisor de sala de control"
+    "alias": "ingeniero nuclear, ingeniera nuclear, ingenieros nucleares, ingeniería nuclear, ingeniero de seguridad nuclear, ingeniero de central nuclear, ingeniera de central nuclear, ingeniero del CSN, Consejo de Seguridad Nuclear, CSN, tecnología nuclear, ingeniero de reactores, análisis de seguridad nuclear, desmantelamiento nuclear, residuos radiactivos"
   },
   {
     "nombre": "Gobernantas y Gobernantes de Hotel",
@@ -3103,7 +3103,7 @@ const HUB_PROFESIONES = [
     "nombre": "Conductores de Grúa de Asistencia en Carretera",
     "slug": "conductores-grua-asistencia",
     "propia": false,
-    "alias": "gruista, auxilio en carretera, rescate vehicular, conductor de grúa remolque",
+    "alias": "auxilio en carretera, rescate vehicular, conductor de grúa remolque",
     "categoria": "Transporte y Automoción",
     "color": "sky",
     "cotizacion": "Mixto"
@@ -3463,7 +3463,7 @@ const HUB_PROFESIONES = [
     "nombre": "Ajustadores Mecánicos",
     "slug": "ajustadores-mecanicos",
     "propia": false,
-    "alias": "ajustador mecánico, ajustadores mecánicos, mecánico ajustador, mecánicos ajustadores, ajustador, montador mecánico, mantenedor de maquinaria, mantenimiento mecánico, mantenimiento industrial, taller de mecanizado, mecanizado, CNC, metal, ajuste mecánico",
+    "alias": "ajustador mecánico, ajustadores mecánicos, mecánico ajustador, mecánicos ajustadores, ajustador, montador mecánico, mantenedor de maquinaria, mantenimiento mecánico, mantenimiento industrial, taller de mecanizado, CNC, metal, ajuste mecánico",
     "categoria": "Industria, Metal y Mantenimiento",
     "color": "zinc",
     "cotizacion": "Mixto"
@@ -3598,7 +3598,7 @@ const HUB_PROFESIONES = [
     "nombre": "Operadores de Planta Química",
     "slug": "operadores-planta-quimica",
     "propia": false,
-    "alias": "operador de planta química, operadores de planta química, planta química, industria química, panelista, operador de reactores, reactores, fertilizantes, farmacéutica, plásticos, toxicidad, correturnos, quinto turno",
+    "alias": "operador de planta química, operadores de planta química, planta química, industria química, panelista, operador de reactores, reactores, fertilizantes, plásticos, correturnos, quinto turno",
     "categoria": "Industria, Metal y Mantenimiento",
     "color": "zinc",
     "cotizacion": "Empleado"
@@ -3616,7 +3616,7 @@ const HUB_PROFESIONES = [
     "nombre": "Operadores de Caldera",
     "slug": "operadores-caldera",
     "propia": false,
-    "alias": "operador de caldera, operadores de caldera, operador de calderas, operadores de calderas, fogonero, fogoneros, caldera industrial, calderas industriales, operador industrial de calderas, carné de calderas, sala de calderas, sala de máquinas, generador de vapor, vapor, central térmica, planta térmica, cogeneración, turnos rotativos, ITC EP-1, equipos a presión, encargado de calderas",
+    "alias": "operador de caldera, operadores de caldera, operador de calderas, operadores de calderas, fogonero, fogoneros, caldera industrial, calderas industriales, operador industrial de calderas, carné de calderas, sala de calderas, sala de máquinas, generador de vapor, vapor, central térmica, planta térmica, cogeneración, ITC EP-1, equipos a presión, encargado de calderas",
     "categoria": "Industria, Metal y Mantenimiento",
     "color": "zinc",
     "cotizacion": "Empleado"
@@ -3625,7 +3625,7 @@ const HUB_PROFESIONES = [
     "nombre": "Técnicos de Ensayos No Destructivos",
     "slug": "tecnicos-ensayos-no-destructivos",
     "propia": false,
-    "alias": "técnico de ensayos no destructivos, técnicos de ensayos no destructivos, END, NDT, ensayos no destructivos, inspector END, inspector de soldaduras, inspector de ensayos no destructivos, radiografía industrial, gammagrafía, gammagrafista, ultrasonidos industriales, partículas magnéticas, líquidos penetrantes, control de calidad de soldaduras, ISO 9712, CERTIAEND, licencia CSN, operador de instalaciones radiactivas, dosimetría, radiaciones ionizantes, paradas de planta, técnico en ensayo de materiales, especialista en pruebas no destructivos",
+    "alias": "técnico de ensayos no destructivos, técnicos de ensayos no destructivos, END, NDT, ensayos no destructivos, inspector END, inspector de soldaduras, inspector de ensayos no destructivos, radiografía industrial, gammagrafía, gammagrafista, ultrasonidos industriales, partículas magnéticas, líquidos penetrantes, control de calidad de soldaduras, ISO 9712, CERTIAEND, licencia CSN, operador de instalaciones radiactivas, dosimetría, paradas de planta, técnico en ensayo de materiales, especialista en pruebas no destructivos",
     "categoria": "Industria, Metal y Mantenimiento",
     "color": "zinc",
     "cotizacion": "Empleado"
@@ -3772,7 +3772,7 @@ const HUB_PROFESIONES = [
     "categoria": "Industria, Metal y Mantenimiento",
     "color": "zinc",
     "cotizacion": "Empleado",
-    "alias": "operario de línea de montaje, operaria de línea de montaje, montador de coches, montador de vehículos, operario de montaje de automóviles, operario de cadena de montaje, línea de montaje, cadena de montaje, fábrica de coches, planta de automoción, operario de automoción, proveedor de primer nivel, ETT automoción, turnos rotativos, atornillador, operario de ensamblaje"
+    "alias": "operario de línea de montaje, operaria de línea de montaje, montador de coches, montador de vehículos, operario de montaje de automóviles, operario de cadena de montaje, línea de montaje, cadena de montaje, fábrica de coches, planta de automoción, operario de automoción, proveedor de primer nivel, ETT automoción, atornillador, operario de ensamblaje"
   },
   {
     "nombre": "Operarios de Desamiantado y Retirada de Amianto",
@@ -3781,7 +3781,7 @@ const HUB_PROFESIONES = [
     "categoria": "Construcción y Reformas",
     "color": "orange",
     "cotizacion": "Empleado",
-    "alias": "operario de desamiantado, operaria de desamiantado, desamiantado, retirada de amianto, amianto, asbesto, uralita, fibrocemento, descontaminación de amianto, RERA, empresa con riesgo de amianto, buzo de protección, aspirador HEPA, trabajos con amianto"
+    "alias": "operario de desamiantado, operaria de desamiantado, desamiantado, retirada de amianto, amianto, asbesto, uralita, fibrocemento, descontaminación de amianto, RERA, buzo de protección, aspirador HEPA"
   },
   {
     "nombre": "Demoledores y Operarios de Derribos",
@@ -3790,7 +3790,7 @@ const HUB_PROFESIONES = [
     "categoria": "Construcción y Reformas",
     "color": "orange",
     "cotizacion": "Empleado",
-    "alias": "demoledor, demoledora, demolición, derribos, derribo de edificios, operario de derribos, martillo neumático, picador, cizalla hidráulica, desescombro, desmantelamiento, achatarramiento, retroexcavadora de largo alcance, Tarjeta Profesional de la Construcción, silicosis, sílice, vibraciones mano-brazo"
+    "alias": "demoledor, demoledora, demolición, derribos, derribo de edificios, operario de derribos, martillo neumático, picador, cizalla hidráulica, desescombro, desmantelamiento, achatarramiento, retroexcavadora de largo alcance, Tarjeta Profesional de la Construcción, sílice, vibraciones mano-brazo"
   },
   {
     "nombre": "Técnicos de Protección contra Incendios (PCI)",
@@ -3808,7 +3808,7 @@ const HUB_PROFESIONES = [
     "categoria": "Industria, Metal y Mantenimiento",
     "color": "zinc",
     "cotizacion": "Empleado",
-    "alias": "instalador de pci, instaladora de pci, instalador de protección contra incendios, instalador de rociadores, sprinklers, tubería de acero ranurado, cuarto de bombas, bocas de incendio equipadas, BIE, extinción por gases, detección y alarma de incendios, plataforma elevadora, PEMP, trabajos en altura, RIPCI, carné de instalador"
+    "alias": "instalador de pci, instaladora de pci, instalador de protección contra incendios, instalador de rociadores, sprinklers, tubería de acero ranurado, cuarto de bombas, bocas de incendio equipadas, BIE, extinción por gases, detección y alarma de incendios, plataforma elevadora, PEMP, RIPCI, carné de instalador"
   },
   {
     "nombre": "Acuicultores y Piscifactorías",

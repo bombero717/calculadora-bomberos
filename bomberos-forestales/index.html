@@ -984,8 +984,7 @@
             const maxSearchDate = addYearsAndMonths(birthDate, 75, 0);
 
             for (let cursor = new Date(calcDate); cursor <= maxSearchDate; cursor.setDate(cursor.getDate() + 1)) {
-                const elapsedMonths = continueGrowing ? completeMonthsBetween(calcDate, cursor) : 0;
-                const realMonths = initialRealMonths + elapsedMonths;
+                const realMonths = continueGrowing ? realMonthsAt(calcDate, cursor, initialRealMonths) : initialRealMonths;
                 if (realMonths < minMonths) continue; // aún no cumple el mínimo de años cotizados
 
                 const ordinaryDate = ordinaryAgeDate(birthDate, cursor.getFullYear(), realMonths);
@@ -1422,10 +1421,10 @@
                 const limite = addYearsAndMonths(birthDate, 75, 0);
                 let d = new Date(calcDate);
                 while (d <= limite) {
-                    const rm = initialRealMonths + (continueActive ? completeMonthsBetween(calcDate, d) : 0);
+                    const rm = continueActive ? realMonthsAt(calcDate, d, initialRealMonths) : initialRealMonths;
                     const o = ordinaryAgeDate(birthDate, d.getFullYear(), rm);
                     if (d >= o) return +d === +calcDate ? o : d;
-                    let sig = addNaturalMonths(calcDate, completeMonthsBetween(calcDate, d) + 1);
+                    let sig = new Date(d); sig.setDate(sig.getDate() + 1); // día a día: la cotización ya se cuenta por días
                     const enero = new Date(d.getFullYear() + 1, 0, 1);
                     if (enero < sig) sig = enero;
                     if (o < sig) return startOfDay(o);

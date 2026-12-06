@@ -871,8 +871,8 @@ const HUB_PROFESIONES = [
     "nombre": "Podadores",
     "slug": "podadores",
     "propia": false,
-    "categoria": "Agrario y Ganadero",
-    "color": "green",
+    "categoria": "Jardinería y Flores",
+    "color": "lime",
     "cotizacion": "Mixto",
     "alias": "podador, podadora, podadores, poda, poda de árboles, poda de olivos, poda de frutales, poda de viñedo, palmerero, palmereros, podador de palmeras, podador en altura, trepador de árboles, trepador de palmeras"
   },

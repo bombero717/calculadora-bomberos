@@ -562,10 +562,10 @@
                 const limite = addYearsAndMonths(birthDate, 75, 0);
                 let d = new Date(calcDate);
                 while (d <= limite) {
-                    const rm = initialRealMonths + (continueWorking ? completeMonthsBetween(calcDate, d) : 0);
+                    const rm = (continueWorking ? realMonthsAt(calcDate, d, initialRealMonths) : initialRealMonths);
                     const o = ordinaryAgeDate(birthDate, d.getFullYear(), rm);
                     if (d >= o) return +d === +calcDate ? o : d;
-                    let sig = addNaturalMonths(calcDate, completeMonthsBetween(calcDate, d) + 1);
+                    let sig = new Date(d); sig.setDate(sig.getDate() + 1); // día a día
                     const enero = new Date(d.getFullYear() + 1, 0, 1);
                     if (enero < sig) sig = enero;
                     if (o < sig) return startOfDay(o);
@@ -590,8 +590,18 @@
         function getRealMonths() {
             const y = parseInt(document.getElementById('realYears').value) || 0;
             const m = parseInt(document.getElementById('realMonthsInput').value) || 0;
+            return y * 12 + m; // solo meses completos: los días sueltos no se redondean hacia arriba
+        }
+
+        // Meses cotizados en una fecha futura, proyectados al día exacto desde
+        // lo cotizado hoy (años, meses y días).
+        function realMonthsAt(calcDate, evalDate, initialRealMonths) {
+            const y = parseInt(document.getElementById('realYears').value) || 0;
+            const m = parseInt(document.getElementById('realMonthsInput').value) || 0;
             const d = parseInt(document.getElementById('realDays').value) || 0;
-            return y * 12 + m + Math.round(d / 30.41666667);
+            const start = addNaturalMonths(startOfDay(calcDate), -(y * 12 + m));
+            start.setDate(start.getDate() - d);
+            return Math.max(initialRealMonths, completeMonthsBetween(start, evalDate));
         }
 
         function showEmptyState(title, text) {
@@ -688,7 +698,7 @@
                 document.getElementById('escenario2Title').innerText = 'Jubilación ordinaria general';
                 document.getElementById('escenario2Description').innerText = 'Edad ordinaria general (65-67 según tu cotización) — sin penalización, aplicable aunque no cumplas el mínimo de festejos.';
             }
-            const realMonthsAt2 = initialRealMonths + (continueWorking ? completeMonthsBetween(calcDate, escenario2Date) : 0);
+            const realMonthsAt2 = (continueWorking ? realMonthsAt(calcDate, escenario2Date, initialRealMonths) : initialRealMonths);
             const meetsCarencia2 = realMonthsAt2 >= 180;
             const percent2 = meetsCarencia2 ? computePensionPercent(realMonthsAt2, escenario2Date.getFullYear()) : 0;
             document.getElementById('escenario2DateOut').innerText = formatDate(escenario2Date);
@@ -703,7 +713,7 @@
             const edadEscenario1 = categoriaKey === 'mozo' ? cat.edadAnticipada : cat.edadMinima;
             let escenario1Date = addYearsAndMonths(birthDate, edadEscenario1, 0);
             if (escenario1Date < calcDate) escenario1Date = calcDate;
-            const realMonthsAt1 = initialRealMonths + (continueWorking ? completeMonthsBetween(calcDate, escenario1Date) : 0);
+            const realMonthsAt1 = (continueWorking ? realMonthsAt(calcDate, escenario1Date, initialRealMonths) : initialRealMonths);
             const meetsCarencia1 = realMonthsAt1 >= 180;
 
             document.getElementById('carenciaNotice').classList.toggle('hidden', meetsCarencia1);

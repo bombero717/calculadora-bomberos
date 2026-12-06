@@ -2929,6 +2929,15 @@ const HUB_PROFESIONES = [
     "alias": "armador, armadora, armadores, armador de pesca, armador pesquero, armador de buque, armador de barco, patrón armador, patrón-armador, armador enrolado, empresa armadora, naviero, dueño de barco de pesca"
   },
   {
+    "nombre": "Mecánicos Navales",
+    "slug": "mecanicos-navales",
+    "propia": false,
+    "categoria": "Transporte y Automoción",
+    "color": "sky",
+    "cotizacion": "Mixto",
+    "alias": "mecánico naval, mecánica naval, mecánicos navales, mecánico de barco, mecánico de buque, maquinista naval, mecánico de máquinas navales, motorista naval, mecánico mayor naval, mecánico de pesquero, mecánico de motores marinos"
+  },
+  {
     "nombre": "Bomberos de Aeropuerto (Aena)",
     "slug": "bomberos-aeropuerto",
     "propia": false,

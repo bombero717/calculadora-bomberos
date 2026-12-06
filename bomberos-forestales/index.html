@@ -861,6 +861,13 @@
         // día de la fecha de origen es 30 o 31 y el mes de préstamo (p. ej.
         // febrero) tiene menos días de los necesarios, que con un cálculo de
         // "día - día" directo podía dejar "days" en negativo.
+        // Edad en la fecha de jubilación: «60 años, 0 meses y 23 días».
+        function fmtEdad(age) {
+            return (age.years === 1 ? '1 año' : age.years + ' años') + ', ' +
+                (age.months === 1 ? '1 mes' : age.months + ' meses') + ' y ' +
+                (age.days === 1 ? '1 día' : age.days + ' días');
+        }
+
         function ageAtDate(birthDate, targetDate) {
             const totalMonths = completeMonthsBetween(birthDate, targetDate);
             const years = Math.floor(totalMonths / 12);
@@ -1022,6 +1029,18 @@
 
         // Fecha equivalente de inicio de la cotización total (hoy menos lo
         // cotizado), para proyectarla al día exacto sin redondear días sueltos.
+        // Meses cotizados en una fecha futura. Con los días del informe de la
+        // TGSS se proyecta en días y se pasa a meses con años de 365 días, como
+        // hace la Seguridad Social; con años/meses/días, en meses naturales.
+        function realMonthsAt(calcDate, evalDate, initialRealMonths) {
+            if (inputMode === 'days') {
+                const days = parseInt(document.getElementById('totalDaysTGSS').value) || 0;
+                const extra = Math.max(0, Math.round((startOfDay(evalDate) - startOfDay(calcDate)) / 86400000));
+                return Math.floor((days + extra) / 30.41666667 + 0.001);
+            }
+            return Math.max(initialRealMonths, completeMonthsBetween(getRealStartDate(), evalDate));
+        }
+
         function getRealStartDate() {
             const today = startOfDay(new Date());
             if (inputMode === 'days') {
@@ -1077,7 +1096,7 @@
         function evaluateDate(birthDate, calcDate, evalDate, initialRealMonths, initialFireMonths, continueFirefighter, continueOtherJob) {
             const elapsedMonths = completeMonthsBetween(calcDate, evalDate);
             const realMonths = (continueFirefighter || continueOtherJob)
-                ? Math.max(initialRealMonths, completeMonthsBetween(getRealStartDate(), evalDate))
+                ? realMonthsAt(calcDate, evalDate, initialRealMonths)
                 : initialRealMonths;
             const fireStart = continueFirefighter ? getFireStartDate() : null;
             const fireMonths = fireStart ? completeMonthsBetween(fireStart, evalDate) : initialFireMonths;
@@ -1332,7 +1351,7 @@
                     formatDate(earliest.accessDate);
 
                 document.getElementById('earliestAgeExact').innerText =
-                    `${age.years} años y ${age.months} ${age.months === 1 ? 'mes' : 'meses'}`;
+                    fmtEdad(age);
 
                 document.getElementById('earliestPercent').innerText =
                     fmtPct(earliest.percentage);
@@ -1372,7 +1391,7 @@
                     formatDate(full.accessDate);
 
                 document.getElementById('fullPensionAgeExact').innerText =
-                    `${age.years} años y ${age.months} ${age.months === 1 ? 'mes' : 'meses'}`;
+                    fmtEdad(age);
 
                 document.getElementById('fullPensionTotalCotiz').innerText =
                     fmtAnios(full.totalComputableMonths);
@@ -1468,7 +1487,7 @@
             if (antVolCompensa) {
                 const ageVol = ageAtDate(birthDate, antVol.accessDate);
                 document.getElementById('antVolDate').innerText = formatDate(antVol.accessDate);
-                document.getElementById('antVolAge').innerText = `${ageVol.years} años y ${ageVol.months} ${ageVol.months === 1 ? 'mes' : 'meses'}`;
+                document.getElementById('antVolAge').innerText = fmtEdad(ageVol);
                 document.getElementById('antVolMeses').innerText = antVol.mesesAnticipo + ' meses';
                 document.getElementById('antVolTramo').innerText = tramoLabels[antVol.tramo];
                 document.getElementById('antVolReduccion').innerText = '-' + fmtPct(antVol.reduccionPorcentaje);
@@ -1477,7 +1496,7 @@
             if (antInvolCompensa) {
                 const ageInvol = ageAtDate(birthDate, antInvol.accessDate);
                 document.getElementById('antInvolDate').innerText = formatDate(antInvol.accessDate);
-                document.getElementById('antInvolAge').innerText = `${ageInvol.years} años y ${ageInvol.months} ${ageInvol.months === 1 ? 'mes' : 'meses'}`;
+                document.getElementById('antInvolAge').innerText = fmtEdad(ageInvol);
                 document.getElementById('antInvolMeses').innerText = antInvol.mesesAnticipo + ' meses';
                 document.getElementById('antInvolTramo').innerText = tramoLabels[antInvol.tramo];
                 document.getElementById('antInvolReduccion').innerText = '-' + fmtPct(antInvol.reduccionPorcentaje);

@@ -477,9 +477,9 @@
                     <div class="grid grid-cols-2 gap-2 text-base bg-slate-50 p-3 rounded-xl border border-slate-100">
                         <div><span class="text-slate-500">% Pensión Estimada:</span> <strong id="earliestPercent" class="text-emerald-700 font-bold">--</strong></div>
                         <div><span class="text-slate-500">Cotización Real:</span> <strong id="earliestRealCotiz" class="text-slate-800">--</strong></div>
-                        <div><span class="text-slate-500">Reducción Teórica (0.20):</span> <strong id="earliestTeoReduccion" class="text-slate-800">--</strong></div>
-                        <div><span class="text-slate-500">Tope Aplicable:</span> <strong id="earliestCapApplied" class="text-slate-800">--</strong></div>
-                        <div class="col-span-2 border-t border-slate-200/60 pt-1 mt-0.5"><span class="text-slate-500">Reducción Efectiva:</span> <strong id="earliestEffReduccion" class="text-amber-800 font-bold">--</strong></div>
+                        <div class="col-span-2"><span class="text-slate-500">Tu edad se rebaja:</span> <strong id="earliestTeoReduccion" class="text-slate-800">--</strong> <span id="earliestTeoNota" class="text-slate-500"></span></div>
+                        <div class="col-span-2"><span class="text-slate-500">Tope de la rebaja:</span> <strong id="earliestCapApplied" class="text-slate-800">--</strong></div>
+                        <div id="earliestEffRow" class="col-span-2 border-t border-slate-200/60 pt-1 mt-0.5 hidden"><span class="text-slate-500">Rebaja que aprovechas:</span> <strong id="earliestEffReduccion" class="text-amber-800 font-bold">--</strong></div>
                         <div class="col-span-2"><span class="text-slate-500">Base Ordinaria SS:</span> <strong id="earliestBaseOrd" class="text-slate-800">--</strong></div>
                     </div>
                 </div>
@@ -496,7 +496,7 @@
                             <span id="fullPensionAgeExact" class="text-base font-bold text-slate-600">-- años y -- meses</span>
                         </div>
                     </div>
-                    <p class="text-base text-slate-600 mb-3 leading-relaxed">Momento exacto en que la suma de Cotización Real + Reducción Efectiva Aplicada (Art. 4 RD 1449/2018) alcanza la exigencia legal para el 100%.</p>
+                    <p class="text-base text-slate-600 mb-3 leading-relaxed">Momento exacto en que tu cotización real más la rebaja de edad que usas (art. 4 del RD 1449/2018) alcanza lo que exige la ley para el 100 %.</p>
 
                     <div class="grid grid-cols-2 gap-2 text-base bg-slate-50 p-3 rounded-xl border border-slate-100">
                         <div><span class="text-slate-500">Porcentaje Regulador:</span> <strong class="text-emerald-700 font-bold">100,00%</strong></div>
@@ -842,6 +842,13 @@
             return result;
         }
 
+        // Edad en la fecha de jubilación: «60 años, 0 meses y 23 días».
+        function fmtEdad(age) {
+            return (age.years === 1 ? '1 año' : age.years + ' años') + ', ' +
+                (age.months === 1 ? '1 mes' : age.months + ' meses') + ' y ' +
+                (age.days === 1 ? '1 día' : age.days + ' días');
+        }
+
         function ageAtDate(birthDate, targetDate) {
             const totalMonths = completeMonthsBetween(birthDate, targetDate);
             const years = Math.floor(totalMonths / 12);
@@ -959,9 +966,11 @@
                     const tabla = modalidad === 'voluntaria' ? TABLA_VOLUNTARIA : TABLA_INVOLUNTARIA;
                     const maxSearchDate = addYearsAndMonths(birthDate, 75, 0);
 
+                    const realStart = getRealStartDate();
                     for (let cursor = new Date(calcDate); cursor <= maxSearchDate; cursor.setDate(cursor.getDate() + 1)) {
-                        const elapsedMonths = continueGrowing ? completeMonthsBetween(calcDate, cursor) : 0;
-                        const realMonths = initialRealMonths + elapsedMonths;
+                        const realMonths = continueGrowing
+                            ? realMonthsAt(calcDate, cursor, initialRealMonths)
+                            : initialRealMonths;
                         if (realMonths < minMonths) continue; // aún no cumple el mínimo de años cotizados
 
                         const ordinaryDate = ordinaryAgeDate(birthDate, cursor.getFullYear(), realMonths);
@@ -995,12 +1004,43 @@
         function getInputMonths() {
             if (inputMode === 'days') {
                 const days = parseInt(document.getElementById('totalDaysTGSS').value) || 0;
-                return Math.round(days / 30.41666667);
+                // Solo meses completos (365 días = 12 meses). El margen de 0,001
+                // evita perder un mes por coma flotante (5475 días = 180 meses).
+                return Math.floor(days / 30.41666667 + 0.001);
+            }
+            const y = parseInt(document.getElementById('totalYears').value) || 0;
+            const m = parseInt(document.getElementById('totalMonths').value) || 0;
+            return y * 12 + m;
+        }
+
+        // Fecha equivalente de inicio de la cotización total (hoy menos lo
+        // cotizado), para proyectarla al día exacto sin redondear días sueltos.
+        // Meses cotizados en una fecha futura. Con los días del informe de la
+        // TGSS se proyecta en días y se pasa a meses con años de 365 días, como
+        // hace la Seguridad Social; con años/meses/días, en meses naturales.
+        function realMonthsAt(calcDate, evalDate, initialRealMonths) {
+            if (inputMode === 'days') {
+                const days = parseInt(document.getElementById('totalDaysTGSS').value) || 0;
+                const extra = Math.max(0, Math.round((startOfDay(evalDate) - startOfDay(calcDate)) / 86400000));
+                return Math.floor((days + extra) / 30.41666667 + 0.001);
+            }
+            return Math.max(initialRealMonths, completeMonthsBetween(getRealStartDate(), evalDate));
+        }
+
+        function getRealStartDate() {
+            const today = startOfDay(new Date());
+            if (inputMode === 'days') {
+                const days = parseInt(document.getElementById('totalDaysTGSS').value) || 0;
+                const start = new Date(today);
+                start.setDate(start.getDate() - days);
+                return start;
             }
             const y = parseInt(document.getElementById('totalYears').value) || 0;
             const m = parseInt(document.getElementById('totalMonths').value) || 0;
             const d = parseInt(document.getElementById('totalDays').value) || 0;
-            return y * 12 + m + Math.round(d / 30.41666667);
+            const start = addNaturalMonths(today, -(y * 12 + m));
+            start.setDate(start.getDate() - d);
+            return start;
         }
 
         function getPoliceInputMonths() {
@@ -1011,13 +1051,31 @@
                 const entryDate = new Date(entryVal + 'T00:00:00');
                 const today = startOfDay(new Date());
                 if (isNaN(entryDate.getTime()) || entryDate > today) return 0;
-                const realDays = Math.round((today - entryDate) / 86400000);
-                return Math.round(realDays / 30.41666667);
+                // Solo meses completos: el RD 1449/2018 cuenta años completos,
+                // así que los días sueltos no se redondean hacia arriba.
+                return completeMonthsBetween(entryDate, today);
             }
             const y = parseInt(document.getElementById('policeYears').value) || 0;
             const m = parseInt(document.getElementById('policeMonths').value) || 0;
-            const d = parseInt(document.getElementById('policeDays').value) || 0;
-            return y * 12 + m + Math.round(d / 30.41666667);
+            return y * 12 + m;
+        }
+
+        // Fecha desde la que se cuenta el servicio como policía local, para
+        // proyectar los años completos al día exacto.
+        function getPoliceStartDate() {
+            const today = startOfDay(new Date());
+            if (policeInputMode === 'entry') {
+                const v = document.getElementById('policeEntryDate').value;
+                if (!v) return null;
+                const d = new Date(v + 'T00:00:00');
+                return (isNaN(d.getTime()) || d > today) ? null : d;
+            }
+            const y = parseInt(document.getElementById('policeYears').value) || 0;
+            const m = parseInt(document.getElementById('policeMonths').value) || 0;
+            const dd = parseInt(document.getElementById('policeDays').value) || 0;
+            const start = addNaturalMonths(today, -(y * 12 + m));
+            start.setDate(start.getDate() - dd);
+            return start;
         }
 
         // Umbral progresivo (disposición transitoria primera RD 1449/2018) de años de
@@ -1031,10 +1089,11 @@
 
         function evaluateDate(birthDate, calcDate, evalDate, initialRealMonths, initialPoliceMonths, continuePolice, continueOtherJob) {
             const elapsedMonths = completeMonthsBetween(calcDate, evalDate);
-            const futureRealMonths = (continuePolice || continueOtherJob) ? elapsedMonths : 0;
-            const futurePoliceMonths = continuePolice ? elapsedMonths : 0;
-            const realMonths = initialRealMonths + futureRealMonths;
-            const policeMonths = initialPoliceMonths + futurePoliceMonths;
+            const realMonths = (continuePolice || continueOtherJob)
+                ? realMonthsAt(calcDate, evalDate, initialRealMonths)
+                : initialRealMonths;
+            const policeStart = continuePolice ? getPoliceStartDate() : null;
+            const policeMonths = policeStart ? completeMonthsBetween(policeStart, evalDate) : initialPoliceMonths;
             const fullPoliceYears = Math.floor(policeMonths / 12);
 
             // Carencia específica del art. 2.3: por debajo de 15 años como policía local
@@ -1051,7 +1110,9 @@
 
             function computeAccessForYear(year) {
                 const threshold = sixYearThresholdFor(year);
-                const cap = fullPoliceYears >= threshold ? 6 : 5;
+                // El umbral de la DT 1.ª se mide en años y meses de cotización
+                // efectiva como policía local (p. ej. 36 años y 6 meses), no en años completos.
+                const cap = policeMonths / 12 >= threshold ? 6 : 5;
                 const applied = Math.min(theoreticalReductionYears, cap);
                 return { cap, date: subtractDecimalYearsCalendar(ordinaryAgeDate(birthDate, year, realMonths), applied) };
             }
@@ -1131,6 +1192,20 @@
         // Formato español: coma decimal y «X años y Y meses».
         function fmtDec(x, d) { return Number(x).toFixed(d === undefined ? 2 : d).replace('.', ','); }
         function fmtPct(x) { return fmtDec(x, 2) + '%'; }
+        // Años decimales -> «7 años, 4 meses y 24 días» (rebaja del coeficiente).
+        function fmtAMD(anios) {
+            const totalMeses = anios * 12;
+            const a = Math.floor(totalMeses / 12 + 1e-9);
+            let m = Math.floor(totalMeses - a * 12 + 1e-9);
+            let d = Math.round((totalMeses - a * 12 - m) * 30.41666667);
+            if (d >= 30) { d = 0; m += 1; }
+            const partes = [];
+            if (a) partes.push(a === 1 ? '1 año' : a + ' años');
+            if (m) partes.push(m === 1 ? '1 mes' : m + ' meses');
+            if (d) partes.push(d === 1 ? '1 día' : d + ' días');
+            if (!partes.length) return '0 días';
+            return partes.length === 1 ? partes[0] : partes.slice(0, -1).join(', ') + ' y ' + partes[partes.length - 1];
+        }
         function fmtAnios(meses) {
             const t = Math.round(meses);
             if (t <= 0) return '0 años';
@@ -1264,12 +1339,22 @@
                 }
 
                 document.getElementById('earliestDate').innerText = formatDate(earliest.accessDate);
-                document.getElementById('earliestAgeExact').innerText = `${age.years} años y ${age.months} ${age.months === 1 ? 'mes' : 'meses'}`;
+                document.getElementById('earliestAgeExact').innerText = fmtEdad(age);
                 document.getElementById('earliestPercent').innerText = fmtPct(earliest.percentage);
                 document.getElementById('earliestRealCotiz').innerText = fmtAnios(earliest.realMonths);
-                document.getElementById('earliestTeoReduccion').innerText = fmtDec(earliest.theoreticalReductionYears) + ' años';
+                document.getElementById('earliestTeoReduccion').innerText = earliest.meetsCarencia ? fmtAMD(earliest.theoreticalReductionYears) : 'No aplicable';
+                document.getElementById('earliestTeoNota').innerText = earliest.meetsCarencia
+                    ? '(0,20 por cada uno de tus ' + earliest.fullPoliceYears + ' años completos de policía local)'
+                    : '(hacen falta 15 años completos de policía local)';
                 document.getElementById('earliestCapApplied').innerText = earliest.meetsCarencia ? (earliest.capYears + ' años') : 'No aplicable';
-                document.getElementById('earliestEffReduccion').innerText = fmtDec(earliest.effectiveReductionYears) + ' años';
+                // «Rebaja que aprovechas» solo cuando el tope corta la rebaja.
+                const effRow = document.getElementById('earliestEffRow');
+                if (earliest.meetsCarencia && earliest.theoreticalReductionYears > earliest.capYears) {
+                    document.getElementById('earliestEffReduccion').innerText = fmtAnios(earliest.effectiveReductionMonths);
+                    effRow.classList.remove('hidden');
+                } else {
+                    effRow.classList.add('hidden');
+                }
                 document.getElementById('earliestBaseOrd').innerText = earliest.ordinaryRule.label;
             }
 
@@ -1277,14 +1362,14 @@
             if (full) {
                 const age = ageAtDate(birthDate, full.accessDate);
                 document.getElementById('fullPensionDate').innerText = formatDate(full.accessDate);
-                document.getElementById('fullPensionAgeExact').innerText = `${age.years} años y ${age.months} ${age.months === 1 ? 'mes' : 'meses'}`;
+                document.getElementById('fullPensionAgeExact').innerText = fmtEdad(age);
                 document.getElementById('fullPensionTotalCotiz').innerText = fmtAnios(full.totalComputableMonths);
-                document.getElementById('fullPensionReq').innerText = (full.accessDate.getFullYear() >= 2027 ? '37.0' : '36.5') + ' años';
+                document.getElementById('fullPensionReq').innerText = (full.accessDate.getFullYear() >= 2027 ? '37 años' : '36 años y 6 meses');
             } else {
                 document.getElementById('fullPensionDate').innerText = 'Posterior a 75 años';
                 document.getElementById('fullPensionAgeExact').innerText = '--';
                 document.getElementById('fullPensionTotalCotiz').innerText = '--';
-                document.getElementById('fullPensionReq').innerText = '37.0 años desde 2027';
+                document.getElementById('fullPensionReq').innerText = '37 años desde 2027';
             }
 
             // REFERENCIA SIN REDUCCIÓN: primer día en que podrías jubilarte por la
@@ -1357,7 +1442,7 @@
             if (antVolCompensa) {
                 const ageVol = ageAtDate(birthDate, antVol.accessDate);
                 document.getElementById('antVolDate').innerText = formatDate(antVol.accessDate);
-                document.getElementById('antVolAge').innerText = `${ageVol.years} años y ${ageVol.months} ${ageVol.months === 1 ? 'mes' : 'meses'}`;
+                document.getElementById('antVolAge').innerText = fmtEdad(ageVol);
                 document.getElementById('antVolMeses').innerText = antVol.mesesAnticipo + ' meses';
                 document.getElementById('antVolTramo').innerText = tramoLabels[antVol.tramo];
                 document.getElementById('antVolReduccion').innerText = '-' + fmtPct(antVol.reduccionPorcentaje);
@@ -1366,7 +1451,7 @@
             if (antInvolCompensa) {
                 const ageInvol = ageAtDate(birthDate, antInvol.accessDate);
                 document.getElementById('antInvolDate').innerText = formatDate(antInvol.accessDate);
-                document.getElementById('antInvolAge').innerText = `${ageInvol.years} años y ${ageInvol.months} ${ageInvol.months === 1 ? 'mes' : 'meses'}`;
+                document.getElementById('antInvolAge').innerText = fmtEdad(ageInvol);
                 document.getElementById('antInvolMeses').innerText = antInvol.mesesAnticipo + ' meses';
                 document.getElementById('antInvolTramo').innerText = tramoLabels[antInvol.tramo];
                 document.getElementById('antInvolReduccion').innerText = '-' + fmtPct(antInvol.reduccionPorcentaje);

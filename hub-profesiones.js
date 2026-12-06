@@ -3574,7 +3574,16 @@ const HUB_PROFESIONES = [
     "categoria": "Industria, Metal y Mantenimiento",
     "color": "zinc",
     "cotizacion": "Mixto",
-    "alias": "pintor naval, pintora naval, pintores navales, pintor de astillero, pintor de buques, pintor de barcos, chorreador, chorreadores, granallador, granalladores, aplicador de antifouling, pintor de dique seco, tratamiento de superficies naval"
+    "alias": "pintor naval, pintora naval, pintores navales, pintor de astillero, pintor de buques, pintor de barcos, aplicador de antifouling, pintor de dique seco, tratamiento de superficies naval"
+  },
+  {
+    "nombre": "Granalladores",
+    "slug": "granalladores",
+    "propia": false,
+    "categoria": "Industria, Metal y Mantenimiento",
+    "color": "zinc",
+    "cotizacion": "Mixto",
+    "alias": "granallador, granalladora, granalladores, chorreador, chorreadora, chorreadores, operario de granallado, operario de chorreado, chorreado abrasivo, chorro de arena, arenador, decapador por chorro, operador de granalladora"
   },
   {
     "nombre": "Plataformas Petrolíferas",

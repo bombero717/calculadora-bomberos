@@ -3481,7 +3481,16 @@ const HUB_PROFESIONES = [
     "nombre": "Sondistas",
     "slug": "sondistas",
     "propia": false,
-    "alias": "sondista, sondistas, operador de sonda, operadores de sonda, sondeador, sondeadores, perforista de sondeos, sondeos geotécnicos, geotecnia, sondeos mineros, prospección minera, perforación de pozos, pozos de agua, oficial sondista, ayudante de sondista, testigos de sondeo, cimentaciones especiales",
+    "alias": "sondista, sondistas, operador de sonda, operadores de sonda, sondeador, sondeadores, perforista de sondeos, sondeos geotécnicos, geotecnia, sondeos mineros, prospección minera, perforación de pozos, pozos de agua, oficial sondista, testigos de sondeo, cimentaciones especiales",
+    "categoria": "Construcción y Reformas",
+    "color": "orange",
+    "cotizacion": "Empleado"
+  },
+  {
+    "nombre": "Peones de Perforación",
+    "slug": "peones-perforacion",
+    "propia": false,
+    "alias": "peón de perforación, peones de perforación, peón de sondeos, peones de sondeos, peón de sonda, ayudante de sonda, ayudantes de sonda, ayudante de sondista, auxiliar de sondeos, peón perforista, peón de pozos, peón de cimentaciones especiales",
     "categoria": "Construcción y Reformas",
     "color": "orange",
     "cotizacion": "Empleado"

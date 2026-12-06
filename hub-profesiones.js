@@ -2065,6 +2065,15 @@ const HUB_PROFESIONES = [
     "alias": "tonelero, tonelera, tonelería, barricas, fabricante de barricas, barrica de roble, armador de barricas, bocoyes, cuberos, botas de vino, artesano de barricas, toneles"
   },
   {
+    "nombre": "Calafates",
+    "slug": "calafates",
+    "propia": false,
+    "categoria": "Artesanía y Oficios Tradicionales",
+    "color": "amber",
+    "cotizacion": "Mixto",
+    "alias": "calafate, calafates, calafateador, calafateadores, calafateo, calafatear, carpintero de ribera, carpinteros de ribera, carpintería de ribera, astillero de ribera, calafate de varadero"
+  },
+  {
     "nombre": "Guarnicioneros",
     "slug": "guarnicioneros",
     "propia": false,

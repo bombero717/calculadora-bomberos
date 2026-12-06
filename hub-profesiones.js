@@ -874,7 +874,7 @@ const HUB_PROFESIONES = [
     "categoria": "Agrario y Ganadero",
     "color": "green",
     "cotizacion": "Mixto",
-    "alias": "podador, podadora, podadores, poda, poda de árboles, poda de olivos, poda de frutales, poda de viñedo, palmerero, palmereros, podador de palmeras, podador en altura"
+    "alias": "podador, podadora, podadores, poda, poda de árboles, poda de olivos, poda de frutales, poda de viñedo, palmerero, palmereros, podador de palmeras, podador en altura, trepador de árboles, trepador de palmeras"
   },
   {
     "nombre": "Peones de Construcción",

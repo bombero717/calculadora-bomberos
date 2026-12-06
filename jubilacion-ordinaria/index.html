@@ -710,6 +710,13 @@
             return result;
         }
 
+        // Edad en la fecha de jubilación: «60 años, 0 meses y 23 días».
+        function fmtEdad(age) {
+            return (age.years === 1 ? '1 año' : age.years + ' años') + ', ' +
+                (age.months === 1 ? '1 mes' : age.months + ' meses') + ' y ' +
+                (age.days === 1 ? '1 día' : age.days + ' días');
+        }
+
         function ageAtDate(birthDate, targetDate) {
             const totalMonths = completeMonthsBetween(birthDate, targetDate);
             const years = Math.floor(totalMonths / 12);
@@ -828,8 +835,7 @@
                     const maxSearchDate = addYearsAndMonths(birthDate, 75, 0);
 
                     for (let cursor = new Date(calcDate); cursor <= maxSearchDate; cursor.setDate(cursor.getDate() + 1)) {
-                        const elapsedMonths = continueGrowing ? completeMonthsBetween(calcDate, cursor) : 0;
-                        const realMonths = initialRealMonths + elapsedMonths;
+                        const realMonths = continueGrowing ? realMonthsAt(calcDate, cursor, initialRealMonths) : initialRealMonths;
                         if (realMonths < minMonths) continue; // aún no cumple el mínimo de años cotizados
 
                         const ordinaryDate = ordinaryAgeDate(birthDate, cursor.getFullYear(), realMonths);
@@ -863,12 +869,43 @@
         function getInputMonths() {
             if (inputMode === 'days') {
                 const days = parseInt(document.getElementById('totalDaysTGSS').value) || 0;
-                return Math.round(days / 30.41666667);
+                // Solo meses completos (365 días = 12 meses). El margen de 0,001
+                // evita perder un mes por coma flotante (5475 días = 180 meses).
+                return Math.floor(days / 30.41666667 + 0.001);
+            }
+            const y = parseInt(document.getElementById('totalYears').value) || 0;
+            const m = parseInt(document.getElementById('totalMonths').value) || 0;
+            return y * 12 + m;
+        }
+
+        // Fecha equivalente de inicio de la cotización total (hoy menos lo
+        // cotizado), para proyectarla al día exacto sin redondear días sueltos.
+        // Meses cotizados en una fecha futura. Con los días del informe de la
+        // TGSS se proyecta en días y se pasa a meses con años de 365 días, como
+        // hace la Seguridad Social; con años/meses/días, en meses naturales.
+        function realMonthsAt(calcDate, evalDate, initialRealMonths) {
+            if (inputMode === 'days') {
+                const days = parseInt(document.getElementById('totalDaysTGSS').value) || 0;
+                const extra = Math.max(0, Math.round((startOfDay(evalDate) - startOfDay(calcDate)) / 86400000));
+                return Math.floor((days + extra) / 30.41666667 + 0.001);
+            }
+            return Math.max(initialRealMonths, completeMonthsBetween(getRealStartDate(), evalDate));
+        }
+
+        function getRealStartDate() {
+            const today = startOfDay(new Date());
+            if (inputMode === 'days') {
+                const days = parseInt(document.getElementById('totalDaysTGSS').value) || 0;
+                const start = new Date(today);
+                start.setDate(start.getDate() - days);
+                return start;
             }
             const y = parseInt(document.getElementById('totalYears').value) || 0;
             const m = parseInt(document.getElementById('totalMonths').value) || 0;
             const d = parseInt(document.getElementById('totalDays').value) || 0;
-            return y * 12 + m + Math.round(d / 30.41666667);
+            const start = addNaturalMonths(today, -(y * 12 + m));
+            start.setDate(start.getDate() - d);
+            return start;
         }
 
         // Sin coeficiente reductor: la fecha de acceso ES la edad ordinaria, sin resta alguna.
@@ -877,9 +914,7 @@
         // los requisitos, así que si la edad ordinaria ya quedó en el pasado, el acceso
         // más temprano real es la propia fecha de evaluación (hoy o el día que corresponda).
         function evaluateDate(birthDate, calcDate, evalDate, initialRealMonths, continueActive) {
-            const elapsedMonths = completeMonthsBetween(calcDate, evalDate);
-            const futureRealMonths = continueActive ? elapsedMonths : 0;
-            const realMonths = initialRealMonths + futureRealMonths;
+            const realMonths = continueActive ? realMonthsAt(calcDate, evalDate, initialRealMonths) : initialRealMonths;
 
             const evalYear = evalDate.getFullYear();
             const ordinaryRule = ordinaryRuleForYear(evalYear, realMonths);
@@ -987,7 +1022,7 @@
                 document.getElementById('ordDate').innerText = formatDate(ordinary.accessDate);
                 const d = ordinary.accessDate;
                 document.getElementById('ordCuentaAtras').href = '/mi-cuenta-atras/?f=' + d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0') + '&o=/jubilacion-ordinaria/';
-                document.getElementById('ordAgeExact').innerText = `${age.years} años y ${age.months} ${age.months === 1 ? 'mes' : 'meses'}`;
+                document.getElementById('ordAgeExact').innerText = fmtEdad(age);
                 document.getElementById('ordPercent').innerText = fmtPct(ordinary.percentage);
                 document.getElementById('ordRealCotiz').innerText = fmtAnios(ordinary.realMonths);
                 document.getElementById('ordRuleLabel').innerText = ordinary.ordinaryRule.label;
@@ -999,14 +1034,14 @@
             if (full) {
                 const age = ageAtDate(birthDate, full.accessDate);
                 document.getElementById('fullPensionDate').innerText = formatDate(full.accessDate);
-                document.getElementById('fullPensionAgeExact').innerText = `${age.years} años y ${age.months} ${age.months === 1 ? 'mes' : 'meses'}`;
+                document.getElementById('fullPensionAgeExact').innerText = fmtEdad(age);
                 document.getElementById('fullPensionTotalCotiz').innerText = fmtAnios(full.realMonths);
-                document.getElementById('fullPensionReq').innerText = (full.accessDate.getFullYear() >= 2027 ? '37.0' : '36.5') + ' años';
+                document.getElementById('fullPensionReq').innerText = (full.accessDate.getFullYear() >= 2027 ? '37 años' : '36 años y 6 meses');
             } else {
                 document.getElementById('fullPensionDate').innerText = 'Posterior a 75 años';
                 document.getElementById('fullPensionAgeExact').innerText = '--';
                 document.getElementById('fullPensionTotalCotiz').innerText = '--';
-                document.getElementById('fullPensionReq').innerText = '37.0 años desde 2027';
+                document.getElementById('fullPensionReq').innerText = '37 años desde 2027';
             }
 
             // JUBILACIÓN ANTICIPADA GENERAL (Arts. 207/208 LGSS)
@@ -1020,7 +1055,7 @@
             if (antVol) {
                 const ageVol = ageAtDate(birthDate, antVol.accessDate);
                 document.getElementById('antVolDate').innerText = formatDate(antVol.accessDate);
-                document.getElementById('antVolAge').innerText = `${ageVol.years} años y ${ageVol.months} ${ageVol.months === 1 ? 'mes' : 'meses'}`;
+                document.getElementById('antVolAge').innerText = fmtEdad(ageVol);
                 document.getElementById('antVolMeses').innerText = antVol.mesesAnticipo + ' meses';
                 document.getElementById('antVolTramo').innerText = tramoLabels[antVol.tramo];
                 document.getElementById('antVolReduccion').innerText = '-' + fmtPct(antVol.reduccionPorcentaje);
@@ -1032,7 +1067,7 @@
             if (antInvol) {
                 const ageInvol = ageAtDate(birthDate, antInvol.accessDate);
                 document.getElementById('antInvolDate').innerText = formatDate(antInvol.accessDate);
-                document.getElementById('antInvolAge').innerText = `${ageInvol.years} años y ${ageInvol.months} ${ageInvol.months === 1 ? 'mes' : 'meses'}`;
+                document.getElementById('antInvolAge').innerText = fmtEdad(ageInvol);
                 document.getElementById('antInvolMeses').innerText = antInvol.mesesAnticipo + ' meses';
                 document.getElementById('antInvolTramo').innerText = tramoLabels[antInvol.tramo];
                 document.getElementById('antInvolReduccion').innerText = '-' + fmtPct(antInvol.reduccionPorcentaje);

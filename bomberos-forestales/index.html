@@ -488,8 +488,8 @@
                     <div class="grid grid-cols-2 gap-2 text-base bg-slate-50 p-3 rounded-xl border border-slate-100">
                         <div><span class="text-slate-500">% Pensión Estimada:</span> <strong id="earliestPercent" class="text-emerald-700 font-bold">--</strong></div>
                         <div><span class="text-slate-500">Cotización Real:</span> <strong id="earliestRealCotiz" class="text-slate-800">--</strong></div>
-                        <div><span class="text-slate-500">Reducción Teórica (0.20):</span> <strong id="earliestTeoBonif" class="text-slate-800">--</strong></div>
-                        <div><span class="text-slate-500">Reducción Efectiva:</span> <strong id="earliestEffBonif" class="text-amber-800 font-bold">--</strong></div>
+                        <div class="col-span-2"><span class="text-slate-500">Tu edad se rebaja:</span> <strong id="earliestTeoBonif" class="text-slate-800">--</strong> <span id="earliestTeoNota" class="text-slate-500"></span></div>
+                        <div id="earliestEffRow" class="col-span-2 hidden"><span class="text-slate-500" id="earliestEffLabel">De esa rebaja usas:</span> <strong id="earliestEffBonif" class="text-amber-800 font-bold">--</strong> <span id="earliestEffNota" class="text-slate-500"></span></div>
                         <div class="col-span-2 border-t border-slate-200/60 pt-1 mt-0.5"><span class="text-slate-500">Base Ordinaria SS:</span> <strong id="earliestBaseOrd" class="text-slate-800">--</strong></div>
                     </div>
                 </div>
@@ -506,7 +506,7 @@
                             <span id="fullPensionAgeExact" class="text-base font-bold text-slate-600">-- años y -- meses</span>
                         </div>
                     </div>
-                    <p class="text-base text-slate-600 mb-3 leading-relaxed">Momento exacto en que la suma de Cotización Real + Reducción Efectiva Aplicada (Art. 4) alcanza la exigencia legal para el 100%.</p>
+                    <p class="text-base text-slate-600 mb-3 leading-relaxed">Momento exacto en que tu cotización real más la rebaja de edad que usas (art. 4) alcanza lo que exige la ley para el 100 %.</p>
                     
                     <div class="grid grid-cols-2 gap-2 text-base bg-slate-50 p-3 rounded-xl border border-slate-100">
                         <div><span class="text-slate-500">Porcentaje Regulador:</span> <strong class="text-emerald-700 font-bold">100,00%</strong></div>
@@ -600,7 +600,7 @@
 
                 <!-- NOTA EXPLICATIVA SOBRE CÓMPUTO LEGAL -->
                 <div class="p-3 bg-slate-100 rounded-xl text-base text-slate-500 leading-normal border border-slate-200">
-                    <p><strong>Criterio Legal Aplicado:</strong> El adelanto de edad está sujeto al límite de 59 años (con 35 años o más de cotización efectiva como bombero o bombero forestal, sin contar la parte proporcional de las pagas extraordinarias) o 60 años en caso contrario. La "reducción efectiva" es el tiempo real adelantado sobre la edad ordinaria. A efectos del porcentaje de pensión (Art. 4 RD 383/2008), únicamente la reducción efectivamente disfrutada se computa como cotizada para determinar el porcentaje aplicable a la Base Reguladora.</p>
+                    <p><strong>Criterio Legal Aplicado:</strong> El adelanto de edad está sujeto al límite de 59 años (con 35 años o más de cotización efectiva como bombero o bombero forestal, sin contar la parte proporcional de las pagas extraordinarias) o 60 años en caso contrario. La rebaja que usas es el tiempo que de verdad adelantas sobre la edad ordinaria. Para el porcentaje de la pensión (art. 4 del RD 383/2008), solo esa rebaja usada se cuenta como cotizada para determinar el porcentaje aplicable a la Base Reguladora.</p>
                     <p id="printContinueWarning" class="hidden mt-2 text-violet-800"><strong>Aviso:</strong> En esta simulación no se proyecta servicio futuro como bombero forestal, al no tener marcada esa opción. Si se ha marcado «otra profesión», sí se sigue proyectando cotización general futura; si no se ha marcado ninguna casilla, tampoco se proyecta cotización futura de ningún tipo. La aplicación del coeficiente reductor puede depender de las condiciones previstas en el artículo 5 del Real Decreto 383/2008.</p>
                     <p class="mt-2"><strong>Importante:</strong> los resultados de esta calculadora son orientativos y no sustituyen el reconocimiento oficial de la Seguridad Social. La situación de cada trabajador puede depender de circunstancias que no puedan reproducirse completamente mediante una herramienta de simulación.</p>
                     <p class="mt-2"><strong>Jubilación demorada:</strong> si en el futuro decide no aplicar la reducción y prolongar su actividad más allá de la edad ordinaria, existe el complemento por demora del art. 210.2 LGSS, que esta simulación no contempla. Más información en <a href="/bomberos-forestales/preguntas-frecuentes.html" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">Preguntas Frecuentes</a>.</p>
@@ -1011,12 +1011,31 @@
         function getInputMonths() {
             if (inputMode === 'days') {
                 const days = parseInt(document.getElementById('totalDaysTGSS').value) || 0;
-                return Math.round(days / 30.41666667);
+                // Solo meses completos (365 días = 12 meses). El margen de 0,001
+                // evita perder un mes por coma flotante (5475 días = 180 meses).
+                return Math.floor(days / 30.41666667 + 0.001);
+            }
+            const y = parseInt(document.getElementById('totalYears').value) || 0;
+            const m = parseInt(document.getElementById('totalMonths').value) || 0;
+            return y * 12 + m;
+        }
+
+        // Fecha equivalente de inicio de la cotización total (hoy menos lo
+        // cotizado), para proyectarla al día exacto sin redondear días sueltos.
+        function getRealStartDate() {
+            const today = startOfDay(new Date());
+            if (inputMode === 'days') {
+                const days = parseInt(document.getElementById('totalDaysTGSS').value) || 0;
+                const start = new Date(today);
+                start.setDate(start.getDate() - days);
+                return start;
             }
             const y = parseInt(document.getElementById('totalYears').value) || 0;
             const m = parseInt(document.getElementById('totalMonths').value) || 0;
             const d = parseInt(document.getElementById('totalDays').value) || 0;
-            return y * 12 + m + Math.round(d / 30.41666667);
+            const start = addNaturalMonths(today, -(y * 12 + m));
+            start.setDate(start.getDate() - d);
+            return start;
         }
 
         function getFirefighterInputMonths() {
@@ -1027,21 +1046,41 @@
                 const entryDate = new Date(entryVal + 'T00:00:00');
                 const today = startOfDay(new Date());
                 if (isNaN(entryDate.getTime()) || entryDate > today) return 0;
-                const realDays = Math.round((today - entryDate) / 86400000);
-                return Math.round(realDays / 30.41666667);
+                // Solo meses completos: el RD 383/2008 aplica el 0,20 a años
+                // completos, así que los días sueltos no se redondean hacia arriba.
+                return completeMonthsBetween(entryDate, today);
             }
             const y = parseInt(document.getElementById('fireYears').value) || 0;
             const m = parseInt(document.getElementById('fireMonths').value) || 0;
-            const d = parseInt(document.getElementById('fireDays').value) || 0;
-            return y * 12 + m + Math.round(d / 30.41666667);
+            return y * 12 + m;
+        }
+
+        // Fecha desde la que se cuenta el servicio como bombero: la de ingreso,
+        // o hoy menos los años, meses y días indicados. Sirve para proyectar
+        // los años completos al día exacto, sin redondear los días sueltos.
+        function getFireStartDate() {
+            const today = startOfDay(new Date());
+            if (fireInputMode === 'entry') {
+                const v = document.getElementById('fireEntryDate').value;
+                if (!v) return null;
+                const d = new Date(v + 'T00:00:00');
+                return (isNaN(d.getTime()) || d > today) ? null : d;
+            }
+            const y = parseInt(document.getElementById('fireYears').value) || 0;
+            const m = parseInt(document.getElementById('fireMonths').value) || 0;
+            const dd = parseInt(document.getElementById('fireDays').value) || 0;
+            const start = addNaturalMonths(today, -(y * 12 + m));
+            start.setDate(start.getDate() - dd);
+            return start;
         }
 
         function evaluateDate(birthDate, calcDate, evalDate, initialRealMonths, initialFireMonths, continueFirefighter, continueOtherJob) {
             const elapsedMonths = completeMonthsBetween(calcDate, evalDate);
-            const futureRealMonths = (continueFirefighter || continueOtherJob) ? elapsedMonths : 0;
-            const futureFireMonths = continueFirefighter ? elapsedMonths : 0;
-            const realMonths = initialRealMonths + futureRealMonths;
-            const fireMonths = initialFireMonths + futureFireMonths;
+            const realMonths = (continueFirefighter || continueOtherJob)
+                ? Math.max(initialRealMonths, completeMonthsBetween(getRealStartDate(), evalDate))
+                : initialRealMonths;
+            const fireStart = continueFirefighter ? getFireStartDate() : null;
+            const fireMonths = fireStart ? completeMonthsBetween(fireStart, evalDate) : initialFireMonths;
             const fullFirefighterYears = Math.floor(fireMonths / 12);
             const theoreticalReductionYears = fullFirefighterYears * 0.20;
             const floorAge = fullFirefighterYears >= 35 ? 59 : 60;
@@ -1139,6 +1178,20 @@
         // Formato español: coma decimal y «X años y Y meses».
         function fmtDec(x, d) { return Number(x).toFixed(d === undefined ? 2 : d).replace('.', ','); }
         function fmtPct(x) { return fmtDec(x, 2) + '%'; }
+        // Años decimales -> «7 años, 4 meses y 24 días» (rebaja del coeficiente).
+        function fmtAMD(anios) {
+            const totalMeses = anios * 12;
+            const a = Math.floor(totalMeses / 12 + 1e-9);
+            let m = Math.floor(totalMeses - a * 12 + 1e-9);
+            let d = Math.round((totalMeses - a * 12 - m) * 30.41666667);
+            if (d >= 30) { d = 0; m += 1; }
+            const partes = [];
+            if (a) partes.push(a === 1 ? '1 año' : a + ' años');
+            if (m) partes.push(m === 1 ? '1 mes' : m + ' meses');
+            if (d) partes.push(d === 1 ? '1 día' : d + ' días');
+            if (!partes.length) return '0 días';
+            return partes.length === 1 ? partes[0] : partes.slice(0, -1).join(', ') + ' y ' + partes[partes.length - 1];
+        }
         function fmtAnios(meses) {
             const t = Math.round(meses);
             if (t <= 0) return '0 años';
@@ -1288,10 +1341,24 @@
                     fmtAnios(earliest.realMonths);
 
                 document.getElementById('earliestTeoBonif').innerText =
-                    fmtDec(earliest.theoreticalReductionYears) + ' años';
+                    fmtAMD(earliest.theoreticalReductionYears);
+                document.getElementById('earliestTeoNota').innerText =
+                    '(0,20 por cada uno de tus ' + earliest.fullFirefighterYears + ' años completos de bombero forestal)';
 
-                document.getElementById('earliestEffBonif').innerText =
-                    fmtDec(earliest.effectiveReductionYears) + ' años';
+                // Segunda línea solo cuando el mínimo de 59/60 años corta la rebaja.
+                const effRow = document.getElementById('earliestEffRow');
+                const cortaMinimo = earliest.theoreticalAccessDate < addYearsAndMonths(birthDate, earliest.floorAge, 0);
+                if (cortaMinimo) {
+                    document.getElementById('earliestEffLabel').innerText = 'Rebaja que aprovechas:';
+                    document.getElementById('earliestEffBonif').innerText =
+                        fmtAnios(earliest.effectiveReductionMonths) + '.';
+                    document.getElementById('earliestEffNota').innerText = earliest.floorAge === 59
+                        ? 'La edad de jubilación no puede bajar de 59 años, porque tienes 35 años o más de bombero forestal.'
+                        : 'La edad de jubilación no puede bajar de 60 años (59 si tienes 35 años o más de bombero forestal).';
+                    effRow.classList.remove('hidden');
+                } else {
+                    effRow.classList.add('hidden');
+                }
 
                 document.getElementById('earliestBaseOrd').innerText =
                     earliest.ordinaryRule.label;
@@ -1311,7 +1378,7 @@
                     fmtAnios(full.totalComputableMonths);
 
                 document.getElementById('fullPensionReq').innerText =
-                    (full.accessDate.getFullYear() >= 2027 ? '37.0' : '36.5') + ' años';
+                    (full.accessDate.getFullYear() >= 2027 ? '37 años' : '36 años y 6 meses');
 
             } else {
 
@@ -1325,7 +1392,7 @@
                     '--';
 
                 document.getElementById('fullPensionReq').innerText =
-                    '37.0 años desde 2027';
+                    '37 años desde 2027';
             }
 
             // REFERENCIA SIN REDUCCIÓN: primer día en que podrías jubilarte por la

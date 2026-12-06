@@ -484,7 +484,7 @@
                         <div><span class="text-slate-500">% Pensión Estimada:</span> <strong id="earliestPercent" class="text-emerald-700 font-bold">--</strong></div>
                         <div><span class="text-slate-500">Cotización Real:</span> <strong id="earliestRealCotiz" class="text-slate-800">--</strong></div>
                         <div class="col-span-2"><span class="text-slate-500">Tu edad se rebaja:</span> <strong id="earliestTeoBonif" class="text-slate-800">--</strong> <span id="earliestTeoNota" class="text-slate-500"></span></div>
-                        <div id="earliestEffRow" class="col-span-2 hidden"><span class="text-slate-500" id="earliestEffLabel">De esa rebaja usas:</span> <strong id="earliestEffBonif" class="text-amber-800 font-bold">--</strong></div>
+                        <div id="earliestEffRow" class="col-span-2 hidden"><span class="text-slate-500" id="earliestEffLabel">De esa rebaja usas:</span> <strong id="earliestEffBonif" class="text-amber-800 font-bold">--</strong> <span id="earliestEffNota" class="text-slate-500"></span></div>
                         <div class="col-span-2 border-t border-slate-200/60 pt-1 mt-0.5"><span class="text-slate-500">Base Ordinaria SS:</span> <strong id="earliestBaseOrd" class="text-slate-800">--</strong></div>
                     </div>
                     <div class="no-print mt-3">
@@ -983,9 +983,11 @@
                     const tabla = modalidad === 'voluntaria' ? TABLA_VOLUNTARIA : TABLA_INVOLUNTARIA;
                     const maxSearchDate = addYearsAndMonths(birthDate, 75, 0);
 
+                    const realStart = getRealStartDate();
                     for (let cursor = new Date(calcDate); cursor <= maxSearchDate; cursor.setDate(cursor.getDate() + 1)) {
-                        const elapsedMonths = continueGrowing ? completeMonthsBetween(calcDate, cursor) : 0;
-                        const realMonths = initialRealMonths + elapsedMonths;
+                        const realMonths = continueGrowing
+                            ? Math.max(initialRealMonths, completeMonthsBetween(realStart, cursor))
+                            : initialRealMonths;
                         if (realMonths < minMonths) continue; // aún no cumple el mínimo de años cotizados
 
                         const ordinaryDate = ordinaryAgeDate(birthDate, cursor.getFullYear(), realMonths);
@@ -1019,15 +1021,31 @@
         function getInputMonths() {
             if (inputMode === 'days') {
                 const days = parseInt(document.getElementById('totalDaysTGSS').value) || 0;
-                // Math.round evita perder un mes por imprecisión de coma flotante
-                // (p.ej. 5475 días = exactamente 180 meses, pero 5475/30.4167 da
-                // 179.9998, que con Math.floor se truncaba a 179).
-                return Math.round(days / 30.41666667);
+                // Solo meses completos (365 días = 12 meses). El margen de 0,001
+                // evita perder un mes por coma flotante (5475 días = 180 meses).
+                return Math.floor(days / 30.41666667 + 0.001);
+            }
+            const y = parseInt(document.getElementById('totalYears').value) || 0;
+            const m = parseInt(document.getElementById('totalMonths').value) || 0;
+            return y * 12 + m;
+        }
+
+        // Fecha equivalente de inicio de la cotización total (hoy menos lo
+        // cotizado), para proyectarla al día exacto sin redondear días sueltos.
+        function getRealStartDate() {
+            const today = startOfDay(new Date());
+            if (inputMode === 'days') {
+                const days = parseInt(document.getElementById('totalDaysTGSS').value) || 0;
+                const start = new Date(today);
+                start.setDate(start.getDate() - days);
+                return start;
             }
             const y = parseInt(document.getElementById('totalYears').value) || 0;
             const m = parseInt(document.getElementById('totalMonths').value) || 0;
             const d = parseInt(document.getElementById('totalDays').value) || 0;
-            return y * 12 + m + Math.round(d / 30.41666667);
+            const start = addNaturalMonths(today, -(y * 12 + m));
+            start.setDate(start.getDate() - d);
+            return start;
         }
 
         function getFirefighterInputMonths() {
@@ -1068,8 +1086,9 @@
 
         function evaluateDate(birthDate, calcDate, evalDate, initialRealMonths, initialFireMonths, continueFirefighter, continueOtherJob) {
             const elapsedMonths = completeMonthsBetween(calcDate, evalDate);
-            const futureRealMonths = (continueFirefighter || continueOtherJob) ? elapsedMonths : 0;
-            const realMonths = initialRealMonths + futureRealMonths;
+            const realMonths = (continueFirefighter || continueOtherJob)
+                ? Math.max(initialRealMonths, completeMonthsBetween(getRealStartDate(), evalDate))
+                : initialRealMonths;
             const fireStart = continueFirefighter ? getFireStartDate() : null;
             const fireMonths = fireStart ? completeMonthsBetween(fireStart, evalDate) : initialFireMonths;
             const fullFirefighterYears = Math.floor(fireMonths / 12);
@@ -1341,10 +1360,12 @@
                 const effRow = document.getElementById('earliestEffRow');
                 const cortaMinimo = earliest.theoreticalAccessDate < addYearsAndMonths(birthDate, earliest.floorAge, 0);
                 if (cortaMinimo) {
-                    document.getElementById('earliestEffLabel').innerText =
-                        'De esa rebaja usas (no puedes jubilarte antes de los ' + earliest.floorAge + ' años):';
+                    document.getElementById('earliestEffLabel').innerText = 'Rebaja que aprovechas:';
                     document.getElementById('earliestEffBonif').innerText =
-                        fmtAnios(earliest.effectiveReductionMonths);
+                        fmtAnios(earliest.effectiveReductionMonths) + '.';
+                    document.getElementById('earliestEffNota').innerText = earliest.floorAge === 59
+                        ? 'La edad de jubilación no puede bajar de 59 años, porque tienes 35 años o más de bombero.'
+                        : 'La edad de jubilación no puede bajar de 60 años (59 si tienes 35 años o más de bombero).';
                     effRow.classList.remove('hidden');
                 } else {
                     effRow.classList.add('hidden');
@@ -1369,7 +1390,7 @@
                     fmtAnios(full.totalComputableMonths);
 
                 document.getElementById('fullPensionReq').innerText =
-                    (full.accessDate.getFullYear() >= 2027 ? '37.0' : '36.5') + ' años';
+                    (full.accessDate.getFullYear() >= 2027 ? '37 años' : '36 años y 6 meses');
 
             } else {
 
@@ -1383,7 +1404,7 @@
                     '--';
 
                 document.getElementById('fullPensionReq').innerText =
-                    '37.0 años desde 2027';
+                    '37 años desde 2027';
             }
 
             // REFERENCIA SIN REDUCCIÓN: primer día en que podrías jubilarte por la

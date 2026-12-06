@@ -221,7 +221,7 @@ const HUB_PROFESIONES = [
     "categoria": "Agrario y Ganadero",
     "color": "green",
     "cotizacion": "Autónomo",
-    "alias": "pastor, pastora, pastoreo, ganadero de ovino, ovejas, cabras, rebaño, cabrero, cabrera, pastor trashumante, ganadería extensiva"
+    "alias": "pastor, pastora, pastoreo, ganadero de ovino, cabrero, cabrera, pastor trashumante, ganadería extensiva"
   },
   {
     "nombre": "Trabajadores de Matadero",
@@ -302,7 +302,7 @@ const HUB_PROFESIONES = [
     "categoria": "Transporte y Automoción",
     "color": "sky",
     "cotizacion": "Empleado",
-    "alias": "camionero, camionera, camioneros, conductor de camión, conductor profesional, conductores profesionales, chófer, transportista, tráiler, camión, conductor de mercancías, CAP, tacógrafo, transporte por carretera, conductor de vehículo de carga"
+    "alias": "camionero, camionera, camioneros, conductor de camión, conductor profesional, conductores profesionales, chófer, transportista, tráiler, camión, conductor de mercancías, CAP, tacógrafo, conductor de vehículo de carga"
   },
   {
     "nombre": "Conductores VTC",
@@ -428,7 +428,7 @@ const HUB_PROFESIONES = [
     "categoria": "Industria, Metal y Mantenimiento",
     "color": "zinc",
     "cotizacion": "Empleado",
-    "alias": "operario de fábrica, peón de industria, peón industrial, cadena de montaje, línea de producción, operario de línea, ETT, industria manufacturera, envasado, embotellado, operario de fundición, técnico de producción de pulpa de papel"
+    "alias": "operario de fábrica, peón de industria, peón industrial, línea de producción, operario de línea, ETT, industria manufacturera, envasado, embotellado, operario de fundición, técnico de producción de pulpa de papel"
   },
   {
     "nombre": "Vigilantes de Seguridad",
@@ -446,7 +446,7 @@ const HUB_PROFESIONES = [
     "categoria": "Comercio y Venta",
     "color": "violet",
     "cotizacion": "Empleado",
-    "alias": "cajeras, cajeros de supermercado, cajeros de comercio, caja, supermercado, hipermercado, autopago, cobro, taquilleros, empleado de servicio de venta de entradas"
+    "alias": "cajeras, cajeros de supermercado, cajeros de comercio, caja, supermercado, autopago, cobro, taquilleros, empleado de servicio de venta de entradas"
   },
   {
     "nombre": "Empleados de Banca",
@@ -649,7 +649,7 @@ const HUB_PROFESIONES = [
     "categoria": "Sanidad",
     "color": "red",
     "cotizacion": "Mixto",
-    "alias": "logopeda, logopedia, terapeuta del lenguaje, foniatra, voz, habla, disfagia, atención temprana"
+    "alias": "logopeda, logopedia, terapeuta del lenguaje, foniatra, voz, habla, disfagia"
   },
   {
     "nombre": "Economistas",
@@ -1009,7 +1009,7 @@ const HUB_PROFESIONES = [
     "categoria": "Industria, Metal y Mantenimiento",
     "color": "zinc",
     "cotizacion": "Empleado",
-    "alias": "técnicos de mantenimiento, técnico de mantenimiento, mantenimiento industrial, mantenimiento de edificios, mantenedor, retén"
+    "alias": "técnicos de mantenimiento, técnico de mantenimiento, mantenimiento de edificios, mantenedor, retén"
   },
   {
     "nombre": "Gestores Administrativos",
@@ -1081,7 +1081,7 @@ const HUB_PROFESIONES = [
     "categoria": "Comercio y Venta",
     "color": "violet",
     "cotizacion": "Empleado",
-    "alias": "reponedor, reponedor de supermercado, mozo de reposición, reposición nocturna, lineal, hipermercado"
+    "alias": "reponedor, reponedor de supermercado, mozo de reposición, reposición nocturna, lineal"
   },
   {
     "nombre": "Ayudantes de Cocina",
@@ -1153,7 +1153,7 @@ const HUB_PROFESIONES = [
     "categoria": "Transporte y Automoción",
     "color": "sky",
     "cotizacion": "Autónomo",
-    "alias": "transportista autónomo, transportista autónoma, transportistas autónomos, camionero autónomo, autónomo del transporte, TRADE, tarjeta de transporte, MDPE, MDLE, RETA transporte, transporte por carretera, camión propio"
+    "alias": "transportista autónomo, transportista autónoma, transportistas autónomos, camionero autónomo, autónomo del transporte, TRADE, tarjeta de transporte, MDPE, MDLE, RETA transporte, camión propio"
   },
   {
     "nombre": "Mozos de Almacén",
@@ -1459,7 +1459,7 @@ const HUB_PROFESIONES = [
     "categoria": "Sanidad",
     "color": "red",
     "cotizacion": "Empleado",
-    "alias": "terapeuta ocupacional, terapia ocupacional, TO, atención temprana, auxiliar de terapia ocupacional"
+    "alias": "terapeuta ocupacional, terapia ocupacional, TO, auxiliar de terapia ocupacional"
   },
   {
     "nombre": "Técnicos de Anatomía Patológica",
@@ -1558,7 +1558,7 @@ const HUB_PROFESIONES = [
     "categoria": "Industria, Metal y Mantenimiento",
     "color": "zinc",
     "cotizacion": "Mixto",
-    "alias": "montador de estructuras, montador mecánico, tubero industrial, ajustador, instalador de maquinaria, montador de plantas"
+    "alias": "montador de estructuras, montador mecánico, tubero industrial, instalador de maquinaria, montador de plantas"
   },
   {
     "nombre": "Reparadores de Electrodomésticos",
@@ -1567,7 +1567,7 @@ const HUB_PROFESIONES = [
     "categoria": "Industria, Metal y Mantenimiento",
     "color": "zinc",
     "cotizacion": "Mixto",
-    "alias": "reparador de electrodomésticos, técnico SAT, servicio técnico, servicio de asistencia técnica, gama blanca, lavadoras, frigoríficos, técnico de electrodomésticos, derecho a reparar"
+    "alias": "reparador de electrodomésticos, técnico SAT, servicio de asistencia técnica, gama blanca, lavadoras, frigoríficos, técnico de electrodomésticos, derecho a reparar"
   },
   {
     "nombre": "Técnicos Electrónicos",
@@ -1576,7 +1576,7 @@ const HUB_PROFESIONES = [
     "categoria": "Industria, Metal y Mantenimiento",
     "color": "zinc",
     "cotizacion": "Mixto",
-    "alias": "técnico electrónico, electrónica, microsoldadura, SMD, reballing, reparación de placas, servicio técnico, electromedicina, mantenimiento electrónico, colofonia, técnico de reparación de móviles"
+    "alias": "técnico electrónico, electrónica, microsoldadura, SMD, reballing, reparación de placas, electromedicina, mantenimiento electrónico, colofonia, técnico de reparación de móviles"
   },
   {
     "nombre": "Ceramistas",
@@ -1981,7 +1981,7 @@ const HUB_PROFESIONES = [
     "categoria": "Industria, Metal y Mantenimiento",
     "color": "zinc",
     "cotizacion": "Mixto",
-    "alias": "electromecánico, electromecánica, electromecánica del automóvil, mantenimiento industrial, técnico de diagnosis"
+    "alias": "electromecánico, electromecánica, electromecánica del automóvil, técnico de diagnosis"
   },
   {
     "nombre": "Visual Merchandisers",
@@ -2989,7 +2989,7 @@ const HUB_PROFESIONES = [
     "categoria": "Hostelería y Turismo",
     "color": "rose",
     "cotizacion": "Empleado",
-    "alias": "croupier, crupier, crupiers, personal de casino, dealer, repartidor de cartas, ruleta, blackjack, póker, sala de juego, juego de casino, casino de juego, cajeros de casino"
+    "alias": "croupier, crupier, crupiers, personal de casino, dealer, repartidor de cartas, sala de juego, juego de casino, casino de juego, cajeros de casino"
   },
   {
     "nombre": "Fruteros y Verduleros",
@@ -3463,7 +3463,7 @@ const HUB_PROFESIONES = [
     "nombre": "Ajustadores Mecánicos",
     "slug": "ajustadores-mecanicos",
     "propia": false,
-    "alias": "ajustador mecánico, ajustadores mecánicos, mecánico ajustador, mecánicos ajustadores, ajustador, montador mecánico, mantenedor de maquinaria, mantenimiento mecánico, mantenimiento industrial, taller de mecanizado, CNC, metal, ajuste mecánico",
+    "alias": "ajustador mecánico, ajustadores mecánicos, mecánico ajustador, mecánicos ajustadores, ajustador, montador mecánico, mantenedor de maquinaria, mantenimiento mecánico, taller de mecanizado, CNC, metal, ajuste mecánico",
     "categoria": "Industria, Metal y Mantenimiento",
     "color": "zinc",
     "cotizacion": "Mixto"
@@ -3544,7 +3544,7 @@ const HUB_PROFESIONES = [
     "nombre": "Canteros y Labrantes de Piedra",
     "slug": "canteros",
     "propia": false,
-    "alias": "cantero, canteros, labrante de piedra, labrantes, piedra natural, granito, pizarra, cantera, picapedrero, escultor de piedra",
+    "alias": "cantero, canteros, labrante de piedra, labrantes, pizarra, cantera, picapedrero, escultor de piedra",
     "categoria": "Construcción y Reformas",
     "color": "orange",
     "cotizacion": "Empleado"
@@ -3553,7 +3553,7 @@ const HUB_PROFESIONES = [
     "nombre": "Marmolistas y Talladores de Piedra",
     "slug": "marmolistas",
     "propia": false,
-    "alias": "marmolista, marmolistas, tallador de piedra, talladores, marmolería, encimeras, montador de encimeras, cuarzo, silestone, aglomerado de cuarzo, granito, piedra natural, pulidor de piedra, cortador de piedra",
+    "alias": "marmolista, marmolistas, tallador de piedra, talladores, marmolería, encimeras, montador de encimeras, cuarzo, silestone, aglomerado de cuarzo, pulidor de piedra, cortador de piedra",
     "categoria": "Construcción y Reformas",
     "color": "orange",
     "cotizacion": "Empleado"
@@ -3589,7 +3589,7 @@ const HUB_PROFESIONES = [
     "nombre": "Operadores de Refinería",
     "slug": "operadores-refineria",
     "propia": false,
-    "alias": "operador de refinería, operadores de refinería, refinería, petroquímica, planta química, panelista, operador de planta, refino, correturnos, industria química",
+    "alias": "operador de refinería, operadores de refinería, refinería, petroquímica, panelista, operador de planta, refino, correturnos",
     "categoria": "Industria, Metal y Mantenimiento",
     "color": "zinc",
     "cotizacion": "Empleado"
@@ -3598,7 +3598,7 @@ const HUB_PROFESIONES = [
     "nombre": "Operadores de Planta Química",
     "slug": "operadores-planta-quimica",
     "propia": false,
-    "alias": "operador de planta química, operadores de planta química, planta química, industria química, panelista, operador de reactores, reactores, fertilizantes, plásticos, correturnos, quinto turno",
+    "alias": "operador de planta química, operadores de planta química, panelista, operador de reactores, reactores, fertilizantes, plásticos, correturnos, quinto turno",
     "categoria": "Industria, Metal y Mantenimiento",
     "color": "zinc",
     "cotizacion": "Empleado"
@@ -3772,7 +3772,7 @@ const HUB_PROFESIONES = [
     "categoria": "Industria, Metal y Mantenimiento",
     "color": "zinc",
     "cotizacion": "Empleado",
-    "alias": "operario de línea de montaje, operaria de línea de montaje, montador de coches, montador de vehículos, operario de montaje de automóviles, operario de cadena de montaje, línea de montaje, cadena de montaje, fábrica de coches, planta de automoción, operario de automoción, proveedor de primer nivel, ETT automoción, atornillador, operario de ensamblaje"
+    "alias": "operario de línea de montaje, operaria de línea de montaje, montador de coches, montador de vehículos, operario de montaje de automóviles, operario de cadena de montaje, línea de montaje, fábrica de coches, planta de automoción, operario de automoción, proveedor de primer nivel, ETT automoción, atornillador, operario de ensamblaje"
   },
   {
     "nombre": "Operarios de Desamiantado y Retirada de Amianto",
@@ -3799,7 +3799,7 @@ const HUB_PROFESIONES = [
     "categoria": "Industria, Metal y Mantenimiento",
     "color": "zinc",
     "cotizacion": "Empleado",
-    "alias": "técnico de pci, técnica de pci, técnico de protección contra incendios, mantenedor de pci, extintores, recarga de extintores, retimbrado, rociadores, sprinklers, bocas de incendio equipadas, BIE, grupo de presión, detección de incendios, extinción por gases, RIPCI"
+    "alias": "técnico de pci, técnica de pci, técnico de protección contra incendios, mantenedor de pci, extintores, recarga de extintores, retimbrado, rociadores, BIE, grupo de presión, detección de incendios, extinción por gases, RIPCI"
   },
   {
     "nombre": "Instaladores de Protección contra Incendios (PCI)",
@@ -3808,7 +3808,7 @@ const HUB_PROFESIONES = [
     "categoria": "Industria, Metal y Mantenimiento",
     "color": "zinc",
     "cotizacion": "Empleado",
-    "alias": "instalador de pci, instaladora de pci, instalador de protección contra incendios, instalador de rociadores, sprinklers, tubería de acero ranurado, cuarto de bombas, bocas de incendio equipadas, BIE, extinción por gases, detección y alarma de incendios, plataforma elevadora, PEMP, RIPCI, carné de instalador"
+    "alias": "instalador de pci, instaladora de pci, instalador de protección contra incendios, instalador de rociadores, tubería de acero ranurado, cuarto de bombas, BIE, extinción por gases, detección y alarma de incendios, plataforma elevadora, PEMP, RIPCI, carné de instalador"
   },
   {
     "nombre": "Acuicultores y Piscifactorías",

@@ -1183,6 +1183,15 @@ const HUB_PROFESIONES = [
     "alias": "jardinero, jardinera, jardinería, mantenimiento de jardines, jardinero de comunidades, jardinero autónomo, césped, empresa de jardinería, vivero"
   },
   {
+    "nombre": "Arboristas",
+    "slug": "arboristas",
+    "propia": false,
+    "categoria": "Jardinería y Flores",
+    "color": "lime",
+    "cotizacion": "Mixto",
+    "alias": "arborista, arboristas, arboricultor, arboricultora, arboricultores, arborista trepador, cirujano de árboles, técnico de arbolado, mantenimiento de arbolado"
+  },
+  {
     "nombre": "Floristas",
     "slug": "floristas",
     "propia": false,

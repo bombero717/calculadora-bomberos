@@ -868,6 +868,15 @@ const HUB_PROFESIONES = [
     "alias": "peón agrícola, jornalero, temporero, recolector, trabajador del campo, fijo discontinuo agrario, peón de campo, operario de horticultura, recolector de frutas y verduras"
   },
   {
+    "nombre": "Podadores",
+    "slug": "podadores",
+    "propia": false,
+    "categoria": "Agrario y Ganadero",
+    "color": "green",
+    "cotizacion": "Mixto",
+    "alias": "podador, podadora, podadores, poda, poda de árboles, poda de olivos, poda de frutales, poda de viñedo, palmerero, palmereros, podador de palmeras, podador en altura"
+  },
+  {
     "nombre": "Peones de Construcción",
     "slug": "peones-construccion",
     "propia": false,
@@ -1171,7 +1180,7 @@ const HUB_PROFESIONES = [
     "categoria": "Jardinería y Flores",
     "color": "lime",
     "cotizacion": "Mixto",
-    "alias": "jardinero, jardinera, jardinería, mantenimiento de jardines, jardinero de comunidades, jardinero autónomo, poda, césped, empresa de jardinería, vivero"
+    "alias": "jardinero, jardinera, jardinería, mantenimiento de jardines, jardinero de comunidades, jardinero autónomo, césped, empresa de jardinería, vivero"
   },
   {
     "nombre": "Floristas",
@@ -2179,7 +2188,7 @@ const HUB_PROFESIONES = [
     "categoria": "Alimentación",
     "color": "yellow",
     "cotizacion": "Autónomo",
-    "alias": "viticultor, viticultora, viticultura, viñedo, viña, vendimiador, poda de viñedo, cooperativa vitivinícola, viñador, explotación vitícola"
+    "alias": "viticultor, viticultora, viticultura, viñedo, viña, vendimiador, cooperativa vitivinícola, viñador, explotación vitícola"
   },
   {
     "nombre": "Técnicos de Ascensores",

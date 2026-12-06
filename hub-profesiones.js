@@ -3550,6 +3550,15 @@ const HUB_PROFESIONES = [
     "cotizacion": "Empleado"
   },
   {
+    "nombre": "Pintores Navales",
+    "slug": "pintores-navales",
+    "propia": false,
+    "categoria": "Industria, Metal y Mantenimiento",
+    "color": "zinc",
+    "cotizacion": "Mixto",
+    "alias": "pintor naval, pintora naval, pintores navales, pintor de astillero, pintor de buques, pintor de barcos, chorreador, chorreadores, granallador, granalladores, aplicador de antifouling, pintor de dique seco, tratamiento de superficies naval"
+  },
+  {
     "nombre": "Plataformas Petrolíferas",
     "slug": "plataformas-petroliferas",
     "propia": false,

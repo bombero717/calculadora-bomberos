@@ -483,8 +483,8 @@
                     <div class="grid grid-cols-2 gap-2 text-base bg-slate-50 p-3 rounded-xl border border-slate-100">
                         <div><span class="text-slate-500">% Pensión Estimada:</span> <strong id="earliestPercent" class="text-emerald-700 font-bold">--</strong></div>
                         <div><span class="text-slate-500">Cotización Real:</span> <strong id="earliestRealCotiz" class="text-slate-800">--</strong></div>
-                        <div><span class="text-slate-500">Reducción Teórica (0.20):</span> <strong id="earliestTeoBonif" class="text-slate-800">--</strong></div>
-                        <div><span class="text-slate-500">Reducción Efectiva:</span> <strong id="earliestEffBonif" class="text-amber-800 font-bold">--</strong></div>
+                        <div class="col-span-2"><span class="text-slate-500">Tu edad se rebaja:</span> <strong id="earliestTeoBonif" class="text-slate-800">--</strong> <span id="earliestTeoNota" class="text-slate-500"></span></div>
+                        <div id="earliestEffRow" class="col-span-2 hidden"><span class="text-slate-500" id="earliestEffLabel">De esa rebaja usas:</span> <strong id="earliestEffBonif" class="text-amber-800 font-bold">--</strong></div>
                         <div class="col-span-2 border-t border-slate-200/60 pt-1 mt-0.5"><span class="text-slate-500">Base Ordinaria SS:</span> <strong id="earliestBaseOrd" class="text-slate-800">--</strong></div>
                     </div>
                     <div class="no-print mt-3">
@@ -1038,21 +1038,40 @@
                 const entryDate = new Date(entryVal + 'T00:00:00');
                 const today = startOfDay(new Date());
                 if (isNaN(entryDate.getTime()) || entryDate > today) return 0;
-                const realDays = Math.round((today - entryDate) / 86400000);
-                return Math.round(realDays / 30.41666667);
+                // Solo meses completos: el RD 383/2008 aplica el 0,20 a años
+                // completos, así que los días sueltos no se redondean hacia arriba.
+                return completeMonthsBetween(entryDate, today);
             }
             const y = parseInt(document.getElementById('fireYears').value) || 0;
             const m = parseInt(document.getElementById('fireMonths').value) || 0;
-            const d = parseInt(document.getElementById('fireDays').value) || 0;
-            return y * 12 + m + Math.round(d / 30.41666667);
+            return y * 12 + m;
+        }
+
+        // Fecha desde la que se cuenta el servicio como bombero: la de ingreso,
+        // o hoy menos los años, meses y días indicados. Sirve para proyectar
+        // los años completos al día exacto, sin redondear los días sueltos.
+        function getFireStartDate() {
+            const today = startOfDay(new Date());
+            if (fireInputMode === 'entry') {
+                const v = document.getElementById('fireEntryDate').value;
+                if (!v) return null;
+                const d = new Date(v + 'T00:00:00');
+                return (isNaN(d.getTime()) || d > today) ? null : d;
+            }
+            const y = parseInt(document.getElementById('fireYears').value) || 0;
+            const m = parseInt(document.getElementById('fireMonths').value) || 0;
+            const dd = parseInt(document.getElementById('fireDays').value) || 0;
+            const start = addNaturalMonths(today, -(y * 12 + m));
+            start.setDate(start.getDate() - dd);
+            return start;
         }
 
         function evaluateDate(birthDate, calcDate, evalDate, initialRealMonths, initialFireMonths, continueFirefighter, continueOtherJob) {
             const elapsedMonths = completeMonthsBetween(calcDate, evalDate);
             const futureRealMonths = (continueFirefighter || continueOtherJob) ? elapsedMonths : 0;
-            const futureFireMonths = continueFirefighter ? elapsedMonths : 0;
             const realMonths = initialRealMonths + futureRealMonths;
-            const fireMonths = initialFireMonths + futureFireMonths;
+            const fireStart = continueFirefighter ? getFireStartDate() : null;
+            const fireMonths = fireStart ? completeMonthsBetween(fireStart, evalDate) : initialFireMonths;
             const fullFirefighterYears = Math.floor(fireMonths / 12);
             const theoreticalReductionYears = fullFirefighterYears * 0.20;
             const floorAge = fullFirefighterYears >= 35 ? 59 : 60;
@@ -1150,6 +1169,20 @@
         // Formato español: coma decimal y «X años y Y meses».
         function fmtDec(x, d) { return Number(x).toFixed(d === undefined ? 2 : d).replace('.', ','); }
         function fmtPct(x) { return fmtDec(x, 2) + '%'; }
+        // Años decimales -> «7 años, 4 meses y 24 días» (rebaja del coeficiente).
+        function fmtAMD(anios) {
+            const totalMeses = anios * 12;
+            const a = Math.floor(totalMeses / 12 + 1e-9);
+            let m = Math.floor(totalMeses - a * 12 + 1e-9);
+            let d = Math.round((totalMeses - a * 12 - m) * 30.41666667);
+            if (d >= 30) { d = 0; m += 1; }
+            const partes = [];
+            if (a) partes.push(a === 1 ? '1 año' : a + ' años');
+            if (m) partes.push(m === 1 ? '1 mes' : m + ' meses');
+            if (d) partes.push(d === 1 ? '1 día' : d + ' días');
+            if (!partes.length) return '0 días';
+            return partes.length === 1 ? partes[0] : partes.slice(0, -1).join(', ') + ' y ' + partes[partes.length - 1];
+        }
         function fmtAnios(meses) {
             const t = Math.round(meses);
             if (t <= 0) return '0 años';
@@ -1300,10 +1333,22 @@
                     fmtAnios(earliest.realMonths);
 
                 document.getElementById('earliestTeoBonif').innerText =
-                    fmtDec(earliest.theoreticalReductionYears) + ' años';
+                    fmtAMD(earliest.theoreticalReductionYears);
+                document.getElementById('earliestTeoNota').innerText =
+                    '(0,20 por cada uno de tus ' + earliest.fullFirefighterYears + ' años completos de bombero)';
 
-                document.getElementById('earliestEffBonif').innerText =
-                    fmtDec(earliest.effectiveReductionYears) + ' años';
+                // Segunda línea solo cuando el mínimo de 59/60 años corta la rebaja.
+                const effRow = document.getElementById('earliestEffRow');
+                const cortaMinimo = earliest.theoreticalAccessDate < addYearsAndMonths(birthDate, earliest.floorAge, 0);
+                if (cortaMinimo) {
+                    document.getElementById('earliestEffLabel').innerText =
+                        'De esa rebaja usas (no puedes jubilarte antes de los ' + earliest.floorAge + ' años):';
+                    document.getElementById('earliestEffBonif').innerText =
+                        fmtAnios(earliest.effectiveReductionMonths);
+                    effRow.classList.remove('hidden');
+                } else {
+                    effRow.classList.add('hidden');
+                }
 
                 document.getElementById('earliestBaseOrd').innerText =
                     earliest.ordinaryRule.label;

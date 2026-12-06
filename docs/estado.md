@@ -1,6 +1,6 @@
 # Estado del proyecto (actualizar al cerrar cada sesión de trabajo)
 
-Última actualización: 2026-12-05.
+Última actualización: 2026-12-06 (cierre de la sesión del 5-12: bloque de dos calculadoras terminado en las 36 fichas, fallo de fechas arreglado en todas las calculadoras, `calc-sino.css` con versión `?v=` también en el flujo automático; el usuario comprobó su caso en bomberos y sale igual).
 
 ## Qué hay
 - 26 calculadoras y unas 330 fichas de oficio (`jubilacion-*/index.html`) más categorías, hub (`hub-profesiones.js`), chat (`faqs-source.json`, `embeddings-compacto.json`).

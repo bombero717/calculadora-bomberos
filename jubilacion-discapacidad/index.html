@@ -579,7 +579,9 @@
             const totalMonths = completeMonthsBetween(birthDate, targetDate);
             const years = Math.floor(totalMonths / 12);
             const months = totalMonths % 12;
-            return { years, months };
+            const anchorDate = addNaturalMonths(birthDate, totalMonths);
+            const days = Math.round((targetDate - anchorDate) / 86400000);
+            return { years, months, days };
         }
         function subtractDecimalYearsCalendar(baseDate, decimalYears) {
             const totalMonths = Math.round(decimalYears * 12);

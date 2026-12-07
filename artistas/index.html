@@ -582,10 +582,10 @@
                 const limite = addYearsAndMonths(birthDate, 75, 0);
                 let d = new Date(calcDate);
                 while (d <= limite) {
-                    const rm = initialRealMonths + (continueWorking ? completeMonthsBetween(calcDate, d) : 0);
+                    const rm = (continueWorking ? realMonthsAt(calcDate, d, initialRealMonths) : initialRealMonths);
                     const o = ordinaryAgeDate(birthDate, d.getFullYear(), rm);
                     if (d >= o) return +d === +calcDate ? o : d;
-                    let sig = addNaturalMonths(calcDate, completeMonthsBetween(calcDate, d) + 1);
+                    let sig = new Date(d); sig.setDate(sig.getDate() + 1); // día a día
                     const enero = new Date(d.getFullYear() + 1, 0, 1);
                     if (enero < sig) sig = enero;
                     if (o < sig) return startOfDay(o);
@@ -610,8 +610,18 @@
         function getRealMonths() {
             const y = parseInt(document.getElementById('realYears').value) || 0;
             const m = parseInt(document.getElementById('realMonthsInput').value) || 0;
+            return y * 12 + m; // solo meses completos: los días sueltos no se redondean hacia arriba
+        }
+
+        // Meses cotizados en una fecha futura, proyectados al día exacto desde
+        // lo cotizado hoy (años, meses y días).
+        function realMonthsAt(calcDate, evalDate, initialRealMonths) {
+            const y = parseInt(document.getElementById('realYears').value) || 0;
+            const m = parseInt(document.getElementById('realMonthsInput').value) || 0;
             const d = parseInt(document.getElementById('realDays').value) || 0;
-            return y * 12 + m + Math.round(d / 30.41666667);
+            const start = addNaturalMonths(startOfDay(calcDate), -(y * 12 + m));
+            start.setDate(start.getDate() - d);
+            return Math.max(initialRealMonths, completeMonthsBetween(start, evalDate));
         }
 
         function showEmptyState(title, text) {
@@ -686,7 +696,7 @@
             // años y edad ordinaria) se calculan de forma directa.
             let age60Date = addYearsAndMonths(birthDate, 60, 0);
             if (age60Date < calcDate) age60Date = calcDate; // Protección de causalidad.
-            const realMonthsAt60 = initialRealMonths + (continueWorking ? completeMonthsBetween(calcDate, age60Date) : 0);
+            const realMonthsAt60 = (continueWorking ? realMonthsAt(calcDate, age60Date, initialRealMonths) : initialRealMonths);
 
             // Escenario 2: primer día en que podrías jubilarte por la edad ordinaria.
             let ordinaryDate = primeraEdadOrdinaria(birthDate, calcDate, initialRealMonths, continueWorking);
@@ -694,7 +704,7 @@
             // corresponde con lo cotizado el día en que te retiras (ese día dejas de cotizar).
             const ordinariaAlRetirarte = ordinaryAgeDate(birthDate, age60Date.getFullYear(), realMonthsAt60);
             if (ordinaryDate < calcDate) ordinaryDate = calcDate;
-            const realMonthsAtOrdinary = initialRealMonths + (continueWorking ? completeMonthsBetween(calcDate, ordinaryDate) : 0);
+            const realMonthsAtOrdinary = (continueWorking ? realMonthsAt(calcDate, ordinaryDate, initialRealMonths) : initialRealMonths);
 
             const meetsCarenciaAt60 = realMonthsAt60 >= 180;
             const meetsCarenciaAtOrdinary = realMonthsAtOrdinary >= 180;
@@ -834,7 +844,7 @@
         const isSpecialGroup = document.getElementById('isSpecialGroup').checked;
         const specialtyYears = isSpecialGroup ? (parseInt(document.getElementById('specialtyYears').value) || 0) : 0;
         const isExempt = isSpecialGroup && specialtyYears >= 8;
-        function mesesEn(fecha) { return initialRealMonths + (continueWorking ? completeMonthsBetween(calcDate, fecha) : 0); }
+        function mesesEn(fecha) { return (continueWorking ? realMonthsAt(calcDate, fecha, initialRealMonths) : initialRealMonths); }
         // Edad ordinaria con lo cotizado el día en que te retirarías (ese día dejas de cotizar).
         function ordinariaEn(fecha) { return ordinaryAgeDate(birthDate, fecha.getFullYear(), mesesEn(fecha)); }
         function recorteEn(fecha) { return isExempt ? 0 : 8 * Math.floor(Math.max(0, completeMonthsBetween(fecha, ordinariaEn(fecha))) / 12); }

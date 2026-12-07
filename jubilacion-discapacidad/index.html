@@ -568,6 +568,13 @@
             result.setDate(Math.min(originalDay, daysInMonth(result.getFullYear(), result.getMonth())));
             return result;
         }
+        // Edad en la fecha de jubilación: «60 años, 0 meses y 23 días».
+        function fmtEdad(age) {
+            return (age.years === 1 ? '1 año' : age.years + ' años') + ', ' +
+                (age.months === 1 ? '1 mes' : age.months + ' meses') + ' y ' +
+                (age.days === 1 ? '1 día' : age.days + ' días');
+        }
+
         function ageAtDate(birthDate, targetDate) {
             const totalMonths = completeMonthsBetween(birthDate, targetDate);
             const years = Math.floor(totalMonths / 12);
@@ -609,8 +616,18 @@
         function getRealMonths() {
             const y = parseInt(document.getElementById('realYears').value) || 0;
             const m = parseInt(document.getElementById('realMonthsInput').value) || 0;
+            return y * 12 + m; // solo meses completos: los días sueltos no se redondean hacia arriba
+        }
+
+        // Meses cotizados en una fecha futura, proyectados al día exacto desde
+        // lo cotizado hoy (años, meses y días).
+        function realMonthsAt(calcDate, evalDate, initialRealMonths) {
+            const y = parseInt(document.getElementById('realYears').value) || 0;
+            const m = parseInt(document.getElementById('realMonthsInput').value) || 0;
             const d = parseInt(document.getElementById('realDays').value) || 0;
-            return y * 12 + m + Math.round(d / 30.41666667);
+            const start = addNaturalMonths(startOfDay(calcDate), -(y * 12 + m));
+            start.setDate(start.getDate() - d);
+            return Math.max(initialRealMonths, completeMonthsBetween(start, evalDate));
         }
 
         function showEmptyState(title, text) {
@@ -701,7 +718,7 @@
 
                 function evaluateA(evalDate) {
                     const futureMonths = continueWorking ? completeMonthsBetween(calcDate, evalDate) : 0;
-                    const realMonths = initialRealMonths + futureMonths;
+                    const realMonths = continueWorking ? realMonthsAt(calcDate, evalDate, initialRealMonths) : initialRealMonths;
                     const discapMonths = initialDiscapMonths + futureMonths; // se asume que sigue en la misma situación
                     const reduccionTeoricaMonths = discapMonths * coef;
 
@@ -734,7 +751,7 @@
                 document.getElementById('escenarioACarenciaNotice').classList.toggle('hidden', meetsCarencia);
                 const age = ageAtDate(birthDate, accessDate);
                 document.getElementById('escenarioADateOut').innerText = formatDate(accessDate);
-                document.getElementById('escenarioAAgeExact').innerText = `${age.years} años y ${age.months} ${age.months === 1 ? 'mes' : 'meses'}`;
+                document.getElementById('escenarioAAgeExact').innerText = fmtEdad(age);
                 document.getElementById('escenarioAPercentOut').innerText = fmtPct(percentage);
                 document.getElementById('escenarioACoefOut').innerText = fmtDec(coef);
                 document.getElementById('escenarioAReduccionOut').innerText = fmtAnios(result.reduccionTeoricaMonths);
@@ -747,7 +764,7 @@
                 let accessDateB = addYearsAndMonths(birthDate, 56, 0);
                 if (accessDateB < calcDate) accessDateB = calcDate;
                 const futureMonthsB = continueWorking ? completeMonthsBetween(calcDate, accessDateB) : 0;
-                const realMonthsB = initialRealMonths + futureMonthsB;
+                const realMonthsB = continueWorking ? realMonthsAt(calcDate, accessDateB, initialRealMonths) : initialRealMonths;
                 const meetsCarenciaB = realMonthsB >= 180;
                 const percentageB = meetsCarenciaB ? computePensionPercent(realMonthsB, accessDateB.getFullYear()) : 0;
 

@@ -2953,7 +2953,16 @@ const HUB_PROFESIONES = [
     "categoria": "Transporte y Automoción",
     "color": "sky",
     "cotizacion": "Empleado",
-    "alias": "controlador de tráfico terrestre, controladora de tráfico terrestre, controlador de tráfico, controladora de tráfico, operador de tráfico, operadora de tráfico, operador de centro de control de tráfico, operador de centro de gestión de tráfico, operador de sala de tráfico, operador de consola de tráfico, controlador de túneles, operador de túnel, operador de sala de control de túneles, técnico de sala de control de túneles, operador de CCTV de tráfico"
+    "alias": "controlador de tráfico terrestre, controladora de tráfico terrestre, controlador de tráfico, controladora de tráfico, operador de tráfico, operadora de tráfico, operador de centro de control de tráfico, operador de centro de gestión de tráfico, operador de sala de tráfico, operador de consola de tráfico, operador de CCTV de tráfico"
+  },
+  {
+    "nombre": "Operadores de Control de Peajes y Túneles",
+    "slug": "operadores-control-peajes-tuneles",
+    "propia": false,
+    "categoria": "Transporte y Automoción",
+    "color": "sky",
+    "cotizacion": "Empleado",
+    "alias": "operador de control de peajes, operadora de control de peajes, operador de peaje, operadora de peaje, operador de centro de control de peajes, operador de túnel, operadora de túnel, operador de control de túneles, controlador de túneles, técnico de sala de control de túneles, operador de sala de túneles, operador de autopista de peaje, operador de centro de operaciones de autopista"
   },
   {
     "nombre": "Bomberos de Aeropuerto (Aena)",

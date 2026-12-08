@@ -10,8 +10,8 @@ import json, re, html, unicodedata, os
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 # Las 6 fichas más recientes, de la más nueva a la más antigua (slug del buscador).
-RECIENTES = ['controladores-trafico-terrestre', 'granalladores', 'calafates', 'mecanicos-navales',
-             'pintores-navales', 'arboristas']
+RECIENTES = ['operadores-control-peajes-tuneles', 'controladores-trafico-terrestre', 'granalladores',
+             'calafates', 'mecanicos-navales', 'pintores-navales']
 FECHA_ACTUALIZACION = '8 de diciembre de 2026'  # cambiar al añadir o quitar profesiones
 EXCLUIR = set()  # se incluyen todas, para que el total coincida con el de la portada
 HEX = {"green": "#16a34a", "orange": "#ea580c", "sky": "#0284c7", "red": "#dc2626", "pink": "#db2777", "violet": "#7c3aed",

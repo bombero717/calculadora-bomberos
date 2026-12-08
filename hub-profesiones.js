@@ -60,6 +60,14 @@ const HUB_PROFESIONES = [
     "badgeColor": "emerald"
   },
   {
+    "nombre": "Varios cuerpos con coeficiente",
+    "slug": "varios-cuerpos-coeficiente",
+    "propia": true,
+    "badge": "Coef. 0,20",
+    "badgeColor": "emerald",
+    "alias": "cambio de cuerpo, varios cuerpos, sumar coeficientes, policía local y bombero"
+  },
+  {
     "nombre": "Jubilación Ordinaria (Régimen General)",
     "slug": "jubilacion-ordinaria",
     "propia": true

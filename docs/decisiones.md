@@ -56,3 +56,8 @@ Cada línea es algo que el usuario (Salvador Martín) ya decidió o dijo. Si una
 
 ## Aprobadas el 2026-11-30
 - **Logos apaisados:** caja del logo ensanchada según la forma del dibujo (hasta 220 px escritorio / 130 px móvil). Aplicado a las 24 fichas con logo apaisado; en fichas nuevas, `logo-ancho.py`.
+
+## Aprobadas el 2026-12-08
+- **NUNCA cambiar el color de fondo de las cabeceras** (`bg-slate-900`, #0f172a) en ninguna página. Muchos logos están preparados para ese fondo oscuro (se les ha quitado el fondo o tienen piezas casi del mismo azul), y con otro color se estropearían.
+- **«Todas las profesiones»:** signo `<` grueso en el rojo del logo (#f5262e) en lugar de la flecha fina, en todas las páginas.
+- **Profesiones A-Z:** número de profesiones en el título y el subtítulo, contador en rojo del logo; etiqueta «Coeficiente según puesto» (incluida en el filtro) para las fichas que llevan a una calculadora con coeficiente.

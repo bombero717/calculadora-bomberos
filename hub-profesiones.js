@@ -2947,6 +2947,15 @@ const HUB_PROFESIONES = [
     "alias": "mecánico naval, mecánica naval, mecánicos navales, mecánico de barco, mecánico de buque, maquinista naval, mecánico de máquinas navales, motorista naval, mecánico mayor naval, mecánico de pesquero, mecánico de motores marinos"
   },
   {
+    "nombre": "Controladores de Tráfico Terrestre",
+    "slug": "controladores-trafico-terrestre",
+    "propia": false,
+    "categoria": "Transporte y Automoción",
+    "color": "sky",
+    "cotizacion": "Empleado",
+    "alias": "controlador de tráfico terrestre, controladora de tráfico terrestre, controlador de tráfico, controladora de tráfico, operador de tráfico, operadora de tráfico, operador de centro de control de tráfico, operador de centro de gestión de tráfico, operador de sala de tráfico, operador de consola de tráfico, controlador de túneles, operador de túnel, operador de sala de control de túneles, técnico de sala de control de túneles, operador de CCTV de tráfico"
+  },
+  {
     "nombre": "Bomberos de Aeropuerto (Aena)",
     "slug": "bomberos-aeropuerto",
     "propia": false,

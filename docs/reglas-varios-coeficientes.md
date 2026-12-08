@@ -42,3 +42,7 @@ Pendiente de revisión del usuario. Todo comprobado en texto oficial (BOE consol
 - 4/2019 c pedía, para acumular, tener cumplida la edad de policía local antes de dejar el cuerpo. Se apoyaba en el art. 5 del RD 1449/2018, que el 20/2026 deja sin efecto. Se calcula como suma y se avisa de confirmarlo con el INSS.
 - Suelo de 59 años o tope de 6 años: se exigen los años en la propia actividad (35 o 37/36,5), sin sumar las de otras.
 - Policía Foral: no hay criterio INSS específico de acumulación; se trata como Mossos/Ertzaintza (misma redacción legal).
+
+## Decidido por el usuario (8-12-2026)
+- Policía local: no se exige haber cumplido su edad rebajada antes de dejar el cuerpo (condición del criterio 4/2019); se da por superada con el 20/2026, que quitó el requisito de alta. No se avisa como duda.
+- Agentes forestales: el art. 2.4 del RD 919/2025 se aplica con cualquier cuerpo con coeficiente (autonómicas, policía local, bomberos): su tiempo ayuda a llegar a los 15 años; la rebaja sigue siendo solo por los años como agente. Si el INSS dijera que no, se cambia.

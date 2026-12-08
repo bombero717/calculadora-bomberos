@@ -1813,6 +1813,15 @@ const HUB_PROFESIONES = [
     "alias": "técnico de sonido, ingeniero de sonido, ingeniero de audio, sonidista, sonorista, microfonista, mezclador de sonido directo, FOH, técnico de directo, diseñador de sonido, foley, editor de sonido"
   },
   {
+    "nombre": "Técnicos de Efectos Especiales",
+    "slug": "tecnicos-efectos-especiales",
+    "propia": false,
+    "categoria": "Audiovisual, Medios y Creativo",
+    "color": "purple",
+    "cotizacion": "Mixto",
+    "alias": "técnico de efectos especiales, técnica de efectos especiales, efectos especiales, efectos especiales físicos, efectos prácticos, SFX, técnico SFX, especialista en efectos especiales de cine, pirotécnico de rodaje, artificiero de cine, técnico de squibs, rigger de efectos, técnico de lluvia y viento de rodaje, animatrónica"
+  },
+  {
     "nombre": "Actores y Actrices",
     "slug": "actores",
     "propia": false,
@@ -2998,7 +3007,7 @@ const HUB_PROFESIONES = [
     "categoria": "Audiovisual, Medios y Creativo",
     "color": "purple",
     "cotizacion": "Mixto",
-    "alias": "especialista en VFX, artista VFX, efectos visuales, VFX, efectos especiales, postproducción, compositor digital, animador 3D, motion graphics, cine y televisión, rotoscopia"
+    "alias": "especialista en VFX, artista VFX, efectos visuales, VFX, postproducción, compositor digital, animador 3D, motion graphics, cine y televisión, rotoscopia"
   },
   {
     "nombre": "Croupiers y Personal de Casinos",

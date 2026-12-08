@@ -525,6 +525,16 @@
                         <span class="text-[9px] bg-red-100 text-red-700 font-bold px-1.5 py-0.5 rounded">Coef. 0.20</span>
                     </div>
 
+                    <!-- Cuerpo actual -->
+                    <div>
+                        <label class="block text-sm font-semibold text-slate-600 mb-1">¿En qué cuerpo estás ahora?</label>
+                        <div class="grid grid-cols-3 gap-1 p-1 bg-red-100/60 rounded-lg text-base font-bold text-center">
+                            <button type="button" data-cuerpo="Ertzaintza" onclick="setCuerpoActual(this)" class="cuerpo-btn py-2.5 px-2 rounded-md transition-all text-red-900 hover:text-slate-900">Ertzaintza</button>
+                            <button type="button" data-cuerpo="Mossos" onclick="setCuerpoActual(this)" class="cuerpo-btn py-2.5 px-2 rounded-md transition-all text-red-900 hover:text-slate-900">Mossos</button>
+                            <button type="button" data-cuerpo="Policía Foral" onclick="setCuerpoActual(this)" class="cuerpo-btn py-2.5 px-2 rounded-md transition-all text-red-900 hover:text-slate-900">P. Foral</button>
+                        </div>
+                    </div>
+
                     <!-- Selector tipo pestañas para Servicio Operativo -->
                     <div class="grid grid-cols-2 gap-1 p-1 bg-red-100/60 rounded-lg text-base font-bold text-center">
                         <button type="button" id="fireModeEntryBtn" onclick="setFireMode('entry')" 
@@ -540,7 +550,7 @@
                     <!-- Pestaña 1: Fecha de ingreso -->
                     <div id="fireEntryInputGroup">
                         <label class="block text-sm font-semibold text-slate-600 mb-1">
-                            Fecha de ingreso en el cuerpo en el que te vas a jubilar (Ertzaintza / Mossos / P. Foral)
+                            Fecha de ingreso en tu cuerpo actual
                         </label>
                         <input type="date" id="fireEntryDate"
                             class="w-full px-3 py-1.5 border border-slate-300 rounded-lg focus:ring-2 focus:ring-red-500 outline-none text-slate-900 font-bold text-lg bg-white">
@@ -568,7 +578,10 @@
                         </div>
                         <p class="text-sm text-slate-500 mt-1">Usa los años/meses/días tal y como figuran en tu expediente o Informe de Vida Laboral, no una resta de fechas hecha a mano.</p>
                     </div>
-                    <p class="text-base text-slate-600">Si estuviste antes en otro de estos cuerpos, ese tiempo no da rebaja: súmalo solo en tu vida laboral total.</p>
+                    <!-- Cuerpos anteriores -->
+                    <div id="prevCuerposBox" class="space-y-2"></div>
+                    <button type="button" id="addPrevBtn" onclick="addPrevCuerpo()" class="w-full py-2.5 px-2 rounded-lg border border-red-100 bg-white text-red-900 text-base font-bold hover:text-slate-900">+ Añadir un cuerpo en el que estuviste antes</button>
+                    <p id="prevCuerposNota" class="hidden text-sm text-slate-600">Pon solo el tiempo que estuviste en ese cuerpo: tu vida laboral total ya lo incluye, no lo sumes otra vez. Cada cuerpo da su propia rebaja con sus años completos y el INSS permite acumularlas si cumples los requisitos de cada uno (criterio de gestión 15/2022). El mínimo de 59 años se aplica aquí solo con 35 años en tu cuerpo actual: si los alcanzas sumando cuerpos, pregúntalo al INSS.</p>
                 </div>
 
                 <!-- Vida Laboral Total -->
@@ -853,7 +866,7 @@
                     </tbody>
                 </table>
             </div>
-            <p class="text-lg leading-7 text-slate-600 mt-4">Si solo quieres consultar tu cuerpo, tienes una calculadora específica para la <a href="/ertzaintza/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">Ertzaintza</a>, los <a href="/mossos-desquadra/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">Mossos d'Esquadra</a> y la <a href="/policia-foral-navarra/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">Policía Foral de Navarra</a>. En los tres cuerpos el requisito de estar en alta al jubilarse sí se aplica, porque está escrito en la propia LGSS. Si has pasado de uno de estos cuerpos a otro, la rebaja sale solo de los años completos en el cuerpo en el que te jubilas (cada disposición habla de los años «como miembros» de su propio cuerpo); el tiempo en el anterior cuenta para tu pensión, pero no para adelantar la edad.</p>
+            <p class="text-lg leading-7 text-slate-600 mt-4">Si solo quieres consultar tu cuerpo, tienes una calculadora específica para la <a href="/ertzaintza/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">Ertzaintza</a>, los <a href="/mossos-desquadra/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">Mossos d'Esquadra</a> y la <a href="/policia-foral-navarra/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">Policía Foral de Navarra</a>. En los tres cuerpos el requisito de estar en alta al jubilarse sí se aplica, porque está escrito en la propia LGSS. Si has pasado de uno de estos cuerpos a otro, los años no se mezclan: cada disposición habla de los años «como miembros» de su propio cuerpo. Pero cada cuerpo da su propia rebaja y el INSS permite acumularlas si cumples los requisitos de cada uno (criterio de gestión 15/2022, que extiende a los Mossos los criterios 8/2008 y 4/2019); la calculadora lo hace si añades el cuerpo anterior. Sigue haciendo falta estar de alta en el cuerpo en el que te jubilas.</p>
             <p class="text-lg leading-7 text-slate-600 mt-3">Más detalle en <a href="/ertzaintza-mossos-policia-foral/como-funciona.html" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">Cómo funciona</a>, las <a href="/ertzaintza-mossos-policia-foral/preguntas-frecuentes.html" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">preguntas frecuentes</a> y la <a href="/ertzaintza-mossos-policia-foral/normativa.html" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">normativa aplicable</a>.</p>
         </section>
     </main>
@@ -1330,6 +1343,77 @@
             return start;
         }
 
+
+        // ===== Cuerpo actual y cuerpos anteriores =====
+        // Cada cuerpo da su propia rebaja (0,20 por año completo en ESE cuerpo):
+        // los años no se mezclan, las rebajas se acumulan (criterio INSS 15/2022,
+        // que extiende el 8/2008 y la instrucción tercera del 4/2019).
+        let cuerpoActual = '';
+        const CUERPOS = ['Ertzaintza', 'Mossos', 'Policía Foral'];
+        function setCuerpoActual(btn) {
+            cuerpoActual = btn.dataset.cuerpo;
+            document.querySelectorAll('.cuerpo-btn').forEach(b => {
+                const on = b === btn;
+                b.classList.toggle('bg-white', on);
+                b.classList.toggle('text-slate-900', on);
+                b.classList.toggle('shadow-sm', on);
+                b.classList.toggle('text-red-900', !on);
+            });
+            refreshPrevOptions();
+            calculate();
+        }
+        function refreshPrevOptions() {
+            document.querySelectorAll('#prevCuerposBox select').forEach(sel => {
+                const v = sel.value;
+                sel.innerHTML = '<option value="">Elige el cuerpo</option>' + CUERPOS
+                    .filter(c => c !== cuerpoActual)
+                    .map(c => '<option value="' + c + '"' + (c === v ? ' selected' : '') + '>' + c + '</option>').join('');
+            });
+        }
+        function addPrevCuerpo() {
+            const box = document.getElementById('prevCuerposBox');
+            if (box.children.length >= 2) return;
+            const row = document.createElement('div');
+            row.className = 'prev-row bg-white p-2 rounded-lg border border-red-100 space-y-2';
+            row.innerHTML =
+                '<div class="flex items-center justify-between gap-2">' +
+                  '<select class="prev-cuerpo w-full px-2 py-1.5 border border-slate-300 rounded-lg text-lg font-bold text-slate-800 bg-white"></select>' +
+                  '<button type="button" class="text-base font-bold text-red-900 hover:text-slate-900 px-2" onclick="removePrev(this)">Quitar</button>' +
+                '</div>' +
+                '<div class="grid grid-cols-3 gap-2">' +
+                  ['Años', 'Meses', 'Días'].map((l, i) =>
+                    '<div><label class="block text-sm font-semibold text-slate-500 mb-0.5">' + l + '</label>' +
+                    '<input type="number" min="0" max="' + [50, 11, 30][i] + '" placeholder="0" class="prev-' + ['y', 'm', 'd'][i] + ' w-full px-2 py-1.5 border border-slate-300 rounded-lg text-lg text-center font-bold text-slate-800"></div>'
+                  ).join('') +
+                '</div>';
+            box.appendChild(row);
+            row.querySelectorAll('input, select').forEach(el => {
+                el.addEventListener('input', debouncedCalculate);
+                el.addEventListener('change', calculate);
+            });
+            refreshPrevOptions();
+            updatePrevUi();
+        }
+        function removePrev(btn) {
+            btn.closest('.prev-row').remove();
+            updatePrevUi();
+            calculate();
+        }
+        function updatePrevUi() {
+            const n = document.getElementById('prevCuerposBox').children.length;
+            document.getElementById('addPrevBtn').classList.toggle('hidden', n >= 2);
+            document.getElementById('prevCuerposNota').classList.toggle('hidden', n === 0);
+        }
+        // Años completos de cada cuerpo anterior, por separado.
+        function getPrevCuerpos() {
+            return [...document.querySelectorAll('#prevCuerposBox .prev-row')].map(r => {
+                const y = parseInt(r.querySelector('.prev-y').value) || 0;
+                const m = parseInt(r.querySelector('.prev-m').value) || 0;
+                const meses = y * 12 + m;
+                return { cuerpo: r.querySelector('.prev-cuerpo').value, meses, anios: Math.floor(meses / 12) };
+            }).filter(c => c.meses > 0);
+        }
+
         function evaluateDate(birthDate, calcDate, evalDate, initialRealMonths, initialFireMonths, continueFirefighter, continueOtherJob) {
             const elapsedMonths = completeMonthsBetween(calcDate, evalDate);
             const realMonths = (continueFirefighter || continueOtherJob)
@@ -1338,7 +1422,8 @@
             const fireStart = continueFirefighter ? getFireStartDate() : null;
             const fireMonths = fireStart ? completeMonthsBetween(fireStart, evalDate) : initialFireMonths;
             const fullFirefighterYears = Math.floor(fireMonths / 12);
-            const theoreticalReductionYears = fullFirefighterYears * 0.20;
+            const prevFullYears = getPrevCuerpos().reduce((t, c) => t + c.anios, 0);
+            const theoreticalReductionYears = (fullFirefighterYears + prevFullYears) * 0.20;
             const floorAge = fullFirefighterYears >= 35 ? 59 : 60;
 
             // La edad ordinaria se evalúa según el año del posible hecho causante.
@@ -1387,6 +1472,7 @@
                 realMonths,
                 fireMonths,
                 fullFirefighterYears,
+                prevFullYears,
                 theoreticalReductionYears,
                 floorAge,
                 ordinaryRule,
@@ -1493,7 +1579,8 @@
                 return;
             }
 
-            if (initialFireMonths > initialRealMonths + 1) {
+            const prevMesesTotal = getPrevCuerpos().reduce((t, c) => t + c.meses, 0);
+            if (initialFireMonths + prevMesesTotal > initialRealMonths + 1) {
                 showEmptyState(
                     'Revisa los datos introducidos',
                     'Los años de servicio en estos Cuerpos no pueden ser superiores a tu vida laboral real total. Comprueba ambos campos.'
@@ -1599,7 +1686,9 @@
                 document.getElementById('earliestTeoBonif').innerText =
                     fmtAMD(earliest.theoreticalReductionYears);
                 document.getElementById('earliestTeoNota').innerText =
-                    '(0,20 por cada uno de tus ' + earliest.fullFirefighterYears + ' años completos de servicio en el cuerpo)';
+                    (earliest.prevFullYears > 0
+                        ? '(0,20 por tus ' + earliest.fullFirefighterYears + ' años completos en tu cuerpo actual y por tus ' + earliest.prevFullYears + ' en cuerpos anteriores, cada cuerpo por separado)'
+                        : '(0,20 por cada uno de tus ' + earliest.fullFirefighterYears + ' años completos de servicio en el cuerpo)');
 
                 // Segunda línea solo cuando el mínimo de 59/60 años corta la rebaja.
                 const effRow = document.getElementById('earliestEffRow');

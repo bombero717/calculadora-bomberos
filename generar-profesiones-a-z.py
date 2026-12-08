@@ -42,9 +42,15 @@ def url_de(p):
     return '/' + base + '/'
 
 
+GENERALES = {'jubilacion-ordinaria', 'jubilacion-autonomos'}  # calculadoras generales, no de un oficio
+CLASES_PASIVAS = {'policia-nacional', 'guardia-civil', 'funcionarios-docentes', 'administracion-general-estado',
+                  'carrera-judicial-fiscal', 'fuerzas-armadas'}
+
+
 def coeficiente(p):
     b = p.get('badge') or ''
-    return bool(p.get('propia')) and (b.startswith('Coef.') or b in ('Edad reducida', 'Jubilación anticipada'))
+    return bool(p.get('propia')) and (b.startswith('Coef.') or b in ('Edad reducida', 'Jubilación anticipada')
+                                      or p['slug'] == 'jubilacion-discapacidad')
 
 
 t = open(os.path.join(ROOT, 'hub-profesiones.js'), encoding='utf-8').read()
@@ -57,12 +63,18 @@ total = len(datos)
 
 def item(p):
     color = COLOR_PORTADA.get(url_de(p)) or HEX.get(p.get('color', ''), '#0f172a')
-    cat = p.get('categoria') or 'Calculadora propia'
+    # Texto gris: la categoría en las fichas; en las calculadoras, si es propia del colectivo o general.
+    if p['slug'] in GENERALES:
+        cat = 'Calculadora general'
+    elif p.get('propia'):
+        cat = 'Calculadora propia'
+    else:
+        cat = p.get('categoria') or ''
     etiquetas = ''
     if coeficiente(p):
         etiquetas += '<span class="text-xs font-bold uppercase tracking-wide bg-emerald-600 text-white px-2 py-1 rounded-full">Coeficiente reductor</span>'
-    elif p.get('propia'):
-        etiquetas += '<span class="text-xs font-bold uppercase tracking-wide bg-slate-700 text-white px-2 py-1 rounded-full">Calculadora propia</span>'
+    elif p['slug'] in CLASES_PASIVAS:
+        etiquetas += '<span class="text-xs font-bold uppercase tracking-wide bg-cyan-700 text-white px-2 py-1 rounded-full">Clases Pasivas</span>'
     if p.get('cotizacion'):
         etiquetas += f'<span class="text-xs font-bold uppercase tracking-wide {COTIZ[p["cotizacion"]]} text-white px-2 py-1 rounded-full">{p["cotizacion"]}</span>'
     tipo = 'coef' if coeficiente(p) else ''

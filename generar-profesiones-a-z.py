@@ -105,7 +105,7 @@ main = f'''    <main class="max-w-5xl mx-auto px-6 py-10">
         </section>
 
         <section class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
-            <p class="text-lg leading-7 text-slate-600 mb-4"><strong id="contador">{total} profesiones</strong> por orden alfabético. Las que tienen <strong>coeficiente reductor</strong> se jubilan antes por su propia norma y tienen calculadora propia; el resto sigue la jubilación ordinaria. La etiqueta indica cómo se suele cotizar en cada oficio.</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4"><strong id="contador"><span id="contadorNum" class="text-3xl md:text-4xl font-black text-sky-700 leading-none">{total}</span> <span id="contadorTxt">profesiones</span></strong> por orden alfabético. Las que tienen <strong>coeficiente reductor</strong> se jubilan antes por su propia norma y tienen calculadora propia; el resto sigue la jubilación ordinaria. La etiqueta indica cómo se suele cotizar en cada oficio.</p>
             <div class="flex flex-wrap gap-2 mb-5" role="group" aria-label="Filtrar profesiones">{filtros}</div>
             <nav class="flex flex-wrap gap-2" aria-label="Ir a una letra">{barra}</nav>
         </section>
@@ -144,7 +144,7 @@ js = '''    <script>
                     b.classList.toggle('bg-sky-600', on); b.classList.toggle('text-white', on); b.classList.toggle('border-sky-600', on);
                     b.classList.toggle('bg-white', !on); b.classList.toggle('text-slate-800', !on);
                 });
-                contador.textContent = n + (n === 1 ? ' profesión' : ' profesiones');
+                document.getElementById('contadorNum').textContent = n; document.getElementById('contadorTxt').textContent = n === 1 ? 'profesión' : 'profesiones';
                 document.getElementById('sinResultados').classList.toggle('hidden', n > 0);
             }
             botones.forEach(function (b) { b.addEventListener('click', function () { aplicar(b.dataset.filtro); }); });
@@ -156,7 +156,7 @@ js = '''    <script>
 base = open(os.path.join(ROOT, 'como-tramitar-tu-jubilacion.html'), encoding='utf-8').read()
 cab = base[:base.find('    <main')]
 pie = base[base.find('    <nav class="max-w-5xl mx-auto px-4 mt-8'):]
-titulo = 'Profesiones de la A a la Z - Calculadora de Jubilación'
+titulo = f'{total} Profesiones de la A a la Z - Calculadora de Jubilación'
 desc = f'Las {total} profesiones de calculatujubilacion.es por orden alfabético: con o sin coeficiente reductor, cómo cotiza cada oficio y enlace a su calculadora.'
 old_t = re.search(r'<title>([^<]+)</title>', cab).group(1)
 old_d = re.search(r'<meta name="description" content="([^"]+)"', cab).group(1)
@@ -164,7 +164,7 @@ cab = cab.replace(old_t, titulo).replace(old_d, desc).replace('https://calculatu
 cab = cab.replace('"name": "Cómo Tramitar tu Jubilación"', '"name": "Profesiones de la A a la Z"')
 cab = cab.replace('<li class="text-slate-300" aria-current="page">Cómo Tramitar tu Jubilación</li>', '<li class="text-slate-300" aria-current="page">Profesiones de la A a la Z</li>')
 cab = cab.replace('<h1 class="text-3xl md:text-4xl font-bold">Cómo Tramitar tu Jubilación</h1>', '<h1 class="text-3xl md:text-4xl font-bold">Profesiones de la A a la Z</h1>')
-cab = re.sub(r'(<p class="mt-3 text-base md:text-lg text-slate-300 max-w-3xl">)[^<]*(</p>)', r'\1Busca tu oficio por letra o filtra por los que tienen coeficiente reductor o por cómo se cotiza.\2', cab, count=1)
+cab = re.sub(r'(<p class="mt-3 text-base md:text-lg text-slate-300 max-w-3xl">)[^<]*(</p>)', r'\g<1>Las '+str(total)+r' profesiones de la web: busca la tuya por letra o filtra por coeficiente reductor o por cómo se cotiza.\2', cab, count=1)
 assert 'Profesiones de la A a la Z</h1>' in cab and URL in cab
 pie = pie.replace('</body>', js + '</body>')
 # Comentarios (Waline): mismo bloque que las páginas de categoría, con el texto de esta página

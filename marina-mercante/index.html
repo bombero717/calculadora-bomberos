@@ -624,6 +624,13 @@
             result.setDate(Math.min(originalDay, daysInMonth(result.getFullYear(), result.getMonth())));
             return result;
         }
+        // Edad en la fecha de jubilación: «60 años, 0 meses y 23 días».
+        function fmtEdad(age) {
+            return (age.years === 1 ? '1 año' : age.years + ' años') + ', ' +
+                (age.months === 1 ? '1 mes' : age.months + ' meses') + ' y ' +
+                (age.days === 1 ? '1 día' : age.days + ' días');
+        }
+
         function ageAtDate(birthDate, targetDate) {
             const totalMonths = completeMonthsBetween(birthDate, targetDate);
             const years = Math.floor(totalMonths / 12);
@@ -686,14 +693,32 @@
         }
 
         function getRealMonths() {
+            // Solo meses completos: los días sueltos no se redondean hacia arriba.
+            // El margen de 0,001 evita perder un mes por coma flotante (5475 días = 180 meses).
             if (inputMode === 'days') {
                 const days = parseInt(document.getElementById('totalDaysTGSS').value) || 0;
-                return Math.round(days / 30.41666667);
+                return Math.floor(days / 30.41666667 + 0.001);
+            }
+            const y = parseInt(document.getElementById('realYears').value) || 0;
+            const m = parseInt(document.getElementById('realMonthsInput').value) || 0;
+            return y * 12 + m;
+        }
+
+        // Meses cotizados en una fecha futura. Con los días del informe de la
+        // TGSS se proyecta en días y se pasa a meses con años de 365 días, como
+        // hace la Seguridad Social; con años/meses/días, en meses naturales.
+        function realMonthsAt(calcDate, evalDate, initialRealMonths) {
+            if (inputMode === 'days') {
+                const days = parseInt(document.getElementById('totalDaysTGSS').value) || 0;
+                const extra = Math.max(0, Math.round((startOfDay(evalDate) - startOfDay(calcDate)) / 86400000));
+                return Math.floor((days + extra) / 30.41666667 + 0.001);
             }
             const y = parseInt(document.getElementById('realYears').value) || 0;
             const m = parseInt(document.getElementById('realMonthsInput').value) || 0;
             const d = parseInt(document.getElementById('realDays').value) || 0;
-            return y * 12 + m + Math.round(d / 30.41666667);
+            const start = addNaturalMonths(startOfDay(calcDate), -(y * 12 + m));
+            start.setDate(start.getDate() - d);
+            return Math.max(initialRealMonths, completeMonthsBetween(start, evalDate));
         }
 
         function getTramos() {
@@ -814,7 +839,7 @@
 
             function evaluateAt(evalDate) {
                 const futureMonths = continueMining ? completeMonthsBetween(calcDate, evalDate) : 0;
-                const realMonths = initialRealMonths + futureMonths;
+                const realMonths = continueMining ? realMonthsAt(calcDate, evalDate, initialRealMonths) : initialRealMonths;
 
                 const tramosProyectados = tramos.map((t, i) => {
                     let m = t.months;
@@ -848,7 +873,7 @@
                 while (d <= limiteBusqueda) {
                     const objetivo = evaluateAt(d)[campo];
                     if (d >= objetivo) return d;
-                    let siguiente = addNaturalMonths(calcDate, completeMonthsBetween(calcDate, d) + 1);
+                    let siguiente = new Date(d); siguiente.setDate(siguiente.getDate() + 1); // día a día: la cotización ya se cuenta por días
                     const enero = new Date(d.getFullYear() + 1, 0, 1);
                     if (enero < siguiente) siguiente = enero;
                     if (objetivo < siguiente) return startOfDay(objetivo);
@@ -886,7 +911,7 @@
 
             const age = ageAtDate(birthDate, accessDate);
             document.getElementById('accessDateOut').innerText = formatDate(accessDate);
-            document.getElementById('accessAgeExact').innerText = `${age.years} años y ${age.months} ${age.months === 1 ? 'mes' : 'meses'}`;
+            document.getElementById('accessAgeExact').innerText = fmtEdad(age);
             document.getElementById('percentOut').innerText = fmtPct(percentage);
             document.getElementById('reduccionTeoricaOut').innerText = fmtDec(reduccionTeoricaYears) + ' años';
             document.getElementById('reduccionEfectivaOut').innerText = fmtAnios(effectiveReductionMonths);

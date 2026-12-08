@@ -47,6 +47,30 @@ CLASES_PASIVAS = {'policia-nacional', 'guardia-civil', 'funcionarios-docentes', 
                   'carrera-judicial-fiscal', 'fuerzas-armadas'}
 
 
+# Fichas sin calculadora propia que llevan a una calculadora con coeficiente: se detectan solas
+# mirando a qué calculadoras enlaza el bloque «Calcula tu jubilación» de la ficha.
+CALC_COEF = ['/mineria/', '/ferroviarios/', '/marina-mercante/', '/pesca/', '/estiba-portuaria/', '/marisqueo/', '/buzos/',
+             '/personal-de-vuelo/', '/bomberos/', '/bomberos-forestales/', '/policia-local/', '/artistas/', '/toreros/',
+             '/ertzaintza/', '/mossos-desquadra/', '/policia-foral-navarra/']
+COEF_TODO_EL_OFICIO = {'bomberos-aeropuerto'}  # el coeficiente alcanza a todo el oficio, no solo a algunos puestos
+
+
+def coef_ficha(p):
+    """'' si no lleva a ninguna calculadora con coeficiente; 'todo' o 'puesto' si lleva."""
+    if p.get('propia'):
+        return ''
+    s = open(os.path.join(ROOT, url_de(p).strip('/'), 'index.html'), encoding='utf-8').read()
+    m = re.search(r'id="calcula".*?</section>', s, re.S)
+    if m:
+        bloque = m.group(0)
+    else:
+        i = s.find('Ir a la calculadora')
+        bloque = s[max(0, i - 600):i] if i >= 0 else ''
+    if not any(f'href="{c}' in bloque for c in CALC_COEF):
+        return ''
+    return 'todo' if p['slug'] in COEF_TODO_EL_OFICIO else 'puesto'
+
+
 def coeficiente(p):
     b = p.get('badge') or ''
     return bool(p.get('propia')) and (b.startswith('Coef.') or b in ('Edad reducida', 'Jubilación anticipada')
@@ -72,18 +96,22 @@ def item(p):
         cat = p.get('categoria') or ''
     etiquetas = ''
     if coeficiente(p):
-        etiquetas += '<span class="text-xs font-bold uppercase tracking-wide bg-emerald-600 text-white px-2 py-1 rounded-full">Coeficiente reductor</span>'
+        etiquetas += '<span class="text-xs font-bold uppercase tracking-wide whitespace-nowrap bg-emerald-600 text-white px-2 py-1 rounded-full">Coeficiente reductor</span>'
+    elif coef_ficha(p) == 'todo':
+        etiquetas += '<span class="text-xs font-bold uppercase tracking-wide whitespace-nowrap bg-emerald-600 text-white px-2 py-1 rounded-full">Coeficiente reductor</span>'
+    elif coef_ficha(p) == 'puesto':
+        etiquetas += '<span class="text-xs font-bold uppercase tracking-wide whitespace-nowrap bg-emerald-600 text-white px-2 py-1 rounded-full">Coeficiente según puesto</span>'
     elif p['slug'] in CLASES_PASIVAS:
-        etiquetas += '<span class="text-xs font-bold uppercase tracking-wide bg-cyan-700 text-white px-2 py-1 rounded-full">Clases Pasivas</span>'
+        etiquetas += '<span class="text-xs font-bold uppercase tracking-wide whitespace-nowrap bg-cyan-700 text-white px-2 py-1 rounded-full">Clases Pasivas</span>'
     if p.get('cotizacion'):
-        etiquetas += f'<span class="text-xs font-bold uppercase tracking-wide {COTIZ[p["cotizacion"]]} text-white px-2 py-1 rounded-full">{p["cotizacion"]}</span>'
-    tipo = 'coef' if coeficiente(p) else ''
+        etiquetas += f'<span class="text-xs font-bold uppercase tracking-wide whitespace-nowrap {COTIZ[p["cotizacion"]]} text-white px-2 py-1 rounded-full">{p["cotizacion"]}</span>'
+    tipo = 'coef' if coeficiente(p) or coef_ficha(p) else ''
     return (f'<li data-cotiz="{p.get("cotizacion", "")}" data-tipo="{tipo}">'
             f'<a href="{url_de(p)}" class="flex flex-wrap items-center gap-x-3 gap-y-1 px-4 py-3 rounded-xl hover:bg-slate-50">'
             f'<span class="w-3 h-3 rounded-full flex-shrink-0" style="background:{color}" aria-hidden="true"></span>'
             f'<span class="text-lg font-semibold text-slate-900">{html.escape(p["nombre"])}</span>'
             f'<span class="text-base text-slate-500">{html.escape(cat)}</span>'
-            f'<span class="flex gap-2 ml-auto">{etiquetas}</span></a></li>')
+            f'<span class="flex flex-wrap gap-2 ml-auto">{etiquetas}</span></a></li>')
 
 
 # Letras
@@ -117,7 +145,7 @@ main = f'''    <main class="max-w-5xl mx-auto px-6 py-10">
         </section>
 
         <section class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
-            <p class="text-lg leading-7 text-slate-600 mb-4"><strong id="contador"><span id="contadorNum" class="text-3xl md:text-4xl font-black text-sky-700 leading-none">{total}</span> <span id="contadorTxt">profesiones</span></strong> por orden alfabético. Las que tienen <strong>coeficiente reductor</strong> se jubilan antes por su propia norma y tienen calculadora propia; el resto sigue la jubilación ordinaria. La etiqueta indica cómo se suele cotizar en cada oficio.</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4"><strong id="contador"><span id="contadorNum" class="text-3xl md:text-4xl font-black text-sky-700 leading-none">{total}</span> <span id="contadorTxt">profesiones</span></strong> por orden alfabético. Las que tienen <strong>coeficiente reductor</strong> se jubilan antes por su propia norma; si pone <strong>«según puesto»</strong>, solo lo tienen algunos puestos del oficio y en su ficha eliges la calculadora que te toca. El resto sigue la jubilación ordinaria. La otra etiqueta indica cómo se suele cotizar en cada oficio.</p>
             <div class="flex flex-wrap gap-2 mb-5" role="group" aria-label="Filtrar profesiones">{filtros}</div>
             <nav class="flex flex-wrap gap-2" aria-label="Ir a una letra">{barra}</nav>
         </section>

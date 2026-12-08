@@ -145,7 +145,7 @@ main = f'''    <main class="max-w-5xl mx-auto px-6 py-10">
         </section>
 
         <section class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
-            <p class="text-lg leading-7 text-slate-600 mb-4"><strong id="contador"><span id="contadorNum" class="text-3xl md:text-4xl font-black text-sky-700 leading-none">{total}</span> <span id="contadorTxt">profesiones</span></strong> por orden alfabético. Las que tienen <strong>coeficiente reductor</strong> se jubilan antes por su propia norma; si pone <strong>«según puesto»</strong>, solo lo tienen algunos puestos del oficio y en su ficha eliges la calculadora que te toca. El resto sigue la jubilación ordinaria. La otra etiqueta indica cómo se suele cotizar en cada oficio.</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4"><strong id="contador"><span id="contadorNum" class="text-2xl md:text-3xl font-black leading-none" style="color:#f5262e">{total}</span> <span id="contadorTxt">profesiones</span></strong> por orden alfabético. Las que tienen <strong>coeficiente reductor</strong> se jubilan antes por su propia norma; si pone <strong>«según puesto»</strong>, solo lo tienen algunos puestos del oficio y en su ficha eliges la calculadora que te toca. El resto sigue la jubilación ordinaria. La otra etiqueta indica cómo se suele cotizar en cada oficio.</p>
             <div class="flex flex-wrap gap-2 mb-5" role="group" aria-label="Filtrar profesiones">{filtros}</div>
             <nav class="flex flex-wrap gap-2" aria-label="Ir a una letra">{barra}</nav>
         </section>

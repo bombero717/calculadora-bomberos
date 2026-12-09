@@ -10,7 +10,7 @@ Antes de nada: leer `CLAUDE.md` y `docs/decisiones.md`; `git config core.hooksPa
 ## 2. Escribir
 - Desde sus preguntas y su orden, con redacción propia. Primera sección = un párrafo + un recuadro; después, la calculadora; botón «Ir a la calculadora» (o «…de artistas» si cotiza en artistas).
 - Subtítulo ≤ 2 líneas en móvil; H1 y miga de pan con el nombre popular; colores de su categoría; SVG de un solo color si el original lo es.
-- Logo: si el dibujo es apaisado (ancho/alto mayor de 1,25), la caja del logo se ensancha según su forma: hasta 220 px en escritorio y 130 px en móvil, con 140 y 95 px de alto. Se aplica con `python3 logo-ancho.py <carpeta>`. Después se mira la cabecera en móvil, para que el título no ocupe más líneas.
+- Logo: si el dibujo es apaisado (ancho/alto mayor de 1,25), la caja del logo se ensancha según su forma: hasta 220 px en escritorio y 130 px en móvil, con 140 y 95 px de alto. Se aplica con `python3 logo-ancho.py <carpeta>`. Después se mira la cabecera en móvil, para que el título no ocupe más líneas. Si el SVG pesa más de 30 KB, después de `logo-ancho.py` se pasa `python3 logo-a-archivo.py`: lo deja en `<carpeta>/logo.svg` y la página lo carga con `<img>` (más rápida en móvil; decisión del 2026-12-09).
 - Font Awesome y bloque de comentarios Waline: copiar de una ficha actual (no una antigua).
 - Cada párrafo, con origen (pregunta del archivo o artículo) y que enseñe algo propio del oficio.
 

@@ -59,7 +59,8 @@ Cada línea es algo que el usuario (Salvador Martín) ya decidió o dijo. Si una
 
 ## Aprobadas el 2026-12-08
 - **NUNCA cambiar el color de fondo de las cabeceras** (`bg-slate-900`, #0f172a) en ninguna página. Muchos logos están preparados para ese fondo oscuro (se les ha quitado el fondo o tienen piezas casi del mismo azul), y con otro color se estropearían.
-- **«Todas las profesiones»:** signo `<` grueso en el rojo del logo (#f5262e) en lugar de la flecha fina, en todas las páginas.
+- **«Todas las profesiones»:** signo `<` grueso en el rojo del logo (#f5262e) en lugar de la flecha fina, en todas las páginas (también «Inicio (todas las profesiones)» del menú, 2026-12-09).
+- **Flechas hacia delante (2026-12-09, pedido por el usuario):** donde había flecha (→ de texto o flecha dibujada) en enlaces y botones va un signo `>` grueso (SVG, trazo 3,6, `M9 4l8 8-8 8`) que conserva el color que tenía la flecha. Las flechas dentro de frases (A → B) se dejan; el «›» de los bloques de dos calculadoras sigue como estaba.
 - **Profesiones A-Z:** número de profesiones en el título y el subtítulo, contador en rojo del logo; etiqueta «Coeficiente según puesto» (incluida en el filtro) para las fichas que llevan a una calculadora con coeficiente.
 
 - (2026-12-08) Calculadora de varios cuerpos: policía local suma su rebaja sin exigir haber cumplido su edad rebajada antes de dejar el cuerpo; agentes forestales llegan a sus 15 años sumando el tiempo en otros cuerpos con coeficiente (RD 919/2025, art. 2.4). Si el INSS dijera lo contrario, se cambia. (OK del usuario.)

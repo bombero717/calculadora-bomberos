@@ -73,7 +73,7 @@
       '<a href="/mi-cuenta-atras/" class="max-w-5xl mx-auto px-4 py-3 flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-6" aria-label="Mi cuenta atrás hasta la jubilación. Ver y gestionar">' +
       '<span class="text-sm font-semibold uppercase tracking-wider" style="color:#cbd5e1">Mi cuenta atrás</span>' +
       '<span id="cjReloj" class="flex items-end gap-2 sm:gap-3 font-mono tabular-nums" aria-hidden="true"></span>' +
-      '<span class="text-sm underline underline-offset-2" style="color:#cbd5e1">Ver y gestionar →</span></a>' +
+      '<span class="text-sm underline underline-offset-2" style="color:#cbd5e1">Ver y gestionar <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>' +
       '<button type="button" id="cjQuitar" title="Quitar mi cuenta atrás de esta calculadora" aria-label="Quitar mi cuenta atrás de esta calculadora" style="position:absolute;top:6px;right:10px;color:#cbd5e1;font-size:22px;line-height:1;padding:4px 8px;cursor:pointer;background:none;border:0">×</button>';
     header.parentNode.insertBefore(banda, header.nextSibling);
     banda.querySelector('#cjQuitar').addEventListener('click', function () { esc(null); refrescar(); });

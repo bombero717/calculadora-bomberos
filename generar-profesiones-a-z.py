@@ -130,7 +130,7 @@ for l in letras:
 por_slug = {p['slug']: p for p in datos}
 rec = ''.join(
     f'<li><a href="{url_de(por_slug[s])}" class="flex items-center justify-between gap-3 h-full rounded-xl border-2 border-sky-200 bg-sky-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-sky-500 transition-colors"><span>{html.escape(por_slug[s]["nombre"])}</span>'
-    '<svg class="w-6 h-6 flex-shrink-0 text-sky-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg></a></li>'
+    '<svg class="w-6 h-6 flex-shrink-0 text-sky-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>'
     for s in RECIENTES)
 
 filtros = ''.join(

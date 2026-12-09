@@ -158,9 +158,9 @@
             link.href = url;
             // [MEJORA BOTÓN CONTACTO]: Detecta si la URL es la de contacto para cambiar el texto del botón
             if (url.includes('contacto.html')) {
-                link.textContent = 'Dejar consulta personalizada →';
+                link.innerHTML = 'Dejar consulta personalizada <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg>';
             } else {
-                link.textContent = 'Ver la ficha completa →';
+                link.innerHTML = 'Ver la ficha completa <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg>';
             }
             link.className = 'block mt-2 text-blue-700 font-semibold underline underline-offset-2 text-base';
             div.appendChild(link);
@@ -170,7 +170,7 @@
         if (calculadoraUrl && calculadoraUrl !== url) {
             const linkCalc = document.createElement('a');
             linkCalc.href = calculadoraUrl;
-            linkCalc.textContent = 'Ir a la calculadora →';
+            linkCalc.innerHTML = 'Ir a la calculadora <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg>';
             linkCalc.className = 'block mt-2 text-blue-700 font-semibold underline underline-offset-2 text-base';
             div.appendChild(linkCalc);
         }

@@ -3693,6 +3693,15 @@ const HUB_PROFESIONES = [
     "cotizacion": "Empleado"
   },
   {
+    "nombre": "Operadores de Central Eléctrica",
+    "slug": "operadores-central-electrica",
+    "propia": false,
+    "alias": "operador de central eléctrica, operadora de central eléctrica, operadores de centrales eléctricas, operador de central térmica, operadora de central térmica, operador de central hidroeléctrica, operador de ciclo combinado, operador de central de ciclo combinado, operador de central de biomasa, operador de planta de cogeneración, operador de generación eléctrica, operador de sala de control de central eléctrica, operador de cuadro de control, jefe de turno de central eléctrica",
+    "categoria": "Industria, Metal y Mantenimiento",
+    "color": "zinc",
+    "cotizacion": "Empleado"
+  },
+  {
     "nombre": "Pirotécnicos",
     "slug": "pirotecnicos",
     "propia": false,

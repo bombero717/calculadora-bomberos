@@ -454,7 +454,16 @@ const HUB_PROFESIONES = [
     "categoria": "Seguridad y Vigilancia",
     "color": "stone",
     "cotizacion": "Empleado",
-    "alias": "guarda rural, guardas rurales, guarda de campo, guardas de campo, guarda de caza, guardas de caza, guarda de coto, guarda de coto de caza, guardas de coto de caza, guarda de finca, guarda jurado de campo, guarda de pesca fluvial, guarda particular del campo"
+    "alias": "guarda rural, guardas rurales, guarda de campo, guardas de campo, guarda de finca, guarda jurado de campo, guarda particular del campo"
+  },
+  {
+    "nombre": "Guardas de Coto de Caza",
+    "slug": "guardas-coto-caza",
+    "propia": false,
+    "categoria": "Seguridad y Vigilancia",
+    "color": "stone",
+    "cotizacion": "Empleado",
+    "alias": "guarda de caza, guardas de caza, guarda de coto, guardas de coto, guarda de coto de caza, guardas de coto de caza, guarda cinegético, guarda de pesca fluvial, guarda de río, vigilante de coto, guarda de montería"
   },
   {
     "nombre": "Guardapescas Marítimos",

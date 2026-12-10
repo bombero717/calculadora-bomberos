@@ -454,7 +454,16 @@ const HUB_PROFESIONES = [
     "categoria": "Seguridad y Vigilancia",
     "color": "stone",
     "cotizacion": "Empleado",
-    "alias": "guarda rural, guardas rurales, guarda de campo, guardas de campo, guarda de caza, guardas de caza, guarda de coto, guarda de coto de caza, guardas de coto de caza, guarda de finca, guarda jurado de campo, guardapesca, guardapescas, guardapesca marítimo, guardapescas marítimos, guarda de pesca, guarda particular del campo"
+    "alias": "guarda rural, guardas rurales, guarda de campo, guardas de campo, guarda de caza, guardas de caza, guarda de coto, guarda de coto de caza, guardas de coto de caza, guarda de finca, guarda jurado de campo, guarda de pesca fluvial, guarda particular del campo"
+  },
+  {
+    "nombre": "Guardapescas Marítimos",
+    "slug": "guardapescas-maritimos",
+    "propia": false,
+    "categoria": "Seguridad y Vigilancia",
+    "color": "stone",
+    "cotizacion": "Empleado",
+    "alias": "guardapesca, guardapescas, guardapesca marítimo, guardapescas marítimos, guarda de pesca marítima, vigilante de marisqueo, vigilante de bateas, guarda de cofradía, vigilante pesquero, guarda marisquero"
   },
   {
     "nombre": "Cajeros",

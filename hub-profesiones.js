@@ -448,6 +448,15 @@ const HUB_PROFESIONES = [
     "alias": "vigilante de seguridad, vigilante, vigilante privado, guarda de seguridad, guardia de seguridad, guardias de seguridad, segurata, seguratas, vigilante de obra, vigilante de centro comercial, vigilante nocturno, consultor de seguridad privada, vigilante de transporte de fondos"
   },
   {
+    "nombre": "Guardas Rurales",
+    "slug": "guardas-rurales",
+    "propia": false,
+    "categoria": "Seguridad y Vigilancia",
+    "color": "stone",
+    "cotizacion": "Empleado",
+    "alias": "guarda rural, guardas rurales, guarda de campo, guardas de campo, guarda de caza, guardas de caza, guarda de coto, guarda de coto de caza, guardas de coto de caza, guarda de finca, guarda jurado de campo, guardapesca, guardapescas, guardapesca marítimo, guardapescas marítimos, guarda de pesca, guarda particular del campo"
+  },
+  {
     "nombre": "Cajeros",
     "slug": "cajeros",
     "propia": false,

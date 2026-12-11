@@ -92,7 +92,7 @@ def categoria_de(slug):
 def color_categoria(catfile, slug):
     h = leer(catfile)
     i = h.find(f'href="/{slug}/"')
-    m = re.search(r'border-(\w+)-600', h[i:i + 400])
+    m = re.search(r'border-(\w+)-(?:600|700)', h[i:i + 400])  # Economía y Finanzas usa emerald-700 (emerald-600 es Ciencia)
     return m.group(1) if m else None
 
 
@@ -145,7 +145,7 @@ def verificar_ficha(slug, palabras, fuente, navegador, mostradas=()):
     else:
         cat_color = color_categoria(cat, carpeta)
         ok(f'Categoría: {cat} · color de sus tarjetas: {cat_color}', 26)
-    m = re.search(r'<header[^>]*border-b-4 border-(\w+)-600', h)
+    m = re.search(r'<header[^>]*border-b-4 border-(\w+)-(?:600|700)', h)
     banda = m.group(1) if m else None
     if banda is None:
         err('No se encuentra la banda inferior de la cabecera', 16)

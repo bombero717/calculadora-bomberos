@@ -496,8 +496,8 @@ const HUB_PROFESIONES = [
     "nombre": "Empleados de Banca",
     "slug": "banca",
     "propia": false,
-    "categoria": "Administración, Gestión y Asesoría",
-    "color": "slate",
+    "categoria": "Economía y Finanzas",
+    "color": "emerald",
     "cotizacion": "Empleado",
     "alias": "bancario, bancaria, banco, empleado de banco, caja de ahorros, cajas, entidad financiera, director de sucursal, cooperativa de crédito, ERE banca"
   },
@@ -699,8 +699,8 @@ const HUB_PROFESIONES = [
     "nombre": "Economistas",
     "slug": "economistas",
     "propia": false,
-    "categoria": "Administración, Gestión y Asesoría",
-    "color": "slate",
+    "categoria": "Economía y Finanzas",
+    "color": "emerald",
     "cotizacion": "Mixto",
     "alias": "economista, economista colegiado, auditora, consultor financiero, analista económico, asesor económico, licenciado en económicas, analista financiero"
   },
@@ -708,8 +708,8 @@ const HUB_PROFESIONES = [
     "nombre": "Contables",
     "slug": "contables",
     "propia": false,
-    "categoria": "Administración, Gestión y Asesoría",
-    "color": "slate",
+    "categoria": "Economía y Finanzas",
+    "color": "emerald",
     "cotizacion": "Mixto",
     "alias": "contable, contabilidad, técnico de contabilidad, auxiliar contable, jefe de contabilidad, controller, asesor contable, llevar la contabilidad, experto contable, analista de costes, empleado de contabilidad"
   },
@@ -717,8 +717,8 @@ const HUB_PROFESIONES = [
     "nombre": "Auditores",
     "slug": "auditores",
     "propia": false,
-    "categoria": "Administración, Gestión y Asesoría",
-    "color": "slate",
+    "categoria": "Economía y Finanzas",
+    "color": "emerald",
     "cotizacion": "Empleado",
     "alias": "auditor de cuentas, auditoría, ROAC, censor jurado, auditor financiero, Big Four"
   },
@@ -728,7 +728,7 @@ const HUB_PROFESIONES = [
     "propia": false,
     "categoria": "Administración, Gestión y Asesoría",
     "color": "slate",
-    "cotizacion": "Autónomo",
+    "cotizacion": "Mixto",
     "alias": "consultor, consultora, consultor de empresa, consultor de negocio, consultor de estrategia, consultor TI, consultor freelance, asesor de empresas"
   },
   {
@@ -1077,8 +1077,8 @@ const HUB_PROFESIONES = [
     "nombre": "Asesores Fiscales",
     "slug": "asesores-fiscales",
     "propia": false,
-    "categoria": "Administración, Gestión y Asesoría",
-    "color": "slate",
+    "categoria": "Economía y Finanzas",
+    "color": "emerald",
     "cotizacion": "Mixto",
     "alias": "asesor fiscal, consultor tributario, asesoría, gestoría, impuestos, renta, Veri*Factu"
   },
@@ -1086,8 +1086,8 @@ const HUB_PROFESIONES = [
     "nombre": "Analistas Financieros",
     "slug": "analistas-financieros",
     "propia": false,
-    "categoria": "Administración, Gestión y Asesoría",
-    "color": "slate",
+    "categoria": "Economía y Finanzas",
+    "color": "emerald",
     "cotizacion": "Empleado",
     "alias": "analistas de inversión, equity research, analistas de riesgos, banca de inversión, gestores de fondos, CFA, banquero de inversión, profesional de capital riesgo, planificador financiero, valorador de empresas, analista de fusiones y adquisiciones, analista de tarificación de seguros, analista de valores, gestor de activos, analista de riesgo crediticio"
   },
@@ -2670,8 +2670,8 @@ const HUB_PROFESIONES = [
     "nombre": "Interventores",
     "slug": "interventores",
     "propia": false,
-    "categoria": "Administración, Gestión y Asesoría",
-    "color": "slate",
+    "categoria": "Economía y Finanzas",
+    "color": "emerald",
     "cotizacion": "Empleado",
     "alias": "interventor, interventora, interventor municipal, interventora municipal, interventor de ayuntamiento, interventor de diputación, interventor del Estado, interventor y auditor del Estado, interventora del Estado, secretario-interventor, secretaria-interventora, habilitado nacional de intervención, funcionario con habilitación nacional, interventor-tesorero, interventor general, interventor delegado, IGAE"
   },
@@ -2904,8 +2904,8 @@ const HUB_PROFESIONES = [
     "nombre": "Actuarios de Seguros",
     "slug": "actuarios-seguros",
     "propia": false,
-    "categoria": "Administración, Gestión y Asesoría",
-    "color": "slate",
+    "categoria": "Economía y Finanzas",
+    "color": "emerald",
     "cotizacion": "Mixto",
     "alias": "actuario, actuaria, actuario de seguros, actuariado, ciencias actuariales, matemático de seguros, cálculo actuarial, analista de riesgos, actuario de pensiones, aseguradora, reaseguro, instituto de actuarios"
   },
@@ -3120,8 +3120,8 @@ const HUB_PROFESIONES = [
     "nombre": "Inspectores de Hacienda",
     "slug": "inspectores-hacienda",
     "propia": false,
-    "categoria": "Administración, Gestión y Asesoría",
-    "color": "slate",
+    "categoria": "Economía y Finanzas",
+    "color": "emerald",
     "cotizacion": "Empleado",
     "alias": "inspector de hacienda, inspectora de hacienda, inspector de Hacienda del Estado, inspector tributario, inspector de la Agencia Tributaria, cuerpo superior de inspectores de Hacienda"
   },

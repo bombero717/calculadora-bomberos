@@ -1785,6 +1785,15 @@ const HUB_PROFESIONES = [
     "alias": "detective privado, detective, detective privada, detectives, agencia de detectives, investigador privado, despacho de detectives, investigación privada, informes de detective"
   },
   {
+    "nombre": "Directores de Seguridad",
+    "slug": "directores-seguridad",
+    "propia": false,
+    "categoria": "Seguridad y Vigilancia",
+    "color": "stone",
+    "cotizacion": "Mixto",
+    "alias": "director de seguridad, directores de seguridad, directora de seguridad, director de seguridad privada, director de seguridad corporativa, director de seguridad integral, responsable de seguridad corporativa, CSO, chief security officer"
+  },
+  {
     "nombre": "Procuradores",
     "slug": "procuradores",
     "propia": false,

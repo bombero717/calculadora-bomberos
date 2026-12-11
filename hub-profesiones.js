@@ -295,6 +295,15 @@ const HUB_PROFESIONES = [
     "alias": "camareros, camareras, camarero, camarera, hostelería, bar, ayudante de camarero"
   },
   {
+    "nombre": "Empleados de Comida Rápida",
+    "slug": "empleados-comida-rapida",
+    "propia": false,
+    "categoria": "Hostelería y Turismo",
+    "color": "rose",
+    "cotizacion": "Empleado",
+    "alias": "empleado de comida rápida, empleada de comida rápida, empleados de comida rápida, trabajador de comida rápida, empleado de hamburguesería, empleada de hamburguesería, empleado de pizzería, dependiente de comida rápida, cocinero de comida rápida, empleado de fast food, crew de restaurante"
+  },
+  {
     "nombre": "Cocineros",
     "slug": "cocineros",
     "propia": false,

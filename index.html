@@ -999,7 +999,7 @@
                     <label for="buscadorAbajo" class="mt-2 text-lg text-slate-700">Escribe su nombre:</label>
                     <div class="relative mt-2">
                         <input type="text" id="buscadorAbajo" autocomplete="off" placeholder="Ej.: fontanero, enfermera, taxista…" class="focus-ring w-full px-4 py-3 rounded-xl border border-slate-300 text-lg text-slate-900 placeholder-slate-400">
-                        <ul id="buscadorAbajoResultados" class="hidden absolute z-20 left-0 right-0 bottom-full mb-1 bg-white border border-slate-200 rounded-xl shadow-lg max-h-72 overflow-y-auto"></ul>
+                        <ul id="buscadorAbajoResultados" class="hidden mt-1 md:mt-0 md:absolute md:z-20 md:left-0 md:right-0 md:bottom-full md:mb-1 bg-white border border-slate-200 rounded-xl shadow-lg max-h-72 overflow-y-auto"></ul>
                     </div>
                 </div>
             </div>
@@ -1033,6 +1033,17 @@
                             }).join('')
                             : '<li class="px-4 py-3 text-lg text-slate-600">Sin resultados. Prueba con otra palabra o mira la lista de la A a la Z.</li>';
                         lista.classList.remove('hidden');
+                    });
+                    // En móvil la lista sale debajo y la casilla sube arriba de la pantalla, para que el teclado no tape los resultados.
+                    input.addEventListener('focus', () => {
+                        if (window.innerWidth >= 768) return;
+                        document.body.style.paddingBottom = '70vh'; // hueco temporal para poder subir la casilla aunque esté al final de la página
+                        setTimeout(() => {
+                            window.scrollTo({ top: input.getBoundingClientRect().top + window.scrollY - 70, behavior: 'smooth' });
+                        }, 300);
+                    });
+                    input.addEventListener('blur', () => {
+                        setTimeout(() => { if (document.activeElement !== input) document.body.style.paddingBottom = ''; }, 400);
                     });
                     document.addEventListener('click', (e) => {
                         if (!e.target.closest('#buscadorAbajo') && !e.target.closest('#buscadorAbajoResultados')) lista.classList.add('hidden');

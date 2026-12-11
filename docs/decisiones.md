@@ -71,3 +71,7 @@ Cada línea es algo que el usuario (Salvador Martín) ya decidió o dijo. Si una
 - **Amarillo legible:** el amarillo no se oscurece (se vuelve marrón). Etiqueta amarilla (`bg-yellow-400`) con letra negra; enlace en negro con la flecha amarilla (`text-yellow-500` en el SVG). El resto de colores de etiquetas y enlaces, en tono -700 si el -600 no da contraste suficiente; grises de texto, `slate-600`.
 - **Font Awesome solo si se usa:** una ficha nueva no carga la hoja de iconos si no usa ningún icono (`fa-…`) ni lleva cuenta atrás (`data-fechas` o botones `/mi-cuenta-atras/?f=`).
 - **Buscador y asistente con `defer`:** `hub-profesiones.js` y `asistente-ia.js` llevan `defer` en todas las páginas, salvo las nueve que usan la lista de profesiones al cargar (index, normativa, normativa-por-profesion, preguntas-frecuentes, preguntas-frecuentes-por-profesion, como-funciona, como-funciona-por-profesion, como-tramitar-tu-jubilacion y 404). Una ficha nueva se copia ya con `defer`.
+
+## Aprobadas el 2026-12-11
+- **Fondo de la portada:** degradado suave de #e3f0f4 a #eef6f8 (el tono de la vista previa de Google) y al gris #f1f5f9 de siempre, con un `<style>` en el `<head>` de `index.html`. Solo en la portada: fichas, calculadoras y demás páginas siguen con el gris. No se tiñen las tarjetas de categoría ni los títulos de bloque (probado y descartado).
+- **Portada y contacto sin chat:** no cargan `asistente-ia.js` (el script no hace nada en esas dos páginas).

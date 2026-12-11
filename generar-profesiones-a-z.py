@@ -220,8 +220,9 @@ print('profesiones-a-z.html:', total, 'profesiones,', len(letras), 'letras')
 _reciente = next(p for p in datos if p['slug'] == RECIENTES[0])
 _idx = os.path.join(ROOT, 'index.html')
 _h = open(_idx, encoding='utf-8').read()
-_nuevo = (f'<!-- az:inicio -->Las {total} profesiones por orden alfabético, con filtros. Última incorporada: '
-          f'<strong class="text-slate-800">{html.escape(_reciente["nombre"])}</strong> ({FECHA_ACTUALIZACION}).<!-- az:fin -->')
+_nuevo = (f'<!-- az:inicio --><span class="block text-lg text-slate-700">Las <strong class="text-slate-900">{total} profesiones</strong> por orden alfabético, con filtros.</span>'
+          f'<span class="mt-3 mb-3 flex flex-wrap items-center gap-x-2 gap-y-1 text-lg text-slate-700"><span class="text-[12px] leading-none font-bold uppercase tracking-wide bg-emerald-600 text-white px-2 py-1.5 rounded-full">Nueva</span>'
+          f'<span>{html.escape(_reciente["nombre"])}</span></span><!-- az:fin -->')
 _h2 = re.sub(r'<!-- az:inicio -->.*?<!-- az:fin -->', lambda m: _nuevo, _h, count=1, flags=re.S)
 if _h2 != _h:
     open(_idx, 'w', encoding='utf-8').write(_h2)

@@ -215,3 +215,14 @@ assert 'en esta lista?' in _com
 pie = '    ' + _com + '\n\n' + pie
 open(os.path.join(ROOT, 'profesiones-a-z.html'), 'w', encoding='utf-8').write(cab + main + '\n' + pie)
 print('profesiones-a-z.html:', total, 'profesiones,', len(letras), 'letras')
+
+# Tarjeta «Profesiones de la A a la Z» de la portada: número de profesiones y última incorporada
+_reciente = next(p for p in datos if p['slug'] == RECIENTES[0])
+_idx = os.path.join(ROOT, 'index.html')
+_h = open(_idx, encoding='utf-8').read()
+_nuevo = (f'<!-- az:inicio -->Las {total} profesiones por orden alfabético, con filtros. Última incorporada: '
+          f'<strong class="text-slate-800">{html.escape(_reciente["nombre"])}</strong> ({FECHA_ACTUALIZACION}).<!-- az:fin -->')
+_h2 = re.sub(r'<!-- az:inicio -->.*?<!-- az:fin -->', lambda m: _nuevo, _h, count=1, flags=re.S)
+if _h2 != _h:
+    open(_idx, 'w', encoding='utf-8').write(_h2)
+    print('index.html: tarjeta A-Z actualizada')

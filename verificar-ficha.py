@@ -545,7 +545,7 @@ def auditar_contadores():
         cards = len(re.findall(r'<a href="/[a-z0-9-]+/" class="profession-card', ch))
         mc = re.search(r'esta categoría \((\d+)\)', ch)
         i = home.find(f'href="/{n}"')
-        mh = re.search(r'(\d+) profesiones', home[i:i + 2500]) if i >= 0 else None
+        mh = re.search(r'Ver las (\d+) (?:<span[^>]*>)?profesiones', home[i:home.find('</a>', i)]) if i >= 0 else None  # el número va en el enlace de la tarjeta
         estado = []
         if mc and int(mc.group(1)) != cards: estado.append(f'página dice {mc.group(1)}, tiene {cards} tarjetas')
         if mh is None: estado.append('sin tarjeta en la home')

@@ -139,7 +139,7 @@ filtros = ''.join(
 
 main = f'''    <main class="max-w-5xl mx-auto px-6 py-10">
 
-        <section class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+        <section id="ultimas" class="scroll-mt-4 bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
             <h2 class="text-xl font-bold text-slate-900 mb-4">Últimas incorporadas</h2>
             <ul class="grid sm:grid-cols-2 gap-3">{rec}</ul>
         </section>
@@ -217,12 +217,9 @@ open(os.path.join(ROOT, 'profesiones-a-z.html'), 'w', encoding='utf-8').write(ca
 print('profesiones-a-z.html:', total, 'profesiones,', len(letras), 'letras')
 
 # Tarjeta «Profesiones de la A a la Z» de la portada: número de profesiones y última incorporada
-_reciente = next(p for p in datos if p['slug'] == RECIENTES[0])
 _idx = os.path.join(ROOT, 'index.html')
 _h = open(_idx, encoding='utf-8').read()
-_nuevo = (f'<!-- az:inicio --><span class="block text-lg text-slate-700">Las <strong class="text-slate-900">{total} profesiones</strong> por orden alfabético, con filtros.</span>'
-          f'<span class="mt-3 mb-3 flex flex-wrap items-center gap-x-2 gap-y-1 text-lg text-slate-700"><span class="text-[12px] leading-none font-bold uppercase tracking-wide bg-emerald-600 text-white px-2 py-1.5 rounded-full">Nueva</span>'
-          f'<span>{html.escape(_reciente["nombre"])}</span></span><!-- az:fin -->')
+_nuevo = (f'<!-- az:inicio -->Las <strong class="text-slate-900">{total} profesiones</strong> por orden alfabético, con filtros.<!-- az:fin -->')
 _h2 = re.sub(r'<!-- az:inicio -->.*?<!-- az:fin -->', lambda m: _nuevo, _h, count=1, flags=re.S)
 if _h2 != _h:
     open(_idx, 'w', encoding='utf-8').write(_h2)

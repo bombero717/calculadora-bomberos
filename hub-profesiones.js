@@ -295,6 +295,15 @@ const HUB_PROFESIONES = [
     "alias": "camareros, camareras, camarero, camarera, hostelería, bar, ayudante de camarero"
   },
   {
+    "nombre": "Administradores de Lotería",
+    "slug": "administradores-loteria",
+    "propia": false,
+    "categoria": "Comercio y Venta",
+    "color": "violet",
+    "cotizacion": "Mixto",
+    "alias": "administrador de lotería, administradora de lotería, administradores de lotería, lotero, lotera, loteros, administración de lotería, administración de loterías, loterías y apuestas del estado, selae, punto de venta de lotería, vendedor de lotería, vendedora de lotería, empleado de administración de lotería, titular de administración de lotería, despacho de lotería"
+  },
+  {
     "nombre": "Empleados de Gasolinera",
     "slug": "empleados-gasolinera",
     "propia": false,

@@ -295,6 +295,15 @@ const HUB_PROFESIONES = [
     "alias": "camareros, camareras, camarero, camarera, hostelería, bar, ayudante de camarero"
   },
   {
+    "nombre": "Empleados de Gasolinera",
+    "slug": "empleados-gasolinera",
+    "propia": false,
+    "categoria": "Transporte y Automoción",
+    "color": "sky",
+    "cotizacion": "Empleado",
+    "alias": "empleado de gasolinera, empleada de gasolinera, empleados de gasolinera, gasolinero, gasolinera, gasolineros, expendedor de combustible, expendedora de combustible, expendedor de gasolina, vendedor expendedor, vendedora expendedora, empleado de estación de servicio, trabajador de estación de servicio, estación de servicio"
+  },
+  {
     "nombre": "Empleados de Comida Rápida",
     "slug": "empleados-comida-rapida",
     "propia": false,

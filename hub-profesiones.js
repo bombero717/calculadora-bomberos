@@ -295,6 +295,15 @@ const HUB_PROFESIONES = [
     "alias": "camareros, camareras, camarero, camarera, hostelería, bar, ayudante de camarero"
   },
   {
+    "nombre": "Costureras Industriales",
+    "slug": "costureras-industriales",
+    "propia": false,
+    "categoria": "Industria, Metal y Mantenimiento",
+    "color": "zinc",
+    "cotizacion": "Mixto",
+    "alias": "costurera industrial, costureras industriales, costurero industrial, maquinista de confección, maquinista textil, operaria de confección, operario de confección, operaria de costura, costura industrial, confección, confección industrial, remalladora, overlock, aparadora, aparador, ensambladora textil, cosedora, taller de confección"
+  },
+  {
     "nombre": "Administradores de Lotería",
     "slug": "administradores-loteria",
     "propia": false,
@@ -1386,7 +1395,7 @@ const HUB_PROFESIONES = [
     "categoria": "Artesanía y Oficios Tradicionales",
     "color": "amber",
     "cotizacion": "Mixto",
-    "alias": "zapatero, zapatera, zapatero remendón, reparador de calzado, calzado, fábrica de calzado, arreglo de calzado, zapatería, aparadora, aparador, trabajador del calzado, cobbler"
+    "alias": "zapatero, zapatera, zapatero remendón, reparador de calzado, calzado, fábrica de calzado, arreglo de calzado, zapatería, trabajador del calzado, cobbler"
   },
   {
     "nombre": "Cristaleros",
@@ -2088,7 +2097,7 @@ const HUB_PROFESIONES = [
     "categoria": "Artesanía y Oficios Tradicionales",
     "color": "amber",
     "cotizacion": "Empleado",
-    "alias": "patronista, patronaje, patrón de ropa, modelista, modelista de ropa, técnico de confección, escalador de patrones, diseñador de moda, costura industrial, confección, técnica de patronaje, creador de prototipos digitales"
+    "alias": "patronista, patronaje, patrón de ropa, modelista, modelista de ropa, técnico de confección, escalador de patrones, diseñador de moda, técnica de patronaje, creador de prototipos digitales"
   },
   {
     "nombre": "Bordadoras",

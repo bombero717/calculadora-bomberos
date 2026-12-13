@@ -295,6 +295,15 @@ const HUB_PROFESIONES = [
     "alias": "camareros, camareras, camarero, camarera, hostelería, bar, ayudante de camarero"
   },
   {
+    "nombre": "Operadores del Sistema Eléctrico",
+    "slug": "operadores-sistema-electrico",
+    "propia": false,
+    "categoria": "Industria, Metal y Mantenimiento",
+    "color": "zinc",
+    "cotizacion": "Empleado",
+    "alias": "operador del sistema eléctrico, operadora del sistema eléctrico, operadores del sistema eléctrico, operador de red eléctrica, operadora de red eléctrica, operadores de red eléctrica, operador de redes eléctricas, operador de centro de control eléctrico, operador de centro de control de red, operador de sala de control de red, operador de despacho eléctrico, operador de red de transporte eléctrico, operador de red de distribución eléctrica"
+  },
+  {
     "nombre": "Costureras Industriales",
     "slug": "costureras-industriales",
     "propia": false,

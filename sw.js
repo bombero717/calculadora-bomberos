@@ -2,7 +2,7 @@
 // Sube CACHE_VERSION en cada despliegue que toque el motor de cálculo (cualquier
 // <script> de las 6 páginas) o los assets estáticos listados abajo. Es lo que
 // fuerza la purga de la caché anterior.
-const CACHE_VERSION = 'v2';
+const CACHE_VERSION = 'v3';
 const CACHE_NAME = `calc-bomberos-${CACHE_VERSION}`;
 
 // Rutas relativas al scope del SW — compatibles con GitHub Pages en raíz o subpath.
@@ -54,8 +54,10 @@ self.addEventListener('fetch', (event) => {
         event.respondWith(
             fetch(request)
                 .then((response) => {
-                    const copy = response.clone();
-                    caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
+                    if (response.ok) {
+                        const copy = response.clone();
+                        caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
+                    }
                     return response;
                 })
                 .catch(() => caches.match(request))
@@ -68,8 +70,12 @@ self.addEventListener('fetch', (event) => {
         caches.match(request).then((cached) => {
             if (cached) return cached;
             return fetch(request).then((response) => {
-                const copy = response.clone();
-                caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
+                // Solo se guardan respuestas correctas: un 404 o un error
+                // puntual no debe quedarse fijado en la caché.
+                if (response.ok) {
+                    const copy = response.clone();
+                    caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
+                }
                 return response;
             });
         })

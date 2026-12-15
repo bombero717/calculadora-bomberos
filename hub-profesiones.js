@@ -2418,8 +2418,8 @@ const HUB_PROFESIONES = [
     "nombre": "Baristas",
     "slug": "baristas",
     "propia": false,
-    "categoria": "Alimentación",
-    "color": "yellow",
+    "categoria": "Hostelería y Turismo",
+    "color": "rose",
     "cotizacion": "Mixto",
     "alias": "barista, baristas, café de especialidad, tercera ola, tostador de café, catador, Q-Grader, cafetería, jefe de barra, latte art, especialista en café"
   },

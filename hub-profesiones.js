@@ -94,7 +94,7 @@ const HUB_PROFESIONES = [
     "propia": true,
     "badge": "Disponible",
     "badgeColor": "indigo",
-    "alias": "juez de instrucción, juez del tribunal supremo, juez"
+    "alias": "carrera judicial, carrera fiscal"
   },
   {
     "nombre": "Fuerzas Armadas",
@@ -2674,6 +2674,24 @@ const HUB_PROFESIONES = [
     "color": "zinc",
     "cotizacion": "Mixto",
     "alias": "instalador de gas, instaladora de gas, técnico de calefacción, instalador de calefacción, gasista, instalador autorizado de gas, instalación de gas, caldera de gas, fontanero y gasista, técnico de gas, mantenimiento de calderas"
+  },
+  {
+    "nombre": "Jueces y Magistrados",
+    "slug": "jueces-magistrados",
+    "propia": false,
+    "categoria": "Administración, Gestión y Asesoría",
+    "color": "slate",
+    "cotizacion": "Empleado",
+    "alias": "juez, jueza, jueces, juezas, magistrado, magistrada, magistrados, magistradas, juez de instrucción, magistrado del Tribunal Supremo, carrera judicial"
+  },
+  {
+    "nombre": "Fiscales",
+    "slug": "fiscales",
+    "propia": false,
+    "categoria": "Administración, Gestión y Asesoría",
+    "color": "slate",
+    "cotizacion": "Empleado",
+    "alias": "fiscal, fiscales, abogado fiscal, abogada fiscal, fiscal de sala, carrera fiscal, Ministerio Fiscal"
   },
   {
     "nombre": "Letrados de la Administración de Justicia",

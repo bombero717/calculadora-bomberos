@@ -304,13 +304,22 @@ const HUB_PROFESIONES = [
     "alias": "operador del sistema eléctrico, operadora del sistema eléctrico, operadores del sistema eléctrico, operador de red eléctrica, operadora de red eléctrica, operadores de red eléctrica, operador de redes eléctricas, operador de centro de control eléctrico, operador de centro de control de red, operador de sala de control de red, operador de despacho eléctrico, operador de red de transporte eléctrico, operador de red de distribución eléctrica"
   },
   {
+    "nombre": "Aparadoras y Trabajadoras del Calzado",
+    "slug": "aparadoras",
+    "propia": false,
+    "categoria": "Industria, Metal y Mantenimiento",
+    "color": "zinc",
+    "cotizacion": "Mixto",
+    "alias": "aparadora, aparadoras, aparador, aparadores, trabajadora del calzado, trabajadoras del calzado, trabajador del calzado, operaria del calzado, rebajadora de pieles, cortadora de calzado, tallerista de calzado"
+  },
+  {
     "nombre": "Costureras Industriales",
     "slug": "costureras-industriales",
     "propia": false,
     "categoria": "Industria, Metal y Mantenimiento",
     "color": "zinc",
     "cotizacion": "Mixto",
-    "alias": "costurera industrial, costureras industriales, costurero industrial, maquinista de confección, maquinista textil, operaria de confección, operario de confección, operaria de costura, costura industrial, confección, confección industrial, remalladora, overlock, aparadora, aparador, ensambladora textil, cosedora, taller de confección"
+    "alias": "costurera industrial, costureras industriales, costurero industrial, maquinista de confección, maquinista textil, operaria de confección, operario de confección, operaria de costura, costura industrial, confección, confección industrial, remalladora, overlock, ensambladora textil, cosedora, taller de confección"
   },
   {
     "nombre": "Administradores de Lotería",
@@ -1404,7 +1413,7 @@ const HUB_PROFESIONES = [
     "categoria": "Artesanía y Oficios Tradicionales",
     "color": "amber",
     "cotizacion": "Mixto",
-    "alias": "zapatero, zapatera, zapatero remendón, reparador de calzado, calzado, fábrica de calzado, arreglo de calzado, zapatería, trabajador del calzado, cobbler"
+    "alias": "zapatero, zapatera, zapatero remendón, reparador de calzado, calzado, arreglo de calzado, zapatería, cobbler"
   },
   {
     "nombre": "Cristaleros",

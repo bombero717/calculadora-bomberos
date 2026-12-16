@@ -2685,6 +2685,15 @@ const HUB_PROFESIONES = [
     "alias": "juez, jueza, jueces, juezas, magistrado, magistrada, magistrados, magistradas, juez de instrucción, magistrado del Tribunal Supremo, carrera judicial"
   },
   {
+    "nombre": "Fiscales",
+    "slug": "fiscales",
+    "propia": false,
+    "categoria": "Administración, Gestión y Asesoría",
+    "color": "slate",
+    "cotizacion": "Empleado",
+    "alias": "fiscal, fiscales, abogado fiscal, abogada fiscal, fiscal de sala, carrera fiscal, Ministerio Fiscal"
+  },
+  {
     "nombre": "Letrados de la Administración de Justicia",
     "slug": "letrados-administracion-justicia",
     "propia": false,

@@ -1,0 +1,160 @@
+# Profesiones pendientes de ficha
+
+Lista del usuario, en orden de prioridad (de arriba abajo). Solo la lista: decisiones y recordatorios se hablan en el chat.
+Al publicar una ficha, se quita de aquí. Si al revisar un archivo aparece un oficio sin ficha, se añade. El número indica cuántas quedan contando esa.
+
+- [ ] Planchadores Industriales (planchadoras de tintorería) · 155
+- [ ] Lenceras · 154
+- [ ] Quiosqueros · 153
+- [ ] Puestero de mercado · 152
+- [ ] Comerciante autónomo (tendero) · 151
+- [ ] Vendedores Ambulantes y Feriantes · 150
+- [ ] Vendedores Ambulantes de Comida (food truck) · 149
+- [ ] Operarios de Atracciones de Feria · 148
+- [ ] Mecánicos de Atracciones de Feria · 147
+- [ ] Cajeros de Peaje · 146
+- [ ] Empleado de alquiler de vehículos (rent a car) · 145
+- [ ] Modelo de artista (modelo de pose) · 144
+- [ ] Modelo de moda y publicidad · 143
+- [ ] Heladeros · 142
+- [ ] Operadores de emergencias 112 · 141
+- [ ] Linieros eléctricos · 140
+- [ ] Montadores de muebles · 139
+- [ ] Instaladores de cocinas · 138
+- [ ] Técnicos de Refrigeración Industrial · 137
+- [ ] Técnicos en Inyección de Plásticos · 136
+- [ ] Embaladores y Empaquetadores · 135
+- [ ] Envasadores y Embotelladores · 134
+- [ ] Instaladores de Ventanas y Cerramientos · 133
+- [ ] Instaladores de Toldos · 132
+- [ ] Persianistas · 131
+- [ ] Parquetistas (instaladores de suelos de madera) · 130
+- [ ] Pulidores de Suelos · 129
+- [ ] Instaladores de Suelos Laminados · 128
+- [ ] Controladores de Calidad Industrial · 127
+- [ ] Auditores de Calidad · 126
+- [ ] Ensambladores de Equipos Electrónicos · 125
+- [ ] Montadores de Cableado Eléctrico · 124
+- [ ] Montadores de Cuadros Eléctricos (cuadristas) · 123
+- [ ] Operadores de Preimpresión · 122
+- [ ] Serígrafos · 121
+- [ ] Litógrafos · 120
+- [ ] Maquetadores · 119
+- [ ] Impresores Digitales · 118
+- [ ] Impresores Offset · 117
+- [ ] Estampadores Textiles · 116
+- [ ] Operarios de Reprografía · 115
+- [ ] Jinetes Profesionales · 114
+- [ ] Domadores de Caballos · 113
+- [ ] Mozos de Cuadra · 112
+- [ ] Gestores de Centros Hípicos · 111
+- [ ] Cuidadores de Zoológico · 110
+- [ ] Cuidadores de Animales · 109
+- [ ] Monitores de Zoo · 108
+- [ ] Entrenadores Profesionales de Equipos Deportivos · 107
+- [ ] Entrenadores de Boxeo · 106
+- [ ] Entrenadores de Fútbol · 105
+- [ ] Entrenadores de Golf · 104
+- [ ] Entrenadores de Tenis · 103
+- [ ] Tramoyistas (maquinistas escénicos) · 102
+- [ ] Regidores de Espectáculos · 101
+- [ ] Utilleros · 100
+- [ ] Apuntadores · 99
+- [ ] Ayudantes de Vestuario · 98
+- [ ] Atrezzistas · 97
+- [ ] Ayudantes de Camerino · 96
+- [ ] Operadores de Foco (seguidor) · 95
+- [ ] Técnicos de Escenario · 94
+- [ ] Topógrafos · 93
+- [ ] Cartógrafos · 92
+- [ ] Delegados de protección de datos (DPO) · 91
+- [ ] Administradores concursales · 90
+- [ ] Guía de montaña · 89
+- [ ] Operarios de Carpintería Industrial y del Mueble · 88
+- [ ] Operarios de Fabricación de Palets · 87
+- [ ] Aserradores · 86
+- [ ] Mecánicos de Maquinaria Agrícola e Industrial · 85
+- [ ] Técnicos en Hidráulica y Neumática · 84
+- [ ] Mecánicos de Maquinaria de Obra · 83
+- [ ] Eslingadores (aparejadores de cargas) · 82
+- [ ] Señalistas de Grúa · 81
+- [ ] Queseros (industria láctea) · 80
+- [ ] Almazareros (operarios de almazara) · 79
+- [ ] Destiladores · 78
+- [ ] Molineros · 77
+- [ ] Operarios de Conservera · 76
+- [ ] Operarios de Fábrica de Pasta · 75
+- [ ] Operarios de Tratamiento Térmico de la Leche · 74
+- [ ] Gruista de grúa móvil y de pórtico · 73
+- [ ] Montadores de Aeronaves · 72
+- [ ] Montadores de Material Ferroviario · 71
+- [ ] Analistas de Cuotas de Apuestas · 70
+- [ ] Cantadores de Bingo · 69
+- [ ] Receptores y Corredores de Apuestas · 68
+- [ ] Escultores · 67
+- [ ] Pintores Artistas (pintura artística) · 66
+- [ ] Videoartistas y Artistas Conceptuales · 65
+- [ ] Animadores 3D · 64
+- [ ] Modeladores 3D · 63
+- [ ] Animadores Digitales 2D · 62
+- [ ] Animadores de Stop Motion · 61
+- [ ] Artistas Digitales · 60
+- [ ] Geólogos · 59
+- [ ] Geofísicos · 58
+- [ ] Geoquímicos · 57
+- [ ] Hidrogeólogos · 56
+- [ ] Hidrólogos · 55
+- [ ] Mineralogistas · 54
+- [ ] Oceanógrafos · 53
+- [ ] Paleontólogos · 52
+- [ ] Sismólogos · 51
+- [ ] Conservadores de Museo y Museólogos · 50
+- [ ] Directores de Museos y Centros Culturales · 49
+- [ ] Peluqueros Caninos · 48
+- [ ] Churreros · 47
+- [ ] Herreros / Forjadores · 46
+- [ ] Plegadores de Chapa · 45
+- [ ] Rectificadores de Mecanizado · 44
+- [ ] Mecánicos de Bicicletas · 43
+- [ ] Montadores de Bicicletas · 42
+- [ ] Trabajador de lonja · 41
+- [ ] Ordenanza · 40
+- [ ] Criador canino · 39
+- [ ] Cuidador de mascotas (pet sitter) · 38
+- [ ] Trabajador de protectora de animales · 37
+- [ ] Herrador y recortador de pezuñas · 36
+- [ ] Técnico de inspección industrial (OCA) · 35
+- [ ] Monitor de esquí y snowboard · 34
+- [ ] Piloto de helicóptero · 33
+- [ ] Consignatario de buques · 32
+- [ ] Técnico en documentación sanitaria · 31
+- [ ] Moldeador de fundición · 30
+- [ ] Instalador de aislamientos · 29
+- [ ] Guitarreros · 28
+- [ ] Constructores y Afinadores de Pianos · 27
+- [ ] Organeros · 26
+- [ ] Luthiers · 25
+- [ ] Operador de bomba de hormigón · 24
+- [ ] Aparcacoches (valet parking) · 23
+- [ ] Reponedor de máquinas de vending · 22
+- [ ] Epidemiólogo · 21
+- [ ] Maestro cervecero · 20
+- [ ] Tecnólogo de alimentos · 19
+- [ ] Ingeniero de minas · 18
+- [ ] Analista de investigación de mercados · 17
+- [ ] Vendedor de marketing multinivel · 16
+- [ ] Tester de software (analista QA) · 15
+- [ ] Mediador social · 14
+- [ ] Asesor financiero · 13
+- [ ] Técnico en sistemas de información geográfica (SIG) · 12
+- [ ] Publicistas · 11
+- [ ] Planificadores de Medios (media buyers) · 10
+- [ ] Redactores Publicitarios (copywriters) · 9
+- [ ] Geógrafos · 8
+- [ ] Historiadores · 7
+- [ ] Matemáticos / Estadísticos · 6
+- [ ] Ingeniero químico · 5
+- [ ] Profesores de Conservatorio / Música · 4
+- [ ] Correctores de textos y de estilo · 3
+- [ ] Artistas de circo (payasos, malabaristas, acróbatas) · 2
+- [ ] Magos (ilusionistas) · 1

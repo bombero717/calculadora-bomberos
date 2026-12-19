@@ -6,6 +6,7 @@ El usuario (Salvador Martín, bombero) lo ha pedido con mucho énfasis: **esto s
 **Paso 0 — al empezar**
 1. `git config core.hooksPath .githooks` y `git fetch && git status` (¿estamos al día con origin?).
 2. Leer `docs/decisiones.md` (lo ya decidido: no se replantea) y `docs/estado.md` (qué está pendiente).
+   Y `docs/profesiones-pendientes.md`: la lista de fichas por hacer. Antes de decir que una profesión «ya tiene ficha» o «está por hacer», mirarla ahí y en `hub-profesiones.js`.
 3. Si se va a hacer una ficha: leer `docs/procedimiento-ficha-nueva.md`.
 4. Decir al usuario en una línea qué se va a hacer hoy.
 

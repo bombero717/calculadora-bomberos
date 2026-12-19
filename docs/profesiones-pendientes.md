@@ -3,16 +3,15 @@
 Lista del usuario, en orden de prioridad (de arriba abajo). Solo la lista: decisiones y recordatorios se hablan en el chat.
 Al publicar una ficha, se quita de aquí. Si al revisar un archivo aparece un oficio sin ficha, se añade. El número indica cuántas quedan contando esa.
 
-- [ ] Planchadores Industriales (planchadoras de tintorería) · 155
-- [ ] Lenceras · 154
-- [ ] Quiosqueros · 153
-- [ ] Puestero de mercado · 152
-- [ ] Comerciante autónomo (tendero) · 151
-- [ ] Vendedores Ambulantes y Feriantes · 150
-- [ ] Vendedores Ambulantes de Comida (food truck) · 149
-- [ ] Operarios de Atracciones de Feria · 148
-- [ ] Mecánicos de Atracciones de Feria · 147
-- [ ] Cajeros de Peaje · 146
+- [ ] Planchadores Industriales (planchadoras de tintorería) · 154
+- [ ] Lenceras · 153
+- [ ] Quiosqueros · 152
+- [ ] Puestero de mercado · 151
+- [ ] Comerciante autónomo (tendero) · 150
+- [ ] Vendedores Ambulantes y Feriantes · 149
+- [ ] Vendedores Ambulantes de Comida (food truck) · 148
+- [ ] Operarios de Atracciones de Feria · 147
+- [ ] Mecánicos de Atracciones de Feria · 146
 - [ ] Empleado de alquiler de vehículos (rent a car) · 145
 - [ ] Modelo de artista (modelo de pose) · 144
 - [ ] Modelo de moda y publicidad · 143

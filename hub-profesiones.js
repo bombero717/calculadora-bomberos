@@ -3105,7 +3105,7 @@ const HUB_PROFESIONES = [
     "categoria": "Transporte y Automoción",
     "color": "sky",
     "cotizacion": "Empleado",
-    "alias": "operador de control de peajes, operadora de control de peajes, operador de peaje, operadora de peaje, operador de centro de control de peajes, operador de túnel, operadora de túnel, operador de control de túneles, controlador de túneles, técnico de sala de control de túneles, operador de sala de túneles, operador de autopista de peaje, operador de centro de operaciones de autopista"
+    "alias": "operador de control de peajes, operadora de control de peajes, operador de peaje, operadora de peaje, cajero de peaje, cajera de peaje, operador de centro de control de peajes, operador de túnel, operadora de túnel, operador de control de túneles, controlador de túneles, técnico de sala de control de túneles, operador de sala de túneles, operador de autopista de peaje, operador de centro de operaciones de autopista"
   },
   {
     "nombre": "Bomberos de Aeropuerto (Aena)",

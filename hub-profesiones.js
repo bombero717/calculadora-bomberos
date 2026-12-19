@@ -1785,13 +1785,22 @@ const HUB_PROFESIONES = [
     "alias": "auxiliar de farmacia, mancebo de farmacia, auxiliar de oficina de farmacia, dependiente de parafarmacia, dependienta de farmacia, vendedor de parafarmacia"
   },
   {
+    "nombre": "Asistentes Personales",
+    "slug": "asistentes-personales",
+    "propia": false,
+    "categoria": "Cuidados y Servicio Doméstico",
+    "color": "fuchsia",
+    "cotizacion": "Mixto",
+    "alias": "asistente personal, asistentes personales, asistenta personal, asistencia personal, asistente personal de dependencia, asistente de vida independiente, vida independiente, prestación de asistencia personal, acompañante de persona con discapacidad"
+  },
+  {
     "nombre": "Cuidadores de Mayores",
     "slug": "cuidadores-mayores",
     "propia": false,
     "categoria": "Cuidados y Servicio Doméstico",
     "color": "fuchsia",
     "cotizacion": "Empleado",
-    "alias": "cuidador de mayores, cuidadora de mayores, cuidador de ancianos, cuidadora de ancianos, cuidadora interna, interna, cuidadora externa, cuidador de personas dependientes, asistente personal"
+    "alias": "cuidador de mayores, cuidadora de mayores, cuidador de ancianos, cuidadora de ancianos, cuidadora interna, interna, cuidadora externa, cuidador de personas dependientes"
   },
   {
     "nombre": "Cuidadores No Profesionales",
@@ -1809,7 +1818,7 @@ const HUB_PROFESIONES = [
     "categoria": "Cuidados y Servicio Doméstico",
     "color": "fuchsia",
     "cotizacion": "Empleado",
-    "alias": "auxiliar de ayuda a domicilio, SAD, servicio de ayuda a domicilio, ayuda a domicilio, asistente personal, cuidadora domiciliaria, auxiliar domiciliaria, dependencia, trabajador de asistencia domiciliaria"
+    "alias": "auxiliar de ayuda a domicilio, SAD, servicio de ayuda a domicilio, ayuda a domicilio, cuidadora domiciliaria, auxiliar domiciliaria, dependencia, trabajador de asistencia domiciliaria"
   },
   {
     "nombre": "Niñeras",

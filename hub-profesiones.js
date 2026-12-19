@@ -265,7 +265,7 @@ const HUB_PROFESIONES = [
     "categoria": "Cuidados y Servicio Doméstico",
     "color": "fuchsia",
     "cotizacion": "Empleado",
-    "alias": "limpiadora, limpiador, personal de limpieza, limpieza de edificios, limpieza de oficinas, limpieza de locales, limpiadora de comunidades, limpiadora de escaleras, limpiadora de contratas, limpieza industrial, empleado de lavandería"
+    "alias": "limpiadora, limpiador, personal de limpieza, limpieza de edificios, limpieza de oficinas, limpieza de locales, limpiadora de comunidades, limpiadora de escaleras, limpiadora de contratas, limpieza industrial"
   },
   {
     "nombre": "Comerciales",
@@ -1297,6 +1297,24 @@ const HUB_PROFESIONES = [
     "color": "teal",
     "cotizacion": "Empleado",
     "alias": "conserje, conserja, portero, portera, portero de finca, portero de comunidad, portería, conserje de colegio, conserje de edificio, vivienda de portería, portero de vivienda, finca urbana"
+  },
+  {
+    "nombre": "Empleados de Tintorería y Lavandería",
+    "slug": "tintoreria-lavanderia",
+    "propia": false,
+    "categoria": "Limpieza y Servicios Urbanos",
+    "color": "teal",
+    "cotizacion": "Mixto",
+    "alias": "tintorero, tintorera, tintorería, tintorerías, empleado de tintorería, empleada de tintorería, lavandería, lavandería industrial, empleado de lavandería, empleada de lavandería, operario de lavandería, operaria de lavandería, lavandera, lavandero, limpieza en seco, manchista, desmanchador, lavandería hospitalaria, lavandería hotelera, lavandería autoservicio"
+  },
+  {
+    "nombre": "Planchadores Industriales",
+    "slug": "planchadores-industriales",
+    "propia": false,
+    "categoria": "Limpieza y Servicios Urbanos",
+    "color": "teal",
+    "cotizacion": "Mixto",
+    "alias": "planchador, planchadora, planchadores, planchadoras, planchadora de tintorería, planchador industrial, planchadora industrial, operaria de planchado, calandra, calandrista, operaria de calandra, prensa de planchado, planchado industrial, acabado textil"
   },
   {
     "nombre": "Barrenderos",

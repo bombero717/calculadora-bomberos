@@ -2187,7 +2187,16 @@ const HUB_PROFESIONES = [
     "categoria": "Artesanía y Oficios Tradicionales",
     "color": "amber",
     "cotizacion": "Mixto",
-    "alias": "guarnicionero, albardero, talabartero, guadarnés, monturas, sillas de montar, arreos, lezna, enganche, marroquinería"
+    "alias": "guarnicionero, albardero, talabartero, guadarnés, monturas, sillas de montar, arreos, lezna, enganche"
+  },
+  {
+    "nombre": "Marroquineros",
+    "slug": "marroquineros",
+    "propia": false,
+    "categoria": "Artesanía y Oficios Tradicionales",
+    "color": "amber",
+    "cotizacion": "Mixto",
+    "alias": "marroquinero, marroquinera, marroquineros, marroquineras, marroquinería, artesano de la piel, artesana de la piel, artesanos de la piel, artesano del cuero, artesana del cuero, cortador de piel, cortadora de piel, cosedor de piel, cosedora de piel, bolsero, bolsera, billetero, billetera de piel, taller de marroquinería, fábrica de marroquinería"
   },
   {
     "nombre": "Encuadernadores",
@@ -3822,7 +3831,7 @@ const HUB_PROFESIONES = [
     "nombre": "Curtidores de Piel",
     "slug": "curtidores-piel",
     "propia": false,
-    "alias": "curtidor, curtidores, curtidor de pieles, curtidores de pieles, curtidor de piel, tenería, tenerías, curtiduría, curtidurías, trabajador de tenería, adobador, adobadores, adobo de pieles, industria del cuero, curtido al cromo, curtido vegetal, ribera, pelambre, descarnado, rebajado, bombos de curtido, acabado de pieles, tintado de pieles, marroquinería, peletería",
+    "alias": "curtidor, curtidores, curtidor de pieles, curtidores de pieles, curtidor de piel, tenería, tenerías, curtiduría, curtidurías, trabajador de tenería, adobador, adobadores, adobo de pieles, industria del cuero, curtido al cromo, curtido vegetal, ribera, pelambre, descarnado, rebajado, bombos de curtido, acabado de pieles, tintado de pieles, peletería",
     "categoria": "Industria, Metal y Mantenimiento",
     "color": "zinc",
     "cotizacion": "Empleado"

@@ -1188,7 +1188,7 @@ const HUB_PROFESIONES = [
     "categoria": "Alimentación",
     "color": "yellow",
     "cotizacion": "Mixto",
-    "alias": "carnicero, carnicera, charcutero, charcutera, despiezador, despiece, sala de despiece, industria cárnica, carnicería, mercado de abastos, cortador de carne, operario de preparados cárnicos"
+    "alias": "carnicero, carnicera, charcutero, charcutera, despiezador, despiece, sala de despiece, industria cárnica, carnicería, cortador de carne, operario de preparados cárnicos"
   },
   {
     "nombre": "Pescaderos",
@@ -3625,6 +3625,15 @@ const HUB_PROFESIONES = [
     "slug": "quiosqueros",
     "propia": false,
     "alias": "quiosquero, quiosquera, quiosqueros, quiosco, quiosco de prensa, kiosco, kiosquero, kiosquera, vendedor de prensa, vendedora de prensa, vendedores de prensa, venta de prensa, venta de periódicos, periódicos, revistas, titular de quiosco, dependiente de quiosco",
+    "categoria": "Comercio y Venta",
+    "color": "violet",
+    "cotizacion": "Mixto"
+  },
+  {
+    "nombre": "Puesteros de Mercado",
+    "slug": "puesteros-mercado",
+    "propia": false,
+    "alias": "puestero, puestera, puesteros, puesteras, puestero de mercado, puesto de mercado, puesto en el mercado, mercado municipal, mercado de abastos, plaza de abastos, abastos, comerciante de abastos, comerciante de mercado, vendedor de mercado, vendedora de mercado, placero, placera, titular de puesto, concesión de puesto",
     "categoria": "Comercio y Venta",
     "color": "violet",
     "cotizacion": "Mixto"

@@ -3,7 +3,6 @@
 Lista del usuario, en orden de prioridad (de arriba abajo). Solo la lista: decisiones y recordatorios se hablan en el chat.
 Al publicar una ficha, se quita de aquí. Si al revisar un archivo aparece un oficio sin ficha, se añade. El número indica cuántas quedan contando esa.
 
-- [ ] Empleado de alquiler de vehículos (rent a car) · 145
 - [ ] Modelo de artista (modelo de pose) · 144
 - [ ] Modelo de moda y publicidad · 143
 - [ ] Heladeros · 142

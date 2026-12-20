@@ -340,6 +340,15 @@ const HUB_PROFESIONES = [
     "alias": "empleado de gasolinera, empleada de gasolinera, empleados de gasolinera, gasolinero, gasolinera, gasolineros, expendedor de combustible, expendedora de combustible, expendedor de gasolina, vendedor expendedor, vendedora expendedora, empleado de estación de servicio, trabajador de estación de servicio, estación de servicio"
   },
   {
+    "nombre": "Empleados de Rent a Car",
+    "slug": "empleados-rent-a-car",
+    "propia": false,
+    "categoria": "Transporte y Automoción",
+    "color": "sky",
+    "cotizacion": "Empleado",
+    "alias": "rent a car, alquiler de coches, alquiler de vehículos, empleado de rent a car, empleada de rent a car, agente de rent a car, agente de mostrador de alquiler de coches, agente de alquiler de vehículos, recepción de vehículos, verificador de flota, preparador de flota, mozo de flota, jockey de flota, personal de alquiler de automóviles"
+  },
+  {
     "nombre": "Empleados de Comida Rápida",
     "slug": "empleados-comida-rapida",
     "propia": false,

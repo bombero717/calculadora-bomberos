@@ -2010,6 +2010,15 @@ const HUB_PROFESIONES = [
     "alias": "DJ, DJs, dj, pinchadiscos, pinchadiscos de discoteca, disc jockey, disc-jockey, discjockey, dj de discoteca, dj de bodas, dj de festivales, dj de eventos, productor de música electrónica, música electrónica, sala de fiestas"
   },
   {
+    "nombre": "Modelos de Artista y de Pose",
+    "slug": "modelos-artista",
+    "propia": false,
+    "categoria": "Audiovisual, Medios y Creativo",
+    "color": "purple",
+    "cotizacion": "Mixto",
+    "alias": "modelo de artista, modelos de artista, modelo de pose, modelos de pose, modelo vivo, modelo de desnudo, modelo de bellas artes, modelo de dibujo, modelo de academia, modelo de escultura, modelo para pintores, posar para artistas"
+  },
+  {
     "nombre": "Iluminadores",
     "slug": "iluminadores",
     "propia": false,

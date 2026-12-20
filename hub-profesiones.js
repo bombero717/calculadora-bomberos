@@ -1317,6 +1317,15 @@ const HUB_PROFESIONES = [
     "alias": "planchador, planchadora, planchadores, planchadoras, planchadora de tintorería, planchador industrial, planchadora industrial, operaria de planchado, calandra, calandrista, operaria de calandra, prensa de planchado, planchado industrial, acabado textil"
   },
   {
+    "nombre": "Lenceras y Operarias de Lencería",
+    "slug": "lenceras",
+    "propia": false,
+    "categoria": "Limpieza y Servicios Urbanos",
+    "color": "teal",
+    "cotizacion": "Mixto",
+    "alias": "lencera, lenceras, lencero, lenceros, operaria de lencería, operario de lencería, lencería, lencería hotelera, lencería de hotel, lencería hospitalaria, lencería de hospital, lencería de residencia, ropa blanca, ropería, costurera de lencería, corsetera, corseteras, corsetería, confección de lencería, lencería y corsetería"
+  },
+  {
     "nombre": "Barrenderos",
     "slug": "barrenderos",
     "propia": false,

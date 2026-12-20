@@ -2019,6 +2019,15 @@ const HUB_PROFESIONES = [
     "alias": "modelo de artista, modelos de artista, modelo de pose, modelos de pose, modelo vivo, modelo de desnudo, modelo de bellas artes, modelo de dibujo, modelo de academia, modelo de escultura, modelo para pintores, posar para artistas"
   },
   {
+    "nombre": "Modelos de Moda y Publicidad",
+    "slug": "modelos-moda-publicidad",
+    "propia": false,
+    "categoria": "Audiovisual, Medios y Creativo",
+    "color": "purple",
+    "cotizacion": "Mixto",
+    "alias": "modelo, modelos, modelo de moda, modelo de publicidad, modelo de pasarela, modelo publicitario, modelo publicitaria, modelo de fotografía, modelo de catálogo, maniquí, top model, modelaje, modelo de fitting, modelo comercial"
+  },
+  {
     "nombre": "Iluminadores",
     "slug": "iluminadores",
     "propia": false,

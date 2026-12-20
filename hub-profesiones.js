@@ -1686,6 +1686,15 @@ const HUB_PROFESIONES = [
     "alias": "montador de estructuras, montador mecánico, tubero industrial, instalador de maquinaria, montador de plantas"
   },
   {
+    "nombre": "Operarios y Mecánicos de Atracciones de Feria",
+    "slug": "operarios-mecanicos-atracciones",
+    "propia": false,
+    "categoria": "Industria, Metal y Mantenimiento",
+    "color": "zinc",
+    "cotizacion": "Empleado",
+    "alias": "operario de atracciones, operaria de atracciones, operarios de atracciones, mecánico de atracciones, mecánicos de atracciones, montador de atracciones, montadores de atracciones, atracciones de feria, atracción de feria, parque de atracciones, mecánico de feria, operario de feria, coches de choque, autochoques, noria, mantenimiento de atracciones, taquillero de feria"
+  },
+  {
     "nombre": "Reparadores de Electrodomésticos",
     "slug": "reparadores-electrodomesticos",
     "propia": false,

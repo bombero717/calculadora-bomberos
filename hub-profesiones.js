@@ -2532,6 +2532,15 @@ const HUB_PROFESIONES = [
     "alias": "repostero, repostera, pastelero, pastelera, pastelería, repostería, obrador de pastelería, pastelería artesanal, chocolatero, panadero y pastelero, cake designer, confitero, tartas, chef de pastelería"
   },
   {
+    "nombre": "Heladeros",
+    "slug": "heladeros",
+    "propia": false,
+    "categoria": "Alimentación",
+    "color": "yellow",
+    "cotizacion": "Mixto",
+    "alias": "heladero, heladera, heladeros, heladeras, maestro heladero, maestra heladera, heladería, heladería artesanal, artesano heladero, elaborador de helados, dependiente de heladería, obrador de helados, fábrica de helados, helados"
+  },
+  {
     "nombre": "Maquilladores",
     "slug": "maquilladores",
     "propia": false,

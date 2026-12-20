@@ -3639,6 +3639,15 @@ const HUB_PROFESIONES = [
     "cotizacion": "Mixto"
   },
   {
+    "nombre": "Comerciantes Autónomos y Tenderos",
+    "slug": "comerciantes-autonomos",
+    "propia": false,
+    "alias": "comerciante, comerciantes, comerciante autónomo, comerciante autónoma, tendero, tendera, tenderos, tienda de barrio, pequeño comercio, comercio de barrio, comercio de proximidad, comercio tradicional, ultramarinos, colmado, detallista, minorista, titular de tienda, dueño de tienda, dueña de tienda",
+    "categoria": "Comercio y Venta",
+    "color": "violet",
+    "cotizacion": "Autónomo"
+  },
+  {
     "nombre": "Jefes de Sala de Juegos",
     "slug": "jefes-sala-juegos",
     "propia": false,

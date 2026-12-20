@@ -3,7 +3,6 @@
 Lista del usuario, en orden de prioridad (de arriba abajo). Solo la lista: decisiones y recordatorios se hablan en el chat.
 Al publicar una ficha, se quita de aquí. Si al revisar un archivo aparece un oficio sin ficha, se añade. El número indica cuántas quedan contando esa.
 
-- [ ] Vendedores Ambulantes y Feriantes · 149
 - [ ] Vendedores Ambulantes de Comida (food truck) · 148
 - [ ] Operarios de Atracciones de Feria · 147
 - [ ] Mecánicos de Atracciones de Feria · 146

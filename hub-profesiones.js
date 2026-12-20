@@ -3648,6 +3648,15 @@ const HUB_PROFESIONES = [
     "cotizacion": "Autónomo"
   },
   {
+    "nombre": "Vendedores Ambulantes y Feriantes",
+    "slug": "vendedores-ambulantes-feriantes",
+    "propia": false,
+    "alias": "vendedor ambulante, vendedora ambulante, vendedores ambulantes, venta ambulante, venta no sedentaria, ambulante, mercadillo, mercadillos, vendedor de mercadillo, mercadillero, mercadillera, rastro, feriante, feriantes, feria, ferias, puesto de feria, caseta de feria, tómbola, tombolero, caseta de tiro, atracción de feria, titular de atracción, venta itinerante",
+    "categoria": "Comercio y Venta",
+    "color": "violet",
+    "cotizacion": "Mixto"
+  },
+  {
     "nombre": "Jefes de Sala de Juegos",
     "slug": "jefes-sala-juegos",
     "propia": false,

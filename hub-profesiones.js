@@ -349,6 +349,15 @@ const HUB_PROFESIONES = [
     "alias": "empleado de comida rápida, empleada de comida rápida, empleados de comida rápida, trabajador de comida rápida, empleado de hamburguesería, empleada de hamburguesería, empleado de pizzería, dependiente de comida rápida, cocinero de comida rápida, empleado de fast food, crew de restaurante"
   },
   {
+    "nombre": "Food Truck y Venta Ambulante de Comida",
+    "slug": "food-truck",
+    "propia": false,
+    "categoria": "Hostelería y Turismo",
+    "color": "rose",
+    "cotizacion": "Mixto",
+    "alias": "food truck, food trucks, foodtruck, gastroneta, gastronetas, caravana de comida, furgoneta de comida, remolque de comida, cocina móvil, hostelería itinerante, venta ambulante de comida, vendedor ambulante de comida, puesto de comida ambulante, churrero, churrera, churrería ambulante, bocatería ambulante"
+  },
+  {
     "nombre": "Cocineros",
     "slug": "cocineros",
     "propia": false,

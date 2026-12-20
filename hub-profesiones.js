@@ -3621,6 +3621,15 @@ const HUB_PROFESIONES = [
     "cotizacion": "Mixto"
   },
   {
+    "nombre": "Quiosqueros y Vendedores de Prensa",
+    "slug": "quiosqueros",
+    "propia": false,
+    "alias": "quiosquero, quiosquera, quiosqueros, quiosco, quiosco de prensa, kiosco, kiosquero, kiosquera, vendedor de prensa, vendedora de prensa, vendedores de prensa, venta de prensa, venta de periódicos, periódicos, revistas, titular de quiosco, dependiente de quiosco",
+    "categoria": "Comercio y Venta",
+    "color": "violet",
+    "cotizacion": "Mixto"
+  },
+  {
     "nombre": "Jefes de Sala de Juegos",
     "slug": "jefes-sala-juegos",
     "propia": false,

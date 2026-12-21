@@ -3198,6 +3198,15 @@ const HUB_PROFESIONES = [
     "alias": "bombero de aeropuerto, bomberos de aeropuerto, bombero de Aena, bomberos de Aena, bombero aeroportuario, bomberos aeroportuarios, bombero Aena, Aena bomberos, bomberos del aeropuerto, bombero del aeropuerto, SEI aeropuerto, SSEI, servicio de extinción de incendios de aeropuerto, servicio de salvamento y extinción de incendios, extinción de incendios en aeropuertos, bombero de pista, retén de pista, bombero de Barajas, bombero de El Prat, rescate de aeronaves"
   },
   {
+    "nombre": "Operadores del 112",
+    "slug": "operadores-112",
+    "propia": false,
+    "categoria": "Seguridad y Vigilancia",
+    "color": "stone",
+    "cotizacion": "Empleado",
+    "alias": "operador del 112, operadora del 112, operadores del 112, operador de emergencias, operadora de emergencias, gestor de emergencias 112, gestora de emergencias 112, gestor de emergencias, operador de demanda, teleoperador de emergencias, teleoperadora de emergencias, técnico de sala 112, jefe de sala 112, centro 112, centro de coordinación de emergencias, sala de emergencias, 112"
+  },
+  {
     "nombre": "Pilotos de Drones",
     "slug": "pilotos-drones",
     "propia": false,

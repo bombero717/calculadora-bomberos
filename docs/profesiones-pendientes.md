@@ -3,7 +3,6 @@
 Lista del usuario, en orden de prioridad (de arriba abajo). Solo la lista: decisiones y recordatorios se hablan en el chat.
 Al publicar una ficha, se quita de aquí. Si al revisar un archivo aparece un oficio sin ficha, se añade. El número indica cuántas quedan contando esa.
 
-- [ ] Operadores del 112 (gestores de emergencias) · 141
 - [ ] Linieros eléctricos · 140
 - [ ] Montadores de muebles · 139
 - [ ] Instaladores de cocinas · 138

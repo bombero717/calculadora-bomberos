@@ -194,4 +194,4 @@
 - Conversaciones cortas (una por bloque de trabajo o por jornada); empezar con la skill `/web` o con la frase de arranque de `CLAUDE.md`. Reglas de guardado en `que-se-guarda.md`.
 - **Logos apaisados (30-11-2026):** caja del logo ensanchada en las 24 fichas con logo apaisado (ancho/alto > 1,25). Para fichas nuevas: `python3 logo-ancho.py <carpeta>` (anotado en el procedimiento y en decisiones).
 
-- **Investigado (21-12-2026):** las ~25 fichas que dicen que el despido por ineptitud abre la anticipada involuntaria están BIEN (desde 2022). No tocar: la STS 304/2024 aplicó el texto anterior a la Ley 21/2021.
+- **Investigado (21-12-2026):** las ~25 fichas que dicen que el despido por ineptitud abre la anticipada involuntaria están BIEN (desde 2022). No tocar: la STS 304/2024 aplicó el texto anterior a la Ley 21/2021. PDF en `/documentos/sentencia-ts-304-2024-ineptitud-jubilacion-anticipada.pdf` (propiedades puestas), enlazado desde `/normativa.html` (art. 207) y linieros.

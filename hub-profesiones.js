@@ -295,6 +295,15 @@ const HUB_PROFESIONES = [
     "alias": "camareros, camareras, camarero, camarera, hostelería, bar, ayudante de camarero"
   },
   {
+    "nombre": "Linieros Eléctricos",
+    "slug": "linieros-electricos",
+    "propia": false,
+    "categoria": "Industria, Metal y Mantenimiento",
+    "color": "zinc",
+    "cotizacion": "Empleado",
+    "alias": "liniero, liniera, linieros, linero, lineros, liniero eléctrico, montador de líneas eléctricas, montadores de líneas, oficial de líneas eléctricas, liniero de alta tensión, operario de alta tensión, montador de redes eléctricas, trabajos en tensión, operario de líneas aéreas, electricista de líneas"
+  },
+  {
     "nombre": "Operadores del Sistema Eléctrico",
     "slug": "operadores-sistema-electrico",
     "propia": false,

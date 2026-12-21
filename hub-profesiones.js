@@ -1002,6 +1002,15 @@ const HUB_PROFESIONES = [
     "alias": "peón, peón de obra, peón de albañil, peón ordinario, peón especialista, peón de construcción, ayudante de obra, peonaje, peón de obra pública, obrero de construcción civil, obrero de la construcción"
   },
   {
+    "nombre": "Montadores de Muebles",
+    "slug": "montadores-muebles",
+    "propia": false,
+    "categoria": "Construcción y Reformas",
+    "color": "orange",
+    "cotizacion": "Mixto",
+    "alias": "montador de muebles, montadora de muebles, montadores de muebles, instalador de muebles, instaladores de muebles, montador de cocinas, montador de armarios, montador de mobiliario, instalador de mobiliario, montador de mobiliario comercial, montaje de muebles, montador-transportista de muebles"
+  },
+  {
     "nombre": "Carpinteros",
     "slug": "carpinteros",
     "propia": false,

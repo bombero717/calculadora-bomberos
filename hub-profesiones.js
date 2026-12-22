@@ -313,6 +313,15 @@ const HUB_PROFESIONES = [
     "alias": "frigorista, frigoristas, frigorista industrial, frigorista naval, técnico frigorista, instalador frigorista, técnico de frío, frío industrial, cámaras frigoríficas, refrigeración industrial, mantenedor de frío industrial, amoniaco, torres de refrigeración"
   },
   {
+    "nombre": "Envasadores y Embotelladores",
+    "slug": "envasadores-embotelladores",
+    "propia": false,
+    "categoria": "Industria, Metal y Mantenimiento",
+    "color": "zinc",
+    "cotizacion": "Empleado",
+    "alias": "envasador, envasadora, embotellador, embotelladora, operario de envasado, operaria de envasado, línea de embotellado, llenadora, etiquetadora, planta embotelladora"
+  },
+  {
     "nombre": "Embaladores y Empaquetadores",
     "slug": "embaladores-empaquetadores",
     "propia": false,

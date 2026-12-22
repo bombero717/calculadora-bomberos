@@ -149,6 +149,7 @@
 <script src="/hub-profesiones.js?v=ad251950" defer></script>
 <script src="/asistente-ia.js?v=38abfd96" defer></script>
 <script src="/cuenta-atras-menu.js?v=5" data-fechas="earliestDate,fullPensionDate" defer></script>
+<script src="/informe-pdf.js?v=4" defer></script>
 <script>
     (function () {
         const menuBtn = document.getElementById('menuBtn');
@@ -371,7 +372,7 @@
 
                     <div id="daysInputGroup">
                         <label class="block text-sm font-semibold text-slate-600 mb-1">
-                            Días Totales Cotizados en TGSS
+                            Días cotizados (vienen en tu vida laboral)
                         </label>
                         <input type="number" id="totalDaysTGSS" min="0" max="25000" placeholder="Ej: 11200"
                             class="w-full px-3 py-1.5 border border-slate-300 rounded-lg focus:ring-2 focus:ring-blue-500 outline-none text-slate-900 font-bold text-lg">
@@ -423,6 +424,17 @@
                     <span id="calculoStatusText">Rellena todos los datos para ver tu resultado</span>
                 </div>
 
+                <!-- Solo en móvil: allí el resultado queda debajo y no se ve al terminar de rellenar -->
+                <div id="resumenMovil" class="hidden md:hidden w-full rounded-xl border-2 py-3 px-2 text-center" aria-live="polite">
+                    <p id="resumenIntro" class="text-lg font-semibold text-slate-900"></p>
+                    <p id="resumenFecha" class="font-black tracking-tight text-emerald-700 leading-tight" style="font-size:clamp(1.15rem,5.7vw,2rem);white-space:nowrap"></p>
+                    <p id="resumenEdad" class="text-lg text-slate-700"></p>
+                    <button type="button" onclick="verResultado()" class="mt-3 w-full inline-flex items-center justify-center gap-2 bg-emerald-700 text-white text-lg font-bold py-3 px-3 rounded-xl">
+                        Ver el resultado completo
+                        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3.6" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 8l8 8 8-8"/></svg>
+                    </button>
+                </div>
+
                 <button type="button" id="pdfButtonMobile" onclick="openPdfModal()" class="hidden md:hidden w-full items-center justify-center gap-2 bg-blue-600 hover:bg-blue-700 text-white text-base font-bold py-3 rounded-xl transition-all shadow-md">
                     <i class="fa-solid fa-file-pdf"></i> Generar Informe PDF
                 </button>
@@ -445,7 +457,7 @@
             </div>
 
             <!-- Contenedor con Resultados -->
-            <div id="resultsWrapper" class="hidden space-y-4">
+            <div id="resultsWrapper" class="hidden space-y-4" style="scroll-margin-top:1rem">
 
                 <!-- ENCABEZADO DE INFORME IMPRESO / PDF -->
                 <div class="hidden print:block border-b-2 border-slate-900 pb-3 mb-4">
@@ -549,10 +561,10 @@
                             <span id="antVolAge" class="text-base font-bold text-slate-600">-- años y -- meses</span>
                         </div>
                     </div>
-                    <p class="text-base text-slate-600 mb-3 leading-relaxed">Disponible para cualquier trabajador con al menos 35 años cotizados, hasta 24 meses antes de tu edad ordinaria. No requiere haber sido mosso d'esquadra. <strong class="text-slate-800">Atención:</strong> la ley exige además que el importe resultante de la pensión sea superior a la pensión mínima vigente (art. 208.1.c LGSS), dato no verificable en este simulador.</p>
+                    <p class="text-base text-slate-600 mb-3 leading-relaxed">Disponible para cualquier trabajador con al menos 35 años cotizados, hasta 24 meses antes de tu edad ordinaria.<span class="si-cabe"> No requiere haber sido mosso d'esquadra.</span> <strong class="text-slate-800">Atención:</strong> la ley exige además que el importe resultante de la pensión sea superior a la pensión mínima vigente (art. 208.1.c LGSS), dato no verificable en este simulador.</p>
                     <div class="grid grid-cols-2 gap-2 text-base bg-slate-50 p-3 rounded-xl border border-slate-100">
-                        <div><span class="text-slate-500">Meses de anticipo:</span> <strong id="antVolMeses" class="text-slate-800">--</strong></div>
-                        <div><span class="text-slate-500">Tramo de cotización:</span> <strong id="antVolTramo" class="text-slate-800">--</strong></div>
+                        <div class="col-span-2"><span class="text-slate-500">Meses de anticipo:</span> <strong id="antVolMeses" class="text-slate-800">--</strong></div>
+                        <div class="col-span-2"><span class="text-slate-500">Años cotizados ese día:</span> <strong id="antVolTramo" class="text-slate-800">--</strong></div>
                         <div class="col-span-2 border-t border-slate-200/60 pt-1 mt-0.5"><span class="text-slate-500">Reducción sobre la pensión:</span> <strong id="antVolReduccion" class="text-red-700 font-bold">--</strong></div>
                     </div>
                 </div>
@@ -571,12 +583,12 @@
                     </div>
                     <p class="text-base text-slate-600 mb-3 leading-relaxed">Requiere 33 años cotizados, hasta 48 meses antes de tu edad ordinaria. Solo aplica si el cese es por causa no voluntaria (despido, ERE...). Es para contratos laborales: a los funcionarios de carrera no les afecta.</p>
                     <div class="grid grid-cols-2 gap-2 text-base bg-slate-50 p-3 rounded-xl border border-slate-100">
-                        <div><span class="text-slate-500">Meses de anticipo:</span> <strong id="antInvolMeses" class="text-slate-800">--</strong></div>
-                        <div><span class="text-slate-500">Tramo de cotización:</span> <strong id="antInvolTramo" class="text-slate-800">--</strong></div>
+                        <div class="col-span-2"><span class="text-slate-500">Meses de anticipo:</span> <strong id="antInvolMeses" class="text-slate-800">--</strong></div>
+                        <div class="col-span-2"><span class="text-slate-500">Años cotizados ese día:</span> <strong id="antInvolTramo" class="text-slate-800">--</strong></div>
                         <div class="col-span-2 border-t border-slate-200/60 pt-1 mt-0.5"><span class="text-slate-500">Reducción sobre la pensión:</span> <strong id="antInvolReduccion" class="text-red-700 font-bold">--</strong></div>
                     </div>
                     <div class="mt-3 bg-amber-50 border border-amber-200 rounded-xl p-3 text-sm text-amber-900 leading-relaxed">
-                        <strong>Requisito adicional no verificable aquí:</strong> exige además estar inscrito como demandante de empleo al menos 6 meses antes de solicitarla. Esta calculadora solo comprueba edad y años cotizados.
+                        <strong>Requisito adicional no verificable aquí:</strong> exige además estar inscrito como demandante de empleo al menos 6 meses antes de solicitarla.<span class="si-cabe"> Esta calculadora solo comprueba edad y años cotizados.</span>
                     </div>
                 </div>
 
@@ -601,9 +613,9 @@
                 <!-- NOTA EXPLICATIVA SOBRE CÓMPUTO LEGAL -->
                 <div class="p-3 bg-slate-100 rounded-xl text-base text-slate-500 leading-normal border border-slate-200">
                     <p><strong>Criterio Legal Aplicado:</strong> El adelanto de edad está sujeto al límite de 59 años (con 35 años o más de servicio activo) o 60 años en caso contrario. La rebaja que usas es el tiempo que de verdad adelantas sobre la edad ordinaria. A efectos del porcentaje de pensión (D.A. 20ª bis LGSS), únicamente la reducción efectivamente disfrutada se computa como cotizada para determinar el porcentaje aplicable a la Base Reguladora — nunca para alcanzar el mínimo genérico de 15 años de cotización real exigido para causar derecho a cualquier pensión.</p>
-                    <p id="printContinueWarning" class="hidden mt-2 text-violet-800"><strong>Aviso:</strong> En esta simulación no se proyecta servicio futuro en el Cuerpo, al no tener marcada esa opción. Si se ha marcado «otra profesión», sí se sigue proyectando cotización general futura; si no se ha marcado ninguna casilla, tampoco se proyecta cotización futura de ningún tipo. La ley solo mantiene la rebaja de edad a quien deja el Cuerpo con la edad rebajada ya cumplida (disposición adicional 20.ª bis de la LGSS); si no, el resultado sale con la edad ordinaria.</p>
+                    <p id="printContinueWarning" class="hidden mt-2 text-violet-800"><strong>Aviso:</strong> En esta simulación no se proyecta servicio futuro en el Cuerpo, al no tener marcada esa opción.<span class="si-cabe"> Si se ha marcado «otra profesión», sí se sigue proyectando cotización general futura; si no se ha marcado ninguna casilla, tampoco se proyecta cotización futura de ningún tipo.</span> La ley solo mantiene la rebaja de edad a quien deja el Cuerpo con la edad rebajada ya cumplida (disposición adicional 20.ª bis de la LGSS); si no, el resultado sale con la edad ordinaria.</p>
                     <p class="mt-2"><strong>Importante:</strong> los resultados de esta calculadora son orientativos y no sustituyen el reconocimiento oficial de la Seguridad Social. La situación de cada trabajador puede depender de circunstancias que no puedan reproducirse completamente mediante una herramienta de simulación.</p>
-                    <p class="mt-2"><strong>Jubilación demorada:</strong> si en el futuro decide no aplicar la reducción y prolongar su actividad más allá de la edad ordinaria, existe el complemento por demora del art. 210.2 LGSS, que esta simulación no contempla. Más información en <a href="/mossos-desquadra/preguntas-frecuentes.html" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">Preguntas Frecuentes</a>.</p>
+                    <p class="si-cabe mt-2"><strong>Jubilación demorada:</strong> si en el futuro decide no aplicar la reducción y prolongar su actividad más allá de la edad ordinaria, existe el complemento por demora del art. 210.2 LGSS, que esta simulación no contempla.<span class="no-print"> Más información en <a href="/mossos-desquadra/preguntas-frecuentes.html" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">Preguntas Frecuentes</a>.</span></p>
                 </div>
 
                 <div class="no-print text-center text-base text-slate-600">
@@ -782,20 +794,34 @@
             modal.classList.remove('flex');
         }
 
+        // Datos de la primera hoja del informe PDF (lo monta /informe-pdf.js con lo que ya se ve en pantalla).
+        window.INFORME = {
+            titulo: 'Informe de jubilación de los Mossos d’Esquadra',
+            subtitulo: 'Con el coeficiente reductor de la D.A. 20.ª bis de la LGSS',
+            de: 'de los Mossos d’Esquadra',
+            imagen: '/mossos-desquadra/logo.svg',
+            datos: function () {
+                const v = id => document.getElementById(id).value;
+                const nacimiento = formatDate(new Date(v('birthDate') + 'T00:00:00'));
+                const conIngreso = corpInputMode === 'entry' && v('corpEntryDate');
+                const mesesCuerpo = getFirefighterInputMonths();
+                const dias = parseInt(v('totalDaysTGSS')) || 0;
+                const cotizado = fmtAnios(getInputMonths());
+                return [
+                    ['Titular', v('pdfNameInput').trim(), v('pdfNameInput').trim().length > 24],
+                    ['Servicio', v('pdfServiceInput').trim(), v('pdfServiceInput').trim().length > 24],
+                    ['Fecha de nacimiento', nacimiento],
+                    conIngreso ? ['Ingreso en los Mossos', formatDate(new Date(v('corpEntryDate') + 'T00:00:00'))] : ['Tiempo en los Mossos', fmtAnios(mesesCuerpo)],
+                    ['Cotizado hasta hoy', cotizado + (inputMode === 'days' ? ' (' + dias.toLocaleString('es-ES') + ' días)' : ''), true],
+                    ['Hasta jubilarte', document.getElementById('continueActive').checked ? 'sigues en los Mossos'
+                        : document.getElementById('continueOtherJob').checked ? 'sigues cotizando en otra profesión'
+                        : 'no se cuenta cotización futura', true]
+                ];
+            }
+        };
+
         function triggerPdfPrint() {
-            const pdfName = document.getElementById('pdfNameInput').value.trim() || 'Titular de la Simulación';
-            const pdfService = document.getElementById('pdfServiceInput').value.trim() || "Mossos d'Esquadra";
-            const birthDateVal = document.getElementById('birthDate').value;
-            const birthDate = new Date(birthDateVal + 'T00:00:00');
-            const today = new Date();
-
-            document.getElementById('printHeaderMeta').innerHTML = `
-                <span><strong>Titular:</strong> ${escapeHtml(pdfName)}</span>
-                <span><strong>Servicio:</strong> ${escapeHtml(pdfService)}</span>
-                <span><strong>Fecha Nac.:</strong> ${formatDate(birthDate)}</span>
-                <span><strong>Emisión:</strong> ${formatDate(today)}</span>
-            `;
-
+            montarInforme();
             closePdfModal();
             setTimeout(() => window.print(), 200);
         }
@@ -1238,6 +1264,58 @@
             statusBoxVacio.className = 'w-full flex items-center justify-center gap-2 bg-slate-100 text-slate-600 text-base font-bold py-3 rounded-xl border-2 border-dashed border-slate-300 transition-all';
             statusBoxVacio.querySelector('i').className = 'fa-solid fa-circle-notch';
             document.getElementById('calculoStatusText').innerText = 'Rellena todos los datos para ver tu resultado';
+            document.getElementById('resumenMovil').classList.add('hidden');
+            if (title.startsWith('Revisa')) {
+                statusBoxVacio.className = 'w-full flex items-center justify-center gap-2 bg-amber-50 text-amber-900 text-base font-bold py-3 px-3 rounded-xl border-2 border-amber-300 transition-all';
+                statusBoxVacio.querySelector('i').className = 'fa-solid fa-circle-exclamation';
+                document.getElementById('calculoStatusText').innerText = text;
+            }
+        }
+
+        // Resumen que se ve en el móvil bajo las casillas. No calcula nada: repite la
+        // fecha y la edad que ya salen en «Jubilación MÁS TEMPRANA Posible».
+        function pintarResumen(fecha, edad, hoy, llegaA15, sinRebaja) {
+            // Sin el tiempo en el cuerpo no hay rebaja: se avisa en lugar de dar una fecha que no es la suya.
+            const conTiempo = corpInputMode === 'entry'
+                ? !!document.getElementById('corpEntryDate').value
+                : ['corpYears', 'corpMonths', 'corpDays'].some(id => (parseInt(document.getElementById(id).value) || 0) > 0);
+            const MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+            const caja = document.getElementById('resumenMovil');
+            const poner = (id, t) => { const e = document.getElementById(id); e.innerText = t; e.classList.toggle('hidden', !t); };
+            const partes = [[edad.years, 'año', 'años'], [edad.months, 'mes', 'meses'], [edad.days, 'día', 'días']]
+                .filter(p => p[0] > 0).map(p => p[0] + ' ' + (p[0] === 1 ? p[1] : p[2]));
+            const conEdad = 'con ' + (partes.length > 1 ? partes.slice(0, -1).join(', ') + ' y ' + partes[partes.length - 1] : partes[0]);
+            if (!llegaA15) {
+                poner('resumenIntro', 'Con estos datos no llegas a los 15 años cotizados que hacen falta para cobrar la pensión.');
+                poner('resumenFecha', '');
+                poner('resumenEdad', '');
+            } else if (!conTiempo) {
+                poner('resumenIntro', 'Falta tu tiempo en los Mossos: sin él no se cuenta la rebaja de edad.');
+                poner('resumenFecha', '');
+                poner('resumenEdad', '');
+            } else if (sinRebaja) {
+                poner('resumenIntro', sinRebaja + (fecha <= hoy ? ' Por tu edad,' : ' Te jubilas el'));
+                poner('resumenFecha', fecha <= hoy ? 'ya puedes jubilarte' : fecha.getDate() + ' de ' + MESES[fecha.getMonth()] + ' de ' + fecha.getFullYear());
+                poner('resumenEdad', conEdad);
+            } else if (fecha <= hoy) {
+                poner('resumenIntro', 'En los Mossos,');
+                poner('resumenFecha', 'ya puedes jubilarte');
+                poner('resumenEdad', conEdad);
+            } else {
+                poner('resumenIntro', 'En los Mossos, puedes jubilarte desde el');
+                poner('resumenFecha', fecha.getDate() + ' de ' + MESES[fecha.getMonth()] + ' de ' + fecha.getFullYear());
+                poner('resumenEdad', conEdad);
+            }
+            caja.className = 'md:hidden w-full rounded-xl border-2 py-3 px-2 text-center ' + (llegaA15 && conTiempo && !sinRebaja ? 'bg-emerald-50 border-emerald-300' : 'bg-amber-50 border-amber-300');
+            document.getElementById('resumenFecha').style.color = sinRebaja ? '#78350f' : '';
+            // En el móvil, el resumen ocupa el sitio de «Datos completos».
+            document.getElementById('calculoStatusBox').classList.remove('flex');
+            document.getElementById('calculoStatusBox').classList.add('hidden', 'md:flex');
+        }
+
+        function verResultado() {
+            const suave = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            document.getElementById('resultsWrapper').scrollIntoView({ behavior: suave ? 'smooth' : 'auto', block: 'start' });
         }
 
         // Avisos por datos imposibles: se comprueban antes de calcular.
@@ -1452,6 +1530,8 @@
 
                 document.getElementById('earliestBaseOrd').innerText =
                     earliest.ordinaryRule.label;
+                pintarResumen(earliest.accessDate, age, calcDate, earliest.meetsGenericCarencia,
+                    earliest.conservaRebaja ? '' : 'Si dejas el Cuerpo antes de tiempo, pierdes la rebaja.');
             }
 
             // RESULTADO 2: JUBILACIÓN CON EL 100 %
@@ -1532,7 +1612,7 @@
                 birthDate, calcDate, initialRealMonths, continueActive, 'involuntaria'
             );
 
-            const tramoLabels = ['A (<38a6m)', 'B (38a6m-41a6m)', 'C (41a6m-44a6m)', 'D (≥44a6m)'];
+            const tramoLabels = ['menos de 38 años y 6 meses', 'entre 38 años y 6 meses y menos de 41 años y 6 meses', 'entre 41 años y 6 meses y menos de 44 años y 6 meses', '44 años y 6 meses o más'];
 
             // Solo mostramos la tarjeta completa de cada vía general si de
             // verdad da una fecha MEJOR (más temprana) que el propio

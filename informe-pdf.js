@@ -1,22 +1,21 @@
 /* Informe PDF de las calculadoras: una o dos hojas A4 llenas, con cabecera, datos utilizados, resultado, notas y franja final.
    Copia lo que ya se ve en #resultsWrapper (no calcula nada) y solo aparece al imprimir.
    Cada página define window.INFORME = { titulo, subtitulo, imagen, datos() }.
-   La letra se ajusta sola (de 18 a 13 px) para que cada hoja quede llena sin pasarse; medidas del iPhone: 644 × 881 px. */
+   La letra se ajusta sola (de 18 a 13 px) para que cada hoja quede llena sin pasarse; hoja del iPhone: 644 × 881 px. */
 (function () {
-    var ANCHO = 644, MINIMO = 1.34, MAXIMO = 1.36;
+    var ANCHO = 644, ALTO = 855, TOPE = 862;
+    // Safari (y todo navegador del iPhone) imprime a 644 px de ancho; Chrome y Firefox, a 718: allí todo va un 11,5 % mayor.
+    var UA = navigator.userAgent, U = /AppleWebKit/.test(UA) && !/Chrome\/|Chromium/.test(UA) ? 1 : 1.115;
     var CSS = `
-.ipdf{display:none}
-.ipdf.midiendo{display:block;position:absolute;left:-9999px;top:0;width:${ANCHO}px;visibility:hidden}
+.ipdf{display:none;--u:${U}px}
+.ipdf.midiendo{--u:1px!important;display:block;position:absolute;left:-9999px;top:0;width:${ANCHO}px;visibility:hidden}
 .ipdf,.ipdf *{-webkit-print-color-adjust:exact;print-color-adjust:exact;box-sizing:border-box}
 .ipdf{color:#1e293b;font-family:system-ui,-apple-system,sans-serif}
-.ipdf .hoja{display:grid;container-type:inline-size}
-.ipdf .hoja::before{content:'';grid-area:1/1;padding-top:${MINIMO * 100}%}
-.ipdf .hoja.natural::before{display:none}
+.ipdf .hoja{overflow:hidden;max-height:calc(var(--u)*874)}
+.ipdf .hoja.natural{max-height:none}.ipdf .hoja.natural .dentro{min-height:0}
 .ipdf .hoja+.hoja{break-before:page;page-break-before:always}
-.ipdf .dentro{--u:calc(100cqw/${ANCHO});--f:calc(var(--u)*16);--l:1.45;--g:calc(var(--u)*14);font-size:var(--f);line-height:var(--l);grid-area:1/1;min-width:0;display:flex;flex-direction:column;justify-content:space-between;gap:var(--g)}
-.ipdf.suelto .hoja,.ipdf.suelto .dentro{display:block}
-.ipdf.suelto .hoja::before{display:none}
-.ipdf.suelto .hoja{container-type:normal}.ipdf.suelto .dentro{--u:1px}
+.ipdf .dentro{min-height:calc(var(--u)*${ALTO});--f:calc(var(--u)*16);--l:1.45;--g:calc(var(--u)*14);font-size:var(--f);line-height:var(--l);display:flex;flex-direction:column;justify-content:space-between;gap:var(--g)}
+.ipdf.suelto .hoja,.ipdf.suelto .dentro{display:block;max-height:none;min-height:0;overflow:visible}
 .ipdf.suelto .dentro>*{margin-bottom:var(--g);break-inside:avoid;page-break-inside:avoid}
 .ipdf .cab{color:#0f172a;border-bottom:3px solid #0f172a;padding:0 0 calc(var(--u)*8);display:flex;align-items:center;justify-content:space-between;gap:calc(var(--u)*16)}
 .ipdf .cab img{height:calc(var(--u)*78);width:auto}
@@ -73,11 +72,15 @@
         });
     }
 
+    var hecho = '';
     function montar() {
-        var viejo = document.querySelector('body>.ipdf'); if (viejo) viejo.remove();
+        var R = document.getElementById('resultsWrapper'), I = window.INFORME, viejo = document.querySelector('body>.ipdf');
+        var hay = I && R && !R.classList.contains('hidden'), sello = hay ? JSON.stringify(I.datos()) + R.innerHTML : '';
+        // Si no ha cambiado nada no se toca: el iPhone cuenta las hojas al abrir la impresión, y si el informe se rehace en ese momento añade una en blanco
+        if (hay && viejo && sello === hecho) return;
+        if (viejo) viejo.remove();
         document.body.classList.remove('con-informe');
-        var R = document.getElementById('resultsWrapper'), I = window.INFORME;
-        if (!I || !R || R.classList.contains('hidden')) return;
+        if (!hay) return;
         if (!document.getElementById('ipdf-css')) { var st = document.createElement('style'); st.id = 'ipdf-css'; st.textContent = CSS; document.head.appendChild(st); }
 
         // Copias de lo que se ve en pantalla, sin identificadores repetidos
@@ -113,17 +116,18 @@
 
         // La letra más grande con la que cabe la hoja (de 18 a 13, o hasta 20 si hay poco texto); false si no cabe ni con la pequeña
         function ajusta(h, minimo, maximo) {
-            var d = h.firstChild;
+            var d = h.firstChild, bien = false;
+            h.classList.add('natural');
             for (var f = maximo || 18; f >= minimo - .01; f -= .2) {
                 var p = (f - 13) / 5;
                 d.style.setProperty('--f', 'calc(var(--u)*' + f.toFixed(1) + ')'); d.style.setProperty('--l', (1.3 + .22 * p).toFixed(3)); d.style.setProperty('--g', 'calc(var(--u)*' + (8 + 10 * p).toFixed(1) + ')');
-                h.dataset.nivel = f.toFixed(1); if (h.offsetHeight <= ANCHO * MAXIMO) return true;
+                h.dataset.nivel = f.toFixed(1); if (h.offsetHeight <= TOPE) { bien = true; break; }
             }
-            return false;
+            h.classList.remove('natural'); return bien;
         }
         function sinSiCabe(h) { h.querySelectorAll('.si-cabe').forEach(function (x) { x.remove(); }); }
         // Cuánto llena la hoja su propio contenido, de 0 a 1
-        function lleno(h) { h.classList.add('natural'); var v = h.offsetHeight / (ANCHO * MINIMO); h.classList.remove('natural'); return Math.min(1, v); }
+        function lleno(h) { h.classList.add('natural'); var v = h.offsetHeight / ALTO; h.classList.remove('natural'); return Math.min(1, v); }
 
         var h1, h2, bien;
         if (ant) {
@@ -148,7 +152,7 @@
             }
         }
         if (!bien) raiz.classList.add('suelto');
-        raiz.classList.remove('midiendo'); document.body.classList.add('con-informe');
+        raiz.classList.remove('midiendo'); document.body.classList.add('con-informe'); hecho = sello;
     }
     window.montarInforme = montar;
     window.addEventListener('beforeprint', montar);

@@ -411,7 +411,7 @@
                     </label>
                 </div>
                 <div id="continueActiveWarning" class="hidden mt-2 p-3 bg-violet-50 rounded-xl border border-violet-200 text-base text-violet-900 leading-relaxed">
-                    <strong>Aviso:</strong> Si marca «otra profesión», la cotización general seguirá aumentando pero no los años de servicio como bombero. Si no marca ninguna casilla, no se proyecta ninguna cotización futura. En ambos casos, la aplicación del coeficiente reductor puede depender de las condiciones previstas en el artículo 5 del Real Decreto 383/2008.
+                    <strong>Aviso:</strong> Si marcas «otra profesión», seguirás sumando cotización general, pero no años de servicio como bombero. Si no marcas ninguna casilla, no se suma ninguna cotización futura. En los dos casos conservas la rebaja de edad por los años que ya trabajaste como bombero (sentencia del Tribunal Supremo 1347/2024).
                 </div>
 
 
@@ -604,7 +604,7 @@
                 <!-- NOTA EXPLICATIVA SOBRE CÓMPUTO LEGAL -->
                 <div class="p-3 bg-slate-100 rounded-xl text-base text-slate-500 leading-normal border border-slate-200">
                     <p><strong>Criterio Legal Aplicado:</strong> El adelanto de edad está sujeto al límite de 59 años (con 35 años o más de cotización efectiva como bombero, sin contar la parte proporcional de las pagas extraordinarias) o 60 años en caso contrario. La rebaja que usas es el tiempo que de verdad adelantas sobre la edad ordinaria. Para el porcentaje de la pensión (art. 4 del RD 383/2008), solo esa rebaja usada se cuenta como cotizada para determinar el porcentaje aplicable a la Base Reguladora.</p>
-                    <p id="printContinueWarning" class="hidden mt-2 text-violet-800"><strong>Aviso:</strong> En esta simulación no se proyecta servicio futuro como bombero, al no tener marcada esa opción. Si se ha marcado «otra profesión», sí se sigue proyectando cotización general futura; si no se ha marcado ninguna casilla, tampoco se proyecta cotización futura de ningún tipo. La aplicación del coeficiente reductor puede depender de las condiciones previstas en el artículo 5 del Real Decreto 383/2008.</p>
+                    <p id="printContinueWarning" class="hidden mt-2 text-violet-800"><strong>Aviso:</strong> En esta simulación no se proyecta servicio futuro como bombero, al no tener marcada esa opción. Si se ha marcado «otra profesión», sí se sigue proyectando cotización general futura; si no se ha marcado ninguna casilla, tampoco se proyecta cotización futura de ningún tipo. La rebaja de edad por los años ya trabajados como bombero se conserva (sentencia del Tribunal Supremo 1347/2024).</p>
                     <p class="mt-2"><strong>Importante:</strong> los resultados de esta calculadora son orientativos y no sustituyen el reconocimiento oficial de la Seguridad Social. La situación de cada trabajador puede depender de circunstancias que no puedan reproducirse completamente mediante una herramienta de simulación.</p>
                     <p class="mt-2"><strong>Jubilación demorada:</strong> si en el futuro decide no aplicar la reducción y prolongar su actividad más allá de la edad ordinaria, existe el complemento por demora del art. 210.2 LGSS, que esta simulación no contempla. Más información en <a href="/bomberos/preguntas-frecuentes.html" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">Preguntas Frecuentes</a>.</p>
                 </div>
@@ -1170,6 +1170,13 @@
             // Nadie puede jubilarse en una fecha anterior al día en que reúne los requisitos para ello.
             if (accessDate < evalDate) {
                 accessDate = new Date(evalDate);
+                // Si ya se pudo jubilar en un año anterior, la edad ordinaria es la del año en que
+                // de verdad se jubila (DT 7.ª LGSS: 66 años y 10 meses en 2026, 67 desde 2027).
+                if (evalYear !== evalDate.getFullYear()) {
+                    evalYear = evalDate.getFullYear();
+                    ordinaryRule = ordinaryRuleForYear(evalYear, realMonths);
+                    ordinaryDate = ordinaryAgeDate(birthDate, evalYear, realMonths);
+                }
             }
 
             // Reducción efectiva = meses naturales realmente adelantados respecto de la edad ordinaria.

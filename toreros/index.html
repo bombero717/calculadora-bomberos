@@ -418,7 +418,7 @@
                 </div>
 
                 <div class="p-3 bg-slate-100 rounded-xl text-base text-slate-500 leading-normal border border-slate-200">
-                    <p><strong>Criterio Legal Aplicado:</strong> esta calculadora aplica el art. 18 del RD 2621/1986. La edad mínima depende de la categoría profesional (55, 60 o 65 años), condicionada, para jubilarse antes de la edad ordinaria, a acreditar un número mínimo de festejos (150 para matadores, rejoneadores y novilleros; 200 para picadores, banderilleros y toreros cómicos; 250 para puntilleros y mozos de estoque). Los Mozos de Estoque y de Rejones se jubilan a los 65 años o a la edad ordinaria exigida en cada momento, y pueden anticipar a los 60 con una reducción del 8&nbsp;% del porcentaje de pensión por cada año completo que falte para esa edad ordinaria. Se exige, en todo caso, el mínimo genérico de 15 años de cotización real.</p>
+                    <p><strong>Criterio Legal Aplicado:</strong> esta calculadora aplica el art. 18 del RD 2621/1986. La edad mínima depende de la categoría profesional (55, 60 o 65 años), condicionada, para jubilarse antes de la edad ordinaria, a acreditar un número mínimo de festejos (150 para matadores, rejoneadores y novilleros; 200 para picadores, banderilleros y toreros cómicos; 250 para puntilleros y mozos de estoque). Los Mozos de Estoque y de Rejones se jubilan a la edad ordinaria exigida en cada momento, y pueden anticipar a los 60 con una reducción del 8&nbsp;% del porcentaje de pensión por cada año que falte para esa edad ordinaria; se aplica sobre tu porcentaje y un año empezado cuenta entero (<a href="/toreros/normativa.html#como-se-aplica" class="underline font-semibold">de dónde sale</a>). Se exige, en todo caso, el mínimo genérico de 15 años de cotización real.</p>
                     <p class="mt-2"><strong>Importante:</strong> esta calculadora no incluye el cómputo especial de días cotizados propio de profesionales taurinos (art. 15 del mismo RD). Los resultados son orientativos y no sustituyen el reconocimiento oficial del INSS.</p>
                 </div>
 
@@ -655,6 +655,32 @@
             return a === 0 ? pm : (m === 0 ? pa : pa + ' y ' + pm);
         }
 
+        // Años que se anticipa la jubilación: un año empezado cuenta como año entero,
+        // que es como lo contó el INSS en el caso de la STS 145/2023 (5 años y 7 meses = 6 años).
+        function aniosAnticipados(desde, hasta) {
+            if (desde >= hasta) return 0;
+            const n = Math.floor(completeMonthsBetween(desde, hasta) / 12);
+            return addYearsAndMonths(desde, n, 0) < hasta ? n + 1 : n;
+        }
+
+        // El 8 % por año se aplica sobre el porcentaje de la pensión (se multiplica, no se restan
+        // puntos): arts. 11.1 y 18.2 RD 2621/1986 y caso de la STS 145/2023.
+        function aplicarRecorte(porcentaje, anios) {
+            return Math.max(0, Number((porcentaje * (100 - 8 * anios) / 100).toFixed(2)));
+        }
+
+        // Explicación de cuánto falta y cuántos años cuentan.
+        function textoRecorte(desde, hasta, anios) {
+            const meses = completeMonthsBetween(desde, hasta);
+            const pa = anios === 1 ? '1 año' : anios + ' años';
+            const enteros = meses % 12 === 0 && addYearsAndMonths(desde, meses / 12, 0) >= hasta;
+            const falta = (enteros ? anios === 1 : meses === 1 || meses === 12) ? 'Te falta ' : 'Te faltan ';
+            return 'Recorte del 8 % por cada año que falta para tu edad ordinaria. ' + (enteros
+                ? falta + pa + ': un ' + 8 * anios + ' % menos.'
+                : falta + (meses === 0 ? 'unos días' : (addNaturalMonths(desde, meses) < hasta ? 'algo más de ' : '') + fmtAnios(meses)) +
+                  ', y como un año empezado cuenta entero, ' + (anios === 1 ? 'es ' : 'son ') + pa + ': un ' + 8 * anios + ' % menos.');
+        }
+
         function calculate() {
             const birthDateVal = document.getElementById('birthDate').value;
             const initialRealMonths = getRealMonths();
@@ -726,15 +752,14 @@
             document.getElementById('carenciaNotice').classList.toggle('hidden', meetsCarencia1);
 
             const basePercent1 = meetsCarencia1 ? computePensionPercent(realMonthsAt1, escenario1Date.getFullYear()) : 0;
-            let penalty = 0, mesesAnticipados = 0, aniosPenalizados = 0;
+            let aniosPenalizados = 0, ordinariaAlRetirarte = null;
             if (categoriaKey === 'mozo') {
-                // Años completos que faltan para la edad ordinaria el día en que se jubila,
-                // igual que en artistas (misma norma). Suelo de 0 si ya la ha cumplido.
-                mesesAnticipados = Math.max(0, completeMonthsBetween(escenario1Date, ordinaryAgeDate(birthDate, escenario1Date.getFullYear(), realMonthsAt1)));
-                aniosPenalizados = Math.floor(mesesAnticipados / 12);
-                penalty = 8 * aniosPenalizados;
+                // Años que faltan para la edad ordinaria el día en que se jubila, igual que en
+                // artistas (misma norma): el año empezado cuenta entero. 0 si ya la ha cumplido.
+                ordinariaAlRetirarte = ordinaryAgeDate(birthDate, escenario1Date.getFullYear(), realMonthsAt1);
+                aniosPenalizados = aniosAnticipados(escenario1Date, ordinariaAlRetirarte);
             }
-            const finalPercent1 = meetsCarencia1 ? Math.max(0, Number((basePercent1 - penalty).toFixed(2))) : 0;
+            const finalPercent1 = meetsCarencia1 ? aplicarRecorte(basePercent1, aniosPenalizados) : 0;
 
             document.getElementById('escenario1Title').innerText = categoriaKey === 'mozo'
                 ? '60 años (máxima anticipación)'
@@ -743,7 +768,7 @@
             document.getElementById('escenario1BasePercentOut').innerText = fmtPct(basePercent1);
             document.getElementById('escenario1PercentOut').innerText = fmtPct(finalPercent1);
             document.getElementById('escenario1Description').innerText = categoriaKey === 'mozo'
-                ? `Penalización del 8% por cada año completo que falta para la edad ordinaria: faltan ${fmtAnios(mesesAnticipados)}${aniosPenalizados === 0 ? ', así que no se penaliza ningún año.' : ', así que se penalizan ' + (aniosPenalizados === 1 ? '1 año' : aniosPenalizados + ' años') + ' (' + penalty + ' puntos).'}`
+                ? (aniosPenalizados === 0 ? 'Ya tienes tu edad ordinaria: no hay recorte.' : textoRecorte(escenario1Date, ordinariaAlRetirarte, aniosPenalizados))
                 : 'Edad fija de tu categoría, sin ninguna penalización.';
         }
 

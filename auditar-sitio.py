@@ -345,6 +345,21 @@ hall('ERROR', 'Nombre de categoría distinto al del hub (miga visible o JSON-LD)
 hall('AVISO', 'Respuesta del FAQPage que no coincide con el texto visible', faq_mal)
 hall('AVISO', '«Revisado en» visible distinto de dateModified', fecha_mal)
 
+# El 8 % de artistas y mozos de estoque: contra la edad ordinaria (nunca los 65), multiplicando y con el
+# año empezado entero (decisión permanente, 2026-12-22). Se mira en las páginas y en las respuestas del chat.
+# Fuera de la regla: el régimen histórico de RENFE/FEVE, que no es de artistas.
+def mal_8(t):
+    out = []
+    for f in re.split(r'(?<=[a-záéíóú0-9)»])\. (?=[A-ZÁÉÍÓÚ¿«])', t):
+        if not re.search(r'\b8\s?%|8 por 100|8 puntos', f) or re.search(r'RENFE|FEVE', f): continue
+        if re.search(r'(?:para|a|cumplir|hasta|entre|y) los 65\b(?! y hasta)', f) and 'ordinaria' not in f: out.append(f)
+        elif re.search(r'años? completos? (?:que|hasta|de anticip)|de anticipación completo|(?:recorte de|(?<!no )se restan) 8 puntos', f, re.I): out.append(f)
+    return out
+pag8 = {a: visible(h) for a, h in txt.items() if re.search(r'2621/1986|artist|toreros', h) and not a.startswith('ferroviarios/')}
+hall('ERROR', 'El 8 % de artistas/mozos: contra los 65, en puntos o en años completos (decisión cerrada: edad ordinaria, multiplicando, año empezado entero)',
+     [f'{a}: «{x.strip()[:140]}»' for a, t in sorted(pag8.items()) for x in mal_8(t)] +
+     [f'chat {x["id"]}: «{y.strip()[:140]}»' for x in fs if not x['url'].startswith('/ferroviarios') for y in mal_8(x['respuesta'])])
+
 # ---------- salida ----------
 orden = {'ERROR': 0, 'AVISO': 1, 'INFO': 2}
 hallazgos.sort(key=lambda x: orden[x[0]])

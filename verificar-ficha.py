@@ -458,8 +458,10 @@ def verificar_ficha(slug, palabras, fuente, navegador, mostradas=()):
     # ---- Decisión cerrada: el 8 % de artistas se mide contra la edad ORDINARIA, nunca «65 años» (2026-11-20)
     print('\n[Decisiones cerradas]')
     malos = [m.group(0) for m in re.finditer(r'8(?:\s|&nbsp;|\xa0)?%[^.]{0,160}?\b65 años|\b65 años[^.]{0,160}?8(?:\s|&nbsp;|\xa0)?%', txt_cal)]
+    if re.search(r'2621/1986', txt_cal):
+        malos += re.findall(r'(?:restan|recorte de|penalización de) 8 puntos[^.]{0,60}|8(?:\s|&nbsp;|\xa0)?%[^.]{0,80}años? completos?[^.]{0,40}', txt_cal)
     if malos:
-        err('Aparece «65 años» junto al 8 %: la decisión cerrada es «por cada año que falte para la edad ordinaria» (ver docs/decisiones.md): ' + ' | '.join(m[:90] for m in malos[:2]), 'cerrada')
+        err('Aparece «65 años» junto al 8 %: o el recorte en puntos o en años completos: la decisión cerrada es «por cada año que falte para la edad ordinaria», multiplicando y con el año empezado entero (ver docs/decisiones.md): ' + ' | '.join(m[:90] for m in malos[:2]), 'cerrada')
     else:
         ok('Sin «65 años» junto al recorte del 8 %', 'cerrada')
 

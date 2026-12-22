@@ -318,7 +318,7 @@
                         <p class="mb-2"><strong>¿Marco la casilla?</strong> Hazte esta pregunta: ¿soy cantante, bailarín/a o trapecista?</p>
                         <ul class="list-disc pl-5 space-y-2">
                             <li><strong>Sí</strong>: márcala y pon tus años en la especialidad. Con 8 o más en los 21 años anteriores a tu jubilación, te jubilas a los 60 <strong>sin recorte</strong>; con menos, de momento se aplica el recorte (cuando llegues a 8, vuelve a calcular).</li>
-                            <li><strong>No</strong> (por ejemplo, actor, músico o director): déjala sin marcar. Puedes jubilarte a los 60, pero con un <strong>recorte de 8 puntos del porcentaje por cada año completo hasta tu edad ordinaria de jubilación</strong>.</li>
+                            <li><strong>No</strong> (por ejemplo, actor, músico o director): déjala sin marcar. Puedes jubilarte a los 60, pero con un <strong>recorte del 8&nbsp;% de la pensión por cada año que falte hasta tu edad ordinaria de jubilación</strong> (un año empezado cuenta entero).</li>
                         </ul>
                     </div>
                     <div id="specialtyYearsGroup" class="hidden">
@@ -413,13 +413,13 @@
                 <!-- TABLA POR EDADES (solo lectura: reutiliza los resultados de arriba) -->
                 <div id="ageTableCard" class="hidden bg-white p-5 rounded-2xl shadow-sm border border-slate-200">
                     <h3 class="text-lg font-bold text-slate-900">Si te jubilas entre los 60 y tu edad ordinaria</h3>
-                    <p id="ageTableIntro" class="text-base text-slate-600 mt-1 mb-3 leading-relaxed">Puedes jubilarte en cualquier momento desde los 60. Cada año completo que esperes son 8 puntos menos de recorte.</p>
+                    <p id="ageTableIntro" class="text-base text-slate-600 mt-1 mb-3 leading-relaxed">Puedes jubilarte en cualquier momento desde los 60. Cuanto más esperes, menor es el recorte.</p>
                     <table class="w-full text-base text-left border-collapse">
                         <thead>
                             <tr class="border-b-2 border-slate-200 text-slate-700">
                                 <th class="py-2 pr-3 font-bold">Edad</th>
                                 <th class="py-2 pr-2 font-bold">Fecha</th>
-                                <th class="py-2 pr-2 font-bold">Recorte (puntos)</th>
+                                <th class="py-2 pr-2 font-bold">Recorte</th>
                                 <th class="py-2 font-bold text-right">% pensión</th>
                             </tr>
                         </thead>
@@ -448,7 +448,7 @@
                 </div>
 
                 <div class="p-3 bg-slate-100 rounded-xl text-base text-slate-500 leading-normal border border-slate-200">
-                    <p><strong>Criterio Legal Aplicado:</strong> esta calculadora aplica el art. 11 del RD 2621/1986. Los artistas pueden jubilarse desde los 60 años; si no eres cantante, bailarín/a o trapecista con 8+ años de especialidad en los últimos 21, se aplica una reducción del 8&nbsp;% del porcentaje de pensión por cada año completo que falte para la edad de jubilación ordinaria vigente en cada momento, según la <a href="https://www.seg-social.es/wps/portal/wss/internet/Trabajadores/PrestacionesPensionesTrabajadores/10963/28393/28464" target="_blank" rel="noopener noreferrer" class="underline font-semibold">Seguridad Social</a>. Se exige, en todo caso, el mínimo genérico de 15 años de cotización real y, para jubilarte a los 60, estar de alta o en situación asimilada ese día (art. 11.3).</p>
+                    <p><strong>Criterio Legal Aplicado:</strong> esta calculadora aplica el art. 11 del RD 2621/1986. Los artistas pueden jubilarse desde los 60 años; si no eres cantante, bailarín/a o trapecista con 8+ años de especialidad en los últimos 21, se aplica una reducción del 8&nbsp;% del porcentaje de pensión por cada año que falte para la edad de jubilación ordinaria vigente en cada momento, según la <a href="https://www.seg-social.es/wps/portal/wss/internet/Trabajadores/PrestacionesPensionesTrabajadores/10963/28393/28464" target="_blank" rel="noopener noreferrer" class="underline font-semibold">Seguridad Social</a>. El 8&nbsp;% se aplica sobre tu porcentaje y un año empezado cuenta entero, como hizo el INSS en el caso de la <a href="/artistas/normativa.html#como-se-aplica" class="underline font-semibold">sentencia 145/2023 del Tribunal Supremo</a>. Se exige, en todo caso, el mínimo genérico de 15 años de cotización real y, para jubilarte a los 60, estar de alta o en situación asimilada ese día (art. 11.3).</p>
                     <p class="mt-2"><strong>Importante:</strong> esta calculadora no incluye el cómputo especial de días cotizados propio de artistas (art. 9 del mismo RD), que puede hacer que tu cotización real acreditada sea distinta de tus días trabajados — usa el dato tal como aparece en tu Informe de Vida Laboral. Los resultados son orientativos y no sustituyen el reconocimiento oficial del INSS.</p>
                 </div>
 
@@ -675,6 +675,32 @@
             return a === 0 ? pm : (m === 0 ? pa : pa + ' y ' + pm);
         }
 
+        // Años que se anticipa la jubilación: un año empezado cuenta como año entero,
+        // que es como lo contó el INSS en el caso de la STS 145/2023 (5 años y 7 meses = 6 años).
+        function aniosAnticipados(desde, hasta) {
+            if (desde >= hasta) return 0;
+            const n = Math.floor(completeMonthsBetween(desde, hasta) / 12);
+            return addYearsAndMonths(desde, n, 0) < hasta ? n + 1 : n;
+        }
+
+        // El 8 % por año se aplica sobre el porcentaje de la pensión (se multiplica, no se restan
+        // puntos): arts. 11.1 y 18.2 RD 2621/1986 y caso de la STS 145/2023.
+        function aplicarRecorte(porcentaje, anios) {
+            return Math.max(0, Number((porcentaje * (100 - 8 * anios) / 100).toFixed(2)));
+        }
+
+        // Explicación de cuánto falta y cuántos años cuentan.
+        function textoRecorte(desde, hasta, anios) {
+            const meses = completeMonthsBetween(desde, hasta);
+            const pa = anios === 1 ? '1 año' : anios + ' años';
+            const enteros = meses % 12 === 0 && addYearsAndMonths(desde, meses / 12, 0) >= hasta;
+            const falta = (enteros ? anios === 1 : meses === 1 || meses === 12) ? 'Te falta ' : 'Te faltan ';
+            return 'Recorte del 8 % por cada año que falta para tu edad ordinaria. ' + (enteros
+                ? falta + pa + ': un ' + 8 * anios + ' % menos.'
+                : falta + (meses === 0 ? 'unos días' : (addNaturalMonths(desde, meses) < hasta ? 'algo más de ' : '') + fmtAnios(meses)) +
+                  ', y como un año empezado cuenta entero, ' + (anios === 1 ? 'es ' : 'son ') + pa + ': un ' + 8 * anios + ' % menos.');
+        }
+
         function calculate() {
             const birthDateVal = document.getElementById('birthDate').value;
             const initialRealMonths = getRealMonths();
@@ -738,18 +764,15 @@
 
             // ESCENARIO 1: 60 años.
             const basePercentAt60 = meetsCarenciaAt60 ? computePensionPercent(realMonthsAt60, age60Date.getFullYear()) : 0;
-            const monthsMissingToOrdinary = Math.max(0, completeMonthsBetween(age60Date, ordinariaAlRetirarte));
-            // El art. 11 RD 2621/1986 habla de «cada año que falte»: solo cuentan los años completos.
-            const yearsMissingToOrdinary = Math.floor(monthsMissingToOrdinary / 12);
-            const penalty = isExempt ? 0 : 8 * yearsMissingToOrdinary;
-            const finalPercentAt60 = meetsCarenciaAt60 ? Math.max(0, Number((basePercentAt60 - penalty).toFixed(2))) : 0;
+            const yearsMissingToOrdinary = isExempt ? 0 : aniosAnticipados(age60Date, ordinariaAlRetirarte);
+            const finalPercentAt60 = meetsCarenciaAt60 ? aplicarRecorte(basePercentAt60, yearsMissingToOrdinary) : 0;
 
             document.getElementById('earlyDateOut').innerText = formatDate(age60Date);
             document.getElementById('earlyBasePercentOut').innerText = fmtPct(basePercentAt60);
             document.getElementById('earlyPercentOut').innerText = fmtPct(finalPercentAt60);
             document.getElementById('earlyDescription').innerText = isExempt
                 ? 'Como cantante/bailarín/a/trapecista con 8+ años de especialidad, accedes a los 60 años sin ninguna penalización.'
-                : `Penalización del 8% por cada año completo que falta para la edad ordinaria: faltan ${fmtAnios(monthsMissingToOrdinary)}${yearsMissingToOrdinary === 0 ? ', así que no se penaliza ningún año.' : ', así que se penalizan ' +(yearsMissingToOrdinary === 1 ? '1 año' : yearsMissingToOrdinary + ' años') + '.'}`;
+                : (yearsMissingToOrdinary === 0 ? 'Ya tienes tu edad ordinaria: no hay recorte.' : textoRecorte(age60Date, ordinariaAlRetirarte, yearsMissingToOrdinary));
 
             // ESCENARIO 2: edad ordinaria, sin penalización nunca.
             const percentAtOrdinary = meetsCarenciaAtOrdinary ? computePensionPercent(realMonthsAtOrdinary, ordinaryDate.getFullYear()) : 0;
@@ -819,8 +842,8 @@
 <script>
 // Tabla por tramos. No modifica calculate(): lee los mismos datos y la fecha
 // ordinaria ya calculada en #ordinaryDateOut, y usa las mismas funciones.
-// Criterio del sitio: el 8 % cuenta solo los años COMPLETOS que faltan para la
-// edad ordinaria, así que cada tramo empieza el día siguiente a «ordinaria − n años».
+// Criterio del sitio: el año empezado cuenta entero, así que cada tramo empieza el
+// día en que falta un número justo de años para la edad ordinaria.
 (function () {
     function parseFecha(txt) {
         const m = /^(\d{2})\/(\d{2})\/(\d{4})$/.exec((txt || '').trim());
@@ -864,10 +887,11 @@
         function mesesEn(fecha) { return (continueWorking ? realMonthsAt(calcDate, fecha, initialRealMonths) : initialRealMonths); }
         // Edad ordinaria con lo cotizado el día en que te retirarías (ese día dejas de cotizar).
         function ordinariaEn(fecha) { return ordinaryAgeDate(birthDate, fecha.getFullYear(), mesesEn(fecha)); }
-        function recorteEn(fecha) { return isExempt ? 0 : 8 * Math.floor(Math.max(0, completeMonthsBetween(fecha, ordinariaEn(fecha))) / 12); }
+        function aniosEn(fecha) { return isExempt ? 0 : aniosAnticipados(fecha, ordinariaEn(fecha)); }
+        function recorteEn(fecha) { return 8 * aniosEn(fecha); }
         function pctEn(fecha) {
             const meses = mesesEn(fecha);
-            return meses >= 180 ? Math.max(0, Number((computePensionPercent(meses, fecha.getFullYear()) - recorteEn(fecha)).toFixed(2))) : null;
+            return meses >= 180 ? aplicarRecorte(computePensionPercent(meses, fecha.getFullYear()), aniosEn(fecha)) : null;
         }
         function edadEn(fecha) { return Math.floor(completeMonthsBetween(birthDate, fecha) / 12); }
         // Primera fecha posible: el día que cumple 60 o hoy, si ya los cumplió (como el escenario 1).
@@ -891,7 +915,7 @@
                 if (f > inicio) puntos.push({ fecha: f });
             }
         } else {
-            // Un tramo cada vez que cambia el recorte (un año completo menos que falta, o
+            // Un tramo cada vez que cambia el recorte (falta un año menos, o
             // el día en que llegarías a 38 años y 6 meses cotizados y tu edad pasa a 65).
             let previo = recorteEn(inicio);
             for (let f = diaSiguiente(inicio); f < ordinaryDate; f = diaSiguiente(f)) {
@@ -899,7 +923,6 @@
                 if (r !== previo) { puntos.push({ fecha: f, tramo: true }); previo = r; }
             }
         }
-        let desdeSinRecorte = null;
         const hayTramos = puntos.some(function (pt) { return pt.tramo; });
         const soloElDia = puntos.length > 1 && puntos[1].tramo &&
             puntos[1].fecha.getTime() === new Date(inicio.getFullYear(), inicio.getMonth(), inicio.getDate() + 1).getTime();
@@ -907,15 +930,13 @@
         const filas = puntos.map(function (pt) {
             const recorte = recorteEn(pt.fecha), pct = pctEn(pt.fecha);
             if (pct !== null && !primeraConDerecho) primeraConDerecho = pt.fecha;
-            const sinRecorteTramo = !isExempt && pt.tramo && recorte === 0;
-            if (sinRecorteTramo) desdeSinRecorte = pt.fecha;
             const edad = edadEn(pt.fecha) + (pt.primera && esHoy ? ' (hoy)' : '');
             const fecha = (pt.tramo ? 'desde el ' : (pt.primera && soloElDia && !esHoy ? 'solo el ' : '')) + formatDate(pt.fecha);
-            const cls = sinRecorteTramo ? 'border-b border-slate-100 bg-violet-50 text-violet-900 font-semibold' : 'border-b border-slate-100 text-slate-700';
+            const cls = 'border-b border-slate-100 text-slate-700';
             return '<tr class="' + cls + '">' +
                 '<td class="py-2 pr-3 font-semibold">' + edad + '</td>' +
                 '<td class="py-2 pr-2">' + fecha + '</td>' +
-                '<td class="py-2 pr-2">' + (pct === null ? '—' : (recorte === 0 ? 'sin recorte' : '−' + recorte)) + '</td>' +
+                '<td class="py-2 pr-2">' + (pct === null ? '—' : (recorte === 0 ? 'sin recorte' : '−' + recorte + ' %')) + '</td>' +
                 '<td class="py-2 text-right font-bold ' + (pct === null ? 'text-slate-500' : 'text-emerald-700') + '">' + (pct === null ? 'sin derecho' : fmtPct(pct)) + '</td></tr>';
         });
         // Si no hay derecho en ninguna fecha antes de la ordinaria, la tabla no aporta nada (lo dice el escenario 2).
@@ -935,13 +956,11 @@
             : 'Puedes jubilarte en cualquier momento desde los 60. ';
         document.getElementById('ageTableIntro').innerText = cuando + (isExempt
             ? 'Sin recorte, lo que cambia es lo que hayas cotizado hasta esa fecha.'
-            : 'El recorte baja 8 puntos cada vez que te falta un año completo menos para tu edad ordinaria.');
+            : 'El recorte es del 8 % por cada año que falta para tu edad ordinaria, y un año empezado cuenta entero.');
         note.innerText = (isExempt
             ? 'Como has indicado 8 años o más de especialidad, no hay recorte a ninguna de estas edades, siempre que sigas cumpliendo los 8 años dentro de los 21 anteriores a la fecha en que te jubiles. '
-            : (hayTramos
-                ? 'Solo cuentan los años completos que faltan para tu edad ordinaria (' + formatDate(ordinaryDate) + '), así que cada tramo empieza el día siguiente a que te falte un año entero menos' +
-                  (desdeSinRecorte ? '; desde el ' + formatDate(desdeSinRecorte) + ' falta menos de un año y no hay recorte. ' : '. ')
-                : 'Solo cuentan los años completos que faltan para tu edad ordinaria (' + formatDate(ordinaryDate) + '). ') +
+            : (hayTramos ? 'Cada fila empieza el día en que el recorte cambia: jubilarte un poco antes de esa fecha te cuesta un año más de recorte. ' : '') +
+              'El recorte se aplica sobre el porcentaje que te corresponde por lo cotizado, no se resta de él. ' +
               (isSpecialGroup ? 'Te faltan ' + (8 - specialtyYears) + (8 - specialtyYears === 1 ? ' año' : ' años') + ' en la especialidad para jubilarte sin recorte. ' : '')) +
             'El porcentaje es sobre tu base reguladora (la media de tus bases de cotización de los últimos años). ' +
             (continueWorking ? 'Es el del primer día de cada fila; si esperas más, sube con lo que sigas cotizando.'

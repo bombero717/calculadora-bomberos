@@ -26,7 +26,11 @@ Cada línea es algo que el usuario (Salvador Martín) ya decidió o dijo. Si una
 - **Botón de la calculadora del Régimen del Mar en fichas de otras categorías** (2026-11-21): con el azul de marina mercante (`bg-marina-600 hover:bg-marina-700`), no con el color de la categoría.
 
 ## Decisiones de contenido
-- **Artistas, 8 % por año (2026-11-17 / 2026-11-20):** se escribe «por cada año que falte para la edad ordinaria», **nunca «65 años»**; solo cuentan años completos. El BOE dice 65 por ser texto de una ley anterior. El verificador da ERROR si ve «65 años» junto al 8 %.
+- **Artistas y mozos de estoque, 8 % por año (2026-12-22, PARA SIEMPRE; sustituye a lo de noviembre):**
+  - **Se cuenta hasta la EDAD ORDINARIA, nunca hasta los 65.** Orden del usuario: es definitivo y no se vuelve a dudar, preguntar ni comentar, aunque lo ponga el BOE (art. 11 y 18 del RD 2621/1986) o cualquier norma antigua. No hay que pararse en leyes antiguas.
+  - **Se multiplica, no se restan puntos:** porcentaje × (1 − 0,08 × años).
+  - **Un año empezado cuenta entero** (antes: solo los completos). Fuente de las dos cosas: caso de la STS 145/2023, donde el INSS contó 6 años por 5 años y 7 meses y pasó de un 89,55 % a un 46,46 %.
+  - `verificar-ficha.py` (fichas) y `auditar-sitio.py` (páginas y chat) dan ERROR si aparece el 65, los puntos o los «años completos».
 - **Incapacidad permanente que pasa a jubilación:** el «67 años» y el «66 años y 10 meses (en 2026, DT 7.ª)» los corrigen las tareas programadas de enero de 2027 (4 de enero). No tocarlos ni recordarlo antes. Los cambios van a una rama aparte y él los aprueba.
 - **Banda «Normativa reciente» (2026-11-21):** cada entrada lleva al apartado concreto (ancla) donde se explica esa norma en la normativa de esa profesión, no a la página en general ni al buscador `normativa-por-profesion.html`. En la revisión semanal del BOE, antes de proponer una entrada, mirar si la web ya la tiene.
 - **Banda «Normativa reciente»: solo los últimos 12 meses (2026-11-28).** Al añadir entradas nuevas se retiran las de hace más de un año, para que la vuelta completa no pase de un minuto y poco. Al tocarla, la última línea oculta debe copiar la primera entrada y la animación debe tener un paso por entrada (ver `estado.md`).

@@ -313,6 +313,15 @@ const HUB_PROFESIONES = [
     "alias": "frigorista, frigoristas, frigorista industrial, frigorista naval, técnico frigorista, instalador frigorista, técnico de frío, frío industrial, cámaras frigoríficas, refrigeración industrial, mantenedor de frío industrial, amoniaco, torres de refrigeración"
   },
   {
+    "nombre": "Embaladores y Empaquetadores",
+    "slug": "embaladores-empaquetadores",
+    "propia": false,
+    "categoria": "Industria, Metal y Mantenimiento",
+    "color": "zinc",
+    "cotizacion": "Empleado",
+    "alias": "embalador, embaladora, empaquetador, empaquetadora, operario de embalaje, embalaje industrial, empaquetado, encajado, encajonado, paletizado, etiquetado, preparación de expediciones"
+  },
+  {
     "nombre": "Técnicos en Inyección de Plásticos",
     "slug": "tecnicos-inyeccion-plasticos",
     "propia": false,

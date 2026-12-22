@@ -398,7 +398,7 @@
 
                 <!-- AVISO: no se alcanza la carencia mínima -->
                 <div id="carenciaNotice" class="hidden bg-violet-50 border border-violet-200 rounded-2xl p-4 text-sm text-violet-900 leading-relaxed">
-                    <strong>Sin derecho a pensión:</strong> con los datos introducidos, ni siquiera prolongando tu actividad hasta los 75 años alcanzarías el mínimo de <strong>15 años</strong> de servicios efectivos exigido por el art. 29 de la Ley de Clases Pasivas. Revisa los datos introducidos.
+                    <strong>Sin derecho a pensión:</strong> con los datos introducidos no llegas al mínimo de <strong>15 años</strong> de servicios efectivos (art. 29 de la Ley de Clases Pasivas). A los 70 años solo se puede pedir prórroga para completarlos si ya tienes 12 (art. 28.2.a). Revisa los datos introducidos.
                 </div>
 
                 <!-- OPCIÓN 1: Jubilación voluntaria (60+30 años, o 65 años vía judicial) -->
@@ -800,6 +800,8 @@
             const maxEvalDate78 = addYearsAndMonths(birthDate, 78, 0);
             const maxEvalDate = maxEvalDate78 > calcDate ? maxEvalDate78 : addYearsAndMonths(calcDate, 1, 0);
 
+            // Límite para la voluntaria: con prórroga se puede seguir como máximo hasta los 72 años.
+            const topeActivo = new Date(Math.max(calcDate, addYearsAndMonths(birthDate, 72, 0)));
             // ESCENARIO 1: voluntaria — la ley reconoce DOS caminos distintos
             // que conviven ("sin perjuicio de los demás supuestos de
             // jubilación voluntaria legalmente previstos", art. 386.2 LOPJ):
@@ -808,13 +810,13 @@
             // años de servicio adicionales a la carencia general de 15).
             // Se toma el que ocurra antes de los dos.
             let voluntariaGeneral = null;
-            for (let cursor = new Date(Math.max(calcDate, addYearsAndMonths(birthDate, 60, 0))); cursor <= maxEvalDate; cursor.setDate(cursor.getDate() + 1)) {
+            for (let cursor = new Date(Math.max(calcDate, addYearsAndMonths(birthDate, 60, 0))); cursor <= topeActivo; cursor.setDate(cursor.getDate() + 1)) {
                 const r = evaluateDate(birthDate, calcDate, cursor, initialServiceMonths, continueActive);
                 if (r.serviceYears >= 30) { voluntariaGeneral = r; break; }
             }
             let voluntariaJudicial = null;
             const voluntariaJudicialBase = addYearsAndMonths(birthDate, 65, 0);
-            for (let cursor = new Date(Math.max(calcDate, voluntariaJudicialBase)); cursor <= maxEvalDate; cursor.setDate(cursor.getDate() + 1)) {
+            for (let cursor = new Date(Math.max(calcDate, voluntariaJudicialBase)); cursor <= topeActivo; cursor.setDate(cursor.getDate() + 1)) {
                 const r = evaluateDate(birthDate, calcDate, cursor, initialServiceMonths, continueActive);
                 if (r.meetsCarencia) { voluntariaJudicial = r; break; }
             }
@@ -832,14 +834,15 @@
                 voluntaria = voluntariaJudicial; viaVoluntaria = 'judicial';
             }
 
-            // ESCENARIO 2: forzosa — a los 70 años (no 65), con prórroga si aún
-            // no hay carencia de 15 años. Puede solicitarse prórroga voluntaria
-            // hasta los 72, no calculada aquí (es a petición del interesado).
+            // ESCENARIO 2: forzosa — a los 70 años. Si aún no hay 15 años de servicio, cabe pedir
+            // prórroga hasta completarlos, siempre que ya se tengan 12 (art. 28.2.a RDL 670/1987).
             let forzosa = null;
             const forzosaBase = addYearsAndMonths(birthDate, 70, 0);
-            for (let cursor = new Date(Math.max(calcDate, forzosaBase)); cursor <= maxEvalDate; cursor.setDate(cursor.getDate() + 1)) {
+            const forzosaDesde = new Date(Math.max(calcDate, forzosaBase));
+            for (let cursor = new Date(forzosaDesde); cursor <= maxEvalDate; cursor.setDate(cursor.getDate() + 1)) {
                 const r = evaluateDate(birthDate, calcDate, cursor, initialServiceMonths, continueActive);
                 if (r.meetsCarencia) { forzosa = r; break; }
+                if (r.serviceMonths < 144) break; // sin 12 años reconocidos no hay prórroga
             }
 
             document.getElementById('emptyPrompt').classList.add('hidden');
@@ -864,11 +867,11 @@
                     ? 'Vía general de Clases Pasivas: primer día con 60 años y 30 años de servicio — te llega antes que la vía judicial de los 65.'
                     : 'Vía propia de la Carrera Judicial y Fiscal (art. 386.2 LOPJ): 65 años, con 6 meses de antelación — te llega antes que la vía general de 60+30 años.';
             } else {
-                document.getElementById('voluntariaDate').innerText = 'No alcanzable antes de 78 años';
+                document.getElementById('voluntariaDate').innerText = 'No la alcanzas antes de los 72 años';
                 document.getElementById('voluntariaAgeExact').innerText = '--';
                 document.getElementById('voluntariaPercent').innerText = '--';
                 document.getElementById('voluntariaServicio').innerText = '--';
-                document.getElementById('voluntariaDescription').innerText = 'Ni la vía general (60+30 años) ni la vía judicial (65 años) son alcanzables con los datos introducidos antes de los 78 años.';
+                document.getElementById('voluntariaDescription').innerText = 'Ni la vía general (60+30 años) ni la vía judicial (65 años) son alcanzables con los datos introducidos antes de los 72 años.';
             }
 
             if (forzosa) {
@@ -877,9 +880,9 @@
                 document.getElementById('forzosaAgeExact').innerText = fmtEdad(age);
                 document.getElementById('forzosaPercent').innerText = fmtPct(forzosa.percentage);
                 document.getElementById('forzosaServicio').innerText = fmtAnios(forzosa.serviceMonths);
-                document.getElementById('forzosaDescription').innerText = (+forzosa.evalDate === +forzosaBase)
+                document.getElementById('forzosaDescription').innerText = (+forzosa.evalDate === +forzosaDesde)
                     ? 'Se declara de oficio al cumplir los 70 años (art. 386.1 LOPJ). Puede solicitarse prórroga hasta los 72, con 2 meses de antelación — no calculada aquí, es a petición del interesado.'
-                    : 'A los 70 años aún no se alcanzaban los 15 años mínimos de servicio, así que la jubilación forzosa se prorroga automáticamente hasta completar la carencia (art. 29 RDL 670/1987).';
+                    : 'A los 70 años aún no llegas a los 15 de servicio. Esta es la fecha en que los completas si pides la prórroga: hay que solicitarla, tener ya 12 años de servicio y ser apto (art. 28.2.a del RDL 670/1987).';
             } else {
                 document.getElementById('forzosaDate').innerText = '--/--/----';
                 document.getElementById('forzosaAgeExact').innerText = '--';

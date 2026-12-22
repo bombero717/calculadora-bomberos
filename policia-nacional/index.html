@@ -435,7 +435,7 @@
 
                 <!-- AVISO: no se alcanza la carencia mínima -->
                 <div id="carenciaNotice" class="hidden bg-violet-50 border border-violet-200 rounded-2xl p-4 text-sm text-violet-900 leading-relaxed">
-                    <strong>Sin derecho a pensión:</strong> con los datos introducidos, ni siquiera prolongando tu actividad hasta los 75 años alcanzarías el mínimo de <strong>15 años</strong> de servicios efectivos exigido por el art. 29 de la Ley de Clases Pasivas. Revisa los datos introducidos.
+                    <strong>Sin derecho a pensión:</strong> con los datos introducidos no llegas al mínimo de <strong>15 años</strong> de servicios efectivos (art. 29 de la Ley de Clases Pasivas). A los 65 años solo se puede pedir prórroga para completarlos si ya tienes 12 (art. 28.2.a). Revisa los datos introducidos.
                 </div>
 
                 <!-- OPCIÓN 1: Jubilación voluntaria (60 años + 30 de servicio) -->
@@ -837,19 +837,24 @@
             const maxEvalDate75 = addYearsAndMonths(birthDate, 75, 0);
             const maxEvalDate = maxEvalDate75 > calcDate ? maxEvalDate75 : addYearsAndMonths(calcDate, 1, 0);
 
+            // Límite para la voluntaria: a los 65 años el pase a retiro o la jubilación es forzoso.
+            const topeActivo = new Date(Math.max(calcDate, addYearsAndMonths(birthDate, 65, 0)));
             // ESCENARIO 1: voluntaria — primer día con 60 años Y 30 años de servicio.
             let voluntaria = null;
-            for (let cursor = new Date(Math.max(calcDate, addYearsAndMonths(birthDate, 60, 0))); cursor <= maxEvalDate; cursor.setDate(cursor.getDate() + 1)) {
+            for (let cursor = new Date(Math.max(calcDate, addYearsAndMonths(birthDate, 60, 0))); cursor <= topeActivo; cursor.setDate(cursor.getDate() + 1)) {
                 const r = evaluateDate(birthDate, calcDate, cursor, initialServiceMonths, continueActive);
                 if (r.serviceYears >= 30) { voluntaria = r; break; }
             }
 
-            // ESCENARIO 2: forzosa — a los 65 años, con prórroga si aún no hay carencia de 15 años.
+            // ESCENARIO 2: forzosa — a los 65 años. Si aún no hay 15 años de servicio, cabe pedir
+            // prórroga hasta completarlos, siempre que ya se tengan 12 (art. 28.2.a RDL 670/1987).
             let forzosa = null;
             const forzosaBase = addYearsAndMonths(birthDate, 65, 0);
-            for (let cursor = new Date(Math.max(calcDate, forzosaBase)); cursor <= maxEvalDate; cursor.setDate(cursor.getDate() + 1)) {
+            const forzosaDesde = new Date(Math.max(calcDate, forzosaBase));
+            for (let cursor = new Date(forzosaDesde); cursor <= maxEvalDate; cursor.setDate(cursor.getDate() + 1)) {
                 const r = evaluateDate(birthDate, calcDate, cursor, initialServiceMonths, continueActive);
                 if (r.meetsCarencia) { forzosa = r; break; }
+                if (r.serviceMonths < 144) break; // sin 12 años reconocidos no hay prórroga
             }
 
             document.getElementById('emptyPrompt').classList.add('hidden');
@@ -871,7 +876,7 @@
                 document.getElementById('voluntariaPercent').innerText = fmtPct(voluntaria.percentage);
                 document.getElementById('voluntariaServicio').innerText = fmtAnios(voluntaria.serviceMonths);
             } else {
-                document.getElementById('voluntariaDate').innerText = 'No alcanzable antes de 75 años';
+                document.getElementById('voluntariaDate').innerText = 'No la alcanzas antes de los 65 años';
                 document.getElementById('voluntariaAgeExact').innerText = '--';
                 document.getElementById('voluntariaPercent').innerText = '--';
                 document.getElementById('voluntariaServicio').innerText = '--';
@@ -883,9 +888,9 @@
                 document.getElementById('forzosaAgeExact').innerText = fmtEdad(age);
                 document.getElementById('forzosaPercent').innerText = fmtPct(forzosa.percentage);
                 document.getElementById('forzosaServicio').innerText = fmtAnios(forzosa.serviceMonths);
-                document.getElementById('forzosaDescription').innerText = (+forzosa.evalDate === +forzosaBase)
-                    ? 'Se declara de oficio al cumplir los 65 años (art. 28.2.a). Puede solicitarse la prolongación voluntaria en el servicio activo hasta un máximo de 70 años, no calculada aquí.'
-                    : 'A los 65 años aún no se alcanzaban los 15 años mínimos de servicio, así que la jubilación forzosa se prorroga automáticamente hasta completar la carencia (art. 29).';
+                document.getElementById('forzosaDescription').innerText = (+forzosa.evalDate === +forzosaDesde)
+                    ? 'Se declara de oficio al cumplir los 65 años (art. 5.2.b de la Ley Orgánica 9/2015). No cabe la prolongación voluntaria hasta los 70 de otros funcionarios (art. 67.3 del Estatuto Básico del Empleado Público).'
+                    : 'A los 65 años aún no llegas a los 15 de servicio. Esta es la fecha en que los completas si pides la prórroga: hay que solicitarla, tener ya 12 años de servicio y ser apto (art. 28.2.a del RDL 670/1987).';
             } else {
                 document.getElementById('forzosaDate').innerText = '--/--/----';
                 document.getElementById('forzosaAgeExact').innerText = '--';

@@ -304,6 +304,15 @@ const HUB_PROFESIONES = [
     "alias": "liniero, liniera, linieros, linero, lineros, liniero eléctrico, montador de líneas eléctricas, montadores de líneas, oficial de líneas eléctricas, liniero de alta tensión, operario de alta tensión, montador de redes eléctricas, trabajos en tensión, operario de líneas aéreas, electricista de líneas"
   },
   {
+    "nombre": "Frigoristas y Técnicos de Refrigeración Industrial",
+    "slug": "tecnicos-refrigeracion-industrial",
+    "propia": false,
+    "categoria": "Industria, Metal y Mantenimiento",
+    "color": "zinc",
+    "cotizacion": "Mixto",
+    "alias": "frigorista, frigoristas, frigorista industrial, frigorista naval, técnico frigorista, instalador frigorista, técnico de frío, frío industrial, cámaras frigoríficas, refrigeración industrial, mantenedor de frío industrial, amoniaco, torres de refrigeración"
+  },
+  {
     "nombre": "Operadores del Sistema Eléctrico",
     "slug": "operadores-sistema-electrico",
     "propia": false,
@@ -1269,7 +1278,7 @@ const HUB_PROFESIONES = [
     "categoria": "Construcción y Reformas",
     "color": "orange",
     "cotizacion": "Mixto",
-    "alias": "frigoristas, aire acondicionado, aerotermia, bomba de calor, instaladores térmicos, RITE, gases fluorados, climatización"
+    "alias": "aire acondicionado, aerotermia, bomba de calor, instaladores térmicos, RITE, gases fluorados, climatización"
   },
   {
     "nombre": "Cerrajeros",

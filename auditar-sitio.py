@@ -351,7 +351,7 @@ hall('AVISO', '«Revisado en» visible distinto de dateModified', fecha_mal)
 def mal_8(t):
     out = []
     for f in re.split(r'(?<=[a-záéíóú0-9)»])\. (?=[A-ZÁÉÍÓÚ¿«])', t):
-        if not re.search(r'\b8\s?%|8 por 100|8 puntos', f) or re.search(r'RENFE|FEVE', f): continue
+        if not re.search(r'\b8\s?%|8 por 100|8 puntos', f) or re.search(r'RENFE|FEVE|mutualista', f): continue
         if re.search(r'(?:para|a|cumplir|hasta|entre|y) los 65\b(?! y hasta)', f) and 'ordinaria' not in f: out.append(f)
         elif re.search(r'años? completos? (?:que|hasta|de anticip)|de anticipación completo|(?:recorte de|(?<!no )se restan) 8 puntos', f, re.I): out.append(f)
     return out

@@ -3426,7 +3426,7 @@ const HUB_PROFESIONES = [
     "nombre": "Conductores de Grúa de Asistencia en Carretera",
     "slug": "conductores-grua-asistencia",
     "propia": false,
-    "alias": "auxilio en carretera, rescate vehicular, conductor de grúa remolque",
+    "alias": "auxilio en carretera, asistencia en carretera, grúa de asistencia, gruista de carretera, rescate vehicular, conductor de grúa remolque",
     "categoria": "Transporte y Automoción",
     "color": "sky",
     "cotizacion": "Mixto"

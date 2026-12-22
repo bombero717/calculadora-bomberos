@@ -147,7 +147,7 @@
 <script src="/hub-profesiones.js?v=ad251950" defer></script>
 <script src="/asistente-ia.js?v=38abfd96" defer></script>
 <script src="/cuenta-atras-menu.js?v=5" defer></script>
-<script src="/informe-pdf.js?v=1" defer></script>
+<script src="/informe-pdf.js?v=2" defer></script>
 <script>
     (function () {
         const menuBtn = document.getElementById('menuBtn');
@@ -622,7 +622,7 @@
                     <p><strong>Criterio Legal Aplicado:</strong> El adelanto de edad está sujeto al límite de 59 años (con 35 años o más de cotización efectiva como bombero, sin contar la parte proporcional de las pagas extraordinarias) o 60 años en caso contrario. La rebaja que usas es el tiempo que de verdad adelantas sobre la edad ordinaria. Para el porcentaje de la pensión (art. 4 del RD 383/2008), solo esa rebaja usada se cuenta como cotizada para determinar el porcentaje aplicable a la Base Reguladora.</p>
                     <p id="printContinueWarning" class="hidden mt-2 text-violet-800"><strong>Aviso:</strong> En esta simulación no se proyecta servicio futuro como bombero, al no tener marcada esa opción.<span class="si-cabe"> Si se ha marcado «otra profesión», sí se sigue proyectando cotización general futura; si no se ha marcado ninguna casilla, tampoco se proyecta cotización futura de ningún tipo.</span> La rebaja de edad por los años ya trabajados como bombero se conserva (sentencia del Tribunal Supremo 1347/2024).</p>
                     <p class="mt-2"><strong>Importante:</strong> los resultados de esta calculadora son orientativos y no sustituyen el reconocimiento oficial de la Seguridad Social. La situación de cada trabajador puede depender de circunstancias que no puedan reproducirse completamente mediante una herramienta de simulación.</p>
-                    <p class="si-cabe mt-2"><strong>Jubilación demorada:</strong> si en el futuro decide no aplicar la reducción y prolongar su actividad más allá de la edad ordinaria, existe el complemento por demora del art. 210.2 LGSS, que esta simulación no contempla. Más información en <a href="/bomberos/preguntas-frecuentes.html" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">Preguntas Frecuentes</a>.</p>
+                    <p class="si-cabe mt-2"><strong>Jubilación demorada:</strong> si en el futuro decide no aplicar la reducción y prolongar su actividad más allá de la edad ordinaria, existe el complemento por demora del art. 210.2 LGSS, que esta simulación no contempla.<span class="no-print"> Más información en <a href="/bomberos/preguntas-frecuentes.html" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">Preguntas Frecuentes</a>.</span></p>
                 </div>
 
                 <div class="no-print text-center text-base text-slate-600">
@@ -817,14 +817,6 @@
                     ['Hasta jubilarte', document.getElementById('continueActive').checked ? 'sigues trabajando como bombero'
                         : document.getElementById('continueOtherJob').checked ? 'sigues cotizando en otra profesión'
                         : 'no se cuenta cotización futura', true]
-                ];
-            },
-            pasos: function () {
-                const web = 'https://calculatujubilacion.es';
-                return [
-                    ['Saber cuánto cobrarás', web + '/bomberos/preguntas-frecuentes.html#cuanto-cobrare', 'calculatujubilacion.es/bomberos/preguntas-frecuentes.html'],
-                    ['Ver los trámites, paso a paso', web + '/como-tramitar-tu-jubilacion.html', 'calculatujubilacion.es/como-tramitar-tu-jubilacion.html'],
-                    ['Guardar tu fecha en Mi cuenta atrás', web + document.getElementById('earliestCuentaAtras').getAttribute('href'), 'calculatujubilacion.es/mi-cuenta-atras/']
                 ];
             }
         };

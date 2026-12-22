@@ -1,7 +1,7 @@
-/* Informe PDF de las calculadoras: dos hojas A4 llenas, con cabecera, datos utilizados, resultado, notas y franja final.
+/* Informe PDF de las calculadoras: una o dos hojas A4 llenas, con cabecera, datos utilizados, resultado, notas y franja final.
    Copia lo que ya se ve en #resultsWrapper (no calcula nada) y solo aparece al imprimir.
-   Cada página define window.INFORME = { titulo, subtitulo, imagen, datos(), pasos() }.
-   La letra se ajusta sola (de 17 a 13 px) para que cada hoja quede llena sin pasarse; medidas del iPhone: 644 × 881 px. */
+   Cada página define window.INFORME = { titulo, subtitulo, imagen, datos() }.
+   La letra se ajusta sola (de 18 a 13 px) para que cada hoja quede llena sin pasarse; medidas del iPhone: 644 × 881 px. */
 (function () {
     var ANCHO = 644, MINIMO = 1.34, MAXIMO = 1.36;
     var CSS = `
@@ -11,6 +11,7 @@
 .ipdf{color:#1e293b;font-family:system-ui,-apple-system,sans-serif}
 .ipdf .hoja{display:grid;container-type:inline-size}
 .ipdf .hoja::before{content:'';grid-area:1/1;padding-top:${MINIMO * 100}%}
+.ipdf .hoja.natural::before{display:none}
 .ipdf .hoja+.hoja{break-before:page;page-break-before:always}
 .ipdf .dentro{--u:calc(100cqw/${ANCHO});--f:calc(var(--u)*16);--l:1.45;--g:calc(var(--u)*14);font-size:var(--f);line-height:var(--l);grid-area:1/1;min-width:0;display:flex;flex-direction:column;justify-content:space-between;gap:var(--g)}
 .ipdf.suelto .hoja,.ipdf.suelto .dentro{display:block}
@@ -50,11 +51,6 @@
 .ipdf .junta .grid-cols-2>.col-span-2{flex:0 1 auto;border-top:0;padding-top:0;margin-top:0}
 .ipdf .junta .grid-cols-2>:nth-child(2){order:2;flex:1 0 100%}
 .ipdf #ipdf-ant{border:0;padding:0;margin:0}
-.ipdf .pasos{border:1px solid #cbd5e1;border-radius:calc(var(--u)*14);overflow:hidden}
-.ipdf .pasos h2{background:#f1f5f9;font-weight:800;padding:calc(var(--u)*5) calc(var(--u)*16);color:#0f172a}
-.ipdf .pasos ul{list-style:none;margin:0;padding:calc(var(--u)*8) calc(var(--u)*16)}
-.ipdf .pasos li+li{margin-top:calc(var(--u)*6)}
-.ipdf .pasos a{color:#1d4ed8;font-weight:600;text-decoration:underline;overflow-wrap:anywhere}
 .ipdf .sigue{border-top:2px solid #0f172a;padding-top:calc(var(--u)*6);display:flex;justify-content:space-between;gap:calc(var(--u)*16);font-size:calc(var(--u)*14);font-weight:700;color:#334155}
 .ipdf .fin{color:#334155;border-top:3px solid #0f172a;padding:calc(var(--u)*8) 0 0;display:flex;justify-content:space-between;align-items:center;gap:calc(var(--u)*16);font-size:calc(var(--u)*14);line-height:1.35}
 .ipdf .fin b{display:block;color:#0f172a;font-size:calc(var(--u)*20);font-weight:900}
@@ -96,38 +92,62 @@
             k.removeAttribute('id'); if (esAnt) { k.id = 'ipdf-ant'; ant = true; }
             (esNota ? notas : ant ? b : a).push(k);
         });
-        var hoy = formatDate(new Date()), datos = I.datos(), pasos = I.pasos ? I.pasos() : [];
-        var raiz = el('<div class="ipdf midiendo" aria-hidden="true"></div>');
-        var h1 = el('<section class="hoja"><div class="dentro"></div></section>'), h2 = el('<section class="hoja"><div class="dentro"></div></section>');
-        var d1 = h1.firstChild, d2 = h2.firstChild;
-        d1.appendChild(el('<div class="cab"><div><div class="web">CALCULATUJUBILACION.ES</div><div class="tit">' + esc(I.titulo) + '</div><div class="sub">' + esc(I.subtitulo) + '</div></div>' + (I.imagen ? '<img src="' + I.imagen + '" alt="">' : '') + '</div>'));
-        d1.appendChild(el('<div class="datos"><h2>Datos utilizados</h2><dl>' + datos.filter(function (x) { return x[1]; }).map(function (x) { return '<div' + (x[2] ? ' class="ancho"' : '') + '><dt>' + esc(x[0]) + ': </dt><dd>' + esc(x[1]) + '</dd></div>'; }).join('') + '</dl></div>'));
-        var t1 = el('<div class="tarjetas"></div>'); a.forEach(function (k) { t1.appendChild(k); }); d1.appendChild(t1);
-        d1.appendChild(el('<div class="sigue"><span>Sigue en la página 2: ' + (ant ? 'vía alternativa y ' : '') + 'criterio legal</span><span>Página 1 de 2</span></div>'));
-        d2.appendChild(el('<div class="cab2"><span>' + esc(I.titulo) + '</span><span>' + hoy + '</span></div>'));
-        var t2 = el('<div class="tarjetas"></div>'); b.concat(notas).forEach(function (k) { t2.appendChild(k); });
-        if (pasos.length) t2.appendChild(el('<div class="pasos"><h2>Qué puedes hacer ahora</h2><ul>' + pasos.map(function (x) { return '<li>' + esc(x[0]) + '<br><a href="' + esc(x[1]) + '">' + esc(x[2]) + '</a></li>'; }).join('') + '</ul></div>'));
-        d2.appendChild(t2);
-        d2.appendChild(el('<div class="fin"><span><b>calculatujubilacion.es</b>Informe hecho con la calculadora gratuita ' + esc(I.de) + '</span><span style="text-align:right">' + hoy + '<br>Página 2 de 2</span></div>'));
-        raiz.appendChild(h1); raiz.appendChild(h2); document.body.appendChild(raiz);
+        var hoy = formatDate(new Date()), raiz = el('<div class="ipdf midiendo" aria-hidden="true"></div>');
+        document.body.appendChild(raiz);
 
-        // La letra más grande con la que cabe cada hoja
-        var NIVEL = [[17, 1.5, 16], [16.5, 1.48, 15], [16, 1.46, 14], [15.5, 1.44, 13], [15, 1.42, 12], [14.5, 1.4, 11], [14, 1.36, 10], [13.5, 1.33, 9], [13, 1.3, 8]];
-        function ajusta(h, minimo) {
+        function hoja(num, de, tarjetas) {
+            var h = el('<section class="hoja"><div class="dentro"></div></section>'), d = h.firstChild, t = el('<div class="tarjetas"></div>');
+            if (num === 1) {
+                d.appendChild(el('<div class="cab"><div><div class="web">CALCULATUJUBILACION.ES</div><div class="tit">' + esc(I.titulo) + '</div><div class="sub">' + esc(I.subtitulo) + '</div></div>' + (I.imagen ? '<img src="' + I.imagen + '" alt="">' : '') + '</div>'));
+                d.appendChild(el('<div class="datos"><h2>Datos utilizados</h2><dl>' + I.datos().filter(function (x) { return x[1]; }).map(function (x) { return '<div' + (x[2] ? ' class="ancho"' : '') + '><dt>' + esc(x[0]) + ': </dt><dd>' + esc(x[1]) + '</dd></div>'; }).join('') + '</dl></div>'));
+            } else {
+                d.appendChild(el('<div class="cab2"><span>' + esc(I.titulo) + '</span><span>' + hoy + '</span></div>'));
+            }
+            tarjetas.forEach(function (k) { t.appendChild(k.cloneNode(true)); });
+            d.appendChild(t);
+            d.appendChild(num === de
+                ? el('<div class="fin"><span><b>calculatujubilacion.es</b>Informe hecho con la calculadora gratuita ' + esc(I.de) + '</span><span style="text-align:right">' + hoy + '<br>Página ' + num + ' de ' + de + '</span></div>')
+                : el('<div class="sigue"><span>Sigue en la página 2' + (ant ? ': jubilación anticipada y criterio legal' : '') + '</span><span>Página 1 de 2</span></div>'));
+            raiz.appendChild(h); return h;
+        }
+
+        // La letra más grande con la que cabe la hoja (de 18 a 13, o hasta 20 si hay poco texto); false si no cabe ni con la pequeña
+        function ajusta(h, minimo, maximo) {
             var d = h.firstChild;
-            for (var i = 0; i < NIVEL.length && NIVEL[i][0] >= minimo; i++) {
-                d.style.setProperty('--f', 'calc(var(--u)*' + NIVEL[i][0] + ')'); d.style.setProperty('--l', NIVEL[i][1]); d.style.setProperty('--g', 'calc(var(--u)*' + NIVEL[i][2] + ')');
-                h.dataset.nivel = NIVEL[i][0]; if (h.offsetHeight <= ANCHO * MAXIMO) return true;
+            for (var f = maximo || 18; f >= minimo - .01; f -= .2) {
+                var p = (f - 13) / 5;
+                d.style.setProperty('--f', 'calc(var(--u)*' + f.toFixed(1) + ')'); d.style.setProperty('--l', (1.3 + .22 * p).toFixed(3)); d.style.setProperty('--g', 'calc(var(--u)*' + (8 + 10 * p).toFixed(1) + ')');
+                h.dataset.nivel = f.toFixed(1); if (h.offsetHeight <= ANCHO * MAXIMO) return true;
             }
             return false;
         }
-        var cabe1 = ajusta(h1, 13);
-        // Solo si la segunda hoja no cabe: primero se juntan filas, después se quitan los enlaces del final y al final lo marcado «si-cabe»
-        var cabe2 = ajusta(h2, 14);
-        if (!cabe2) { h2.classList.add('junta'); cabe2 = ajusta(h2, 14); }
-        if (!cabe2) { var ps = h2.querySelector('.pasos'); if (ps) ps.remove(); cabe2 = ajusta(h2, 14); }
-        if (!cabe2) { h2.querySelectorAll('.si-cabe').forEach(function (x) { x.remove(); }); cabe2 = ajusta(h2, 13); }
-        if (!cabe1 || !cabe2) raiz.classList.add('suelto');
+        function sinSiCabe(h) { h.querySelectorAll('.si-cabe').forEach(function (x) { x.remove(); }); }
+        // Cuánto llena la hoja su propio contenido, de 0 a 1
+        function lleno(h) { h.classList.add('natural'); var v = h.offsetHeight / (ANCHO * MINIMO); h.classList.remove('natural'); return Math.min(1, v); }
+
+        var h1, h2, bien;
+        if (ant) {
+            h1 = hoja(1, 2, a); h2 = hoja(2, 2, b.concat(notas));
+            bien = ajusta(h1, 14); if (!bien) { sinSiCabe(h1); bien = ajusta(h1, 13); }
+            // Si la segunda no cabe: primero se juntan filas y después se quita lo marcado «si-cabe»
+            var bien2 = ajusta(h2, 14);
+            if (!bien2) { h2.classList.add('junta'); bien2 = ajusta(h2, 14); }
+            if (!bien2) { sinSiCabe(h2); bien2 = ajusta(h2, 13); }
+            bien = bien && bien2;
+        } else {
+            // Sin vía alternativa: una sola hoja si cabe con letra cómoda; si no, el corte que deje las dos más llenas
+            var todo = a.concat(notas); h1 = hoja(1, 1, todo); bien = ajusta(h1, 14);
+            if (!bien) {
+                var mejor = null;
+                for (var k = 1; k < todo.length; k++) {
+                    raiz.innerHTML = ''; h1 = hoja(1, 2, todo.slice(0, k)); h2 = hoja(2, 2, todo.slice(k));
+                    if (!ajusta(h1, 13) || !ajusta(h2, 13)) continue;
+                    var nota = Math.min(lleno(h1), lleno(h2)); if (!mejor || nota > mejor[0]) mejor = [nota, k];
+                }
+                if (mejor) { raiz.innerHTML = ''; ajusta(hoja(1, 2, todo.slice(0, mejor[1])), 13); ajusta(hoja(2, 2, todo.slice(mejor[1])), 13, 20); bien = true; }
+            }
+        }
+        if (!bien) raiz.classList.add('suelto');
         raiz.classList.remove('midiendo'); document.body.classList.add('con-informe');
     }
     window.montarInforme = montar;

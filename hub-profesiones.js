@@ -76,32 +76,32 @@ const HUB_PROFESIONES = [
     "nombre": "Funcionarios Docentes",
     "slug": "funcionarios-docentes",
     "propia": true,
-    "badge": "Disponible",
-    "badgeColor": "indigo",
+    "badge": "Clases Pasivas",
+    "badgeColor": "slate",
     "alias": "profesor, profesores, profesora, maestro, maestra, docente, docentes, maestro de educación primaria, maestro de educación infantil"
   },
   {
     "nombre": "Administración General del Estado",
     "slug": "administracion-general-estado",
     "propia": true,
-    "badge": "Disponible",
-    "badgeColor": "indigo",
+    "badge": "Clases Pasivas",
+    "badgeColor": "slate",
     "alias": "técnico de prestaciones, funcionario, funcionaria, funcionarios, funcionario del Estado, funcionaria del Estado"
   },
   {
     "nombre": "Carrera Judicial y Fiscal",
     "slug": "carrera-judicial-fiscal",
     "propia": true,
-    "badge": "Disponible",
-    "badgeColor": "indigo",
+    "badge": "Clases Pasivas",
+    "badgeColor": "slate",
     "alias": "carrera judicial, carrera fiscal"
   },
   {
     "nombre": "Fuerzas Armadas",
     "slug": "fuerzas-armadas",
     "propia": true,
-    "badge": "Disponible",
-    "badgeColor": "indigo",
+    "badge": "Clases Pasivas",
+    "badgeColor": "slate",
     "alias": "militar, militares, militar de carrera, oficial del ejército, suboficial"
   },
   {

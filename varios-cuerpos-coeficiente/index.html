@@ -428,7 +428,7 @@
                     </label>
                 </div>
                 <div id="continueActiveWarning" class="hidden mt-2 p-3 bg-violet-50 rounded-xl border border-violet-200 text-base text-violet-900 leading-relaxed">
-                    <strong>Aviso:</strong> Si marca «otra profesión», la cotización general seguirá aumentando pero no los años en tu cuerpo actual. Si no marcas ninguna casilla, no se proyecta ninguna cotización futura. En Ertzaintza, Mossos y Policía Foral la ley exige además seguir de alta en el cuerpo hasta jubilarse; si lo dejas antes, esa rebaja se pierde.
+                    <strong>Aviso:</strong> Si marcas «otra profesión», seguirás sumando cotización general, pero no años en tu cuerpo actual. Si no marcas ninguna casilla, no se suma ninguna cotización futura. En Ertzaintza, Mossos y Policía Foral la ley quita la rebaja si dejas el cuerpo antes de cumplir la edad rebajada; en los demás cuerpos la conservas.
                 </div>
 
 
@@ -554,7 +554,7 @@
                         <i class="fa-solid fa-arrows-split-up-and-left text-slate-600"></i>
                         <p class="text-lg font-black text-slate-700 uppercase tracking-wide">Vía alternativa: jubilación anticipada general</p>
                     </div>
-                    <p class="text-base text-slate-500 leading-relaxed">No exclusiva de este colectivo, y no acumulable con el coeficiente reductor: es una alternativa. Compara ambas y usa la que más te convenga.</p>
+                    <p class="text-base text-slate-500 leading-relaxed">No exclusiva de este colectivo, y no acumulable con el coeficiente reductor: es una alternativa. Compara ambas y usa la que más te convenga. Los meses de anticipo se cuentan hasta la edad ordinaria que tendrías si siguieras cotizando hasta ella (arts. 207.2 y 208.2 LGSS).</p>
                 </div>
 
                 <!-- ANTICIPADA VOLUNTARIA -->
@@ -621,7 +621,7 @@
                 <!-- NOTA EXPLICATIVA SOBRE CÓMPUTO LEGAL -->
                 <div class="p-3 bg-slate-100 rounded-xl text-base text-slate-500 leading-normal border border-slate-200">
                     <p><strong>Criterio Legal Aplicado:</strong> Cada cuerpo tiene su límite: 60 años, o 59 con 35 años en ese cuerpo, en Ertzaintza, Mossos, Policía Foral y bomberos (D.A. 20.ª, 20.ª bis y 20.ª ter LGSS; RD 383/2008); en policía local y agentes forestales, 5 años antes de la edad ordinaria, o 6 si se alcanzan en ese cuerpo los años que exige su norma (RD 1449/2018; RD 919/2025). Si se suman rebajas de varios cuerpos, la edad no baja del límite más alto de ellos. La rebaja que usas es el tiempo que de verdad adelantas sobre la edad ordinaria. A efectos del porcentaje de pensión, únicamente la reducción efectivamente disfrutada se computa como cotizada para determinar el porcentaje aplicable a la Base Reguladora — nunca para alcanzar el mínimo genérico de 15 años de cotización real exigido para causar derecho a cualquier pensión.</p>
-                    <p id="printContinueWarning" class="hidden mt-2 text-violet-800"><strong>Aviso:</strong> En esta simulación no se proyecta servicio futuro en el cuerpo actual, al no tener marcada esa opción. Si se ha marcado «otra profesión», sí se sigue proyectando cotización general futura; si no se ha marcado ninguna casilla, tampoco se proyecta cotización futura de ningún tipo. La aplicación del coeficiente reductor puede depender de que se permanezca en situación de alta por dicha actividad hasta el hecho causante.</p>
+                    <p id="printContinueWarning" class="hidden mt-2 text-violet-800"><strong>Aviso:</strong> En esta simulación no se proyecta servicio futuro en el cuerpo actual, al no tener marcada esa opción. Si se ha marcado «otra profesión», sí se sigue proyectando cotización general futura; si no se ha marcado ninguna casilla, tampoco se proyecta cotización futura de ningún tipo. En Ertzaintza, Mossos y Policía Foral la ley quita la rebaja a quien deja el cuerpo antes de cumplir la edad rebajada; en los demás cuerpos se conserva.</p>
                     <p class="mt-2"><strong>Importante:</strong> los resultados de esta calculadora son orientativos y no sustituyen el reconocimiento oficial de la Seguridad Social. La situación de cada trabajador puede depender de circunstancias que no puedan reproducirse completamente mediante una herramienta de simulación.</p>
                     <p class="mt-2"><strong>Jubilación demorada:</strong> si en el futuro decide no aplicar la reducción y prolongar su actividad más allá de la edad ordinaria, existe el complemento por demora del art. 210.2 LGSS, que esta simulación no contempla. Más información en <a href="/preguntas-frecuentes.html" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">Preguntas Frecuentes</a>.</p>
                 </div>
@@ -1024,6 +1024,40 @@
                     return sobranDias ? completos + 1 : completos;
                 }
 
+                // Edad legal para las anticipadas (arts. 207.2 y 208.2 LGSS, último inciso): la que
+                // correspondería «de haber seguido cotizando» desde el día en que te jubilas hasta
+                // cumplirla. Se aplica la fila de la DT 7.ª del año del hecho causante. Vale también
+                // si no se marca «Seguiré cotizando»: la ley hace esa proyección en todos los casos.
+                function edadLegalAnticipada(birthDate, calcDate, hechoCausante, continueGrowing) {
+                    const anio = hechoCausante.getFullYear();
+                    const umbral = anio >= 2027 ? 462 : 459;
+                    const minima = addYearsAndMonths(birthDate, 65, 0);
+                    const maxima = ordinaryAgeDate(birthDate, anio, 0);
+                    const desde = continueGrowing ? calcDate : hechoCausante; // desde qué día se suma cotización
+                    let mesesEn;
+                    if (inputMode === 'days') {
+                        const dias = parseInt(document.getElementById('totalDaysTGSS').value) || 0;
+                        mesesEn = f => Math.floor((dias + Math.max(0, Math.round((f - desde) / 86400000))) / 30.41666667 + 0.001);
+                    } else {
+                        const y = parseInt(document.getElementById('totalYears').value) || 0;
+                        const m = parseInt(document.getElementById('totalMonths').value) || 0;
+                        const d = parseInt(document.getElementById('totalDays').value) || 0;
+                        const inicio = addNaturalMonths(desde, -(y * 12 + m));
+                        inicio.setDate(inicio.getDate() - d);
+                        mesesEn = f => completeMonthsBetween(inicio, f);
+                    }
+                    if (mesesEn(minima) >= umbral) return minima;
+                    if (mesesEn(maxima) < umbral) return maxima;
+                    // Se llega al umbral entre los 65 y la edad máxima: primer día en que se cumple.
+                    let a = 0, b = Math.round((maxima - minima) / 86400000);
+                    const dia = n => new Date(minima.getFullYear(), minima.getMonth(), minima.getDate() + n);
+                    while (b - a > 1) {
+                        const medio = Math.floor((a + b) / 2);
+                        if (mesesEn(dia(medio)) >= umbral) b = medio; else a = medio;
+                    }
+                    return dia(b);
+                }
+
                 // Calcula la jubilación anticipada general (voluntaria o involuntaria).
                 // continueGrowing: si el usuario sigue cotizando (true) o se congela hoy (false).
                 function calcularAnticipadaGeneral(birthDate, calcDate, initialRealMonths, continueGrowing, modalidad) {
@@ -1038,11 +1072,10 @@
                             : initialRealMonths;
                         if (realMonths < minMonths) continue; // aún no cumple el mínimo de años cotizados
 
-                        const ordinaryDate = ordinaryAgeDate(birthDate, cursor.getFullYear(), realMonths);
-                        const mesesHastaOrdinaria = completeMonthsBetween(cursor, ordinaryDate);
+                        const ordinaryDate = edadLegalAnticipada(birthDate, calcDate, cursor, continueGrowing);
                         const mesesConFraccion = mesesOFraccion(cursor, ordinaryDate); // art. 207.2 / 208.2: mes o fracción de mes
 
-                        if (mesesHastaOrdinaria <= 0) {
+                        if (cursor >= ordinaryDate) {
                             // ya se pasó (o coincide con) la edad ordinaria: no hace falta anticipada
                             return null;
                         }
@@ -1210,8 +1243,19 @@
             }).filter(r => r.tipo && r.meses > 0);
         }
 
+        // Ertzaintza, Mossos y Policía Foral: la ley quita la rebaja a quien deja el cuerpo antes de
+        // cumplir la edad rebajada (disp. adic. 20.ª, 20.ª bis y 20.ª ter LGSS, apartado 2).
+        function rebajaActualPerdida(birthDate, calcDate, realMonths, currentMonths) {
+            const tipo = getCuerpoActual();
+            if (!tipo || TIPOS[tipo].grupo !== 'auto') return false;
+            const anios = Math.floor(currentMonths / 12);
+            const ordinaria = ordinaryAgeDate(birthDate, calcDate.getFullYear(), realMonths);
+            const suelo = addYearsAndMonths(birthDate, anios >= 35 ? 59 : 60, 0);
+            return subtractDecimalYearsCalendar(ordinaria, anios * 0.20) > calcDate || suelo > calcDate;
+        }
+
         // Agrupa por cuerpo y decide qué cuenta. currentMonths ya proyectado.
-        function cuerposEnFecha(currentMonths) {
+        function cuerposEnFecha(currentMonths, actualPerdido) {
             const actual = getCuerpoActual();
             const grupos = {};
             if (actual) grupos[actual] = { tipo: actual, meses: currentMonths, actual: true };
@@ -1227,6 +1271,7 @@
                 let cuenta = anios > 0, motivo = '';
                 if (t.grupo === 'sin') { cuenta = false; motivo = 'sin'; }
                 else if (t.grupo === 'auto' && !g.actual) { cuenta = false; motivo = 'alta'; }
+                else if (g.actual && actualPerdido) { cuenta = false; motivo = 'dejado'; }
                 else if (anios === 0) { cuenta = false; motivo = 'cero'; }
                 else if (t.minAnios && anios < t.minAnios) {
                     if (g.tipo === 'af' && Math.floor(mesesConCoef / 12) >= t.minAnios) motivo = 'ayuda';
@@ -1271,7 +1316,8 @@
                 : initialRealMonths;
             const fireStart = continueFirefighter ? getFireStartDate() : null;
             const fireMonths = fireStart ? completeMonthsBetween(fireStart, evalDate) : initialFireMonths;
-            const cuerpos = cuerposEnFecha(fireMonths);
+            const actualPerdido = !continueFirefighter && rebajaActualPerdida(birthDate, calcDate, initialRealMonths, initialFireMonths);
+            const cuerpos = cuerposEnFecha(fireMonths, actualPerdido);
 
             let evalYear = evalDate.getFullYear();
             let res = opcionesParaAnio(birthDate, evalYear, realMonths, cuerpos);
@@ -1281,11 +1327,20 @@
                 res = opcionesParaAnio(birthDate, evalYear, realMonths, cuerpos);
                 accessDate = res.mejor ? res.mejor.fecha : res.ordinaryDate;
             }
+            let ordinaryDate = res.ordinaryDate;
+            if (accessDate < evalDate) {
+                accessDate = new Date(evalDate);
+                // Si ya se pudo jubilar en un año anterior, la edad ordinaria es la del año en que
+                // de verdad se jubila (DT 7.ª LGSS: 66 años y 10 meses en 2026, 67 desde 2027).
+                if (evalYear !== evalDate.getFullYear()) {
+                    evalYear = evalDate.getFullYear();
+                    res = opcionesParaAnio(birthDate, evalYear, realMonths, cuerpos);
+                    ordinaryDate = res.ordinaryDate;
+                }
+            }
             const ordinaryRule = ordinaryRuleForYear(evalYear, realMonths);
-            const ordinaryDate = res.ordinaryDate;
-            if (accessDate < evalDate) accessDate = new Date(evalDate);
 
-            const effectiveReductionMonths = Math.max(0, completeMonthsBetween(accessDate, ordinaryDate));
+            const effectiveReductionMonths = res.mejor ? Math.max(0, completeMonthsBetween(accessDate, ordinaryDate)) : 0;
             const totalComputableMonths = realMonths + effectiveReductionMonths;
             const meetsGenericCarencia = realMonths >= 180;
             const percentage = meetsGenericCarencia ? computePensionPercent(totalComputableMonths, accessDate.getFullYear()) : 0;
@@ -1308,6 +1363,7 @@
             if (c.cuenta) return '<strong>' + quien + ':</strong> ' + tiempo + ', rebaja de ' + fmtAMD(c.rebaja) + '. Cuenta.';
             if (c.motivo === 'sin') return '<strong>' + quien + ':</strong> no suma. Hoy no tiene coeficiente reductor; ese tiempo cuenta para tu pensión.';
             if (c.motivo === 'alta') return '<strong>' + quien + ':</strong> no suma. La ley exige seguir de alta en ese cuerpo hasta jubilarse; su rebaja solo se conserva si lo dejaste habiendo cumplido ya la edad rebajada que te daba. Si es tu caso, consúltalo al INSS.';
+            if (c.motivo === 'dejado') return '<strong>' + quien + ':</strong> no suma. La ley quita esta rebaja si dejas el cuerpo antes de cumplir la edad rebajada. Ese tiempo cuenta para tu pensión.';
             if (c.motivo === 'min') return '<strong>' + quien + ':</strong> ' + tiempo + '. No suma: hacen falta 15 años en ese cuerpo para aplicar su coeficiente' + (c.tipo === 'af' ? ', contando también el tiempo en otros cuerpos con coeficiente' : '') + '. Ese tiempo cuenta para tu pensión.';
             return '<strong>' + quien + ':</strong> menos de un año completo, no da rebaja.';
         }
@@ -1468,7 +1524,7 @@
                             cursor.getFullYear() >= 2027 ? 444 : 438;
 
                         const effectiveReductionMonthsAtCursor =
-                            cursor <= result.ordinaryDate
+                            result.opcion && cursor <= result.ordinaryDate
                                 ? completeMonthsBetween(cursor, result.ordinaryDate)
                                 : 0;
 
@@ -1643,7 +1699,7 @@
                 const ageVol = ageAtDate(birthDate, antVol.accessDate);
                 document.getElementById('antVolDate').innerText = formatDate(antVol.accessDate);
                 document.getElementById('antVolAge').innerText = fmtEdad(ageVol);
-                document.getElementById('antVolMeses').innerText = antVol.mesesAnticipo + ' meses';
+                document.getElementById('antVolMeses').innerText = antVol.mesesAnticipo + (antVol.mesesAnticipo === 1 ? ' mes' : ' meses');
                 document.getElementById('antVolTramo').innerText = tramoLabels[antVol.tramo];
                 document.getElementById('antVolReduccion').innerText = '-' + fmtPct(antVol.reduccionPorcentaje);
             }
@@ -1652,7 +1708,7 @@
                 const ageInvol = ageAtDate(birthDate, antInvol.accessDate);
                 document.getElementById('antInvolDate').innerText = formatDate(antInvol.accessDate);
                 document.getElementById('antInvolAge').innerText = fmtEdad(ageInvol);
-                document.getElementById('antInvolMeses').innerText = antInvol.mesesAnticipo + ' meses';
+                document.getElementById('antInvolMeses').innerText = antInvol.mesesAnticipo + (antInvol.mesesAnticipo === 1 ? ' mes' : ' meses');
                 document.getElementById('antInvolTramo').innerText = tramoLabels[antInvol.tramo];
                 document.getElementById('antInvolReduccion').innerText = '-' + fmtPct(antInvol.reduccionPorcentaje);
             }

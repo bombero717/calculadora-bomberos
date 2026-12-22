@@ -410,7 +410,7 @@
                     </label>
                 </div>
                 <div id="continueActiveWarning" class="hidden mt-2 p-3 bg-violet-50 rounded-xl border border-violet-200 text-base text-violet-900 leading-relaxed">
-                    <strong>Aviso:</strong> Si marca «otra profesión», la cotización general seguirá aumentando pero no los años de servicio como policía local. Si no marca ninguna casilla, no se proyecta ninguna cotización futura. En ambos casos, mantener el beneficio puede depender de las condiciones previstas en el artículo 5 del Real Decreto 1449/2018.
+                    <strong>Aviso:</strong> Si marcas «otra profesión», seguirás sumando cotización general, pero no años de servicio como policía local. Si no marcas ninguna casilla, no se suma ninguna cotización futura. Dejar de ser policía local no te quita la rebaja de edad por los años que ya trabajaste, siempre que llegues a 15 (sentencia del Tribunal Supremo 1347/2024 y criterio 20/2026 del INSS).
                 </div>
 
                 <div id="calculoStatusBox" class="w-full flex items-center justify-center gap-2 bg-slate-100 text-slate-600 text-base font-bold py-3 rounded-xl border-2 border-dashed border-slate-300 transition-all">
@@ -524,7 +524,7 @@
                         <i class="fa-solid fa-arrows-split-up-and-left text-slate-600"></i>
                         <p class="text-lg font-black text-slate-700 uppercase tracking-wide">Vía alternativa: jubilación anticipada general</p>
                     </div>
-                    <p class="text-base text-slate-500 leading-relaxed">No exclusiva de este colectivo, y no acumulable con el coeficiente reductor: es una alternativa. Compara ambas y usa la que más te convenga.</p>
+                    <p class="text-base text-slate-500 leading-relaxed">No exclusiva de este colectivo, y no acumulable con el coeficiente reductor: es una alternativa. Compara ambas y usa la que más te convenga. Los meses de anticipo se cuentan hasta la edad ordinaria que tendrías si siguieras cotizando hasta ella (arts. 207.2 y 208.2 LGSS).</p>
                 </div>
 
                 <!-- ANTICIPADA VOLUNTARIA -->
@@ -591,7 +591,7 @@
                 <!-- NOTA EXPLICATIVA SOBRE CÓMPUTO LEGAL -->
                 <div class="p-3 bg-slate-100 rounded-xl text-base text-slate-500 leading-normal border border-slate-200">
                     <p><strong>Criterio Legal Aplicado:</strong> el coeficiente reductor del 0,20 por año completo de servicio como policía local solo se aplica con un mínimo de 15 años cotizados en el puesto (art. 2.3). La reducción resultante nunca puede superar los 5 años por debajo de la edad ordinaria, o 6 años si se acreditan los años de actividad exigidos para el año del hecho causante (35 años y 6 meses en 2019; 36 en 2020-2022; 36 años y 6 meses en 2023-2026; 37 desde 2027 — disposición transitoria primera). A efectos del porcentaje de pensión (Art. 4 RD 1449/2018), únicamente la reducción efectivamente disfrutada se computa como cotizada para determinar el porcentaje aplicable a la Base Reguladora.</p>
-                    <p id="printContinueWarning" class="hidden mt-2 text-violet-800"><strong>Aviso:</strong> En esta simulación no se proyecta servicio futuro como policía local, al no tener marcada esa opción. Si se ha marcado «otra profesión», sí se sigue proyectando cotización general futura; si no se ha marcado ninguna casilla, tampoco se proyecta cotización futura de ningún tipo. Mantener el beneficio puede depender de las condiciones previstas en el artículo 5 del Real Decreto 1449/2018.</p>
+                    <p id="printContinueWarning" class="hidden mt-2 text-violet-800"><strong>Aviso:</strong> En esta simulación no se proyecta servicio futuro como policía local, al no tener marcada esa opción. Si se ha marcado «otra profesión», sí se sigue proyectando cotización general futura; si no se ha marcado ninguna casilla, tampoco se proyecta cotización futura de ningún tipo. Dejar de ser policía local no quita la rebaja de edad por los años ya trabajados, siempre que se llegue a 15 (sentencia del Tribunal Supremo 1347/2024 y criterio 20/2026 del INSS).</p>
                     <p class="mt-2"><strong>Importante:</strong> los resultados de esta calculadora son orientativos y no sustituyen el reconocimiento oficial de la Seguridad Social. El RD 1449/2018 se aplica a funcionarios de carrera del Régimen General — si tu relación de servicio es distinta, consulta las <a href="/policia-local/preguntas-frecuentes.html" class="underline hover:text-slate-700">preguntas frecuentes</a> sobre elegibilidad.</p>
                     <p class="mt-2"><strong>Jubilación demorada:</strong> si en el futuro decide no aplicar la reducción y prolongar su actividad más allá de la edad ordinaria, existe el complemento por demora del art. 210.2 LGSS, que esta simulación no contempla. Más información en <a href="/policia-local/preguntas-frecuentes.html" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">Preguntas Frecuentes</a>.</p>
                 </div>
@@ -957,6 +957,40 @@
                     return sobranDias ? completos + 1 : completos;
                 }
 
+                // Edad legal para las anticipadas (arts. 207.2 y 208.2 LGSS, último inciso): la que
+                // correspondería «de haber seguido cotizando» desde el día en que te jubilas hasta
+                // cumplirla. Se aplica la fila de la DT 7.ª del año del hecho causante. Vale también
+                // si no se marca «Seguiré cotizando»: la ley hace esa proyección en todos los casos.
+                function edadLegalAnticipada(birthDate, calcDate, hechoCausante, continueGrowing) {
+                    const anio = hechoCausante.getFullYear();
+                    const umbral = anio >= 2027 ? 462 : 459;
+                    const minima = addYearsAndMonths(birthDate, 65, 0);
+                    const maxima = ordinaryAgeDate(birthDate, anio, 0);
+                    const desde = continueGrowing ? calcDate : hechoCausante; // desde qué día se suma cotización
+                    let mesesEn;
+                    if (inputMode === 'days') {
+                        const dias = parseInt(document.getElementById('totalDaysTGSS').value) || 0;
+                        mesesEn = f => Math.floor((dias + Math.max(0, Math.round((f - desde) / 86400000))) / 30.41666667 + 0.001);
+                    } else {
+                        const y = parseInt(document.getElementById('totalYears').value) || 0;
+                        const m = parseInt(document.getElementById('totalMonths').value) || 0;
+                        const d = parseInt(document.getElementById('totalDays').value) || 0;
+                        const inicio = addNaturalMonths(desde, -(y * 12 + m));
+                        inicio.setDate(inicio.getDate() - d);
+                        mesesEn = f => completeMonthsBetween(inicio, f);
+                    }
+                    if (mesesEn(minima) >= umbral) return minima;
+                    if (mesesEn(maxima) < umbral) return maxima;
+                    // Se llega al umbral entre los 65 y la edad máxima: primer día en que se cumple.
+                    let a = 0, b = Math.round((maxima - minima) / 86400000);
+                    const dia = n => new Date(minima.getFullYear(), minima.getMonth(), minima.getDate() + n);
+                    while (b - a > 1) {
+                        const medio = Math.floor((a + b) / 2);
+                        if (mesesEn(dia(medio)) >= umbral) b = medio; else a = medio;
+                    }
+                    return dia(b);
+                }
+
                 // Calcula la jubilación anticipada general (voluntaria o involuntaria).
                 // continueGrowing: si el usuario sigue cotizando (true) o se congela hoy (false).
                 function calcularAnticipadaGeneral(birthDate, calcDate, initialRealMonths, continueGrowing, modalidad) {
@@ -972,11 +1006,10 @@
                             : initialRealMonths;
                         if (realMonths < minMonths) continue; // aún no cumple el mínimo de años cotizados
 
-                        const ordinaryDate = ordinaryAgeDate(birthDate, cursor.getFullYear(), realMonths);
-                        const mesesHastaOrdinaria = completeMonthsBetween(cursor, ordinaryDate);
+                        const ordinaryDate = edadLegalAnticipada(birthDate, calcDate, cursor, continueGrowing);
                         const mesesConFraccion = mesesOFraccion(cursor, ordinaryDate); // art. 207.2 / 208.2: mes o fracción de mes
 
-                        if (mesesHastaOrdinaria <= 0) {
+                        if (cursor >= ordinaryDate) {
                             // ya se pasó (o coincide con) la edad ordinaria: no hace falta anticipada
                             return null;
                         }
@@ -1138,6 +1171,14 @@
             // Protección de causalidad: nadie puede jubilarse antes del día en que reúne los requisitos.
             if (accessDate < evalDate) {
                 accessDate = new Date(evalDate);
+                // Si ya se pudo jubilar en un año anterior, la edad ordinaria es la del año en que
+                // de verdad se jubila (DT 7.ª LGSS: 66 años y 10 meses en 2026, 67 desde 2027).
+                if (evalYear !== evalDate.getFullYear()) {
+                    evalYear = evalDate.getFullYear();
+                    ordinaryRule = ordinaryRuleForYear(evalYear, realMonths);
+                    ordinaryDate = ordinaryAgeDate(birthDate, evalYear, realMonths);
+                    if (meetsCarencia) capYears = computeAccessForYear(evalYear).cap;
+                }
             }
 
             // Suelo de 0: si accessDate ya superó ordinaryDate (persona muy
@@ -1442,7 +1483,7 @@
                 const ageVol = ageAtDate(birthDate, antVol.accessDate);
                 document.getElementById('antVolDate').innerText = formatDate(antVol.accessDate);
                 document.getElementById('antVolAge').innerText = fmtEdad(ageVol);
-                document.getElementById('antVolMeses').innerText = antVol.mesesAnticipo + ' meses';
+                document.getElementById('antVolMeses').innerText = antVol.mesesAnticipo + (antVol.mesesAnticipo === 1 ? ' mes' : ' meses');
                 document.getElementById('antVolTramo').innerText = tramoLabels[antVol.tramo];
                 document.getElementById('antVolReduccion').innerText = '-' + fmtPct(antVol.reduccionPorcentaje);
             }
@@ -1451,7 +1492,7 @@
                 const ageInvol = ageAtDate(birthDate, antInvol.accessDate);
                 document.getElementById('antInvolDate').innerText = formatDate(antInvol.accessDate);
                 document.getElementById('antInvolAge').innerText = fmtEdad(ageInvol);
-                document.getElementById('antInvolMeses').innerText = antInvol.mesesAnticipo + ' meses';
+                document.getElementById('antInvolMeses').innerText = antInvol.mesesAnticipo + (antInvol.mesesAnticipo === 1 ? ' mes' : ' meses');
                 document.getElementById('antInvolTramo').innerText = tramoLabels[antInvol.tramo];
                 document.getElementById('antInvolReduccion').innerText = '-' + fmtPct(antInvol.reduccionPorcentaje);
             }

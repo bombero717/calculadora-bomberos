@@ -375,7 +375,7 @@
                         <i class="fa-solid fa-arrows-split-up-and-left text-slate-600"></i>
                         <p class="text-lg font-black text-slate-700 uppercase tracking-wide">Vía alternativa: anticipada general</p>
                     </div>
-                    <p class="text-base text-slate-500 leading-relaxed">Artículos 207 y 208 LGSS. No exclusiva de este colectivo y no acumulable con el coeficiente de vuelo: es una alternativa. Solo se muestra si, en tu caso particular, fuese más beneficiosa.</p>
+                    <p class="text-base text-slate-500 leading-relaxed">Artículos 207 y 208 LGSS. No exclusiva de este colectivo y no acumulable con el coeficiente de vuelo: es una alternativa. Solo se muestra si, en tu caso particular, fuese más beneficiosa. Los meses de anticipo se cuentan hasta la edad ordinaria que tendrías si siguieras cotizando hasta ella (arts. 207.2 y 208.2 LGSS).</p>
                 </div>
 
                 <!-- ANTICIPADA VOLUNTARIA -->
@@ -660,6 +660,34 @@
             return sobranDias ? completos + 1 : completos;
         }
 
+        // Edad legal para las anticipadas (arts. 207.2 y 208.2 LGSS, último inciso): la que
+        // correspondería «de haber seguido cotizando» desde el día en que te jubilas hasta
+        // cumplirla. Se aplica la fila de la DT 7.ª del año del hecho causante. Vale también
+        // si no se marca «Seguiré cotizando»: la ley hace esa proyección en todos los casos.
+        function edadLegalAnticipada(birthDate, calcDate, hechoCausante, continueGrowing) {
+            const anio = hechoCausante.getFullYear();
+            const umbral = anio >= 2027 ? 462 : 459;
+            const minima = addYearsAndMonths(birthDate, 65, 0);
+            const maxima = ordinaryAgeDate(birthDate, anio, 0);
+            const desde = continueGrowing ? calcDate : hechoCausante; // desde qué día se suma cotización
+            const y = parseInt(document.getElementById('realYears').value) || 0;
+            const m = parseInt(document.getElementById('realMonthsInput').value) || 0;
+            const d = parseInt(document.getElementById('realDays').value) || 0;
+            const inicio = addNaturalMonths(desde, -(y * 12 + m));
+            inicio.setDate(inicio.getDate() - d);
+            const mesesEn = f => completeMonthsBetween(inicio, f);
+            if (mesesEn(minima) >= umbral) return minima;
+            if (mesesEn(maxima) < umbral) return maxima;
+            // Se llega al umbral entre los 65 y la edad máxima: primer día en que se cumple.
+            let a = 0, b = Math.round((maxima - minima) / 86400000);
+            const dia = n => new Date(minima.getFullYear(), minima.getMonth(), minima.getDate() + n);
+            while (b - a > 1) {
+                const medio = Math.floor((a + b) / 2);
+                if (mesesEn(dia(medio)) >= umbral) b = medio; else a = medio;
+            }
+            return dia(b);
+        }
+
         // Calcula la jubilación anticipada general (voluntaria o involuntaria).
         // continueGrowing: si el usuario sigue cotizando (true) o se congela hoy (false).
         function calcularAnticipadaGeneral(birthDate, calcDate, initialRealMonths, continueGrowing, modalidad) {
@@ -672,11 +700,10 @@
                 const realMonths = continueGrowing ? realMonthsAt(calcDate, cursor, initialRealMonths) : initialRealMonths;
                 if (realMonths < minMonths) continue;
 
-                const ordinaryDateGen = ordinaryAgeDate(birthDate, cursor.getFullYear(), realMonths);
-                const mesesHastaOrdinaria = completeMonthsBetween(cursor, ordinaryDateGen);
+                const ordinaryDateGen = edadLegalAnticipada(birthDate, calcDate, cursor, continueGrowing);
                 const mesesConFraccion = mesesOFraccion(cursor, ordinaryDateGen); // art. 207.2 / 208.2: mes o fracción de mes
 
-                if (mesesHastaOrdinaria <= 0) return null;
+                if (cursor >= ordinaryDateGen) return null;
                 if (mesesConFraccion <= maxAnticipo) {
                     const mesesAnticipo = Math.min(maxAnticipo, mesesConFraccion);
                     const tramo = determinarTramo(realMonths);
@@ -891,7 +918,7 @@
                 const ageVol = ageAtDate(birthDate, antVol.accessDate);
                 document.getElementById('antVolDate').innerText = formatDate(antVol.accessDate);
                 document.getElementById('antVolAge').innerText = fmtEdad(ageVol);
-                document.getElementById('antVolMeses').innerText = antVol.mesesAnticipo + ' meses';
+                document.getElementById('antVolMeses').innerText = antVol.mesesAnticipo + (antVol.mesesAnticipo === 1 ? ' mes' : ' meses');
                 document.getElementById('antVolTramo').innerText = tramoLabels[antVol.tramo];
                 document.getElementById('antVolReduccion').innerText = '-' + fmtPct(antVol.reduccionPorcentaje);
             }
@@ -900,7 +927,7 @@
                 const ageInvol = ageAtDate(birthDate, antInvol.accessDate);
                 document.getElementById('antInvolDate').innerText = formatDate(antInvol.accessDate);
                 document.getElementById('antInvolAge').innerText = fmtEdad(ageInvol);
-                document.getElementById('antInvolMeses').innerText = antInvol.mesesAnticipo + ' meses';
+                document.getElementById('antInvolMeses').innerText = antInvol.mesesAnticipo + (antInvol.mesesAnticipo === 1 ? ' mes' : ' meses');
                 document.getElementById('antInvolTramo').innerText = tramoLabels[antInvol.tramo];
                 document.getElementById('antInvolReduccion').innerText = '-' + fmtPct(antInvol.reduccionPorcentaje);
             }

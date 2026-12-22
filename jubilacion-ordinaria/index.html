@@ -175,6 +175,7 @@
 <script src="/hub-profesiones.js?v=ad251950" defer></script>
 <script src="/asistente-ia.js?v=38abfd96" defer></script>
 <script src="/cuenta-atras-menu.js?v=5" defer></script>
+<script src="/informe-pdf.js?v=3" defer></script>
 <script>
     (function () {
         const menuBtn = document.getElementById('menuBtn');
@@ -658,18 +659,26 @@
             modal.classList.remove('flex');
         }
 
+        // Datos de la primera hoja del informe PDF (lo monta /informe-pdf.js con lo que ya se ve en pantalla).
+        window.INFORME = {
+            titulo: 'Informe de jubilación ordinaria',
+            subtitulo: 'Régimen General de la Seguridad Social',
+            de: 'de jubilación ordinaria',
+            imagen: '/jubilacion-ordinaria/logo.svg',
+            datos: function () {
+                const v = id => document.getElementById(id).value;
+                const dias = parseInt(v('totalDaysTGSS')) || 0;
+                return [
+                    ['Titular', v('pdfNameInput').trim(), true],
+                    ['Fecha de nacimiento', formatDate(new Date(v('birthDate') + 'T00:00:00')), true],
+                    ['Cotizado hasta hoy', fmtAnios(getInputMonths()) + (inputMode === 'days' ? ' (' + dias.toLocaleString('es-ES') + ' días)' : ''), true],
+                    ['Hasta jubilarte', document.getElementById('continueActive').checked ? 'sigues cotizando' : 'no se cuenta cotización futura', true]
+                ];
+            }
+        };
+
         function triggerPdfPrint() {
-            const pdfName = document.getElementById('pdfNameInput').value.trim() || 'Titular de la Simulación';
-            const birthDateVal = document.getElementById('birthDate').value;
-            const birthDate = new Date(birthDateVal + 'T00:00:00');
-            const today = new Date();
-
-            document.getElementById('printHeaderMeta').innerHTML = `
-                <span><strong>Titular:</strong> ${escapeHtml(pdfName)}</span>
-                <span><strong>Fecha Nac.:</strong> ${formatDate(birthDate)}</span>
-                <span><strong>Emisión:</strong> ${formatDate(today)}</span>
-            `;
-
+            montarInforme();
             closePdfModal();
             setTimeout(() => window.print(), 200);
         }

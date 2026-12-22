@@ -220,6 +220,10 @@ _idx = os.path.join(ROOT, 'index.html')
 _h = open(_idx, encoding='utf-8').read()
 _nuevo = (f'<!-- az:inicio -->Las <strong class="text-slate-900">{total} profesiones</strong> por orden alfabético, con filtros.<!-- az:fin -->')
 _h2 = re.sub(r'<!-- az:inicio -->.*?<!-- az:fin -->', lambda m: _nuevo, _h, count=1, flags=re.S)
+# Números bajo el buscador de la portada (los que leen Google y quien no tiene JavaScript)
+_calc = 26  # calculadoras propias; Autónomos es una ficha y usa la general
+_h2 = re.sub(r'(id="totalProfCount"[^>]*>)\d+', lambda m: m[1] + str(total), _h2, count=1)
+_h2 = re.sub(r'(id="ordinariaCount"[^>]*>)\d+', lambda m: m[1] + str(total - _calc), _h2, count=1)
 if _h2 != _h:
     open(_idx, 'w', encoding='utf-8').write(_h2)
     print('index.html: tarjeta A-Z actualizada')

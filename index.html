@@ -271,7 +271,7 @@
         function coincideBusquedaPalabras(texto, q) {
             const palabrasTexto = normalizarTexto(texto).split(/\s+/).filter(Boolean);
             const palabrasQuery = q.split(/\s+/).filter(Boolean);
-            return palabrasQuery.every(pq => formasGenero(pq).some(f => palabrasTexto.some(pt => pt.startsWith(f) || (pt.length >= 4 && f.startsWith(pt)))));
+            return palabrasQuery.every(pq => formasGenero(pq).some(f => palabrasTexto.some(pt => pt.startsWith(f) || (pt.length >= 4 && f.startsWith(pt) && f.length - pt.length <= 3))));
         }
 
         if (menuSearchInput) {
@@ -371,7 +371,7 @@
                 </div>
                 <div id="quickResultLink" class="hidden mt-3"></div>
                 <p id="searchStatus" class="mt-2 text-sm text-slate-400" aria-live="polite">
-                    <span id="totalProfCount" class="font-bold text-white">403</span> profesiones · <span class="font-bold text-white">26</span> calculadoras específicas · <span id="ordinariaCount" class="font-bold text-white">377</span> con jubilación ordinaria
+                    <span id="totalProfCount" class="font-bold text-white">474</span> profesiones · <span class="font-bold text-white">26</span> calculadoras específicas · <span id="ordinariaCount" class="font-bold text-white">448</span> con jubilación ordinaria
                 </p>
             </div>
 
@@ -1026,7 +1026,7 @@
                     };
                     const coincideBusquedaPalabras = (texto, q) => {
                         const pt = normalizarTexto(texto).split(/[\s,]+/).filter(Boolean);
-                        return q.split(/\s+/).filter(Boolean).every(pq => formasGenero(pq).some(f => pt.some(x => x.startsWith(f) || (x.length >= 4 && f.startsWith(x)))));
+                        return q.split(/\s+/).filter(Boolean).every(pq => formasGenero(pq).some(f => pt.some(x => x.startsWith(f) || (x.length >= 4 && f.startsWith(x) && f.length - x.length <= 3))));
                     };
                     input.addEventListener('input', () => {
                         const q = normalizarTexto(input.value.trim());
@@ -1061,7 +1061,7 @@
 
         <p id="noResults" class="hidden text-center text-lg text-slate-500 py-8">
             No encontramos esa profesión todavía. Si crees que debería estar, dínoslo desde
-            <a href="/sobre-el-proyecto.html" class="text-blue-700 hover:text-blue-900 font-semibold underline underline-offset-2">Sobre el proyecto</a>.
+            <a href="/contacto.html" class="text-blue-700 hover:text-blue-900 font-semibold underline underline-offset-2">Contacto</a>.
         </p>
 
     </main>
@@ -1116,7 +1116,7 @@
         function coincideBusquedaPalabrasLocal(texto, q) {
             const palabrasTexto = stripAccents(texto.toLowerCase()).split(/[\s,]+/).filter(Boolean);
             const palabrasQuery = q.split(/[\s,]+/).filter(Boolean);
-            return palabrasQuery.every(pq => formasGenero(pq).some(f => palabrasTexto.some(pt => pt.startsWith(f) || (pt.length >= 4 && f.startsWith(pt)))));
+            return palabrasQuery.every(pq => formasGenero(pq).some(f => palabrasTexto.some(pt => pt.startsWith(f) || (pt.length >= 4 && f.startsWith(pt) && f.length - pt.length <= 3))));
         }
 
         // Búsquedas de 2 letras: solo valen si son una sigla o palabra completa que figura
@@ -1134,9 +1134,9 @@
         // porque desde que las profesiones sin coeficiente propio se agruparon
         // en páginas de categoría aparte, ya no están todas presentes aquí como
         // tarjetas sueltas — contar el DOM directamente las dejaría fuera.
-        const propiaCards = HUB_PROFESIONES.filter(p => p.propia).length;
-        const ordinariaCards = HUB_PROFESIONES.filter(p => !p.propia).length;
+        const propiaCards = HUB_PROFESIONES.filter(p => p.propia && p.slug !== 'jubilacion-autonomos').length; // Autónomos es una ficha: calcula con la general
         const totalProfCards = HUB_PROFESIONES.length;
+        const ordinariaCards = totalProfCards - propiaCards;
 
         const ordinariaCountEl = document.getElementById('ordinariaCount');
         if (ordinariaCountEl) {
@@ -1185,24 +1185,31 @@
         // (p.ej. "picador" y "pescador") sobre capturar errores muy grandes.
         function umbralTolerancia(len) {
             if (len < 5) return 0;
-            if (len <= 8) return 1;
+            if (len <= 9) return 1;
             return 2;
         }
+        // La primera letra casi nunca se teclea mal: sin esto, «ciego» encontraba «riego».
+        // Se igualan las que se confunden al escribir (b/v, c/k/q/z/s, g/j, ll/y, h muda).
+        function inicial(w) {
+            const l = w.replace(/^h/, '').replace(/^ll/, 'y').charAt(0);
+            return { v: 'b', k: 'c', q: 'c', z: 'c', s: 'c', j: 'g' }[l] || l;
+        }
         function palabraCoincide(queryWord, palabrasTexto) {
-            if (palabrasTexto.some(w => w.includes(queryWord))) return true;
+            // Solo por el principio de la palabra: «parado» no debe encontrar «preparador».
+            if (palabrasTexto.some(w => w.startsWith(queryWord))) return true;
             const qn = normalizarPlural(queryWord);
             const t = umbralTolerancia(qn.length);
             if (t === 0) return false;
             return palabrasTexto.some(w => {
                 const wn = normalizarPlural(w);
-                return Math.abs(wn.length - qn.length) <= t && levenshtein(qn, wn) <= t;
+                return inicial(wn) === inicial(qn) && Math.abs(wn.length - qn.length) <= t && levenshtein(qn, wn) <= t;
             });
         }
         function coincideTexto(query, textoCompleto) {
-            if (textoCompleto.includes(query)) return true;
+            if ((' ' + textoCompleto.replace(/[,()\/-]+/g, ' ').replace(/\s+/g, ' ')).includes(' ' + query)) return true;
             const palabrasQuery = query.split(/\s+/).filter(Boolean);
-            const palabrasTexto = textoCompleto.split(/[\s,]+/).filter(Boolean);
-            return palabrasQuery.every(qw => palabraCoincide(qw, palabrasTexto));
+            const palabrasTexto = textoCompleto.split(/[\s,()\/-]+/).filter(Boolean);
+            return palabrasQuery.every(qw => formasGenero(qw).some(f => palabraCoincide(f, palabrasTexto)));
         }
 
         const quickResultLink = document.getElementById('quickResultLink');
@@ -1237,8 +1244,16 @@
                 candidatos = HUB_PROFESIONES.filter(p => coincideTexto(q, stripAccents((p.nombre + ' ' + (p.alias || '')).toLowerCase())));
             }
             if (candidatos.length === 0) {
-                quickResultLink.classList.add('hidden');
-                quickResultLink.innerHTML = '';
+                // Nada encontrado: aquí mismo, junto a la casilla, se dice y se da salida.
+                const escrito = document.createElement('span');
+                escrito.textContent = '«' + search.value.trim() + '»';
+                quickResultLink.innerHTML = `<div class="bg-white rounded-2xl p-5 text-slate-900">
+                        <p class="text-lg leading-relaxed"><strong>No tenemos ${escrito.innerHTML} en la lista.</strong> Prueba con otra palabra o usa la calculadora general: sirve para casi todas las profesiones.</p>
+                        <a href="/jubilacion-ordinaria/" class="focus-ring mt-4 block bg-slate-900 text-white text-lg font-bold text-center rounded-xl px-4 py-3">Calcular mi <span style="white-space:nowrap">jubilación<svg class="w-4 h-4 inline-block ml-1.5" style="vertical-align:-2px" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3.6" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 4l8 8-8 8"/></svg></span></a>
+                        <a href="/profesiones-a-z.html" class="focus-ring mt-3 block text-lg font-semibold text-blue-700 py-1">Ver las ${totalProfCards} de la A a <span style="white-space:nowrap">la Z<svg class="w-4 h-4 inline-block ml-1.5" style="vertical-align:-2px" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3.6" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 4l8 8-8 8"/></svg></span></a>
+                        <a href="/contacto.html" class="focus-ring mt-1 block text-lg font-semibold text-blue-700 py-1">Decirnos qué profesión <span style="white-space:nowrap">falta<svg class="w-4 h-4 inline-block ml-1.5" style="vertical-align:-2px" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3.6" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 4l8 8-8 8"/></svg></span></a>
+                    </div>`;
+                quickResultLink.classList.remove('hidden');
                 return;
             }
             // Términos ambiguos donde varias profesiones coinciden pero una es
@@ -1279,9 +1294,9 @@
                 return an.length - bn.length;
             });
             // La mejor coincidencia siempre; hasta dos más solo si también
-            // contienen lo escrito en su NOMBRE (no por un simple alias).
+            // contienen lo escrito en su NOMBRE o si es exactamente uno de sus alias.
             const mostrar = [candidatos[0]].concat(
-                candidatos.slice(1).filter(c => coincideBusquedaPalabrasLocal(c.nombre, q))
+                candidatos.slice(1).filter(c => coincideExacto(c) || coincideBusquedaPalabrasLocal(c.nombre, q))
             ).slice(0, 3);
             const tarjetas = mostrar.map(mejor => {
                 const folder = mejor.slug.startsWith('jubilacion-') ? mejor.slug : (mejor.propia ? mejor.slug : `jubilacion-${mejor.slug}`);
@@ -1320,6 +1335,7 @@
                 cards.forEach(h3 => {
                     if (h3.closest('.cat-menu')) return;
                     const card = h3.closest('.cat-wrap') || h3.closest('a, div.bg-white');
+                    if (!card) return; // título de un bloque de categorías, no es una tarjeta
                     const enlace = card.matches('a') ? card : (card.querySelector('a') || card);
                     const keywords = stripAccents((enlace.dataset.keywords || '').toLowerCase());
                     const isSearchOnly = enlace.classList.contains('search-only');
@@ -1328,6 +1344,10 @@
                     const visible = q.length > 0 ? match : !isSearchOnly;
                     card.classList.toggle('hidden', !visible);
                     if (q.length > 0 && visible) sectionHasMatch = true;
+                });
+                // Título de bloque («Comercio, hostelería y alimentación»): fuera si no le queda ninguna tarjeta.
+                section.querySelectorAll('h3 + .grid').forEach(g => {
+                    g.previousElementSibling.classList.toggle('hidden', [...g.children].every(c => c.classList.contains('hidden')));
                 });
                 section.classList.toggle('hidden', q.length > 0 && !sectionHasMatch);
                 if (sectionHasMatch || q.length === 0) anyVisible = true;

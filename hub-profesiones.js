@@ -20,7 +20,7 @@ const HUB_PROFESIONES = [
     "propia": true,
     "badge": "Coef. 0,20",
     "badgeColor": "emerald",
-    "alias": "guardia urbano, policía municipal"
+    "alias": "guardia urbano, policía municipal, municipal, guardia municipal"
   },
   {
     "nombre": "Policía Nacional",
@@ -86,7 +86,7 @@ const HUB_PROFESIONES = [
     "propia": true,
     "badge": "Disponible",
     "badgeColor": "indigo",
-    "alias": "técnico de prestaciones"
+    "alias": "técnico de prestaciones, funcionario, funcionaria, funcionarios, funcionario del Estado, funcionaria del Estado"
   },
   {
     "nombre": "Carrera Judicial y Fiscal",
@@ -101,7 +101,8 @@ const HUB_PROFESIONES = [
     "slug": "fuerzas-armadas",
     "propia": true,
     "badge": "Disponible",
-    "badgeColor": "indigo"
+    "badgeColor": "indigo",
+    "alias": "militar, militares, militar de carrera, oficial del ejército, suboficial"
   },
   {
     "nombre": "Minería",
@@ -117,7 +118,7 @@ const HUB_PROFESIONES = [
     "propia": true,
     "badge": "Coef. 0,10-0,15",
     "badgeColor": "emerald",
-    "alias": "maquinista de tren, agente de tren"
+    "alias": "maquinista de tren, agente de tren, revisor de tren, revisora de tren, ferroviario, ferroviaria, Renfe, Adif"
   },
   {
     "nombre": "Artistas",
@@ -141,7 +142,7 @@ const HUB_PROFESIONES = [
     "propia": true,
     "badge": "Coef. 0,20-0,40",
     "badgeColor": "emerald",
-    "alias": "capitán de la marina mercante, oficial de puente, piloto de la marina mercante, oficial de máquinas, jefe de máquinas, marinero de la marina mercante, contramaestre, cocinero de buque"
+    "alias": "capitán de la marina mercante, oficial de puente, piloto de la marina mercante, oficial de máquinas, jefe de máquinas, marinero de la marina mercante, contramaestre, cocinero de buque, marinero"
   },
   {
     "nombre": "Pesca",
@@ -149,7 +150,7 @@ const HUB_PROFESIONES = [
     "propia": true,
     "badge": "Coef. 0,15-0,40",
     "badgeColor": "emerald",
-    "alias": "capitán de barco pesquero, patrón de pesca, marinero pescador de altura, pescador de bajura"
+    "alias": "capitán de barco pesquero, patrón de pesca, marinero pescador de altura, pescador de bajura, marinero, pescador, pescadora, patrón de barco"
   },
   {
     "nombre": "Estiba Portuaria",
@@ -163,7 +164,8 @@ const HUB_PROFESIONES = [
     "slug": "marisqueo",
     "propia": true,
     "badge": "Coef. 0,15",
-    "badgeColor": "emerald"
+    "badgeColor": "emerald",
+    "alias": "mariscador, mariscadora, mariscadores, percebeiro, percebeira"
   },
   {
     "nombre": "Buzos Profesionales",
@@ -176,7 +178,8 @@ const HUB_PROFESIONES = [
   {
     "nombre": "Jubilación por Discapacidad",
     "slug": "jubilacion-discapacidad",
-    "propia": true
+    "propia": true,
+    "alias": "discapacitado, discapacitada, minusválido, minusválida, minusvalía, ciego, ciega, invidente"
   },
   {
     "nombre": "Personal de Vuelo",
@@ -265,7 +268,7 @@ const HUB_PROFESIONES = [
     "categoria": "Cuidados y Servicio Doméstico",
     "color": "fuchsia",
     "cotizacion": "Empleado",
-    "alias": "limpiadora, limpiador, personal de limpieza, limpieza de edificios, limpieza de oficinas, limpieza de locales, limpiadora de comunidades, limpiadora de escaleras, limpiadora de contratas, limpieza industrial"
+    "alias": "limpiadora, limpiador, personal de limpieza, limpieza de edificios, limpieza de oficinas, limpieza de locales, limpiadora de comunidades, limpiadora de escaleras, limpiadora de contratas, limpieza industrial, señora de la limpieza"
   },
   {
     "nombre": "Comerciales",
@@ -292,7 +295,7 @@ const HUB_PROFESIONES = [
     "categoria": "Hostelería y Turismo",
     "color": "rose",
     "cotizacion": "Empleado",
-    "alias": "camareros, camareras, camarero, camarera, hostelería, bar, ayudante de camarero"
+    "alias": "camareros, camareras, camarero, camarera, hostelería, bar, ayudante de camarero, hostelero, hostelera, dueño de bar, dueña de bar"
   },
   {
     "nombre": "Linieros Eléctricos",
@@ -445,7 +448,7 @@ const HUB_PROFESIONES = [
     "categoria": "Transporte y Automoción",
     "color": "sky",
     "cotizacion": "Mixto",
-    "alias": "riders, mensajeros, Glovo, Uber Eats, ley rider, reparto a domicilio, repartidores de comida, última milla, conductor de motocicleta de reparto, conductor de vehículo de reparto, mensajero en bicicleta"
+    "alias": "riders, mensajeros, Glovo, Uber Eats, ley rider, reparto a domicilio, repartidores de comida, última milla, conductor de motocicleta de reparto, conductor de vehículo de reparto, mensajero en bicicleta, furgonetero, furgonetera"
   },
   {
     "nombre": "Administrativos",
@@ -454,7 +457,7 @@ const HUB_PROFESIONES = [
     "categoria": "Administración, Gestión y Asesoría",
     "color": "slate",
     "cotizacion": "Empleado",
-    "alias": "administrativo, auxiliar administrativo, oficial administrativo, personal de oficina, administrativa, auxiliar de oficina, funcionario administrativo, administrativo del Estado, auxiliar administrativo jurídico, administrativo comercial, empleado administrativo"
+    "alias": "administrativo, auxiliar administrativo, oficial administrativo, personal de oficina, administrativa, auxiliar de oficina, funcionario administrativo, administrativo del Estado, auxiliar administrativo jurídico, administrativo comercial, empleado administrativo, oficinista"
   },
   {
     "nombre": "Empleados Públicos de Comunidades Autónomas y Ayuntamientos",
@@ -463,7 +466,7 @@ const HUB_PROFESIONES = [
     "categoria": "Administración, Gestión y Asesoría",
     "color": "slate",
     "cotizacion": "Empleado",
-    "alias": "empleado público de comunidad autónoma, empleada pública de comunidad autónoma, empleado público de ayuntamiento, empleada pública de ayuntamiento, empleados públicos, empleado público, empleada pública, funcionario de ayuntamiento, funcionaria de ayuntamiento, funcionario local, funcionario autonómico, funcionario de la junta, funcionario de la comunidad autónoma, funcionario de diputación, funcionario municipal, funcionario interino, interino de ayuntamiento, personal interino, personal laboral de ayuntamiento, personal laboral de comunidad autónoma, empleado municipal, trabajador municipal, personal de la administración local, administración local, administración autonómica, personal de diputación"
+    "alias": "empleado público de comunidad autónoma, empleada pública de comunidad autónoma, empleado público de ayuntamiento, empleada pública de ayuntamiento, empleados públicos, empleado público, empleada pública, funcionario de ayuntamiento, funcionaria de ayuntamiento, funcionario local, funcionario autonómico, funcionario de la junta, funcionario de la comunidad autónoma, funcionario de diputación, funcionario municipal, funcionario interino, interino de ayuntamiento, personal interino, personal laboral de ayuntamiento, personal laboral de comunidad autónoma, empleado municipal, trabajador municipal, personal de la administración local, administración local, administración autonómica, personal de diputación, funcionario, funcionaria, funcionarios, funcionario del ayuntamiento, funcionaria del ayuntamiento, personal laboral, interino, interina"
   },
   {
     "nombre": "Secretarias y Recepcionistas",
@@ -472,7 +475,7 @@ const HUB_PROFESIONES = [
     "categoria": "Administración, Gestión y Asesoría",
     "color": "slate",
     "cotizacion": "Empleado",
-    "alias": "secretaria, secretaria de dirección, asistente de dirección, executive assistant, asistente ejecutiva, asistente virtual, recepcionista, office manager, secretariado, recepcionista de clínica o centro de salud"
+    "alias": "secretaria, secretaria de dirección, asistente de dirección, executive assistant, asistente ejecutiva, asistente virtual, recepcionista, office manager, secretariado, recepcionista de clínica o centro de salud, secretario"
   },
   {
     "nombre": "Mecánicos",
@@ -481,7 +484,7 @@ const HUB_PROFESIONES = [
     "categoria": "Transporte y Automoción",
     "color": "sky",
     "cotizacion": "Mixto",
-    "alias": "mecánico, mecánica, mecánico del automóvil, mecánico de automoción, taller de coches, técnico de reparación de automóviles"
+    "alias": "mecánico, mecánica, mecánico del automóvil, mecánico de automoción, taller de coches, técnico de reparación de automóviles, jefe de taller mecánico"
   },
   {
     "nombre": "Electricistas",
@@ -508,7 +511,7 @@ const HUB_PROFESIONES = [
     "categoria": "Construcción y Reformas",
     "color": "orange",
     "cotizacion": "Empleado",
-    "alias": "albañil, albañilería, oficial de albañil, construcción, obrero de obra, albañil autónomo, reformas"
+    "alias": "albañil, albañilería, oficial de albañil, construcción, obrero de obra, albañil autónomo, reformas, oficial de primera"
   },
   {
     "nombre": "Pintores",
@@ -562,7 +565,7 @@ const HUB_PROFESIONES = [
     "categoria": "Seguridad y Vigilancia",
     "color": "stone",
     "cotizacion": "Empleado",
-    "alias": "vigilante de seguridad, vigilante, vigilante privado, guarda de seguridad, guardia de seguridad, guardias de seguridad, segurata, seguratas, vigilante de obra, vigilante de centro comercial, vigilante nocturno, consultor de seguridad privada, vigilante de transporte de fondos"
+    "alias": "vigilante de seguridad, vigilante, vigilante privado, guarda de seguridad, guardia de seguridad, guardias de seguridad, segurata, seguratas, vigilante de obra, vigilante de centro comercial, vigilante nocturno, consultor de seguridad privada, vigilante de transporte de fondos, vigilanta"
   },
   {
     "nombre": "Guardas Rurales",
@@ -607,7 +610,7 @@ const HUB_PROFESIONES = [
     "categoria": "Economía y Finanzas",
     "color": "emerald",
     "cotizacion": "Empleado",
-    "alias": "bancario, bancaria, banco, empleado de banco, caja de ahorros, cajas, entidad financiera, director de sucursal, cooperativa de crédito, ERE banca"
+    "alias": "bancario, bancaria, banco, empleado de banco, caja de ahorros, cajas, entidad financiera, director de sucursal, cooperativa de crédito, ERE banca, banquero, banquera, empleado de banca"
   },
   {
     "nombre": "Médicos",
@@ -774,7 +777,8 @@ const HUB_PROFESIONES = [
   {
     "nombre": "Autónomos (RETA general)",
     "slug": "jubilacion-autonomos",
-    "propia": true
+    "propia": true,
+    "alias": "autónomo, autónoma, autónomos, empresario, empresaria"
   },
   {
     "nombre": "Actores de Doblaje (historia y normativa)",
@@ -1314,7 +1318,7 @@ const HUB_PROFESIONES = [
     "categoria": "Construcción y Reformas",
     "color": "orange",
     "cotizacion": "Mixto",
-    "alias": "cerrajero, cerrajera, cerrajería, cerrajero 24 horas, cerrajero urgente, apertura de puertas, cerrajero de metal, cerrajero autónomo, cerraduras, taller de cerrajería, cerrajero de urgencias, armero"
+    "alias": "cerrajero, cerrajera, cerrajería, cerrajero 24 horas, cerrajero urgente, apertura de puertas, cerrajero de metal, cerrajero autónomo, cerraduras, taller de cerrajería, cerrajero de urgencias, armero, herrero, herrera, forja"
   },
   {
     "nombre": "Transportistas Autónomos",
@@ -1377,7 +1381,7 @@ const HUB_PROFESIONES = [
     "categoria": "Limpieza y Servicios Urbanos",
     "color": "teal",
     "cotizacion": "Empleado",
-    "alias": "conserje, conserja, portero, portera, portero de finca, portero de comunidad, portería, conserje de colegio, conserje de edificio, vivienda de portería, portero de vivienda, finca urbana"
+    "alias": "conserje, conserja, portero, portera, portero de finca, portero de comunidad, portería, conserje de colegio, conserje de edificio, vivienda de portería, portero de vivienda, finca urbana, ordenanza, bedel"
   },
   {
     "nombre": "Empleados de Tintorería y Lavandería",
@@ -2358,7 +2362,7 @@ const HUB_PROFESIONES = [
     "categoria": "Artesanía y Oficios Tradicionales",
     "color": "amber",
     "cotizacion": "Mixto",
-    "alias": "encuadernador, encuadernación, artes gráficas, postimpresión, acabados gráficos, guillotinista, imprenta, restaurador de libros, manipulados de papel"
+    "alias": "encuadernador, encuadernación, artes gráficas, postimpresión, acabados gráficos, guillotinista, imprenta, restaurador de libros, manipulados de papel, impresor, impresora"
   },
   {
     "nombre": "Profesores de Autoescuela",
@@ -2808,7 +2812,7 @@ const HUB_PROFESIONES = [
     "categoria": "Seguridad y Vigilancia",
     "color": "stone",
     "cotizacion": "Empleado",
-    "alias": "funcionario de prisiones, funcionaria de prisiones, funcionario de instituciones penitenciarias, funcionario de cárceles, funcionario de prisión, ayudante de instituciones penitenciarias, vigilancia penitenciaria"
+    "alias": "funcionario de prisiones, funcionaria de prisiones, funcionario de instituciones penitenciarias, funcionario de cárceles, funcionario de prisión, ayudante de instituciones penitenciarias, vigilancia penitenciaria, carcelero, carcelera"
   },
   {
     "nombre": "Locutores de Radio",
@@ -2997,7 +3001,7 @@ const HUB_PROFESIONES = [
     "categoria": "Educación y Formación",
     "color": "indigo",
     "cotizacion": "Mixto",
-    "alias": "orientador educativo, orientadora educativa, orientador, orientadora, orientador escolar, departamento de orientación, psicopedagogo, psicopedagoga, orientación educativa, equipo de orientación, EOEP, docente de orientación, orientador de instituto, orientador laboral"
+    "alias": "orientador educativo, orientadora educativa, orientador, orientadora, orientador escolar, departamento de orientación, psicopedagogo, psicopedagoga, orientación educativa, equipo de orientación, EOEP, docente de orientación, orientador de instituto, orientador laboral, pedagogo, pedagoga"
   },
   {
     "nombre": "Maestros de Educación Especial",
@@ -3096,7 +3100,7 @@ const HUB_PROFESIONES = [
     "categoria": "Agrario y Ganadero",
     "color": "green",
     "cotizacion": "Mixto",
-    "alias": "redera, rederas, neskatila, neskatilas, empacadora, empacadoras, empacadora de conservas, arreglo de redes, redes de pesca, rederas y neskatillas, remendar redes, trabajadoras del mar, puerto"
+    "alias": "redera, rederas, neskatila, neskatilas, empacadora, empacadoras, empacadora de conservas, arreglo de redes, redes de pesca, rederas y neskatillas, remendar redes, trabajadoras del mar, puerto, conservera"
   },
   {
     "nombre": "Sacerdotes y Religiosos",

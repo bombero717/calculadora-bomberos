@@ -12,3 +12,29 @@
 @media (max-width: 767px) {
   nav > div.flex-wrap.text-lg > span.text-slate-300 { display: none; }
 }
+
+/* Informe impreso / PDF de las calculadoras: clase «informe» en #resultsWrapper. Solo afecta al imprimir.
+   Que quepa en dos hojas y sin tarjetas partidas entre dos páginas (en el iPhone se cortaban a media línea). */
+@media print {
+  .informe, .informe * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .informe > * { break-inside: avoid; page-break-inside: avoid; }
+  .informe > * + * { margin-top: 10px !important; }
+  .informe .text-base, .informe .text-sm { font-size: 15px; line-height: 1.4; }
+  .informe .text-slate-500, .informe .text-slate-600 { color: #334155; }
+  .informe .text-3xl, .informe .text-2xl { font-size: 26px; line-height: 1.15; }
+  .informe .p-5, .informe .p-4 { padding: 12px 16px; }
+  .informe .p-3 { padding: 8px 12px; }
+  .informe .grid-cols-2 { grid-template-columns: max-content 1fr; gap: 4px 24px; }
+  .informe .mb-3 { margin-bottom: 8px; }
+  .informe .sm\:flex-row { flex-direction: row; justify-content: space-between; align-items: flex-start; gap: 12px; }
+  .informe .sm\:text-right { text-align: right; flex-shrink: 0; }
+  .informe #printHeaderMeta { display: grid; grid-template-columns: 1fr 1fr; gap: 2px 16px; font-family: inherit; }
+  /* Hoja 1: el resultado. Hoja 2: la vía alternativa y las notas legales. */
+  .informe #antHeaderWrap { padding-top: 0; border-top: 0; break-before: page; page-break-before: always; break-after: avoid; page-break-after: avoid; }
+  .informe #antHeaderWrap ~ *, .informe #antHeaderWrap ~ * .text-base, .informe #antHeaderWrap ~ * .text-sm { font-size: 14px; line-height: 1.35; }
+  /* En las anticipadas, «Meses de anticipo» y «Reducción» comparten línea para que la segunda hoja no se pase */
+  .informe #antHeaderWrap ~ * .grid-cols-2 { display: flex; flex-wrap: wrap; }
+  .informe #antHeaderWrap ~ * .grid-cols-2 > * { border-top: 0; padding-top: 0; margin-top: 0; }
+  .informe #antHeaderWrap ~ * .grid-cols-2 > :nth-child(2) { order: 2; }
+  .informe #antHeaderWrap ~ * .mt-3 { margin-top: 8px; }
+}

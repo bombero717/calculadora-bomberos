@@ -1524,13 +1524,22 @@ const HUB_PROFESIONES = [
     "alias": "zapatero, zapatera, zapatero remendón, reparador de calzado, calzado, arreglo de calzado, zapatería, cobbler"
   },
   {
+    "nombre": "Instaladores de Ventanas y Cerramientos",
+    "slug": "instaladores-ventanas-cerramientos",
+    "propia": false,
+    "categoria": "Construcción y Reformas",
+    "color": "orange",
+    "cotizacion": "Mixto",
+    "alias": "instalador de ventanas, instaladora de ventanas, montador de ventanas, ventanas, cerramientos, carpintería de aluminio, carpintero de aluminio, ventanas de PVC, montador de PVC, cerramiento de terrazas, carpintería metálica"
+  },
+  {
     "nombre": "Cristaleros",
     "slug": "cristaleros",
     "propia": false,
     "categoria": "Construcción y Reformas",
     "color": "orange",
     "cotizacion": "Mixto",
-    "alias": "instaladores de vidrio, vidrio, cristalería, acristalamiento, ventanas, doble acristalamiento, cristaleros de obra, reparador de lunas de automóvil"
+    "alias": "instaladores de vidrio, vidrio, cristalería, acristalamiento, doble acristalamiento, cristaleros de obra, reparador de lunas de automóvil"
   },
   {
     "nombre": "Escayolistas",

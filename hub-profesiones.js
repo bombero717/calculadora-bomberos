@@ -1008,7 +1008,16 @@ const HUB_PROFESIONES = [
     "categoria": "Construcción y Reformas",
     "color": "orange",
     "cotizacion": "Mixto",
-    "alias": "montador de muebles, montadora de muebles, montadores de muebles, instalador de muebles, instaladores de muebles, montador de cocinas, montador de armarios, montador de mobiliario, instalador de mobiliario, montador de mobiliario comercial, montaje de muebles, montador-transportista de muebles"
+    "alias": "montador de muebles, montadora de muebles, montadores de muebles, instalador de muebles, instaladores de muebles, montador de armarios, montador de mobiliario, instalador de mobiliario, montador de mobiliario comercial, montaje de muebles, montador-transportista de muebles"
+  },
+  {
+    "nombre": "Instaladores de Cocinas",
+    "slug": "instaladores-cocinas",
+    "propia": false,
+    "categoria": "Construcción y Reformas",
+    "color": "orange",
+    "cotizacion": "Mixto",
+    "alias": "instalador de cocinas, instaladora de cocinas, montador de cocinas, montadora de cocinas, montadores de cocinas, montador de muebles de cocina, carpintero de cocinas, cocinas a medida, instalador de encimeras, instalador de electrodomésticos de cocina, montaje de cocinas"
   },
   {
     "nombre": "Carpinteros",

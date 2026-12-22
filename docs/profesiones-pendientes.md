@@ -3,7 +3,6 @@
 Lista del usuario, en orden de prioridad (de arriba abajo). Solo la lista: decisiones y recordatorios se hablan en el chat.
 Al publicar una ficha, se quita de aquí. Si al revisar un archivo aparece un oficio sin ficha, se añade. El número indica cuántas quedan contando esa.
 
-- [ ] Técnicos en Inyección de Plásticos · 136
 - [ ] Embaladores y Empaquetadores · 135
 - [ ] Envasadores y Embotelladores · 134
 - [ ] Instaladores de Ventanas y Cerramientos · 133

@@ -313,6 +313,15 @@ const HUB_PROFESIONES = [
     "alias": "frigorista, frigoristas, frigorista industrial, frigorista naval, técnico frigorista, instalador frigorista, técnico de frío, frío industrial, cámaras frigoríficas, refrigeración industrial, mantenedor de frío industrial, amoniaco, torres de refrigeración"
   },
   {
+    "nombre": "Técnicos en Inyección de Plásticos",
+    "slug": "tecnicos-inyeccion-plasticos",
+    "propia": false,
+    "categoria": "Industria, Metal y Mantenimiento",
+    "color": "zinc",
+    "cotizacion": "Mixto",
+    "alias": "inyección de plástico, inyectora de plástico, preparador de inyectoras, ajustador de inyectoras, operario de inyección, operario de inyectora, moldeo por inyección, extrusión de plástico, operador de extrusora, fábrica de plásticos, industria del plástico, plásticos"
+  },
+  {
     "nombre": "Operadores del Sistema Eléctrico",
     "slug": "operadores-sistema-electrico",
     "propia": false,
@@ -3930,7 +3939,7 @@ const HUB_PROFESIONES = [
     "nombre": "Operadores de Planta Química",
     "slug": "operadores-planta-quimica",
     "propia": false,
-    "alias": "operador de planta química, operadores de planta química, panelista, operador de reactores, reactores, fertilizantes, plásticos, correturnos, quinto turno",
+    "alias": "operador de planta química, operadores de planta química, panelista, operador de reactores, reactores, fertilizantes, correturnos, quinto turno",
     "categoria": "Industria, Metal y Mantenimiento",
     "color": "zinc",
     "cotizacion": "Empleado"

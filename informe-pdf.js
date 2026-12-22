@@ -16,7 +16,9 @@
 .ipdf .hoja+.hoja{break-before:page;page-break-before:always}
 .ipdf .dentro{min-height:calc(var(--u)*${ALTO});--f:calc(var(--u)*16);--l:1.45;--g:calc(var(--u)*14);font-size:var(--f);line-height:var(--l);display:flex;flex-direction:column;justify-content:space-between;gap:var(--g)}
 .ipdf.suelto .hoja,.ipdf.suelto .dentro{display:block;max-height:none;min-height:0;overflow:visible}
-.ipdf.suelto .dentro>*{margin-bottom:var(--g);break-inside:avoid;page-break-inside:avoid}
+.ipdf.suelto .tarjetas{display:block}
+.ipdf.suelto .dentro>*,.ipdf.suelto .tarjetas>*{margin-bottom:var(--g)!important}
+.ipdf.suelto .dentro>*:not(.tarjetas),.ipdf.suelto .tarjetas>*{break-inside:avoid;page-break-inside:avoid}
 .ipdf .cab{color:#0f172a;border-bottom:3px solid #0f172a;padding:0 0 calc(var(--u)*8);display:flex;align-items:center;justify-content:space-between;gap:calc(var(--u)*16)}
 .ipdf .cab img{height:calc(var(--u)*78);width:auto}
 .ipdf .cab .web{color:#475569;font-weight:700;font-size:calc(var(--u)*14);letter-spacing:.03em}
@@ -117,12 +119,12 @@
             tarjetas.forEach(function (k) { t.appendChild(k.cloneNode(true)); });
             d.appendChild(t);
             d.appendChild(num === de
-                ? el('<div class="fin"><span><b>calculatujubilacion.es</b>Informe hecho con la calculadora gratuita ' + esc(I.de) + '</span><span style="text-align:right">' + hoy + '<br>Página ' + num + ' de ' + de + '</span></div>')
+                ? el('<div class="fin"><span><b>calculatujubilacion.es</b>Informe hecho con la calculadora gratuita ' + esc(I.de) + '</span><span style="text-align:right;white-space:nowrap">' + hoy + '<br>Página ' + num + ' de ' + de + '</span></div>')
                 : el('<div class="sigue"><span>Sigue en la página 2' + (ant ? ': jubilación anticipada y criterio legal' : '') + '</span><span>Página 1 de 2</span></div>'));
             raiz.appendChild(h); return h;
         }
 
-        // La letra más grande con la que cabe la hoja (de 18 a 13, o hasta 20 si hay poco texto); false si no cabe ni con la pequeña
+        // La letra más grande con la que cabe la hoja (de 18 a 13, 12,4 como último recurso, o hasta 20 si hay poco texto); false si no cabe ni con la pequeña
         function ajusta(h, minimo, maximo) {
             var d = h.firstChild, bien = false;
             h.classList.add('natural');
@@ -140,11 +142,11 @@
         var h1, h2, bien;
         if (ant) {
             h1 = hoja(1, 2, a); h2 = hoja(2, 2, b.concat(notas));
-            bien = ajusta(h1, 14); if (!bien) { sinSiCabe(h1); bien = ajusta(h1, 13); }
+            bien = ajusta(h1, 14); if (!bien) { sinSiCabe(h1); bien = ajusta(h1, 12.4); }
             // Si la segunda no cabe: primero se juntan filas y después se quita lo marcado «si-cabe»
             var bien2 = ajusta(h2, 14);
             if (!bien2) { h2.classList.add('junta'); bien2 = ajusta(h2, 14); }
-            if (!bien2) { sinSiCabe(h2); bien2 = ajusta(h2, 13); }
+            if (!bien2) { sinSiCabe(h2); bien2 = ajusta(h2, 12.4); }
             bien = bien && bien2;
         } else {
             // Sin vía alternativa: una sola hoja si cabe con letra cómoda; si no, el corte que deje las dos más llenas

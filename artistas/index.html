@@ -696,11 +696,22 @@
             const specialtyYears = isSpecialGroup ? (parseInt(document.getElementById('specialtyYears').value) || 0) : 0;
             const isExempt = isSpecialGroup && specialtyYears >= 8;
 
+            // Si se sigue cotizando y aún no se llega a los 15 años (art. 205.1.b LGSS), la fecha
+            // es el día en que se alcanzan.
+            function conQuince(fecha) {
+                if (!continueWorking) return fecha;
+                const limite = addYearsAndMonths(birthDate, 75, 0);
+                const d = new Date(fecha);
+                while (d <= limite && realMonthsAt(calcDate, d, initialRealMonths) < 180) d.setDate(d.getDate() + 1);
+                return d <= limite ? d : fecha;
+            }
+
             // No hay coeficiente que reduzca la edad aquí, así que no hace falta
             // ninguna búsqueda ni convergencia: las dos fechas candidatas (60
             // años y edad ordinaria) se calculan de forma directa.
             let age60Date = addYearsAndMonths(birthDate, 60, 0);
             if (age60Date < calcDate) age60Date = calcDate; // Protección de causalidad.
+            age60Date = conQuince(age60Date);
             const realMonthsAt60 = (continueWorking ? realMonthsAt(calcDate, age60Date, initialRealMonths) : initialRealMonths);
 
             // Escenario 2: primer día en que podrías jubilarte por la edad ordinaria.
@@ -709,6 +720,7 @@
             // corresponde con lo cotizado el día en que te retiras (ese día dejas de cotizar).
             const ordinariaAlRetirarte = ordinaryAgeDate(birthDate, age60Date.getFullYear(), realMonthsAt60);
             if (ordinaryDate < calcDate) ordinaryDate = calcDate;
+            ordinaryDate = conQuince(ordinaryDate);
             const realMonthsAtOrdinary = (continueWorking ? realMonthsAt(calcDate, ordinaryDate, initialRealMonths) : initialRealMonths);
 
             const meetsCarenciaAt60 = realMonthsAt60 >= 180;
@@ -828,7 +840,7 @@
             const a = Math.floor(meses / 12), m = meses % 12;
             el.innerText = a + ' años y ' + m + (m === 1 ? ' mes' : ' meses');
             // Lo cotizado a esa fecha, igual que lo usa calculate() para el porcentaje.
-            cot.innerText = fmtAnios(getRealMonths() + (sigue ? completeMonthsBetween(hoy, f) : 0));
+            cot.innerText = fmtAnios(sigue ? realMonthsAt(hoy, f, getRealMonths()) : getRealMonths());
         });
     }
     function renderAgeTable() {

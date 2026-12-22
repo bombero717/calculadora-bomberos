@@ -1020,13 +1020,17 @@
             const maxEvalDate = maxEvalDate75 > calcDate ? maxEvalDate75 : addYearsAndMonths(calcDate, 1, 0);
 
             let ordinary = null;
+            let porEdad = null;
             let full = null;
 
             for (let cursor = new Date(calcDate); cursor <= maxEvalDate; cursor.setDate(cursor.getDate() + 1)) {
                 const result = evaluateDate(birthDate, calcDate, cursor, initialRealMonths, continueActive);
 
+                // Si se sigue cotizando, además hay que llegar a los 15 años de cotización
+                // real (art. 205.1.b LGSS): la fecha es el día en que se cumplen las dos cosas.
                 if (!ordinary && cursor >= result.accessDate) {
-                    ordinary = result;
+                    if (!porEdad) porEdad = result;
+                    if (result.realMonths >= 180 || !continueActive) ordinary = result;
                 }
 
                 if (ordinary && !full) {
@@ -1038,6 +1042,8 @@
 
                 if (ordinary && full) break;
             }
+            // Nunca llega a 15 años cotizados: se da el día en que cumple la edad, con el aviso.
+            if (!ordinary) ordinary = porEdad;
 
             if (ordinary) {
                 const age = ageAtDate(birthDate, ordinary.accessDate);

@@ -450,7 +450,15 @@
                     <div id="printHeaderMeta" class="text-base mt-3 pt-2 border-t border-slate-200 flex justify-between font-mono text-slate-800 bg-slate-50 p-2 rounded"></div>
                 </div>
 
-                <!-- AVISO: no se alcanza la carencia mínima de 15 años -->
+                <!-- AVISO: no se llega a los 15 años de cotización total -->
+                <div id="sinDerechoNotice" class="hidden bg-violet-50 border border-violet-200 rounded-2xl p-4 text-sm text-violet-900 leading-relaxed">
+                    <strong>Sin derecho a pensión:</strong> con la cotización real
+                    introducida no llegas al mínimo de <strong>15 años</strong> cotizados
+                    que se exige con carácter general para cualquier pensión de
+                    jubilación. Los resultados de abajo no son válidos en tu caso.
+                </div>
+
+                <!-- AVISO: no se alcanza la carencia mínima de 15 años como policía local -->
                 <div id="carenciaNotice" class="hidden bg-violet-50 border border-violet-200 rounded-2xl p-4 text-sm text-violet-900 leading-relaxed">
                     <strong>Sin coeficiente reductor aplicable:</strong> con los años de servicio como
                     policía local introducidos (proyectados hasta tu edad ordinaria), no llegas al
@@ -559,7 +567,7 @@
                             <span id="antInvolAge" class="text-base font-bold text-slate-600">-- años y -- meses</span>
                         </div>
                     </div>
-                    <p class="text-base text-slate-600 mb-3 leading-relaxed">Requiere 33 años cotizados, hasta 48 meses antes de tu edad ordinaria. Solo aplica si el cese es por causa no voluntaria (despido, ERE...).</p>
+                    <p class="text-base text-slate-600 mb-3 leading-relaxed">Requiere 33 años cotizados, hasta 48 meses antes de tu edad ordinaria. Solo aplica si el cese es por causa no voluntaria (despido, ERE...). Es para contratos laborales: a los funcionarios de carrera no les afecta.</p>
                     <div class="grid grid-cols-2 gap-2 text-base bg-slate-50 p-3 rounded-xl border border-slate-100">
                         <div><span class="text-slate-500">Meses de anticipo:</span> <strong id="antInvolMeses" class="text-slate-800">--</strong></div>
                         <div><span class="text-slate-500">Tramo de cotización:</span> <strong id="antInvolTramo" class="text-slate-800">--</strong></div>
@@ -1312,6 +1320,7 @@
             const maxEvalDate = maxEvalDate75 > calcDate ? maxEvalDate75 : addYearsAndMonths(calcDate, 1, 0);
 
             let earliest = null;
+            let porEdad = null;
             let full = null;
 
             for (
@@ -1325,8 +1334,11 @@
                     continuePolice, continueOtherJob
                 );
 
+                // Si se sigue cotizando, además hay que llegar a los 15 años de cotización
+                // real (art. 205.1.b LGSS): la fecha es el día en que se cumplen las dos cosas.
                 if (!earliest && cursor >= result.accessDate) {
-                    earliest = result;
+                    if (!porEdad) porEdad = result;
+                    if (result.realMonths >= 180 || !continueActive) earliest = result;
                 }
 
                 if (earliest && !full && cursor >= earliest.accessDate) {
@@ -1359,12 +1371,15 @@
 
                 if (earliest && full) break;
             }
+            // Nunca llega a 15 años cotizados: se da el día en que cumple la edad, con el aviso.
+            if (!earliest) earliest = porEdad;
 
             // RESULTADO 1: JUBILACIÓN MÁS TEMPRANA
             if (earliest) {
                 const age = ageAtDate(birthDate, earliest.accessDate);
 
-                document.getElementById('carenciaNotice').classList.toggle('hidden', earliest.meetsCarencia);
+                document.getElementById('sinDerechoNotice').classList.toggle('hidden', earliest.realMonths >= 180);
+                document.getElementById('carenciaNotice').classList.toggle('hidden', earliest.meetsCarencia || earliest.realMonths < 180);
 
                 if (earliest.meetsCarencia) {
                     document.getElementById('earliestBadge').textContent = 'Escenario 1 • Coeficiente Reductor';

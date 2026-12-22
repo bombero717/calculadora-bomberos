@@ -572,7 +572,7 @@
                             <span id="antInvolAge" class="text-base font-bold text-slate-600">-- años y -- meses</span>
                         </div>
                     </div>
-                    <p class="text-base text-slate-600 mb-3 leading-relaxed">Requiere 33 años cotizados, hasta 48 meses antes de tu edad ordinaria. Solo aplica si el cese es por causa no voluntaria (despido, ERE...).</p>
+                    <p class="text-base text-slate-600 mb-3 leading-relaxed">Requiere 33 años cotizados, hasta 48 meses antes de tu edad ordinaria. Solo aplica si el cese es por causa no voluntaria (despido, ERE...). Es para contratos laborales: a los funcionarios de carrera no les afecta.</p>
                     <div class="grid grid-cols-2 gap-2 text-base bg-slate-50 p-3 rounded-xl border border-slate-100">
                         <div><span class="text-slate-500">Meses de anticipo:</span> <strong id="antInvolMeses" class="text-slate-800">--</strong></div>
                         <div><span class="text-slate-500">Tramo de cotización:</span> <strong id="antInvolTramo" class="text-slate-800">--</strong></div>
@@ -1328,6 +1328,7 @@
             const maxEvalDate = maxEvalDate75 > calcDate ? maxEvalDate75 : addYearsAndMonths(calcDate, 1, 0);
 
             let earliest = null;
+            let porEdad = null;
             let full = null;
 
             // Búsqueda diaria.
@@ -1347,8 +1348,11 @@
                 );
 
                 // ESCENARIO 1:
+                // Si se sigue cotizando, además hay que llegar a los 15 años de cotización
+                // real (art. 205.1.b LGSS): la fecha es el día en que se cumplen las dos cosas.
                 if (!earliest && cursor >= result.accessDate) {
-                    earliest = result;
+                    if (!porEdad) porEdad = result;
+                    if (result.realMonths >= 180 || !continueActive) earliest = result;
                 }
 
                 // ESCENARIO 2:
@@ -1391,6 +1395,8 @@
                     break;
                 }
             }
+            // Nunca llega a 15 años cotizados: se da el día en que cumple la edad, con el aviso.
+            if (!earliest) earliest = porEdad;
 
             // RESULTADO 1: JUBILACIÓN MÁS TEMPRANA
             if (earliest) {

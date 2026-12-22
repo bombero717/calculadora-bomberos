@@ -98,10 +98,18 @@
         var hoy = formatDate(new Date()), raiz = el('<div class="ipdf midiendo" aria-hidden="true"></div>');
         document.body.appendChild(raiz);
 
+        // «svg»: el dibujo de la cabecera de la página, cuando va dentro del HTML y no en un archivo
+        var img = I.imagen;
+        if (img === 'svg') {
+            var dib = document.querySelector('header .pointer-events-none svg'); dib = dib && dib.cloneNode(true);
+            if (dib) { dib.removeAttribute('class'); dib.setAttribute('xmlns', 'http://www.w3.org/2000/svg'); var vb = (dib.getAttribute('viewBox') || '0 0 100 100').trim().split(/[ ,]+/); dib.setAttribute('width', vb[2] * 10); dib.setAttribute('height', vb[3] * 10); }
+            img = dib ? 'data:image/svg+xml,' + encodeURIComponent(dib.outerHTML) : '';
+        }
+
         function hoja(num, de, tarjetas) {
             var h = el('<section class="hoja"><div class="dentro"></div></section>'), d = h.firstChild, t = el('<div class="tarjetas"></div>');
             if (num === 1) {
-                d.appendChild(el('<div class="cab"><div><div class="web">CALCULATUJUBILACION.ES</div><div class="tit">' + esc(I.titulo) + '</div><div class="sub">' + esc(I.subtitulo) + '</div></div>' + (I.imagen ? '<img src="' + I.imagen + '" alt="">' : '') + '</div>'));
+                d.appendChild(el('<div class="cab"><div><div class="web">CALCULATUJUBILACION.ES</div><div class="tit"' + (I.titulo.length > 36 ? ' style="font-size:calc(var(--u)*' + (I.titulo.length > 44 ? 22 : 24) + ')"' : '') + '>' + esc(I.titulo) + '</div><div class="sub">' + esc(I.subtitulo) + '</div></div>' + (img ? '<img src="' + img + '" alt="">' : '') + '</div>'));
                 d.appendChild(el('<div class="datos"><h2>Datos utilizados</h2><dl>' + I.datos().filter(function (x) { return x[1]; }).map(function (x) { return '<div' + (x[2] ? ' class="ancho"' : '') + '><dt>' + esc(x[0]) + ': </dt><dd>' + esc(x[1]) + '</dd></div>'; }).join('') + '</dl></div>'));
             } else {
                 d.appendChild(el('<div class="cab2"><span>' + esc(I.titulo) + '</span><span>' + hoy + '</span></div>'));

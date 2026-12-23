@@ -904,7 +904,7 @@
             }
 
             // ESCENARIO 2: forzosa — a los 70 años. Si aún no hay 15 años de servicio, cabe pedir
-            // prórroga hasta completarlos, siempre que ya se tengan 12 (art. 28.2.a RDL 670/1987).
+            // prórroga hasta completarlos, siempre que ya se tengan 12 (art. 28.2.a RDLeg 670/1987).
             let forzosa = null;
             const forzosaBase = addYearsAndMonths(birthDate, 70, 0);
             const forzosaDesde = new Date(Math.max(calcDate, forzosaBase));
@@ -951,7 +951,7 @@
                 document.getElementById('forzosaServicio').innerText = fmtAnios(forzosa.serviceMonths);
                 document.getElementById('forzosaDescription').innerText = (+forzosa.evalDate === +forzosaDesde)
                     ? 'Se declara de oficio al cumplir los 70 años (art. 386.1 LOPJ). Puede solicitarse prórroga hasta los 72, con 2 meses de antelación — no calculada aquí, es a petición del interesado.'
-                    : 'A los 70 años aún no llegas a los 15 de servicio. Esta es la fecha en que los completas si pides la prórroga: hay que solicitarla, tener ya 12 años de servicio y ser apto (art. 28.2.a del RDL 670/1987).';
+                    : 'A los 70 años aún no llegas a los 15 de servicio. Esta es la fecha en que los completas si pides la prórroga: hay que solicitarla, tener ya 12 años de servicio y ser apto (art. 28.2.a del RDLeg 670/1987).';
             } else {
                 document.getElementById('forzosaDate').innerText = '--/--/----';
                 document.getElementById('forzosaAgeExact').innerText = '--';

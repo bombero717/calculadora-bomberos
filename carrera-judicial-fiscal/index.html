@@ -146,6 +146,7 @@
 <script src="/hub-profesiones.js?v=ad251950" defer></script>
 <script src="/asistente-ia.js?v=38abfd96" defer></script>
 <script src="/cuenta-atras-menu.js?v=5" data-fechas="voluntariaDate,forzosaDate" defer></script>
+<script src="/informe-pdf.js?v=7" defer></script>
 <script>
     (function () {
         const menuBtn = document.getElementById('menuBtn');
@@ -358,6 +359,17 @@
                     <span id="calculoStatusText">Rellena todos los datos para ver tu resultado</span>
                 </div>
 
+                <!-- Solo en móvil: allí el resultado queda debajo y no se ve al terminar de rellenar -->
+                <div id="resumenMovil" class="hidden md:hidden w-full rounded-xl border-2 py-3 px-2 text-center" aria-live="polite">
+                    <p id="resumenIntro" class="text-lg font-semibold text-slate-900"></p>
+                    <p id="resumenFecha" class="font-black tracking-tight text-emerald-700 leading-tight" style="font-size:clamp(1.15rem,5.7vw,2rem);white-space:nowrap"></p>
+                    <p id="resumenEdad" class="text-lg text-slate-700"></p>
+                    <button type="button" onclick="verResultado()" class="mt-3 w-full inline-flex items-center justify-center gap-2 bg-emerald-700 text-white text-lg font-bold py-3 px-3 rounded-xl">
+                        Ver el resultado completo
+                        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3.6" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 8l8 8 8-8"/></svg>
+                    </button>
+                </div>
+
                 <button type="button" id="pdfButtonMobile" onclick="openPdfModal()" class="hidden md:hidden w-full items-center justify-center gap-2 bg-rose-700 hover:bg-rose-800 text-white text-base font-bold py-3 rounded-xl transition-all shadow-md">
                     <i class="fa-solid fa-file-pdf"></i> Generar Informe PDF
                 </button>
@@ -387,7 +399,7 @@
                 <a href="/jubilacion-ordinaria/" class="inline-block bg-rose-700 hover:bg-rose-800 text-white font-bold text-lg px-6 py-3 rounded-xl transition-colors">Ir a la calculadora de jubilación ordinaria</a>
             </div>
 
-            <div id="resultsWrapper" class="hidden space-y-4">
+            <div id="resultsWrapper" class="hidden space-y-4" style="scroll-margin-top:1rem">
 
                 <div class="hidden print:block border-b-2 border-slate-900 pb-3 mb-4">
                     <div class="flex justify-between items-center">
@@ -582,15 +594,25 @@
             document.getElementById('pdfModal').classList.add('hidden');
             document.getElementById('pdfModal').classList.remove('flex');
         }
+        // Datos de la primera hoja del informe PDF (lo monta /informe-pdf.js con lo que ya se ve en pantalla).
+        window.INFORME = {
+            titulo: 'Informe de jubilación de la Carrera Judicial y Fiscal',
+            subtitulo: 'Clases Pasivas (RDLeg 670/1987) y art. 386 de la LOPJ',
+            de: 'de la Carrera Judicial y Fiscal',
+            imagen: '/carrera-judicial-fiscal/logo.webp',
+            datos: function () {
+                const v = id => document.getElementById(id).value;
+                return [
+                    ['Titular', v('pdfNameInput').trim(), true],
+                    ['Fecha de nacimiento', formatDate(new Date(v('birthDate') + 'T00:00:00')), true],
+                    serviceInputMode === 'entry' && v('entryDate') ? ['Ingreso al servicio del Estado', formatDate(new Date(v('entryDate') + 'T00:00:00')), true] : ['Servicios al Estado hasta hoy', fmtAnios(getServiceMonths()), true],
+                    ['Hasta jubilarte', document.getElementById('continueActive').checked ? 'sigues en activo' : 'no se cuentan servicios futuros', true]
+                ];
+            }
+        };
+
         function triggerPdfPrint() {
-            const pdfName = document.getElementById('pdfNameInput').value.trim() || 'Titular de la Simulación';
-            const birthDate = new Date(document.getElementById('birthDate').value + 'T00:00:00');
-            const today = new Date();
-            document.getElementById('printHeaderMeta').innerHTML = `
-                <span><strong>Titular:</strong> ${escapeHtml(pdfName)}</span>
-                <span><strong>Fecha Nac.:</strong> ${formatDate(birthDate)}</span>
-                <span><strong>Emisión:</strong> ${formatDate(today)}</span>
-            `;
+            montarInforme();
             closePdfModal();
             setTimeout(() => window.print(), 200);
         }
@@ -719,6 +741,50 @@
             statusBoxVacio.className = 'w-full flex items-center justify-center gap-2 bg-slate-100 text-slate-600 text-base font-bold py-3 rounded-xl border-2 border-dashed border-slate-300 transition-all';
             statusBoxVacio.querySelector('i').className = 'fa-solid fa-circle-notch';
             document.getElementById('calculoStatusText').innerText = 'Rellena todos los datos para ver tu resultado';
+            document.getElementById('resumenMovil').classList.add('hidden');
+            if (title && title.startsWith('Revisa')) {
+                statusBoxVacio.className = 'w-full flex items-center justify-center gap-2 bg-amber-50 text-amber-900 text-base font-bold py-3 px-3 rounded-xl border-2 border-amber-300 transition-all';
+                statusBoxVacio.querySelector('i').className = 'fa-solid fa-circle-exclamation';
+                document.getElementById('calculoStatusText').innerText = text;
+            }
+        }
+
+        // Resumen que se ve en el móvil bajo las casillas. No calcula nada: repite la
+        // fecha y la edad que ya salen en «Jubilación MÁS TEMPRANA Posible».
+        function pintarResumen(fecha, edad, hoy, llegaA15, sinRebaja, coletilla) {
+            const MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+            const caja = document.getElementById('resumenMovil');
+            const poner = (id, t) => { const e = document.getElementById(id); e.innerText = t; e.classList.toggle('hidden', !t); };
+            const partes = [[edad.years, 'año', 'años'], [edad.months, 'mes', 'meses'], [edad.days, 'día', 'días']]
+                .filter(p => p[0] > 0).map(p => p[0] + ' ' + (p[0] === 1 ? p[1] : p[2]));
+            const conEdad = 'con ' + (partes.length > 1 ? partes.slice(0, -1).join(', ') + ' y ' + partes[partes.length - 1] : partes[0]);
+            if (!llegaA15) {
+                poner('resumenIntro', 'Con estos datos no llegas a los 15 años de servicio que hacen falta para la pensión.');
+                poner('resumenFecha', '');
+                poner('resumenEdad', '');
+            } else if (sinRebaja) {
+                poner('resumenIntro', sinRebaja + (fecha <= hoy ? ' Por tu edad,' : ' La forzosa es el'));
+                poner('resumenFecha', fecha <= hoy ? 'ya puedes jubilarte' : fecha.getDate() + ' de ' + MESES[fecha.getMonth()] + ' de ' + fecha.getFullYear());
+                poner('resumenEdad', conEdad + (coletilla || ''));
+            } else if (fecha <= hoy) {
+                poner('resumenIntro', 'En la Carrera Judicial y Fiscal,');
+                poner('resumenFecha', 'ya puedes jubilarte');
+                poner('resumenEdad', conEdad + (coletilla || ''));
+            } else {
+                poner('resumenIntro', 'En la Carrera Judicial y Fiscal, puedes jubilarte desde el');
+                poner('resumenFecha', fecha.getDate() + ' de ' + MESES[fecha.getMonth()] + ' de ' + fecha.getFullYear());
+                poner('resumenEdad', conEdad + (coletilla || ''));
+            }
+            caja.className = 'md:hidden w-full rounded-xl border-2 py-3 px-2 text-center ' + (llegaA15 && !sinRebaja ? 'bg-emerald-50 border-emerald-300' : 'bg-amber-50 border-amber-300');
+            document.getElementById('resumenFecha').style.color = sinRebaja ? '#78350f' : '';
+            // En el móvil, el resumen ocupa el sitio de «Datos completos».
+            document.getElementById('calculoStatusBox').classList.remove('flex');
+            document.getElementById('calculoStatusBox').classList.add('hidden', 'md:flex');
+        }
+
+        function verResultado() {
+            const suave = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            document.getElementById('resultsWrapper').scrollIntoView({ behavior: suave ? 'smooth' : 'auto', block: 'start' });
         }
 
         // Ingreso a partir del 1-1-2011: el funcionario cotiza en el Régimen General, no en Clases Pasivas.
@@ -742,6 +808,7 @@
             estado.className = 'w-full flex items-center justify-center gap-2 bg-slate-100 text-slate-600 text-base font-bold py-3 rounded-xl border-2 border-dashed border-slate-300 transition-all';
             estado.querySelector('i').className = 'fa-solid fa-circle-notch';
             document.getElementById('calculoStatusText').innerText = 'Con ingreso desde 2011 no aplica esta calculadora';
+            document.getElementById('resumenMovil').classList.add('hidden');
         }
 
         // Avisos por datos imposibles: se comprueban antes de calcular.
@@ -892,6 +959,15 @@
                 document.getElementById('forzosaPercent').innerText = '--';
                 document.getElementById('forzosaServicio').innerText = '--';
             }
+
+            // Sin fecha de voluntaria va una frase: más pequeña, para que no se salga de la tarjeta.
+            document.getElementById('voluntariaDate').style.cssText = voluntaria ? '' : 'font-size:1.25rem;line-height:1.3;max-width:15rem';
+            // En el móvil se da la voluntaria, si llega antes que la forzosa.
+            const primera = voluntaria && (!forzosa || voluntaria.evalDate <= forzosa.evalDate) ? voluntaria : forzosa;
+            const diaPrimera = primera ? primera.evalDate : calcDate;
+            pintarResumen(diaPrimera, ageAtDate(birthDate, diaPrimera), calcDate, !!primera,
+                primera === voluntaria ? '' : 'No llegas a tiempo a los requisitos de la voluntaria.',
+                primera === voluntaria && forzosa && forzosa.evalDate > diaPrimera ? '. La forzosa, el ' + formatDate(forzosa.evalDate) + '.' : '');
         }
 
         function debounce(fn, wait) {

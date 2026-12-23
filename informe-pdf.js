@@ -41,6 +41,8 @@
 .ipdf h3.text-base,.ipdf h3{font-size:calc(var(--f) + var(--u)*2);line-height:1.25}
 .ipdf .text-slate-500,.ipdf .text-slate-600{color:#334155}
 .ipdf .text-3xl,.ipdf .text-2xl{font-size:calc(var(--f)*2);line-height:1.1}
+.ipdf .frase{font-size:calc(var(--f)*1.15);line-height:1.25;max-width:calc(var(--u)*230)}
+.ipdf table th,.ipdf table td{padding-top:calc(var(--g)*.28);padding-bottom:calc(var(--g)*.28)}
 .ipdf .p-5,.ipdf .p-4{padding:calc(var(--g)*.85) calc(var(--u)*18)}
 .ipdf .p-3{padding:calc(var(--g)*.6) calc(var(--u)*14)}
 .ipdf .mb-2{margin-bottom:calc(var(--g)*.45)}.ipdf .mb-3{margin-bottom:calc(var(--g)*.6)}
@@ -67,7 +69,7 @@
     function limpiaEdad(n) {
         n.childNodes.forEach(function (h) {
             if (h.nodeType !== 3) { limpiaEdad(h); return; }
-            h.nodeValue = h.nodeValue.replace(/(\d+ años?), (\d+ mes(?:es)?) y (\d+ días?)/g, function (t, a, m, d) {
+            h.nodeValue = h.nodeValue.replace(/(\d+ años?) y 0 meses/g, '$1').replace(/(\d+ años?), (\d+ mes(?:es)?) y (\d+ días?)/g, function (t, a, m, d) {
                 var p = [a]; if (!/^0 /.test(m)) p.push(m); if (!/^0 /.test(d)) p.push(d);
                 return p.length > 1 ? p.slice(0, -1).join(', ') + ' y ' + p[p.length - 1] : a;
             });
@@ -94,6 +96,7 @@
             k.querySelectorAll('.no-print,.hidden').forEach(function (x) { x.remove(); });
             k.querySelectorAll('[id]').forEach(function (x) { x.removeAttribute('id'); });
             limpiaEdad(k);
+            k.querySelectorAll('.text-3xl,.text-2xl').forEach(function (x) { if (x.textContent.trim().length > 21) x.classList.add('frase'); });
             k.removeAttribute('id'); if (esAnt) { k.id = 'ipdf-ant'; ant = true; }
             (esNota ? notas : ant ? b : a).push(k);
         });
@@ -105,14 +108,17 @@
         var img = I.imagen, fechaGrande = R.querySelector('.text-3xl'), tono = I.color || (fechaGrande ? getComputedStyle(fechaGrande).color : '#0f172a');
         if (img === 'svg') {
             var orig = document.querySelector('header .pointer-events-none svg') || document.querySelector('header [aria-hidden="true"] > svg'), dib = orig && orig.cloneNode(true);
-            if (dib) { dib.removeAttribute('class'); dib.style.color = tono; dib.setAttribute('xmlns', 'http://www.w3.org/2000/svg'); var vb = (dib.getAttribute('viewBox') || '0 0 100 100').trim().split(/[ ,]+/); dib.setAttribute('width', vb[2] * 10); dib.setAttribute('height', vb[3] * 10); }
+            if (dib) { dib.removeAttribute('class'); dib.style.color = tono; dib.setAttribute('xmlns', 'http://www.w3.org/2000/svg'); var vb = (dib.getAttribute('viewBox') || '0 0 100 100').trim().split(/[ ,]+/);
+                // Recortado al dibujo, para que no salga pequeño si el lienzo trae margen
+                try { var bb = orig.getBBox(), mg = Math.max(bb.width, bb.height) * .03; if (bb.width && !orig.getAttribute('transform')) { vb = [bb.x - mg, bb.y - mg, bb.width + 2 * mg, bb.height + 2 * mg]; dib.setAttribute('viewBox', vb.join(' ')); } } catch (e) { }
+                dib.setAttribute('width', vb[2] * 10); dib.setAttribute('height', vb[3] * 10); }
             img = dib ? 'data:image/svg+xml,' + encodeURIComponent(dib.outerHTML) : '';
         }
 
         function hoja(num, de, tarjetas) {
             var h = el('<section class="hoja"><div class="dentro"></div></section>'), d = h.firstChild, t = el('<div class="tarjetas"></div>');
             if (num === 1) {
-                d.appendChild(el('<div class="cab"><div><div class="web">CALCULATUJUBILACION.ES</div><div class="tit"' + (I.titulo.length > 36 ? ' style="font-size:calc(var(--u)*' + (I.titulo.length > 44 ? 22 : 24) + ')"' : '') + '>' + esc(I.titulo) + '</div><div class="sub">' + esc(I.subtitulo) + '</div></div>' + (I.icono ? '<i class="' + I.icono + '" style="color:' + tono + ';font-size:calc(var(--u)*62)"></i>' : img ? '<img src="' + img + '" alt="">' : '') + '</div>'));
+                d.appendChild(el('<div class="cab"><div><div class="web">CALCULATUJUBILACION.ES</div><div class="tit"' + (I.titulo.length > 36 ? ' style="font-size:calc(var(--u)*' + (I.titulo.length > 48 ? 20 : I.titulo.length > 44 ? 22 : 24) + ')"' : '') + '>' + esc(I.titulo) + '</div><div class="sub">' + esc(I.subtitulo) + '</div></div>' + (I.icono ? '<i class="' + I.icono + '" style="color:' + tono + ';font-size:calc(var(--u)*62)"></i>' : img ? '<img src="' + img + '" alt="">' : '') + '</div>'));
                 d.appendChild(el('<div class="datos"><h2>Datos utilizados</h2><dl>' + I.datos().filter(function (x) { return x[1]; }).map(function (x) { return '<div' + (x[2] ? ' class="ancho"' : '') + '><dt>' + esc(x[0]) + ': </dt><dd>' + esc(x[1]) + '</dd></div>'; }).join('') + '</dl></div>'));
             } else {
                 d.appendChild(el('<div class="cab2"><span>' + esc(I.titulo) + '</span><span>' + hoy + '</span></div>'));
@@ -155,13 +161,20 @@
             // Sin vía alternativa: una sola hoja si cabe con letra cómoda; si no, el corte que deje las dos más llenas
             var todo = a.concat(notas); h1 = hoja(1, 1, todo); bien = ajusta(h1, 14);
             if (!bien) {
-                var mejor = null;
-                for (var k = 1; k < todo.length; k++) {
-                    raiz.innerHTML = ''; h1 = hoja(1, 2, todo.slice(0, k)); h2 = hoja(2, 2, todo.slice(k));
-                    if (!ajusta(h1, 13) || !ajusta(h2, 13)) continue;
-                    var nota = Math.min(lleno(h1), lleno(h2)); if (!mejor || nota > mejor[0]) mejor = [nota, k];
-                }
-                if (mejor) { raiz.innerHTML = ''; ajusta(hoja(1, 2, todo.slice(0, mejor[1])), 13); ajusta(hoja(2, 2, todo.slice(mejor[1])), 13, 20); bien = true; }
+                var reparte = function () {
+                    var mejor = null;
+                    for (var k = 1; k < todo.length; k++) {
+                        raiz.innerHTML = ''; h1 = hoja(1, 2, todo.slice(0, k)); h2 = hoja(2, 2, todo.slice(k));
+                        if (!ajusta(h1, 13) || !ajusta(h2, 13)) continue;
+                        var nota = Math.min(lleno(h1), lleno(h2)); if (!mejor || nota > mejor[0]) mejor = [nota, k];
+                    }
+                    if (!mejor) return false;
+                    raiz.innerHTML = ''; h1 = hoja(1, 2, todo.slice(0, mejor[1])); h2 = hoja(2, 2, todo.slice(mejor[1]));
+                    [h1, h2].forEach(function (h) { ajusta(h, 13); if (lleno(h) < .92) ajusta(h, 13, 20); });
+                    return true;
+                };
+                bien = reparte();
+                if (!bien) { todo.forEach(sinSiCabe); bien = reparte(); }
             }
         }
         if (!bien) raiz.classList.add('suelto');

@@ -1,6 +1,6 @@
 /* Informe PDF de las calculadoras: una o dos hojas A4 llenas, con cabecera, datos utilizados, resultado, notas y franja final.
    Copia lo que ya se ve en #resultsWrapper (no calcula nada) y solo aparece al imprimir.
-   Cada página define window.INFORME = { titulo, subtitulo, imagen, datos() }.
+   Cada página define window.INFORME = { titulo, subtitulo, de, datos() }.
    La letra se ajusta sola (de 18 a 13 px) para que cada hoja quede llena sin pasarse; hoja del iPhone: 644 × 881 px. */
 (function () {
     var ANCHO = 644, ALTO = 855, TOPE = 862;
@@ -103,22 +103,25 @@
         var hoy = formatDate(new Date()), raiz = el('<div class="ipdf midiendo" aria-hidden="true"></div>');
         document.body.appendChild(raiz);
 
-        // «svg»: el dibujo de la cabecera de la página, cuando va dentro del HTML y no en un archivo; «icono» en window.INFORME: clase de Font Awesome
-        // Los dibujos de un solo color van en el color de la fecha principal, más oscuro que el de la cabecera
-        var img = I.imagen, fechaGrande = R.querySelector('.text-3xl'), tono = I.color || (fechaGrande ? getComputedStyle(fechaGrande).color : '#0f172a');
-        if (img === 'svg') {
-            var orig = document.querySelector('header .pointer-events-none svg') || document.querySelector('header [aria-hidden="true"] > svg'), dib = orig && orig.cloneNode(true);
-            if (dib) { dib.removeAttribute('class'); dib.style.color = tono; dib.setAttribute('xmlns', 'http://www.w3.org/2000/svg'); var vb = (dib.getAttribute('viewBox') || '0 0 100 100').trim().split(/[ ,]+/);
-                // Recortado al dibujo, para que no salga pequeño si el lienzo trae margen
-                try { var bb = orig.getBBox(), mg = Math.max(bb.width, bb.height) * .03; if (bb.width && !orig.getAttribute('transform')) { vb = [bb.x - mg, bb.y - mg, bb.width + 2 * mg, bb.height + 2 * mg]; dib.setAttribute('viewBox', vb.join(' ')); } } catch (e) { }
-                dib.setAttribute('width', vb[2] * 10); dib.setAttribute('height', vb[3] * 10); }
-            img = dib ? 'data:image/svg+xml,' + encodeURIComponent(dib.outerHTML) : '';
+        // El dibujo es siempre el de la cabecera de la página (imagen, SVG dentro del HTML o icono): si se cambia allí, cambia aquí solo.
+        // Los de un solo color van en el color de la fecha principal, más oscuro que el de la cabecera.
+        var orig = document.querySelector('header .pointer-events-none img,header .pointer-events-none svg,header .pointer-events-none i'), logo = '';
+        var fechaGrande = R.querySelector('.text-3xl'), tono = fechaGrande ? getComputedStyle(fechaGrande).color : '#0f172a';
+        if (orig && orig.tagName === 'IMG') logo = '<img src="' + esc(orig.getAttribute('src')) + '" alt="">';
+        else if (orig && orig.tagName === 'I') logo = '<i class="' + orig.className.split(/\s+/).filter(function (c) { return /^fa-/.test(c); }).join(' ') + '" style="color:' + tono + ';font-size:calc(var(--u)*62)"></i>';
+        else if (orig) {
+            var dib = orig.cloneNode(true), vb = (dib.getAttribute('viewBox') || '0 0 100 100').trim().split(/[ ,]+/);
+            dib.removeAttribute('class'); dib.style.color = tono; dib.setAttribute('xmlns', 'http://www.w3.org/2000/svg');
+            // Recortado al dibujo, para que no salga pequeño si el lienzo trae margen
+            try { var bb = orig.getBBox(), mg = Math.max(bb.width, bb.height) * .03; if (bb.width && !orig.getAttribute('transform')) { vb = [bb.x - mg, bb.y - mg, bb.width + 2 * mg, bb.height + 2 * mg]; dib.setAttribute('viewBox', vb.join(' ')); } } catch (e) { }
+            dib.setAttribute('width', vb[2] * 10); dib.setAttribute('height', vb[3] * 10);
+            logo = '<img src="data:image/svg+xml,' + encodeURIComponent(dib.outerHTML) + '" alt="">';
         }
 
         function hoja(num, de, tarjetas) {
             var h = el('<section class="hoja"><div class="dentro"></div></section>'), d = h.firstChild, t = el('<div class="tarjetas"></div>');
             if (num === 1) {
-                d.appendChild(el('<div class="cab"><div><div class="web">CALCULATUJUBILACION.ES</div><div class="tit"' + (I.titulo.length > 36 ? ' style="font-size:calc(var(--u)*' + (I.titulo.length > 48 ? 20 : I.titulo.length > 44 ? 22 : 24) + ')"' : '') + '>' + esc(I.titulo) + '</div><div class="sub">' + esc(I.subtitulo) + '</div></div>' + (I.icono ? '<i class="' + I.icono + '" style="color:' + tono + ';font-size:calc(var(--u)*62)"></i>' : img ? '<img src="' + img + '" alt="">' : '') + '</div>'));
+                d.appendChild(el('<div class="cab"><div><div class="web">CALCULATUJUBILACION.ES</div><div class="tit"' + (I.titulo.length > 36 ? ' style="font-size:calc(var(--u)*' + (I.titulo.length > 48 ? 20 : I.titulo.length > 44 ? 22 : 24) + ')"' : '') + '>' + esc(I.titulo) + '</div><div class="sub">' + esc(I.subtitulo) + '</div></div>' + logo + '</div>'));
                 d.appendChild(el('<div class="datos"><h2>Datos utilizados</h2><dl>' + I.datos().filter(function (x) { return x[1]; }).map(function (x) { return '<div' + (x[2] ? ' class="ancho"' : '') + '><dt>' + esc(x[0]) + ': </dt><dd>' + esc(x[1]) + '</dd></div>'; }).join('') + '</dl></div>'));
             } else {
                 d.appendChild(el('<div class="cab2"><span>' + esc(I.titulo) + '</span><span>' + hoy + '</span></div>'));

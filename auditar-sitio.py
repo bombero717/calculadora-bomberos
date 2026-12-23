@@ -188,7 +188,7 @@ for p, h in txt.items():
             sin_img.append(f'{p}: {s}')
 hall('ERROR', 'Imágenes que no existen', sorted(set(sin_img)))
 
-# ---------- 6. FAQ y embeddings ----------
+# ---------- 6. FAQ y datos del chat ----------
 fs = json.load(open('faqs-source.json', encoding='utf-8'))
 ids = [e['id'] for e in fs]
 ci = collections.Counter(ids)
@@ -199,12 +199,15 @@ redir = collections.Counter(e['url'] for e in fs if e.get('url') in REDIRECCIONE
 hall('INFO', 'FAQ que apuntan a una URL con redirección 301 (mejor apuntar al destino)', [f'{u} → {REDIRECCIONES[u]}: {n} FAQ' for u, n in redir.items()])
 mal_cal = sorted({e['calculadora_url'] for e in fs if e.get('calculadora_url') and not ruta_a_archivo(e['calculadora_url'])})
 hall('ERROR', 'faqs-source: calculadora_url que no existe', mal_cal)
-emb = json.load(open('embeddings-compacto.json', encoding='utf-8'))
-ie = {e['id'] for e in emb}; isf = set(ids)
-hall('ERROR', 'FAQ sin embedding (el asistente no las encuentra)', sorted(isf - ie))
-hall('AVISO', 'Embeddings de FAQ que ya no existen en faqs-source', sorted(ie - isf))
-cam = [f"{e['id']}" for e in emb if e['id'] in isf and e['pregunta'] != next((f['pregunta'] for f in fs if f['id'] == e['id']), None)]
-hall('AVISO', 'Embedding con pregunta distinta a la de faqs-source (hay que regenerarlo)', cam)
+# chat-datos.bin es lo que lee el asistente (lo hace chat-construir.py)
+import struct
+b = open('chat-datos.bin', 'rb').read(); nq, lc, _ = struct.unpack('<III', b[4:16]); o = 16 + lc
+pos = struct.unpack(f'<{nq+1}I', b[o:o+4*(nq+1)]); tx = o + 4*(nq+1) + 4*nq + nq*1024
+emb = {t[0]: t for t in (json.loads(b[tx+pos[k]:tx+pos[k+1]]) for k in range(nq))}
+vivas = {e['id']: e for e in fs if not e['id'].startswith('nb5_')}      # nb5_: plantillas antiguas que el chat no carga
+hall('ERROR', 'FAQ que el asistente no conoce (falta /admin/embeddings del worker)', sorted(set(vivas) - set(emb)))
+hall('AVISO', 'Preguntas del asistente que ya no existen en faqs-source', sorted(set(emb) - set(vivas)))
+hall('AVISO', 'Pregunta distinta en chat-datos.bin y faqs-source (hay que regenerarla)', [i for i, t in emb.items() if i in vivas and t[1] != vivas[i]['pregunta']])
 # fichas sin ninguna FAQ en faqs-source
 con_faq = {urlparse(e['url']).path.strip('/') for e in fs if e.get('url')}
 hall('INFO', 'Fichas jubilacion-* sin FAQ en faqs-source', [d for d in fichas if d not in con_faq])

@@ -16,7 +16,7 @@ Antes de nada: leer `CLAUDE.md` y `docs/decisiones.md`; `git config core.hooksPa
 - Cada párrafo, con origen (pregunta del archivo o artículo) y que enseñe algo propio del oficio.
 
 ## 3. Registrar
-Tarjeta en su `categoria-*.html` y contador de categoría y de la home; entrada en `hub-profesiones.js` (alias, también de 2 letras: la búsqueda ya los admite); `sitemap.xml` a mano; enlaces de entrada desde 2-4 fichas hermanas; `?v=` del hub (lo actualiza `build-css.yml` al subir; comprobar que cambia, hash con `sha256sum hub-profesiones.js | cut -c1-8`); `faqs-source.json` (ids `nbNN_xxxx`, siguiente `nb43_`). Quitar la profesión de `docs/profesiones-pendientes.md` (y añadir allí cualquier oficio sin ficha que haya salido al revisar el archivo). Después, `python3 ordenar-categorias.py` (pone las tarjetas de las categorías y las listas de la portada por orden alfabético) y `python3 generar-profesiones-a-z.py` (antes, poner la ficha nueva la primera en `RECIENTES` y quitar la última) para regenerar `/profesiones-a-z.html`.
+Tarjeta en su `categoria-*.html` y contador de categoría y de la home; entrada en `hub-profesiones.js` (alias, también de 2 letras: la búsqueda ya los admite); `sitemap.xml` a mano; enlaces de entrada desde 2-4 fichas hermanas; `?v=` del hub (lo actualiza `build-css.yml` al subir; comprobar que cambia, hash con `sha256sum hub-profesiones.js | cut -c1-8`); `faqs-source.json` (ids `nbNN_xxxx`; mirar en el archivo cuál es el siguiente). Quitar la profesión de `docs/profesiones-pendientes.md` (y añadir allí cualquier oficio sin ficha que haya salido al revisar el archivo). Después, `python3 ordenar-categorias.py` (pone las tarjetas de las categorías y las listas de la portada por orden alfabético) y `python3 generar-profesiones-a-z.py` (antes, poner la ficha nueva la primera en `RECIENTES` y quitar la última) para regenerar `/profesiones-a-z.html`.
 
 Si la profesión ya aparecía en otra ficha (alias del buscador, título, meta, H1 o subtítulo), quitar allí esa mención y dejar solo el enlace a la nueva en «Profesiones relacionadas» (`decisiones.md`, 2026-12-05).
 
@@ -28,9 +28,12 @@ python3 verificar-ficha.py <carpeta> --palabras "nombre popular,…" --fuente <a
 
 ## 5. Entregar
 1. `git fetch && git status`; commit (el hook corre solo); push (si lo rechaza el commit automático de caché, `git pull --rebase` y repetir). Abrir la URL real tras el despliegue.
-2. **Embeddings (siempre, al entregar):** dar al usuario el enlace entero con el hueco para la clave:
-   `https://asistente.calculatujubilacion.es/admin/build-embeddings?secret=CLAVE&offset=N&limit=M`
-   (N = posición de la primera pregunta nueva en `faqs-source.json`; M = nº de preguntas). Él lo genera y adjunta `embeddings-N.json`; se mete en `embeddings-compacto.json` en un commit aparte (entradas con `id/pregunta/respuesta/url/calculadora/calculadora_url/q`; `json.dumps(..., ensure_ascii=False)`, sin salto de línea final).
+2. **Preguntas nuevas en el chat (siempre, al entregar).** El chat ya no usa `build-embeddings` ni `offset`. Pasos:
+   - Añadir a `faqs-source.json` TODAS las preguntas de la ficha (id, pregunta, respuesta, url, calculadora, calculadora_url) y subirlo.
+   - Darle al usuario el enlace `https://asistente.calculatujubilacion.es/admin/embeddings`: escribe su clave, pulsa el botón y descarga un solo archivo, `vectores-chat.json`, con todo lo que falte. Él lo adjunta.
+   - `python3 chat-construir.py vectores-chat.json` (rehace `chat-datos.bin`, que es lo que lee el chat) y subirlo.
+   - Si solo cambia una respuesta, no hace falta el usuario: corregir `faqs-source.json`, `python3 chat-construir.py` y subir. `python3 chat-construir.py --estado` dice cuántas faltan.
+   - El código del worker está en `docs/worker-asistente.js` (sin la clave, que es el secreto `ADMIN_SECRET` de Cloudflare). Lo pega y despliega el usuario.
 3. Mensaje final corto: enlace, una línea con cualquier dato añadido que no estuviera en su archivo (y su fuente), y lo que él deba hacer o decidir. Sin informes ni tablas.
 
 ## Si cambia una URL

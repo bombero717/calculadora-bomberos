@@ -147,12 +147,48 @@
     });
     closeBtn.addEventListener('click', closePanel);
 
-    function anadirMensaje(texto, esUsuario, url, calculadoraUrl) {
+    // extra (solo en respuestas del asistente):
+    //   aviso        «No es exactamente lo que preguntas, pero…»
+    //   pregunta     la pregunta de la web a la que contesta la respuesta
+    //   sugerencias  otras preguntas parecidas, que se pueden pulsar
+    function anadirMensaje(texto, esUsuario, url, calculadoraUrl, extra) {
         const div = document.createElement('div');
         div.className = esUsuario
             ? 'bg-slate-900 text-white rounded-xl rounded-tr-sm px-3 py-2 max-w-[85%] ml-auto'
             : 'bg-slate-100 rounded-xl rounded-tl-sm px-3 py-2 max-w-[85%]';
-        div.textContent = texto;
+        if (extra && (extra.aviso || extra.pregunta)) {
+            const linea = (t, clase) => {
+                const p = document.createElement('p');
+                p.className = clase;
+                p.textContent = t;
+                div.appendChild(p);
+            };
+            if (extra.aviso) linea(extra.aviso, 'mb-2');
+            if (extra.pregunta) linea(extra.pregunta, 'font-bold mb-2');
+            linea(texto, '');
+        } else {
+            div.textContent = texto;
+        }
+        // Otras preguntas de la web: al pulsar una, se pregunta tal cual.
+        const ponerSugerencias = () => {
+            if (!extra || !extra.sugerencias || !extra.sugerencias.length) return;
+            if (extra.pregunta) {
+                const p = document.createElement('p');
+                p.className = 'mt-3 pt-3 border-t border-slate-300';
+                p.textContent = 'También te puedo contestar a:';
+                div.appendChild(p);
+            }
+            for (const pregunta of extra.sugerencias) {
+                const boton = document.createElement('button');
+                boton.type = 'button';
+                boton.className = 'block w-full text-left bg-white border border-slate-300 rounded-lg px-3 py-3 mt-2 text-base font-semibold text-slate-900 hover:bg-slate-50';
+                boton.textContent = pregunta;
+                boton.addEventListener('click', () => { if (!input.disabled) preguntar(pregunta); });
+                div.appendChild(boton);
+            }
+        };
+        // Si no hay respuesta, lo primero son las preguntas; si la hay, van al final.
+        if (!esUsuario && !(extra && extra.pregunta)) ponerSugerencias();
         if (url) {
             const link = document.createElement('a');
             link.href = url;
@@ -174,8 +210,14 @@
             linkCalc.className = 'block mt-2 text-blue-700 font-semibold underline underline-offset-2 text-base';
             div.appendChild(linkCalc);
         }
+        if (extra && extra.pregunta) ponerSugerencias();
         messages.appendChild(div);
-        messages.scrollTop = messages.scrollHeight;
+        // Una respuesta larga se empieza a leer por arriba, no por el final.
+        if (!esUsuario && div.offsetHeight > messages.clientHeight - 60) {
+            messages.scrollTop = div.offsetTop - messages.offsetTop - 12;
+        } else {
+            messages.scrollTop = messages.scrollHeight;
+        }
         return div;
     }
 
@@ -184,13 +226,16 @@
     let esperandoProfesion = false;
     let preguntaPendiente = '';
 
-    form.addEventListener('submit', async function (e) {
+    form.addEventListener('submit', function (e) {
         e.preventDefault();
         const escrito = input.value.trim();
         if (!escrito) return;
-
-        anadirMensaje(escrito, true);
         input.value = '';
+        preguntar(escrito);
+    });
+
+    async function preguntar(escrito) {
+        anadirMensaje(escrito, true);
         input.disabled = true;
 
         // Si la propia página ya nos dice la profesión (estamos en su
@@ -207,7 +252,8 @@
             const resp = await fetch(WORKER_URL, {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({ question: preguntaAEnviar, profesion: profesionAEnviar }),
+                // v: 2 → esta página sabe pintar el aviso y las preguntas sugeridas
+                body: JSON.stringify({ question: preguntaAEnviar, profesion: profesionAEnviar, v: 2 }),
             });
             const data = await resp.json();
             cargando.remove();
@@ -215,7 +261,10 @@
             if (data.error) {
                 anadirMensaje('Ha habido un problema técnico. Prueba de nuevo en un momento.', false);
             } else {
-                anadirMensaje(data.respuesta, false, data.url, data.calculadora_url);
+                // Si la pregunta de la web es la misma que ha escrito (o pulsado), no se repite.
+                const igual = (a, b) => a.replace(/\W+/g, '').toLowerCase() === b.replace(/\W+/g, '').toLowerCase();
+                const extra = { aviso: data.aviso, sugerencias: data.sugerencias, pregunta: data.pregunta && !igual(data.pregunta, escrito) ? data.pregunta : '' };
+                anadirMensaje(data.respuesta, false, data.url, data.calculadora_url, extra);
                 // Si la página ya fija la profesión, nunca entramos en el
                 // flujo de "pedir profesión" (no debería hacer falta, pero
                 // por seguridad no lo activamos en ese caso).
@@ -229,7 +278,8 @@
             anadirMensaje('No he podido conectar. Comprueba tu conexión e inténtalo de nuevo.', false);
         } finally {
             input.disabled = false;
-            input.focus();
+            // En el móvil no se vuelve a abrir el teclado: taparía la respuesta.
+            if (!window.matchMedia('(pointer: coarse)').matches) input.focus({ preventScroll: true });
         }
-    });
+    }
 })();

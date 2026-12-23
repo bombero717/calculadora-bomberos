@@ -100,18 +100,19 @@
         var hoy = formatDate(new Date()), raiz = el('<div class="ipdf midiendo" aria-hidden="true"></div>');
         document.body.appendChild(raiz);
 
-        // «svg»: el dibujo de la cabecera de la página, cuando va dentro del HTML y no en un archivo
-        var img = I.imagen;
+        // «svg»: el dibujo de la cabecera de la página, cuando va dentro del HTML y no en un archivo; «icono» en window.INFORME: clase de Font Awesome
+        // Los dibujos de un solo color van en el color de la fecha principal, más oscuro que el de la cabecera
+        var img = I.imagen, fechaGrande = R.querySelector('.text-3xl'), tono = I.color || (fechaGrande ? getComputedStyle(fechaGrande).color : '#0f172a');
         if (img === 'svg') {
-            var dib = document.querySelector('header .pointer-events-none svg'); dib = dib && dib.cloneNode(true);
-            if (dib) { dib.removeAttribute('class'); dib.setAttribute('xmlns', 'http://www.w3.org/2000/svg'); var vb = (dib.getAttribute('viewBox') || '0 0 100 100').trim().split(/[ ,]+/); dib.setAttribute('width', vb[2] * 10); dib.setAttribute('height', vb[3] * 10); }
+            var orig = document.querySelector('header .pointer-events-none svg') || document.querySelector('header [aria-hidden="true"] > svg'), dib = orig && orig.cloneNode(true);
+            if (dib) { dib.removeAttribute('class'); dib.style.color = tono; dib.setAttribute('xmlns', 'http://www.w3.org/2000/svg'); var vb = (dib.getAttribute('viewBox') || '0 0 100 100').trim().split(/[ ,]+/); dib.setAttribute('width', vb[2] * 10); dib.setAttribute('height', vb[3] * 10); }
             img = dib ? 'data:image/svg+xml,' + encodeURIComponent(dib.outerHTML) : '';
         }
 
         function hoja(num, de, tarjetas) {
             var h = el('<section class="hoja"><div class="dentro"></div></section>'), d = h.firstChild, t = el('<div class="tarjetas"></div>');
             if (num === 1) {
-                d.appendChild(el('<div class="cab"><div><div class="web">CALCULATUJUBILACION.ES</div><div class="tit"' + (I.titulo.length > 36 ? ' style="font-size:calc(var(--u)*' + (I.titulo.length > 44 ? 22 : 24) + ')"' : '') + '>' + esc(I.titulo) + '</div><div class="sub">' + esc(I.subtitulo) + '</div></div>' + (img ? '<img src="' + img + '" alt="">' : '') + '</div>'));
+                d.appendChild(el('<div class="cab"><div><div class="web">CALCULATUJUBILACION.ES</div><div class="tit"' + (I.titulo.length > 36 ? ' style="font-size:calc(var(--u)*' + (I.titulo.length > 44 ? 22 : 24) + ')"' : '') + '>' + esc(I.titulo) + '</div><div class="sub">' + esc(I.subtitulo) + '</div></div>' + (I.icono ? '<i class="' + I.icono + '" style="color:' + tono + ';font-size:calc(var(--u)*62)"></i>' : img ? '<img src="' + img + '" alt="">' : '') + '</div>'));
                 d.appendChild(el('<div class="datos"><h2>Datos utilizados</h2><dl>' + I.datos().filter(function (x) { return x[1]; }).map(function (x) { return '<div' + (x[2] ? ' class="ancho"' : '') + '><dt>' + esc(x[0]) + ': </dt><dd>' + esc(x[1]) + '</dd></div>'; }).join('') + '</dl></div>'));
             } else {
                 d.appendChild(el('<div class="cab2"><span>' + esc(I.titulo) + '</span><span>' + hoy + '</span></div>'));
@@ -148,6 +149,8 @@
             if (!bien2) { h2.classList.add('junta'); bien2 = ajusta(h2, 14); }
             if (!bien2) { sinSiCabe(h2); bien2 = ajusta(h2, 12.4); }
             bien = bien && bien2;
+            // Si alguna queda corta, letra algo mayor en lugar de un hueco
+            [h1, h2].forEach(function (h) { if (lleno(h) < .92) ajusta(h, 14, 20); });
         } else {
             // Sin vía alternativa: una sola hoja si cabe con letra cómoda; si no, el corte que deje las dos más llenas
             var todo = a.concat(notas); h1 = hoja(1, 1, todo); bien = ajusta(h1, 14);

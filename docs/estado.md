@@ -190,6 +190,7 @@
 - **Límite del art. 213.4:** son ingresos NETOS (STS 10-7-2025); corregido donde decía «brutos».
 - **Fijos discontinuos:** el 1,5 vale también para el porcentaje (art. 248.3 LGSS); varias fichas decían que no.
 - **Gran invalidez** se llama gran incapacidad (Ley 2/2025); cambiado en 17 páginas y 20 respuestas del chat. En normativa y preguntas frecuentes queda «(la antigua gran invalidez)».
+- **Anticipada involuntaria:** la indemnización tiene que estar cobrada o reclamada CON DEMANDA (art. 207.1.d); precisado en unas 170 frases. **Mili:** cuenta también para los 33 años de la parcial (art. 215.2), no solo para las anticipadas. **Altas y bajas en el RETA:** no hay tope de tres al año; desde la cuarta se cotiza el mes entero (RD 84/1996, art. 46).
 - Lectores independientes (Opus) aplicados: uno sobre todo lo cambiado de activa y flexible (265 fichas) y otro sobre linieros y food truck.
 - 35 fichas con las mismas 18 preguntas robóticas: 565 preguntas cambiadas a naturales. «Este año» y «el año que viene», cambiados por el año.
 - Recorte de las anticipadas: es por mes, no por trimestre (corregido en cuatro sitios).

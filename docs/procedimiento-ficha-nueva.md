@@ -30,7 +30,7 @@ python3 verificar-ficha.py <carpeta> --palabras "nombre popular,…" --fuente <a
 ## 5. Entregar
 1. `git fetch && git status`; commit (el hook corre solo); push (si lo rechaza el commit automático de caché, `git pull --rebase` y repetir). Abrir la URL real tras el despliegue.
 2. **Preguntas nuevas en el chat (siempre, al entregar).** Pasos:
-   - Añadir las preguntas a `faqs-source.json`. El campo `calculadora` tiene que ser **igual que el nombre del buscador** (`hub-profesiones.js`); si no, el chat contesta que no conoce el oficio.
+   - Añadir a `faqs-source.json` TODAS las preguntas de la ficha (id, pregunta, respuesta, url, calculadora, calculadora_url). El campo `calculadora` tiene que ser **igual que el nombre del buscador** (`hub-profesiones.js`); si no, el chat contesta que no conoce el oficio.
    - Publicar y darle al usuario el enlace `https://asistente.calculatujubilacion.es/admin/embeddings`: escribe su clave, pulsa «Generar» y descarga un solo archivo, `vectores-chat.json`, con todo lo que falte. Él lo pasa aquí.
    - `python3 chat-integrar.py vectores-chat.json` (rehace `embeddings-compacto.json`, que es lo que lee el chat) y subirlo.
    - Si solo cambia una respuesta, no hace falta el usuario: corregir `faqs-source.json`, `python3 chat-integrar.py` y subir.

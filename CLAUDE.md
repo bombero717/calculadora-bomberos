@@ -32,7 +32,7 @@ El usuario (Salvador Martín, bombero) lo ha pedido con mucho énfasis: **esto s
 
 **Al entregar**
 12. Aprobado = subir (push), sin retener. Abrir la URL real tras desplegar.
-13. Si hay ficha nueva con preguntas: darle el enlace de embeddings con `secret=CLAVE`, `offset` y `limit`.
+13. Si hay ficha nueva con preguntas: darle el enlace https://asistente.calculatujubilacion.es/admin/embeddings (pone su clave, pulsa «Generar» y pasa `vectores-chat.json`); luego `python3 chat-integrar.py vectores-chat.json`. El código del chat (worker) no se rehace: solo se toca con una razón de peso, de una en una y con pruebas.
 14. Mensaje corto en español: enlace, una línea con datos añadidos y su fuente, y lo que él deba decidir. Sin tablas ni informes.
 15. Guardar en puntos de control, no «al cerrar» (una conversación puede durar días): tras cada tarea terminada y siempre que el usuario diga «guarda» o «cierro», actualizar `docs/estado.md` y subirlo. Las decisiones nuevas se le proponen y solo entran en `docs/decisiones.md` con su OK (ver `docs/que-se-guarda.md`); hasta entonces van a «Por confirmar» en `estado.md`.
 

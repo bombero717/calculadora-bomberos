@@ -29,12 +29,12 @@ python3 verificar-ficha.py <carpeta> --palabras "nombre popular,…" --fuente <a
 
 ## 5. Entregar
 1. `git fetch && git status`; commit (el hook corre solo); push (si lo rechaza el commit automático de caché, `git pull --rebase` y repetir). Abrir la URL real tras el despliegue.
-2. **Preguntas nuevas en el chat (siempre, al entregar).** El chat ya no usa `build-embeddings` ni `offset`. Pasos:
-   - Añadir a `faqs-source.json` TODAS las preguntas de la ficha (id, pregunta, respuesta, url, calculadora, calculadora_url) y subirlo.
-   - Darle al usuario el enlace `https://asistente.calculatujubilacion.es/admin/embeddings`: escribe su clave, pulsa el botón y descarga un solo archivo, `vectores-chat.json`, con todo lo que falte. Él lo adjunta.
-   - `python3 chat-construir.py vectores-chat.json` (rehace `chat-datos.bin`, que es lo que lee el chat) y subirlo.
-   - Si solo cambia una respuesta, no hace falta el usuario: corregir `faqs-source.json`, `python3 chat-construir.py` y subir. `python3 chat-construir.py --estado` dice cuántas faltan.
-   - El código del worker está en `docs/worker-asistente.js` (sin la clave, que es el secreto `ADMIN_SECRET` de Cloudflare). Lo pega y despliega el usuario.
+2. **Preguntas nuevas en el chat (siempre, al entregar).** Pasos:
+   - Añadir las preguntas a `faqs-source.json`. El campo `calculadora` tiene que ser **igual que el nombre del buscador** (`hub-profesiones.js`); si no, el chat contesta que no conoce el oficio.
+   - Publicar y darle al usuario el enlace `https://asistente.calculatujubilacion.es/admin/embeddings`: escribe su clave, pulsa «Generar» y descarga un solo archivo, `vectores-chat.json`, con todo lo que falte. Él lo pasa aquí.
+   - `python3 chat-integrar.py vectores-chat.json` (rehace `embeddings-compacto.json`, que es lo que lee el chat) y subirlo.
+   - Si solo cambia una respuesta, no hace falta el usuario: corregir `faqs-source.json`, `python3 chat-integrar.py` y subir.
+   - Ninguna respuesta debe dar por bueno el número de la pregunta («como 40 años superan los 38…»): la IA que redacta puede cambiarlo por el del usuario y decir algo falso (pasó el 24-12-2026). Se escribe la regla: «si tienes 38 años y 3 meses cotizados o más».
 3. Mensaje final corto: enlace, una línea con cualquier dato añadido que no estuviera en su archivo (y su fuente), y lo que él deba hacer o decidir. Sin informes ni tablas.
 
 ## Si cambia una URL

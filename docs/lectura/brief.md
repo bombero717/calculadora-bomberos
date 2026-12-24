@@ -31,6 +31,11 @@ Eres un lector independiente: un trabajador del oficio que además entiende de S
 - Autónomo societario: mitad del capital, un tercio, o un cuarto con dirección (art. 305.2.b).
 - Plan de pensiones de la construcción: aportaciones por los salarios desde 2022 y, desde enero de 2026, por toda la plantilla.
 - El RD 488/1997 (pantallas) no se aplica a las cajas registradoras.
+- Plus de transporte, de distancia, de herramientas, de vestuario y quebranto de moneda: cotizan enteros (lista cerrada del art. 147.2). Solo quedan fuera los gastos de viaje y las dietas por desplazarse fuera del centro habitual.
+- Enfermedad del cuadro: no hay que probar la causa, sino el diagnóstico y que se hacen los trabajos que describe (art. 157).
+- Edad y porcentaje son cosas distintas: 65 años con 38 y 6 meses o 67; el 100 % pide 37 años cotizados.
+- Desde la edad ordinaria se deja de pagar contingencias comunes salvo la incapacidad temporal (art. 152); no vale en lo público (art. 152.3).
+- Excedencia por hijos: hasta tres años cotizados, con la media de las bases de los seis meses anteriores (art. 237 y RD 1335/2005, art. 7).
 - Coeficientes reductores nuevos: los piden juntas organizaciones sindicales y empresariales (o la Administración), RD 402/2025 y Orden PJC/1146/2025; suelo de 52 años.
 - Clases Pasivas: funcionarios ingresados antes del 1-1-2011; 60 años con 30 de servicio; forzosa a los 65; 100 % con 35 años.
 - Prestación por nacimiento: 20 semanas. MEI 2027: 1 % (0,83 y 0,17). Mili: hasta 1 año para los 33 y 35 de las anticipadas y para la parcial; no cuenta para el porcentaje.

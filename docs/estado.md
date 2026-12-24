@@ -2,6 +2,12 @@
 
 Última actualización: 2026-12-24 (repaso legal a fondo de fichas y chat; antes, 2026-12-13: ficha operadores del sistema eléctrico; logos de cabecera más grandes en 33 fichas; antes, 2026-12-12: fichas costureras industriales, administradores de lotería y empleados de gasolinera; antes, 2026-12-09: ficha operadores de central eléctrica; antes, 2026-12-08: fichas controladores de tráfico terrestre, operadores de control de peajes y túneles y técnicos de efectos especiales; antes, 2026-12-06: fichas peones de perforación, podadores, arboristas, pintores navales, mecánicos navales y calafates; cierre de la sesión del 5-12: bloque de dos calculadoras terminado en las 36 fichas, fallo de fechas arreglado en todas las calculadoras, `calc-sino.css` con versión `?v=` también en el flujo automático; el usuario comprobó su caso en bomberos y sale igual).
 
+**CAMBIO A 2027 (24-12-2026, idea del usuario: prepararlo ya, porque es definitivo). EN MARCHA, sin tocar nada aún.** Plan: hacerlo en la rama `enero-2027` y publicarlo el 1 de enero, no antes. La tarea del 4-1-2027 queda de red de seguridad. Medido: 2.165 frases distintas en unas 500 páginas y 500 respuestas del chat; el buscador de frases está en la rama (`frases-2027.py`). Comprobado en la LGSS (texto del 23-12):
+- DT 7.ª, desde 2027: 65 años con 38 años y 6 meses, o 67 (también arts. 196.5 y 200.4, incapacidad). DT 9.ª: 100 % con 37 años (en 2026, 36 y 6 meses). DT 40.ª: 304 mejores bases de los últimos 308 meses (25 años y 8 meses, sin los 4 peores), divisor 354,67; antes 302 de 304, sin los 2 peores, 352,33. MEI 2027: 1 punto (0,83 empresa y 0,17 trabajador).
+- La mayoría son cambios directos de esas cifras. A mano: las ~260 que ya nombran 2027 (se queda solo la regla nueva), las edades derivadas (64 años y 10 meses → 65; 62 y 10 → 63; 61 y 10 → 62), policía local (6 años de adelanto con 37 desde 2027), cuadros por año de normativa y «en 2026».
+- No se tocan: cálculo ni casillas de las calculadoras, «Ejemplos y situaciones prácticas», ni las preguntas del chat (su año se quita solo si se va a pulsar «Generar»).
+
+
 ## Qué hay
 - 26 calculadoras y unas 330 fichas de oficio (`jubilacion-*/index.html`) más categorías, hub (`hub-profesiones.js`), chat (`faqs-source.json`, `embeddings-compacto.json`).
 - Campaña de corrección de fichas cerrada. Se crean fichas nuevas con archivos del usuario (Google AI Studio + NotebookLM).

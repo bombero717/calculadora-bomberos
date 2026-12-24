@@ -19,6 +19,7 @@ El usuario (Salvador Martín, bombero) lo ha pedido con mucho énfasis: **esto s
 **VITAL — lo que sale en Google (orden del usuario, 2026-12-24: «es lo más importante de verdad»)**
 - Es lo primero que ve la gente y lo que decide si entra. Se mira en cada ficha nueva y cada vez que se toque una, antes que ningún otro detalle.
 - **Al grano: la gente quiere saber su fecha de jubilación y ya está.** Modelo aprobado: «¿Cuándo te jubilas como camarero o camarera? Pon cuándo naciste y tus años cotizados y te sale el día. Gratis.»
+- **Si lleva coeficiente, se dice, y con su número:** «¿Cuándo te jubilas como bombero con el coeficiente 0,20? Pon tus años de servicio y te sale el día. Gratis.» Si solo lo lleva en parte (en la mina, embarcado…), se dice también.
 - **Que no se corte:** descripción de 120 letras como máximo (lo que enseña el móvil).
 - **Fuera frasecitas de colega del oficio** (propinas, guardias, bandejas…), listas de temas («cotización, lagunas, salud…») y relleno.
 - La «Guía rápida» va dentro de `<div data-nosnippet>`, para que Google no enseñe el índice. Los párrafos no empiezan por «En lo primero», «Lo segundo» y parecidos: fuera de la página no se entienden.

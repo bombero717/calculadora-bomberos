@@ -31,6 +31,12 @@ Cada línea es algo que el usuario (Salvador Martín) ya decidió o dijo. Si una
   - **Se multiplica, no se restan puntos:** porcentaje × (1 − 0,08 × años).
   - **Un año empezado cuenta entero** (antes: solo los completos). Fuente de las dos cosas: caso de la STS 145/2023, donde el INSS contó 6 años por 5 años y 7 meses y pasó de un 89,55 % a un 46,46 %.
   - `verificar-ficha.py` (fichas) y `auditar-sitio.py` (páginas y chat) dan ERROR si aparece el 65, los puntos o los «años completos».
+- **Un «65» en una ley anterior no manda: edad ordinaria (2026-12-25, orden del usuario).** «Salvo razones de peso, esas leyes anteriores están actualizadas con las de 67 o 65 según años».
+  - **Personal sanitario público (estatutario): la jubilación forzosa es siempre a la edad ordinaria**, 65 años con 38 años y 6 meses cotizados o 67 con menos (Estatuto Básico, arts. 2.4 y 67.4). No se nombran los 65 del Estatuto Marco (2003) ni de leyes autonómicas anteriores a julio de 2012, ni se manda al trabajador a confirmarlo.
+  - Es norma del Estado: no se hacen listas por comunidades.
+  - Los 65 siguen bien donde la ley vigente los pone: Clases Pasivas (art. 28.2.a del RDLeg 670/1987).
+  - Lo que hay en contra está en `docs/control/2026-12-25-estatutarios-edad-ordinaria.md`; solo se vuelve a hablar si aparece un hecho nuevo, como una sentencia que lo decida.
+  - `verificar-ficha.py` da ERROR si vuelve a aparecer.
 - **Incapacidad permanente que pasa a jubilación:** el «67 años» y el «66 años y 10 meses (en 2026, DT 7.ª)» los corrigen las tareas programadas de enero de 2027 (4 de enero). No tocarlos ni recordarlo antes. Los cambios van a una rama aparte y él los aprueba.
 - **Banda «Normativa reciente» (2026-11-21):** cada entrada lleva al apartado concreto (ancla) donde se explica esa norma en la normativa de esa profesión, no a la página en general ni al buscador `normativa-por-profesion.html`. En la revisión semanal del BOE, antes de proponer una entrada, mirar si la web ya la tiene.
 - **Banda «Normativa reciente»: solo los últimos 12 meses (2026-11-28).** Al añadir entradas nuevas se retiran las de hace más de un año, para que la vuelta completa no pase de un minuto y poco. Al tocarla, la última línea oculta debe copiar la primera entrada y la animación debe tener un paso por entrada (ver `estado.md`).

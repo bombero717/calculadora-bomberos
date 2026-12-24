@@ -478,6 +478,12 @@ def verificar_ficha(slug, palabras, fuente, navegador, mostradas=()):
     else:
         ok('Sin «65 años» junto al recorte del 8 %', 'cerrada')
 
+    # ---- Decisión cerrada: la forzosa del personal sanitario público es a la edad ORDINARIA; el 65 del Estatuto Marco es de una ley anterior (2026-12-25)
+    san = r'(?:estatutari|servicios? de salud|\bSNS\b|Estatuto Marco)'; forz = r'(?:forzos|de oficio|te jubilan)'; a65 = r'a los 65(?! años (?:con|si))'
+    malos65 = [m.group(0) for m in re.finditer(r'(?i)(?:aún|todavía|sigue) (?:dice|diga|diciendo|pone|habla de|hable de) (?:los )?65\b|' + san + r'[^.]{0,160}' + forz + r'[^.]{0,60}' + a65 + r'|' + forz + r'[^.]{0,60}' + a65 + r'[^.]{0,120}' + san, txt_cal)]
+    if malos65:
+        err('Jubilación forzosa «a los 65» en la sanidad pública, o «aún dice 65»: la decisión cerrada es la edad ordinaria (Estatuto Básico, arts. 2.4 y 67.4; ver docs/decisiones.md): ' + ' | '.join(m[:120] for m in malos65[:3]), 'cerrada')
+
     # ---- Registro
     print('\n[Registro en el sitio]')
     if cat:

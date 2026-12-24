@@ -9,6 +9,8 @@ Uso:  python3 chat-integrar.py [vectores-chat.json]
 - Un vector solo depende de «oficio: pregunta»: si cambia la respuesta no hay que regenerarlo.
 - Si cambia una PREGUNTA hay que pulsar «Generar» otra vez. Mientras tanto sigue en el chat con su vector
   de antes (provisional), para que no haya un rato sin ella; hechas.json no la lleva y la página la pide.
+- Si una pregunta cambia de oficio, borrar su id de chat/hechas.json antes de ejecutar esto, para que se
+  genere con el nombre nuevo (el vector lleva el oficio delante).
 - El campo calculadora tiene que ser igual que el nombre del buscador; si no, el chat no conoce el oficio.
 - Por qué en partes (24-12-2026): el archivo único pesaba 25-36 MB y Cloudflare cortaba respuestas
   (error 1102). El chat lee solo la parte del oficio y la general.

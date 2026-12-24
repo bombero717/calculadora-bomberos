@@ -23,6 +23,14 @@ Eres un lector independiente: un trabajador del oficio que además entiende de S
 - Incapacidad permanente total: 55 %; el 75 % desde los 55 años solo mientras no se trabaja.
 - Dentro del periodo de cálculo todos los meses pesan igual; no es cierto que «los últimos años pesen más».
 - Pluriactividad (art. 313): la Tesorería devuelve sola la mitad del exceso sobre un límite anual de cuotas, con el tope del 50 % de lo pagado en el RETA.
+- Tiempo parcial: cuenta entero «cada día de alta», no «cada día trabajado» (art. 247.1).
+- Lo que no está en el cuadro (espalda, hernias, ansiedad): si salta en la jornada se presume accidente de trabajo (art. 156.3, asalariados); si aparece con los años hay que probar que el trabajo es la única causa (art. 156.2.e; el autónomo también puede, art. 3.2.c del RD 1273/2003).
+- Titular de un negocio ya jubilado: pensión entera si solo hace de titular y no trabaja en él (Orden de 24-9-1970, art. 93.2). La flexible no le sirve si fue autónomo en los tres años anteriores.
+- Parcial anticipada en más de dos años: el primer año la reducción va del 20 % al 33 % (art. 215.2.c).
+- Lagunas tras un contrato a tiempo parcial: base mínima de esas horas (art. 248.2, redacción vigente; no discutirlo).
+- Autónomo societario: mitad del capital, un tercio, o un cuarto con dirección (art. 305.2.b).
+- Plan de pensiones de la construcción: aportaciones por los salarios desde 2022 y, desde enero de 2026, por toda la plantilla.
+- El RD 488/1997 (pantallas) no se aplica a las cajas registradoras.
 - Coeficientes reductores nuevos: los piden juntas organizaciones sindicales y empresariales (o la Administración), RD 402/2025 y Orden PJC/1146/2025; suelo de 52 años.
 - Clases Pasivas: funcionarios ingresados antes del 1-1-2011; 60 años con 30 de servicio; forzosa a los 65; 100 % con 35 años.
 - Prestación por nacimiento: 20 semanas. MEI 2027: 1 % (0,83 y 0,17). Mili: hasta 1 año para los 33 y 35 de las anticipadas y para la parcial; no cuenta para el porcentaje.

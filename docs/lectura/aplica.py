@@ -28,8 +28,9 @@ def visible(t,v,nu):
     k=0; P=re.split(r'(<script.*?</script>|<style.*?</style>|<svg.*?</svg>)',t,flags=re.S); perd=[]
     base=0
     for q in range(0,len(P),2):
+        desde=0
         while True:
-            pl,pos=mapa(P[q]); i=pl.find(v,0)
+            pl,pos=mapa(P[q]); i=pl.find(v,desde)
             if i<0 or k>12: break
             a=pos[i]; b=pos[i+len(v)-1]+1
             if P[q][pos[i+len(v)-1]]=='&': b=P[q].find(';',pos[i+len(v)-1])+1
@@ -43,9 +44,8 @@ def visible(t,v,nu):
             perd+=re.findall(r'<a [^>]*href="([^"]+)"',tr)
             marca='\x00'
             P[q]=P[q][:a]+''.join(cier)+marca+''.join(x[1] for x in pila)+P[q][b:]; k+=1
-            P[q]=P[q].replace(marca,aht(nu).replace(v,'\x01') if v in apl(nu) else aht(nu))
-            if '\x01' in P[q]: break
-    return ''.join(P).replace('\x01',v),k,perd
+            P[q]=P[q].replace(marca,aht(nu)); desde=i+len(n(apl(nu)))
+    return ''.join(P),k,perd
 def aplica(ed):
     s=open(R+'faqs-source.json',encoding='utf-8').read(); F=json.loads(s); tocadas=set(); mal=0
     for f,v,nu in ed:

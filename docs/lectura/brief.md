@@ -64,6 +64,9 @@ Lee cada archivo una sola vez, varios por llamada. Comprueba en la ley solo lo q
 
 ## Respuesta
 Por archivo: cada fallo con la frase EXACTA copiada (la justa para localizarla), por qué está mal (con el artículo si es legal) y la frase corregida lista para pegar, en lenguaje llano y sin alargar. Primero A de todos, luego B, luego C. Sin resumen, sin elogios. Archivo limpio: una línea.
+- Subsidio de mayores de 52 años: cotiza por jubilación al 125 % de la base mínima (RDL 2/2024; SEPE). La copia local de la ley dice 100 % por error: en los artículos del desempleo (269, 274-287, 295) no vale.
+- Jubilación forzosa en lo público: a los 65 en Clases Pasivas; a la edad ordinaria en el Régimen General (Estatuto Básico, art. 67.4), también el personal estatutario (arts. 2.4 y 67.4), avisando de que el Estatuto Marco aún dice 65 y de que lo confirme con su servicio; catedráticos y titulares de universidad, a los 70 (Ley 27/1994) solo si están en Clases Pasivas; los del Régimen General, que pregunten a su universidad. Fuente oficial: boletín de la Función Pública (digital.gob.es, bodeco1_19). La prolongación se pide antes de cumplir la edad.
+- Cuota por contingencias comunes (art. 152): se deja de pagar desde la edad ordinaria (decirlo siempre; no pide años cotizados), y en una administración u organismo público se sigue pagando (art. 152.3); en la universidad pública no está claro: que pregunten. Los 15 años son para el 4 % de demora (art. 210.2).
 
 ## Formato exacto (lo lee un programa)
 `# A. GRAVES`, `# B. MENORES` y `# C. DUDAS`; dentro, `## carpeta` (sin «jubilacion-») y, por cada fallo, una línea con el porqué y después:

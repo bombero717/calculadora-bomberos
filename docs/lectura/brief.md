@@ -24,6 +24,14 @@ Eres un lector independiente: un trabajador del oficio que además entiende de S
 - Dentro del periodo de cálculo todos los meses pesan igual; no es cierto que «los últimos años pesen más».
 - Pluriactividad (art. 313): la Tesorería devuelve sola la mitad del exceso sobre un límite anual de cuotas, con el tope del 50 % de lo pagado en el RETA.
 - Tiempo parcial: cuenta entero «cada día de alta», no «cada día trabajado» (art. 247.1).
+- Militar profesional que entró antes de 2011 y luego cotizó en la Seguridad Social: sus años están en Clases Pasivas; puede sumarlos (cómputo recíproco) o, con 15 años de servicio sin la mili, pedir una pensión aparte (texto aprobado, no discutirlo). La mili y los voluntarios son otro caso.
+- Dos pensiones por pluriactividad: la edad y los 15 años (2 en los últimos 15) en cada régimen; si al jubilarse ya no está de alta en uno, además 15 años cotizados en los dos A LA VEZ (art. 205.3).
+- Incapacidad parcial del autónomo: perder al menos la mitad y solo por accidente de trabajo o enfermedad profesional (RD 1273/2003, art. 4). Con nómina, el 33 % (DT 26ª).
+- Convenio especial de 55 años en un ERE: lo paga la empresa salvo que esté en concurso (art. 51.9 ET); lo pide ella y, si no, el trabajador en los seis meses siguientes a la notificación (Orden TAS/2865/2003, art. 20).
+- Personal estatutario de la sanidad pública: la forzosa llega a la edad ordinaria (Estatuto Básico del Empleado Público, arts. 2.4 y 67.4), aunque el Estatuto Marco de 2003 diga 65 (art. 26.2). La prolongación hasta los 70, en su art. 26.
+- Solo el paro (prestación contributiva) y el subsidio de mayores de 52 cotizan para la jubilación; los demás subsidios, no.
+- Agente comercial (Ley 12/1992): independiente, no responde de la operación salvo pacto (art. 1) y sí sigue instrucciones razonables (art. 9).
+- Art. 213.4: decir siempre «por tu cuenta». Coeficientes nuevos: los piden JUNTOS patronal y sindicatos, nunca un colegio o una asociación sola.
 - Lo que no está en el cuadro (espalda, hernias, ansiedad): si salta en la jornada se presume accidente de trabajo (art. 156.3, asalariados); si aparece con los años hay que probar que el trabajo es la única causa (art. 156.2.e; el autónomo también puede, art. 3.2.c del RD 1273/2003).
 - Titular de un negocio ya jubilado: pensión entera si solo hace de titular y no trabaja en él (Orden de 24-9-1970, art. 93.2). La flexible no le sirve si fue autónomo en los tres años anteriores.
 - Parcial anticipada en más de dos años: el primer año la reducción va del 20 % al 33 % (art. 215.2.c).
@@ -56,3 +64,9 @@ Lee cada archivo una sola vez, varios por llamada. Comprueba en la ley solo lo q
 
 ## Respuesta
 Por archivo: cada fallo con la frase EXACTA copiada (la justa para localizarla), por qué está mal (con el artículo si es legal) y la frase corregida lista para pegar, en lenguaje llano y sin alargar. Primero A de todos, luego B, luego C. Sin resumen, sin elogios. Archivo limpio: una línea.
+
+## Formato exacto (lo lee un programa)
+`# A. GRAVES`, `# B. MENORES` y `# C. DUDAS`; dentro, `## carpeta` (sin «jubilacion-») y, por cada fallo, una línea con el porqué y después:
+BUSCAR: «frase exacta tal como sale en el archivo, en una sola línea»
+PONER: «frase corregida» (o `(nada)` si se quita)
+FUENTE: artículo leído y sus palabras clave, o «redacción» si no hay ningún dato. Sin fuente no se puede subir.

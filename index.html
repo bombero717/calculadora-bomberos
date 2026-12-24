@@ -65,11 +65,11 @@
            las keyframes para desplazarse. -webkit-line-clamp debe repetir el
            mismo número que --nt-lines en cada media query (no admite var() en
            todos los navegadores). El número de entradas reales debe coincidir con
-           nt-ticker-N de abajo (hoy: 16). Si se añade o quita una norma, hay que
+           nt-ticker-N de abajo (hoy: 17). Si se añade o quita una norma, hay que
            actualizar también esa regla y duplicar/ajustar la última entrada de la
            lista (ver comentario en el HTML); si una norma nueva es mucho más
            larga que las actuales, revisar que siga cabiendo en el nº de líneas
-           reservado a cada ancho. Los 4 tramos (< 360 / 360-439 / 440-639 /
+           reservado a cada ancho. Los 5 tramos (< 340 / 340-389 / 390-439 / 440-639 /
            ≥640px) están calibrados contra el ancho real de la caja en esta
            página (main max-w-5xl + su padding, menos el padding del propio
            recuadro), no contra el ancho de la ventana — comprobado con las 10
@@ -79,23 +79,25 @@
            dispositivos con puntero real (@media hover:hover) porque en táctil un
            toque puede dejar el elemento "en hover" pegado (típico de Safari/
            Chrome iOS) y la banda parecería congelada. */
-        .normativa-ticker { --nt-font: 17px; --nt-line-h: 24px; --nt-lines: 5; --nt-item-h: calc(var(--nt-line-h) * var(--nt-lines)); }
-        @media (min-width: 360px) { .normativa-ticker { --nt-lines: 4; } }
+        .normativa-ticker { --nt-font: 17px; --nt-line-h: 24px; --nt-lines: 6; --nt-item-h: calc(var(--nt-line-h) * var(--nt-lines)); }
+        @media (min-width: 340px) { .normativa-ticker { --nt-lines: 5; } }
+        @media (min-width: 390px) { .normativa-ticker { --nt-lines: 4; } }
         @media (min-width: 440px) { .normativa-ticker { --nt-font: 18px; --nt-line-h: 25px; --nt-lines: 3; } }
         @media (min-width: 640px) { .normativa-ticker { --nt-font: 19px; --nt-line-h: 26px; --nt-lines: 2; } }
         .normativa-ticker__viewport { height: var(--nt-item-h); overflow: hidden; }
         .normativa-ticker__list {
             margin: 0; padding: 0; list-style: none;
-            animation: nt-ticker 82.8s ease-in-out infinite;
+            animation: nt-ticker 88.0s ease-in-out infinite;
         }
         .normativa-ticker__list li {
             height: var(--nt-item-h); display: flex; align-items: center;
         }
         .normativa-ticker__link {
-            display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 5;
+            display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 6;
             overflow: hidden; font-size: var(--nt-font); line-height: var(--nt-line-h);
         }
-        @media (min-width: 360px) { .normativa-ticker__link { -webkit-line-clamp: 4; } }
+        @media (min-width: 340px) { .normativa-ticker__link { -webkit-line-clamp: 5; } }
+        @media (min-width: 390px) { .normativa-ticker__link { -webkit-line-clamp: 4; } }
         @media (min-width: 440px) { .normativa-ticker__link { -webkit-line-clamp: 3; } }
         @media (min-width: 640px) { .normativa-ticker__link { -webkit-line-clamp: 2; } }
         @media (hover: hover) {
@@ -106,38 +108,40 @@
         }
         @keyframes nt-ticker {
             0%     { transform: translateY(0); }
-            4.69% { transform: translateY(calc(var(--nt-item-h) * 0)); }
-            6.25% { transform: translateY(calc(var(--nt-item-h) * -1)); }
-            10.94% { transform: translateY(calc(var(--nt-item-h) * -1)); }
-            12.50% { transform: translateY(calc(var(--nt-item-h) * -2)); }
-            17.19% { transform: translateY(calc(var(--nt-item-h) * -2)); }
-            18.75% { transform: translateY(calc(var(--nt-item-h) * -3)); }
-            23.44% { transform: translateY(calc(var(--nt-item-h) * -3)); }
-            25.00% { transform: translateY(calc(var(--nt-item-h) * -4)); }
-            29.69% { transform: translateY(calc(var(--nt-item-h) * -4)); }
-            31.25% { transform: translateY(calc(var(--nt-item-h) * -5)); }
-            35.94% { transform: translateY(calc(var(--nt-item-h) * -5)); }
-            37.50% { transform: translateY(calc(var(--nt-item-h) * -6)); }
-            42.19% { transform: translateY(calc(var(--nt-item-h) * -6)); }
-            43.75% { transform: translateY(calc(var(--nt-item-h) * -7)); }
-            48.44% { transform: translateY(calc(var(--nt-item-h) * -7)); }
-            50.00% { transform: translateY(calc(var(--nt-item-h) * -8)); }
-            54.69% { transform: translateY(calc(var(--nt-item-h) * -8)); }
-            56.25% { transform: translateY(calc(var(--nt-item-h) * -9)); }
-            60.94% { transform: translateY(calc(var(--nt-item-h) * -9)); }
-            62.50% { transform: translateY(calc(var(--nt-item-h) * -10)); }
-            67.19% { transform: translateY(calc(var(--nt-item-h) * -10)); }
-            68.75% { transform: translateY(calc(var(--nt-item-h) * -11)); }
-            73.44% { transform: translateY(calc(var(--nt-item-h) * -11)); }
+            4.41% { transform: translateY(calc(var(--nt-item-h) * 0)); }
+            5.88% { transform: translateY(calc(var(--nt-item-h) * -1)); }
+            10.29% { transform: translateY(calc(var(--nt-item-h) * -1)); }
+            11.76% { transform: translateY(calc(var(--nt-item-h) * -2)); }
+            16.18% { transform: translateY(calc(var(--nt-item-h) * -2)); }
+            17.65% { transform: translateY(calc(var(--nt-item-h) * -3)); }
+            22.06% { transform: translateY(calc(var(--nt-item-h) * -3)); }
+            23.53% { transform: translateY(calc(var(--nt-item-h) * -4)); }
+            27.94% { transform: translateY(calc(var(--nt-item-h) * -4)); }
+            29.41% { transform: translateY(calc(var(--nt-item-h) * -5)); }
+            33.82% { transform: translateY(calc(var(--nt-item-h) * -5)); }
+            35.29% { transform: translateY(calc(var(--nt-item-h) * -6)); }
+            39.71% { transform: translateY(calc(var(--nt-item-h) * -6)); }
+            41.18% { transform: translateY(calc(var(--nt-item-h) * -7)); }
+            45.59% { transform: translateY(calc(var(--nt-item-h) * -7)); }
+            47.06% { transform: translateY(calc(var(--nt-item-h) * -8)); }
+            51.47% { transform: translateY(calc(var(--nt-item-h) * -8)); }
+            52.94% { transform: translateY(calc(var(--nt-item-h) * -9)); }
+            57.35% { transform: translateY(calc(var(--nt-item-h) * -9)); }
+            58.82% { transform: translateY(calc(var(--nt-item-h) * -10)); }
+            63.24% { transform: translateY(calc(var(--nt-item-h) * -10)); }
+            64.71% { transform: translateY(calc(var(--nt-item-h) * -11)); }
+            69.12% { transform: translateY(calc(var(--nt-item-h) * -11)); }
+            70.59% { transform: translateY(calc(var(--nt-item-h) * -12)); }
             75.00% { transform: translateY(calc(var(--nt-item-h) * -12)); }
-            79.69% { transform: translateY(calc(var(--nt-item-h) * -12)); }
-            81.25% { transform: translateY(calc(var(--nt-item-h) * -13)); }
-            85.94% { transform: translateY(calc(var(--nt-item-h) * -13)); }
-            87.50% { transform: translateY(calc(var(--nt-item-h) * -14)); }
-            92.19% { transform: translateY(calc(var(--nt-item-h) * -14)); }
-            93.75% { transform: translateY(calc(var(--nt-item-h) * -15)); }
-            98.44% { transform: translateY(calc(var(--nt-item-h) * -15)); }
-            100.00% { transform: translateY(calc(var(--nt-item-h) * -16)); }
+            76.47% { transform: translateY(calc(var(--nt-item-h) * -13)); }
+            80.88% { transform: translateY(calc(var(--nt-item-h) * -13)); }
+            82.35% { transform: translateY(calc(var(--nt-item-h) * -14)); }
+            86.76% { transform: translateY(calc(var(--nt-item-h) * -14)); }
+            88.24% { transform: translateY(calc(var(--nt-item-h) * -15)); }
+            92.65% { transform: translateY(calc(var(--nt-item-h) * -15)); }
+            94.12% { transform: translateY(calc(var(--nt-item-h) * -16)); }
+            98.53% { transform: translateY(calc(var(--nt-item-h) * -16)); }
+            100.00% { transform: translateY(calc(var(--nt-item-h) * -17)); }
         }
         @media (prefers-reduced-motion: reduce) {
             .normativa-ticker__list { animation: none; }
@@ -452,32 +456,32 @@
                         </li>
                         <li>
                             <a href="/policia-local/normativa.html#criterio-24-2026" class="normativa-ticker__link focus-ring text-slate-800 hover:text-slate-900">
-                                <span class="text-slate-500">10 dic. 2026</span> · <span class="font-semibold">Policía local</span> · Criterio INSS 24/2026: los años con contrato laboral indefinido también cuentan para el coeficiente <span class="ml-1" aria-hidden="true"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span>
+                                <span class="text-slate-500">10 dic. 2026</span> · <span class="font-semibold">Policía local</span> · Criterio INSS 24/2026: los años con contrato laboral indefinido cuentan para el coeficiente <span class="ml-1" aria-hidden="true"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span>
                             </a>
                         </li>
                         <li>
                             <a href="/jubilacion-sacerdotes-religiosos/#otras-confesiones" class="normativa-ticker__link focus-ring text-slate-800 hover:text-slate-900">
-                                <span class="text-slate-500">20 nov. 2026</span> · <span class="font-semibold">Sacerdotes y Religiosos</span> · RD 1005/2026: desde el 1 de enero de 2027, los ministros de culto ortodoxos rumanos entran en el Régimen General y sus años anteriores contarán para la jubilación <span class="ml-1" aria-hidden="true"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span>
+                                <span class="text-slate-500">20 nov. 2026</span> · <span class="font-semibold">Sacerdotes y Religiosos</span> · RD 1005/2026: los ministros ortodoxos rumanos entran en el Régimen General en 2027 <span class="ml-1" aria-hidden="true"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span>
                             </a>
                         </li>
                         <li>
                             <a href="/policia-local/normativa.html#criterio-23-2026" class="normativa-ticker__link focus-ring text-slate-800 hover:text-slate-900">
-                                <span class="text-slate-500">19 nov. 2026</span> · <span class="font-semibold">Policía local</span> · Criterio INSS 23/2026: los años de interino y las prácticas con trabajo efectivo cuentan para el coeficiente <span class="ml-1" aria-hidden="true"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span>
+                                <span class="text-slate-500">19 nov. 2026</span> · <span class="font-semibold">Policía local</span> · Criterio INSS 23/2026: los años de interino y las prácticas en un puesto cuentan para el coeficiente <span class="ml-1" aria-hidden="true"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span>
                             </a>
                         </li>
                         <li>
                             <a href="/bomberos/normativa.html#criterio-23-2026" class="normativa-ticker__link focus-ring text-slate-800 hover:text-slate-900">
-                                <span class="text-slate-500">19 nov. 2026</span> · <span class="font-semibold">Bomberos</span> · Criterio INSS 23/2026: el tiempo de interino y de prácticas con trabajo efectivo cuenta para el coeficiente <span class="ml-1" aria-hidden="true"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span>
+                                <span class="text-slate-500">19 nov. 2026</span> · <span class="font-semibold">Bomberos</span> · Criterio INSS 23/2026: los años de interino y las prácticas en un puesto cuentan para el coeficiente <span class="ml-1" aria-hidden="true"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span>
                             </a>
                         </li>
                         <li>
                             <a href="/mossos-desquadra/normativa.html#criterio-23-2026" class="normativa-ticker__link focus-ring text-slate-800 hover:text-slate-900">
-                                <span class="text-slate-500">19 nov. 2026</span> · <span class="font-semibold">Mossos d'Esquadra</span> · Criterio INSS 23/2026: la fase de prácticas cuenta para el coeficiente; la formación teórica, no <span class="ml-1" aria-hidden="true"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span>
+                                <span class="text-slate-500">19 nov. 2026</span> · <span class="font-semibold">Mossos d'Esquadra</span> · Criterio INSS 23/2026: las prácticas cuentan para el coeficiente; la formación teórica, no <span class="ml-1" aria-hidden="true"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span>
                             </a>
                         </li>
                         <li>
                             <a href="/ferroviarios/normativa.html#rdl-34-2026" class="normativa-ticker__link focus-ring text-slate-800 hover:text-slate-900">
-                                <span class="text-slate-500">11 nov. 2026</span> · <span class="font-semibold">Ferroviarios</span> · RDL 34/2026: los coeficientes se extienden también a las empresas ferroviarias privadas de la Red de Interés General <span class="ml-1" aria-hidden="true"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span>
+                                <span class="text-slate-500">11 nov. 2026</span> · <span class="font-semibold">Ferroviarios</span> · RDL 34/2026: los coeficientes llegan también a las empresas ferroviarias privadas <span class="ml-1" aria-hidden="true"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span>
                             </a>
                         </li>
                         <li>
@@ -502,7 +506,12 @@
                         </li>
                         <li>
                             <a href="/jubilacion-sacerdotes-religiosos/#otras-confesiones" class="normativa-ticker__link focus-ring text-slate-800 hover:text-slate-900">
-                                <span class="text-slate-500">25 sep. 2026</span> · <span class="font-semibold">Sacerdotes y Religiosos</span> · RD 737/2026: desde el 25 de diciembre, los pastores evangélicos y adventistas podrán sumar sus años de ministerio anteriores a su alta en la Seguridad Social <span class="ml-1" aria-hidden="true"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span>
+                                <span class="text-slate-500">25 sep. 2026</span> · <span class="font-semibold">Sacerdotes y Religiosos</span> · RD 737/2026: pastores evangélicos y adventistas podrán sumar años anteriores a su alta <span class="ml-1" aria-hidden="true"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="/normativa.html#brecha-genero-progenitor" class="normativa-ticker__link focus-ring text-slate-800 hover:text-slate-900">
+                                <span class="text-slate-500">22 sep. 2026</span> · <span class="font-semibold">Brecha de género</span> · Criterio INSS 19/2026: el padre puede cobrar atrasos y la madre no devuelve nada <span class="ml-1" aria-hidden="true"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span>
                             </a>
                         </li>
                         <li>

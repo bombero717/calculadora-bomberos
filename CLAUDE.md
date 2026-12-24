@@ -25,6 +25,15 @@ El usuario (Salvador Martín, bombero) lo ha pedido con mucho énfasis: **esto s
 - La «Guía rápida» va dentro de `<div data-nosnippet>`, para que Google no enseñe el índice. Los párrafos no empiezan por «En lo primero», «Lo segundo» y parecidos: fuera de la página no se entienden.
 - `verificar-ficha.py` da ERROR si una ficha nueva, o una que ya cumplía, se pasa de 120 letras o no lleva la guía marcada.
 
+**CONTROL DE CALIDAD (orden del usuario, 2026-12-24): «yo no puedo estar al 100 % de las cosas que subes»**
+Todo texto nuevo pasa cinco filtros antes de subirse. No los hace el usuario, los hace Claude:
+- **Realidad:** cada dato tiene su fuente apuntada. Lo que no la tiene no se escribe.
+- **Autenticidad:** nada contado en confianza (casos de su familia, nombres, edades), ningún ejemplo inventado.
+- **Legalidad:** leer hoy el artículo, mirar si una ley posterior lo cambió y a quién se aplica y a quién no.
+- **Calidad:** no mezclar casos distintos (mili, voluntario y militar profesional son tres), no chocar con otra página, no repartir una frase por muchas fichas sin enseñársela antes al usuario.
+- **Empatía:** quien lo lee sabe si va con él, qué gana, qué tiene que hacer y cuándo.
+Cómo: `python3 control-calidad.py --hoja TEMA` crea la hoja en `docs/control/`; se rellena, un revisor aparte que no ha visto cómo se escribió da el veredicto, y el hook no deja subir si falta algo. La hoja es pública: nada confidencial en ella.
+
 **Antes de terminar**
 9. `python3 verificar-ficha.py <carpeta> --fuente <md> --navegador` con 0 errores y mirar los avisos.
 10. Lector independiente (agente aparte, lanzado siempre con el modelo mayor disponible) que la lea como trabajador del oficio.

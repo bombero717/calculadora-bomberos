@@ -1,0 +1,30 @@
+# Control de calidad: ex-militares
+
+La web y esta hoja son públicas: aquí no se escribe nada contado en confianza.
+
+- **REALIDAD.** ¿De dónde sale cada dato? ¿Algo es solo suposición mía o de una persona? → Cada frase lleva abajo su artículo, leído hoy en el texto consolidado. Lo que no se pudo confirmar no se escribe (si sumar adelanta la edad ordinaria).
+- **AUTENTICIDAD.** ¿Hay algún detalle contado en confianza, un nombre, un caso o un ejemplo inventado? → Ningún caso particular, nombre ni ejemplo con cifras. Se retiraron el nombre de un centro militar y el apartado de alumnos de academias.
+- **LEGALIDAD.** ¿He leído hoy el artículo? ¿Lo ha cambiado una ley posterior? ¿A quién se aplica y a quién no? → Leídos hoy los artículos citados, en su redacción vigente. Se aplica a militares de carrera y también a tropa, marinería y complemento (arts. 2.1.b y k y 23.1 y DA 10.ª). No hay dos pensiones para quien pasó a funcionario del Estado en Clases Pasivas.
+- **CALIDAD.** ¿Mezcla casos distintos? ¿Choca con otra página de la web? ¿Sobra algo? → La mili y los voluntarios van en una pregunta y los militares profesionales en otra. Se corrigió lo que chocaba con la guía (cuándo pedirla si se sigue trabajando) y con las preguntas de Administración General del Estado.
+- **EMPATÍA.** Quien lo lee, ¿sabe si va con él, qué gana, qué tiene que hacer y cuándo? → Leído como un ex suboficial que hoy es escolta y como una ex soldado que hoy es camarera: saben si va con ellos, qué camino tienen, a quién se pide y cuándo.
+
+- **REVISOR APARTE** (no ha visto cómo se escribió; veredicto y fecha) → Agente independiente, 24-12-2026. Primera pasada: rechazado, siete cambios. Segunda: rechazado, cuatro cambios. Aplicados todos: SE PUEDE SUBIR.
+- **OK DEL USUARIO** (va a 275 páginas; sus palabras y la fecha) → «Muy bien ahora creo que está correcto» (24-12-2026), sobre la versión anterior al revisor. Las correcciones del revisor se le enseñan al entregar.
+
+## Frases nuevas con datos y su fuente
+Vale una línea por página («PÁGINA: carpeta → fuente») si todas salen del mismo sitio.
+- Cobrar una pensión aparte, si tienes 15 años o más de servicio militar, sin contar los meses de la mili obligatoria. [bomberos-forestales/preguntas-frecuentes y 7 más] → Clases Pasivas (RDLeg 670/1987), arts. 29 y 32.3 y DA 10.ª
+- Con 15 años de servicios (art. 29), sin contar el tiempo de la mili obligatoria, ni el equivalente si serviste de otra forma (art. 32.3), puedes tener una pensión propia, calculada solo con tus años militares. [computo-reciproco-militares-voluntarios] → Clases Pasivas (RDLeg 670/1987), arts. 29 y 32.3
+- Con 15 años o más de servicio militar, pregunta al INSS por los dos caminos antes de pedir la jubilación. [computo-reciproco-militares-voluntarios] → RD 691/1991, arts. 4.1 y 5.1
+- El nombre habla de funcionarios, pero se rige por la misma disposición adicional 10.ª que ampara a los militares. [computo-reciproco-militares-voluntarios] → impreso del INSS (seg-social.es/descarga/es/1CPLG), que cita la DA 10.ª, y Clases Pasivas (RDLeg 670/1987), DA 10.ª.1
+- En general, no se cobra mientras sigues trabajando (art. 33.2). [computo-reciproco-militares-voluntarios] → Clases Pasivas (RDLeg 670/1987), art. 33.2
+- Y si después fuiste funcionario del Estado en Clases Pasivas, tus años de militar y los de funcionario van a una sola pensión (arts. 25.2 y 31.2 del texto refundido). [computo-reciproco-militares-voluntarios] → Clases Pasivas (RDLeg 670/1987), arts. 25.2 y 31.2
+- Con 15 años o más de servicio militar, sin contar los meses de la mili obligatoria si en tu época la había, puedes tener una pensión por esos años, aparte de la de tu trabajo. [jubilacion-abogados y 274 más] → Clases Pasivas (RDLeg 670/1987), arts. 29 y 32.3 y DA 10.ª; compatible con la de la Seguridad Social: RD 691/1991, art. 5.1
+- Es tu camino si no llegaste a 15 años de militar, y también sirve si te faltan años en la Seguridad Social: te ayudan a llegar al mínimo para tener pensión o suben el porcentaje que cobras, si aún no llegas al 100 %. [jubilacion-abogados y 274 más] → RD 691/1991, art. 4.1; Clases Pasivas (RDLeg 670/1987), art. 29; LGSS, art. 210.1
+- Para cobrar las dos, también tienes que llegar a los 15 años cotizados que pide la Seguridad Social. [jubilacion-abogados y 274 más] → LGSS, art. 205.1.b
+- Si entraste en 2011 o después, no tienes que hacer nada: cotizaste en la Seguridad Social y esos años ya están en tu vida laboral. [jubilacion-abogados y 274 más] → LGSS, DA 3.ª.1
+- Si entraste en las Fuerzas Armadas antes de 2011, de soldado, suboficial u oficial, esos años están en Clases Pasivas (el régimen de pensiones de los militares y los funcionarios del Estado) y no salen en tu vida laboral. [jubilacion-abogados y 274 más] → Clases Pasivas (RDLeg 670/1987), art. 2.1.b y k; LGSS, DA 3.ª.1; vida laboral: respuesta escrita del INSS citada en la guía
+- Si estuviste más tiempo del obligatorio, porque te reenganchaste o fuiste voluntario, el tiempo que pasa de la mili puede sumarse a tus años cotizados por cómputo recíproco (sumar periodos de regímenes distintos) al pedir la pensión, salvo en la jubilación parcial. [jubilacion-abogados y 274 más] → Clases Pasivas (RDLeg 670/1987), art. 32.3; RD 691/1991, arts. 2.2.a y 4.1
+- Si hiciste la mili obligatoria, en general no cuenta como tiempo cotizado. [jubilacion-abogados y 274 más] → LGSS, arts. 207.1.c, 208.1.b y 215.2
+- Si llegas a 15 en los dos sitios, compara: sumando, cobras una sola pensión con un porcentaje más alto; sin sumar, cobras la de tu trabajo y la militar. [jubilacion-abogados y 274 más] → RD 691/1991, arts. 4 y 5.1
+- Si entraste antes de 2011 y reuniste 15 años de servicio, sin contar los meses de la mili obligatoria si en tu época la había, puedes elegir en su lugar una pensión aparte de Clases Pasivas, que se cobra desde la edad de jubilación y tienes que pedir tú. [jubilacion-tropa-marineria] → Clases Pasivas (RDLeg 670/1987), arts. 29 y 32.3 y DA 10.ª; Ley 8/2006, art. 19.4

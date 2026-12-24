@@ -39,3 +39,6 @@ python3 verificar-ficha.py <carpeta> --palabras "nombre popular,…" --fuente <a
 
 ## Si cambia una URL
 Decirle la redirección 301 que debe crear en Cloudflare.
+
+## Control de calidad (2026-12-24)
+Antes del commit: `python3 control-calidad.py --hoja TEMA`, rellenar la hoja y pasar el revisor aparte. Ver el apartado «CONTROL DE CALIDAD» de `CLAUDE.md`.

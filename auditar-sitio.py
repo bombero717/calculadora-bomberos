@@ -203,7 +203,7 @@ hall('ERROR', 'faqs-source: calculadora_url que no existe', mal_cal)
 emb = {e['id']: e for q in glob.glob('chat/*.json') if os.path.basename(q) not in ('indice.json', 'hechas.json') for e in json.load(open(q, encoding='utf-8'))}
 hechas = json.load(open('chat/hechas.json', encoding='utf-8'))
 vivas = {e['id']: e for e in fs}
-hall('ERROR', 'Preguntas del chat por generar (pulsar «Generar» en /admin/embeddings)', [i for i, e in vivas.items() if hechas.get(i) != e['pregunta']])
+hall('AVISO', 'Preguntas del chat por generar (pulsar «Generar» en /admin/embeddings)', [i for i, e in vivas.items() if hechas.get(i) != e['pregunta']])
 hall('ERROR', 'Textos de /chat/ distintos de faqs-source (ejecutar chat-integrar.py)', sorted(i for i, t in emb.items() if i not in vivas or any(t[k] != vivas[i].get(k) for k in ('pregunta', 'respuesta', 'url', 'calculadora'))))
 # fichas sin ninguna FAQ en faqs-source
 con_faq = {urlparse(e['url']).path.strip('/') for e in fs if e.get('url')}

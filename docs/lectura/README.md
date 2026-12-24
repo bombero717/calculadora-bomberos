@@ -7,3 +7,5 @@ Cómo se hace cada tanda de 15 fichas:
 5. Buscar cada fallo en el resto del sitio (`buscar-en-todo.py`) y corregirlo donde se repita.
 6. `python3 control-calidad.py --hoja tanda-N` y rellenarla (fuente de cada frase con datos; el lector de la tanda no vale como revisor de lo que propuso él: comprobarlo en la ley). Después, `iguala.py` (lo visible y los datos para Google dicen lo mismo), `python3 chat-integrar.py`, commit (el hook verifica cada ficha) y push. Añadir a `brief.md` la regla nueva que haya salido.
 7. Apuntar las fichas leídas en `docs/estado.md`.
+
+La copia de las leyes trae también las autonómicas (`es-md`, `es-ct`…; `git sparse-checkout set es-an es-ar …`). Una ley suelta: `docs/lectura/trae-ley.sh BOE-A-2012-9364 es` (la subcarpeta son las dos primeras letras del sha1 del identificador).

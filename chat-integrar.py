@@ -7,6 +7,8 @@ Uso:  python3 chat-integrar.py [vectores-chat.json]
 - Los textos salen SIEMPRE de faqs-source.json: allí se corrigen preguntas, respuestas y enlaces.
   Si solo cambia una respuesta: corregirla allí, ejecutar esto sin nada más y subirlo.
 - Un vector solo depende de «oficio: pregunta»: si cambia la respuesta no hay que regenerarlo.
+- Si cambia una PREGUNTA hay que pulsar «Generar» otra vez. Mientras tanto sigue en el chat con su vector
+  de antes (provisional), para que no haya un rato sin ella; hechas.json no la lleva y la página la pide.
 - El campo calculadora tiene que ser igual que el nombre del buscador; si no, el chat no conoce el oficio.
 - Por qué en partes (24-12-2026): el archivo único pesaba 25-36 MB y Cloudflare cortaba respuestas
   (error 1102). El chat lee solo la parte del oficio y la general.
@@ -29,9 +31,10 @@ prioridad = lambda i: 0 if i.startswith(('gen_', 'faq')) else 2 if i.startswith(
 faqs = json.load(open('faqs-source.json', encoding='utf-8'))
 assert len({f['id'] for f in faqs}) == len(faqs), 'ids repetidos en faqs-source.json'
 V = {}
+hechas = json.load(open('chat/hechas.json', encoding='utf-8')) if os.path.exists('chat/hechas.json') else {}
 for p in glob.glob('chat/*.json'):
     if os.path.basename(p) not in ('indice.json', 'hechas.json'):
-        for e in json.load(open(p, encoding='utf-8')): V[e['id']] = (e['pregunta'], e['q'])
+        for e in json.load(open(p, encoding='utf-8')): V[e['id']] = (hechas.get(e['id']), e['q'])
 antes = len(V)
 for p in sys.argv[1:]:
     d = json.load(open(p, encoding='utf-8')); items = d['items'] if isinstance(d, dict) else d
@@ -53,7 +56,7 @@ for f in sorted(faqs, key=lambda f: prioridad(f['id'])):
 faltan = set(falta)
 G = collections.OrderedDict([('general', [])])
 for f in faqs:
-    if f['id'] in fuera or f['id'] in faltan: continue
+    if f['id'] in fuera or f['id'] not in V: continue
     G.setdefault('general' if generica(f['calculadora']) else f['calculadora'], []).append(
         {k: f.get(k) for k in ('id', 'pregunta', 'respuesta', 'url', 'calculadora', 'calculadora_url')} | {'q': V[f['id']][1]})
 
@@ -77,5 +80,5 @@ for p in glob.glob('chat/*'):
     if os.path.basename(p) not in usados: os.remove(p)
 
 hub = re.findall(r'nombre:\s*[\'"]([^\'"]+)', open('hub-profesiones.js', encoding='utf-8').read())
-print(f'antes {antes} · ahora {fila} preguntas en {len(indice)} partes · fuera {dict(collections.Counter(fuera.values()))} · sin vector {len(falta)} {falta[:5]}')
+print(f'antes {antes} · ahora {fila} preguntas en {len(indice)} partes · fuera {dict(collections.Counter(fuera.values()))} · por generar {len(falta)} (con vector provisional {len(faltan & set(V))}) {falta[:5]}')
 print('general.json', os.path.getsize('chat/general.json') // 1024, 'KB · oficios con menos de 15 preguntas', [(x['calculadora'], x['total']) for x in indice if x['total'] < 15])

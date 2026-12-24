@@ -199,13 +199,12 @@ redir = collections.Counter(e['url'] for e in fs if e.get('url') in REDIRECCIONE
 hall('INFO', 'FAQ que apuntan a una URL con redirección 301 (mejor apuntar al destino)', [f'{u} → {REDIRECCIONES[u]}: {n} FAQ' for u, n in redir.items()])
 mal_cal = sorted({e['calculadora_url'] for e in fs if e.get('calculadora_url') and not ruta_a_archivo(e['calculadora_url'])})
 hall('ERROR', 'faqs-source: calculadora_url que no existe', mal_cal)
-# embeddings-compacto.json es lo que lee el asistente (lo hace chat-integrar.py)
-emb = {e['id']: e for e in json.load(open('embeddings-compacto.json', encoding='utf-8'))}
-vivas = {e['id']: e for e in fs if not e['id'].startswith('nb5_')}      # nb5_: plantillas antiguas que el chat no carga
-hall('ERROR', 'FAQ que el asistente no conoce (falta /admin/embeddings del worker)', sorted(set(vivas) - set(emb)))
-hall('AVISO', 'Preguntas del asistente que ya no existen en faqs-source', sorted(set(emb) - set(vivas)))
-hall('AVISO', 'Pregunta distinta en embeddings-compacto.json y faqs-source (hay que regenerarla)', [i for i, t in emb.items() if i in vivas and t['pregunta'] != vivas[i]['pregunta']])
-hall('AVISO', 'Respuesta distinta en embeddings-compacto.json y faqs-source (ejecutar chat-integrar.py)', [i for i, t in emb.items() if i in vivas and t['respuesta'] != vivas[i]['respuesta']])
+# El chat lee la carpeta /chat/ (la hace chat-integrar.py). hechas.json: preguntas que ya no hay que generar.
+emb = {e['id']: e for q in glob.glob('chat/*.json') if os.path.basename(q) not in ('indice.json', 'hechas.json') for e in json.load(open(q, encoding='utf-8'))}
+hechas = json.load(open('chat/hechas.json', encoding='utf-8'))
+vivas = {e['id']: e for e in fs}
+hall('ERROR', 'Preguntas del chat por generar (pulsar «Generar» en /admin/embeddings)', [i for i, e in vivas.items() if hechas.get(i) != e['pregunta']])
+hall('ERROR', 'Textos de /chat/ distintos de faqs-source (ejecutar chat-integrar.py)', sorted(i for i, t in emb.items() if i not in vivas or any(t[k] != vivas[i].get(k) for k in ('pregunta', 'respuesta', 'url', 'calculadora'))))
 # fichas sin ninguna FAQ en faqs-source
 con_faq = {urlparse(e['url']).path.strip('/') for e in fs if e.get('url')}
 hall('INFO', 'Fichas jubilacion-* sin FAQ en faqs-source', [d for d in fichas if d not in con_faq])

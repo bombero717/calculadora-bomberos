@@ -3108,7 +3108,7 @@ const HUB_PROFESIONES = [
     "propia": false,
     "categoria": "Cultura y Patrimonio",
     "color": "stone",
-    "cotizacion": "Empleado",
+    "cotizacion": "Mixto",
     "alias": "sacerdote, cura, párroco, religioso, religiosa, monja, fraile, clero, clérigo, ministro de culto, obispo, diácono, religiosos y religiosas, congregación religiosa, agente pastoral, capellán, ministro de la iglesia, misionero, monje, sacristán"
   },
   {

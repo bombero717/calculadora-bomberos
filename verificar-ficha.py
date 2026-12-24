@@ -228,6 +228,19 @@ def verificar_ficha(slug, palabras, fuente, navegador, mostradas=()):
             warn(f'{et} distinto de la description', 50)
     ok(f'title ({len(title)} car.) y description ({len(desc)} car.) revisados', 50)
 
+    # ---- VITAL: lo que sale en Google (orden del usuario, 2026-12-24)
+    import subprocess
+    antes = subprocess.run(['git', 'show', f'HEAD:{carpeta}/index.html'], capture_output=True, text=True, encoding='utf-8').stdout
+    da = re.search(r'<meta name="description" content="([^"]*)"', antes)
+    cumplia = not antes or (da and len(html.unescape(da.group(1))) <= 120)
+    if len(desc) > 120:
+        (err if cumplia else warn)(f'VITAL Google: la descripción tiene {len(desc)} letras y se corta en el móvil (máx. 120, al grano)', 50)
+    else:
+        ok(f'VITAL Google: descripción de {len(desc)} letras, no se corta', 50)
+    guia = re.search(r'<nav\b[^>]*aria-label="Guía rápida"[^>]*>(.{0,60})', h, re.S)
+    if guia and 'data-nosnippet' not in guia.group(1):
+        err('VITAL Google: la «Guía rápida» no va dentro de <div data-nosnippet>', 50)
+
     miga = re.search(r'aria-label="Miga de pan".*?</nav>', h, re.S)
     miga_t = texto(miga.group(0)) if miga else ''
     primer_p = ''

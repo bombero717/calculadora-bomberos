@@ -16,6 +16,14 @@ El usuario (Salvador Martín, bombero) lo ha pedido con mucho énfasis: **esto s
 7. Antes de decidir un destino de calculadora o cómo resolver algo, abrir la ficha hermana más parecida y copiar su solución.
 8. Una ley puede estar sustituida por otra posterior: preguntarse siempre si el texto del BOE sigue mandando (caso: el «65» de artistas).
 
+**VITAL — lo que sale en Google (orden del usuario, 2026-12-24: «es lo más importante de verdad»)**
+- Es lo primero que ve la gente y lo que decide si entra. Se mira en cada ficha nueva y cada vez que se toque una, antes que ningún otro detalle.
+- **Al grano: la gente quiere saber su fecha de jubilación y ya está.** Modelo aprobado: «¿Cuándo te jubilas como camarero o camarera? Pon cuándo naciste y tus años cotizados y te sale el día. Gratis.»
+- **Que no se corte:** descripción de 120 letras como máximo (lo que enseña el móvil).
+- **Fuera frasecitas de colega del oficio** (propinas, guardias, bandejas…), listas de temas («cotización, lagunas, salud…») y relleno.
+- La «Guía rápida» va dentro de `<div data-nosnippet>`, para que Google no enseñe el índice. Los párrafos no empiezan por «En lo primero», «Lo segundo» y parecidos: fuera de la página no se entienden.
+- `verificar-ficha.py` da ERROR si una ficha nueva, o una que ya cumplía, se pasa de 120 letras o no lleva la guía marcada.
+
 **Antes de terminar**
 9. `python3 verificar-ficha.py <carpeta> --fuente <md> --navegador` con 0 errores y mirar los avisos.
 10. Lector independiente (agente aparte, lanzado siempre con el modelo mayor disponible) que la lea como trabajador del oficio.

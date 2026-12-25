@@ -81,6 +81,14 @@ Eres un lector independiente: un trabajador del oficio que además entiende de S
 - Catedráticos y titulares en Clases Pasivas: forzosa a los 70 sin prórroga (Ley 27/1994), así que al jubilarse no cumplen el «un año después de la edad» del art. 33.2; no decirles que basta con esperar a los 66.
 - Involuntaria (art. 207): decir también que es como mucho cuatro años antes (61 o 63) si se habla de alguien de 58 o 60. Que acabe una contrata no basta «por sí solo»: si la empresa despide por causas objetivas, sí vale.
 - El 1,5 es solo del contrato fijo discontinuo (art. 247.2), no de los temporales sueltos.
+- Clases Pasivas, lo que más se escapa (tanda 9): demora igual que en el Régimen General (4 %, pago único o mezcla) por cada año de servicio desde los 65 (DA 17.ª; jueces, fiscales y letrados también desde los 65, LO 7/2015, DA 5.ª); el complemento de brecha solo con la forzosa, la incapacidad o la viudedad, no con la voluntaria a los 60 (DA 18.ª); los años de interino o de empresa se suman por cómputo recíproco (art. 32.1.e y RD 691/1991) y, si hacen falta para los 30 de la voluntaria, los cinco últimos tienen que ser de Clases Pasivas (DA 16.ª); al promocionar, el haber nuevo solo vale para los años en el cuerpo nuevo (art. 31.2); jornada reducida de un año o más, baja el haber de ese tiempo (art. 30.4); viudedad, el 50 % de la pensión, no del haber (art. 39); incapacidad, los años que faltan hasta la forzosa cuentan (art. 31.4) y con menos de 20 de servicio se resta un 5 % por año, hasta el 25 % (RD 710/2009, art. 1).
+- Forzosa de jueces, fiscales y letrados: 70 años, prórroga hasta los 72 (LOPJ, art. 386.1). Para trabajar cobrando parte de la pensión (art. 33.2) tienen que haber prolongado al menos un año.
+- Baja (incapacidad temporal) de los funcionarios de Justicia: la lleva MUGEJU, también a los de después de 2011, y dura lo mismo que en el Régimen General (RDLeg 3/2000, arts. 3.2 y 19). A los de la Administración del Estado, MUFACE.
+- Coeficientes reductores en la Administración: los piden juntos sindicatos y administración, no la patronal (art. 206.2; RD 402/2025, art. 10.1.c).
+- Entrada en el Régimen General desde 2011: citar la disposición adicional 3.ª de la LGSS; el art. 20 del RDL 13/2010 está derogado.
+- Rebaja por discapacidad (65 % y 45 %): del Régimen General, no de Clases Pasivas. La del 65 % solo cuenta los años por cuenta ajena (RD 1539/2003, art. 1); la del 45 % vale también para autónomos (RD 1851/2009, art. 1). Escribirlo en meses (3 por año, o 6 con ayuda de otra persona), no «0,25» a secas.
+- La frase «Si eres autónomo, tienes que perder al menos la mitad del rendimiento…» va la última del párrafo: detrás no puede ir «tu contrato sigue».
+- RD 691/1991 (cómputo recíproco) está en /tmp/ley como BOE-A-1991-10601.
 - No escribir «con tope de 52 años» (se entiende al revés): «sin bajar nunca de los 52 años».
 
 ## Para comprobar un dato legal antes de señalarlo

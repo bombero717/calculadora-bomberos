@@ -61,6 +61,14 @@ Eres un lector independiente: un trabajador del oficio que además entiende de S
 - Transportista con camión y tarjeta propios: autónomo aunque trabaje para un solo cargador (Estatuto de los Trabajadores, art. 1.3.g). El recargo de prestaciones no se aplica a los autónomos (RD 1273/2003, art. 4.4).
 - Acreditar la experiencia laboral: RD 659/2023, art. 177 (el RD 1224/2009 está derogado).
 - Funcionarios de un cuerpo del Estado transferidos a una comunidad: siguen en Clases Pasivas (RDLeg 670/1987, art. 2.1.g); los cuerpos propios de las comunidades, en el Régimen General.
+- Empleo de hogar: trabajar en casa de una familia (limpiar, cuidar niños o mayores) no es «por tu cuenta» aunque sean varias casas o pocas horas: cada familia da de alta (RD 1620/2011, art. 1; RDL 16/2022). El art. 213.4 no vale ahí. Sus huecos se rellenan como los de cualquiera en las pensiones desde 2024 (DT 16.ª.4).
+- Cuidadores no profesionales: cónyuge, pareja de hecho, familiares hasta el cuarto grado o alguien del entorno que proponga la persona; en los grados III y II hay que convivir y en el I puede no hacer falta (RD 1051/2013, art. 12). Los años de convenio no son trabajo: no rebajan la edad por discapacidad (RD 1539/2003, art. 3).
+- ERTE: la empresa paga su parte de la cuota y el SEPE ingresa la del trabajador (arts. 153 bis y 273.2); en el paro, todo el SEPE (273.1). La renta activa de inserción está derogada desde el 1-11-2024.
+- Parcial con relevo: se puede pedir como mucho tres años antes de la edad ordinaria (art. 215.2.a: 62 o 64 años); no hay «calendario transitorio». Industria manufacturera, hasta el 31-12-2029: desde los 61 años, del 25 al 67 % (80 % con relevista fijo a jornada completa), más del 75 % de plantilla fija (DT 4.ª.6).
+- Convenio especial de un ERE: empieza cuando se acaba el paro contributivo; lo paga la empresa hasta los 63 años (61 por causas económicas), DA 13.ª.
+- Docentes de cuerpos estatales (maestros, secundaria) ingresados antes de 2011: Clases Pasivas, aunque trabajen para una comunidad.
+- Agresión como atentado (Código Penal, art. 550): solo en la sanidad y la enseñanza públicas.
+- Correos es una sociedad mercantil estatal: no es organismo público (Ley 40/2015, art. 84.1.c), así que sí se deja de cotizar por contingencias comunes desde la edad ordinaria. El CSIC sí es organismo público (agencia estatal): se sigue pagando (art. 152.3). La Ley 14/2011 no pone edad de jubilación propia a los científicos: la del Estatuto Básico.
 
 ## Para comprobar un dato legal antes de señalarlo
 Textos consolidados en /tmp/ley/ (Markdown): LGSS = BOE-A-2015-11724.md; Estatuto de los Trabajadores = BOE-A-2015-11430.md; cuadro de enfermedades profesionales RD 1299/2006 = BOE-A-2006-22169.md; EBEP = BOE-A-2015-11719.md si está; RD 416/2026 = BOE-A-2026-11474.md. Busca con grep el artículo exacto. Si algo te parece mal y no lo puedes comprobar ahí, ponlo en «Dudas», no como fallo.

@@ -88,6 +88,16 @@ Eres un lector independiente: un trabajador del oficio que además entiende de S
 - Entrada en el Régimen General desde 2011: citar la disposición adicional 3.ª de la LGSS; el art. 20 del RDL 13/2010 está derogado.
 - Rebaja por discapacidad (65 % y 45 %): del Régimen General, no de Clases Pasivas. La del 65 % solo cuenta los años por cuenta ajena (RD 1539/2003, art. 1); la del 45 % vale también para autónomos (RD 1851/2009, art. 1). Escribirlo en meses (3 por año, o 6 con ayuda de otra persona), no «0,25» a secas.
 - La frase «Si eres autónomo, tienes que perder al menos la mitad del rendimiento…» va la última del párrafo: detrás no puede ir «tu contrato sigue».
+- Coeficiente nuevo: la comisión evalúa y propone; lo aprueba el Gobierno por real decreto (art. 206.1 y 206.3). No escribir «lo resuelve/decide una comisión».
+- Base reguladora en 2027: la segunda fórmula descarta los 4 peores meses de 308, no 24 (DT 40.ª). Todos los meses de la media pesan igual: nada de «los años que más pesan».
+- Las bases se miran en el informe de bases de cotización; la vida laboral solo trae altas, bajas y régimen.
+- Horas extra: pagan una cuota propia (art. 149), pero no entran en la base de la pensión (art. 147.2.e). No decir que «solo cotizan por accidentes».
+- Dueño que ya no trabaja en el negocio y solo es titular: pensión entera (Orden de 24-9-1970, art. 93.2).
+- Seguir en la empresa con la total: diez días NATURALES desde la notificación (Estatuto de los Trabajadores, art. 49.1.n).
+- Contratas y ETT: el recargo y las deudas de cotización, con el art. 42 del Estatuto y el art. 11 de la Ley 14/1994.
+- Amianto: fondo de la Ley 21/2022 (RD 483/2025, arts. 3 y 4); no hace falta tener la incapacidad reconocida si estás en el registro de expuestos; no se puede pedir si ya se cobró una indemnización.
+- Coeficiente minero: resta sobre la edad ordinaria, alcanza a las contratas de la explotación y solo a quien tiene nómina (RD 2366/1984, arts. 1 y 2; RD 3255/1983, art. 1).
+- Agentes forestales transferidos: pueden seguir en Clases Pasivas si entraron antes de 2011.
 - RD 691/1991 (cómputo recíproco) está en /tmp/ley como BOE-A-1991-10601.
 - No escribir «con tope de 52 años» (se entiende al revés): «sin bajar nunca de los 52 años».
 

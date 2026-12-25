@@ -1528,6 +1528,15 @@ const HUB_PROFESIONES = [
     "alias": "zapatero, zapatera, zapatero remendón, reparador de calzado, calzado, arreglo de calzado, zapatería, cobbler"
   },
   {
+    "nombre": "Instaladores de Toldos y Pérgolas",
+    "slug": "instaladores-toldos",
+    "propia": false,
+    "categoria": "Construcción y Reformas",
+    "color": "orange",
+    "cotizacion": "Mixto",
+    "alias": "toldero, toldera, instalador de toldos, instaladora de toldos, montador de toldos, montadora de toldos, instalador de pérgolas, montador de pérgolas, instalador de pérgolas bioclimáticas, instalador de lonas, confeccionista de toldos, operario de toldos"
+  },
+  {
     "nombre": "Instaladores de Ventanas y Cerramientos",
     "slug": "instaladores-ventanas-cerramientos",
     "propia": false,

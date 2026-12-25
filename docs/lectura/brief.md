@@ -132,6 +132,7 @@ Textos consolidados en /tmp/ley/ (Markdown): LGSS = BOE-A-2015-11724.md; Estatut
 ## Qué apuntar (solo fallos reales, no gustos de estilo)
 A. GRAVE: dato legal equivocado o incompleto hasta engañar, artículo mal citado, contradicción dentro de la misma ficha, regla de 2026 dada como vigente, algo que un trabajador haría mal si se fía.
 B. MENOR: frases repetidas seguidas, mal construidas, sin sujeto o cortadas; pregunta cuya respuesta no contesta; jerga sin explicar que impide entender; párrafo que vale para cualquier oficio y no dice nada.
+AVISOS QUE SOBRAN: señala cada «consulta», «confírmalo», «pregunta al INSS» o «habla con un profesional». Si la respuesta ya está completa, propón quitarlo; si falta el dato, di cuál. Se quedan los que dependen de su empresa, su convenio, su ayuntamiento o un juicio.
 C. DUDAS: cifras, sentencias, convenios o hechos del oficio que no puedes confirmar y que suenan dudosos o inventados.
 
 ## Economía

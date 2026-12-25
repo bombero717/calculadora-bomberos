@@ -444,6 +444,11 @@ def verificar_ficha(slug, palabras, fuente, navegador, mostradas=()):
         warn('Frases de relleno (quitar o sustituir por el dato concreto): ' + ', '.join(enc), 'sentido común')
     else:
         ok('Sin frases de relleno típicas', 'sentido común')
+    # Avisos de «consulta»: la respuesta la damos nosotros (usuario, 2026-12-25)
+    manda = [f.strip()[:90] for f in re.split(r'(?<=[.!?])\s+', texto(h[h.find('<main'):]))
+             if re.search(r'\b(consulta|consúltal[oa]|pregunta|pregúntal[oa]|confirma|confírmal[oa]|habla|infórmate|asesórate)\b.{0,60}\b(INSS|Seguridad Social|TGSS|Tesorería|profesional|gestor|asesor|abogado|laboralista)\b|confírmal[oa] con', f, flags=re.I) and len(f) < 500 and 'las dos opciones' not in f]
+    if len(manda) > 1:
+        warn(f'{len(manda)} frases mandan a consultar fuera (si podemos responder, poner el dato y quitar el aviso): ' + ' | '.join(manda[:4]), 'sentido común')
     vacios = []
     for mp in re.finditer(r'<p[^>]*>(.*?)</p>', cuerpo_sc, flags=re.S):
         pt = texto(mp.group(1))

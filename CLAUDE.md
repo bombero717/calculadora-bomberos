@@ -12,6 +12,7 @@ El usuario (Salvador Martín, bombero) lo ha pedido con mucho énfasis: **esto s
 
 **Mientras se escribe**
 5. Todo dato legal: citar la línea exacta del archivo del usuario o el artículo comprobado. Si no se puede citar, no se afirma. **Sentencias: nunca de memoria.** Se buscan, se lee qué dicen de verdad y se apuntan con su enlace en `docs/sentencias.csv`; el hook (`comprobar-sentencias.py`) no deja subir ninguna que no esté.
+   **Nada de mandar a consultar lo que podemos responder** (usuario, 2026-12-25): fuera «consulta tu caso con el INSS», «confírmalo con la TGSS», «habla con un profesional». Se busca el dato y se pone. Solo se manda a preguntar lo que depende de su empresa, su convenio, su ayuntamiento o un juicio.
 6. Si el archivo se contradice o marca `[SIN FUENTE]`/`[PRÁCTICA]`, no escoger: diseñar la ficha para que valga con la duda.
 7. Antes de decidir un destino de calculadora o cómo resolver algo, abrir la ficha hermana más parecida y copiar su solución.
 8. Una ley puede estar sustituida por otra posterior: preguntarse siempre si el texto del BOE sigue mandando (caso: el «65» de artistas).

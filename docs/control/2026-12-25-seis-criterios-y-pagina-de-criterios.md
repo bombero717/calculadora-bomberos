@@ -1,0 +1,152 @@
+# Control de calidad: seis-criterios-y-pagina-de-criterios
+
+La web y esta hoja son públicas: aquí no se escribe nada contado en confianza.
+
+- **REALIDAD.** ¿De dónde sale cada dato? ¿Algo es solo suposición mía o de una persona? → De seis criterios del INSS (3/2020, 6/2020, 19/2020, 7/2019, 5/2025 y 12/2024), que se publican enteros, de la ley con su artículo y de la sentencia del Tribunal Supremo 974/2023. La página nueva resume 30 criterios y 3 sentencias que ya están en la web, cada uno contrastado con su PDF.
+- **AUTENTICIDAD.** ¿Hay algún detalle contado en confianza, un nombre, un caso o un ejemplo inventado? → No hay casos, nombres ni ejemplos.
+- **LEGALIDAD.** ¿He leído hoy el artículo? ¿Lo ha cambiado una ley posterior? ¿A quién se aplica y a quién no? → Leídos hoy: los seis criterios con sus notas; LGSS, arts. 205, 207, 208, 210, 214, 215, 247 y 318 y disposiciones transitorias 4.ª y 34.ª; Ley 40/2007, art. 3, y LGSS de 1994, art. 208 (lo que se pedía antes de 2013). Donde algo posterior cambia un criterio, se dice con un «Ojo»: 6/2020 (Supremo, 2023), 5/2025 (opción mixta, RD 416/2026), 4/2019 y 2/2026 (criterio 20/2026), 21/2022 (criterios 23 y 24/2026) y 13/2026 (Supremo, 2024).
+- **CALIDAD.** ¿Mezcla casos distintos? ¿Choca con otra página de la web? ¿Sobra algo? → La página de criterios no repite las explicaciones: una frase, el PDF y el enlace a donde ya se explican. Se avisa de que no están todos. Corregido de paso: para cobrar más por retrasar la jubilación los años tienen que ser cotizados.
+- **EMPATÍA.** Quien lo lee, ¿sabe si va con él, qué gana, qué tiene que hacer y cuándo? → Quien perdió el trabajo antes de abril de 2013 sabe que puede jubilarse a los 65, desde qué edad adelantarla, qué no debe pasar (12 meses de trabajos sueltos) y qué pedir al presentar la solicitud; quien busca un criterio lo encuentra por el número o por una palabra suya.
+
+- **REVISOR APARTE** (no ha visto cómo se escribió; veredicto y fecha) → 25-12-2026: «se puede subir con estos cambios (13)», todos comprobados en la fuente y aplicados.
+
+## Nombres que la web no había usado nunca
+- Asamblea General → órgano de la cooperativa; sentencia 974/2023
+- Régimen General y la Asamblea General → dos nombres seguidos en la misma frase, no uno solo
+- Seguridad Social y del Tribunal Supremo → dos nombres seguidos en la misma frase, no uno solo
+- Servicio Social de la Mujer → criterio 3/2020
+
+## Frases nuevas con datos y su fuente
+Vale una línea por página («PÁGINA: carpeta → fuente») si todas salen del mismo sitio.
+- A los asalariados, los meses sin cotizar se les rellenan mejor al calcular la pensión: con el 100 % de la base mínima hasta el mes 60 y con el 80 % del 61 al 84. [criterios-inss-jubilacion] → criterio 1/2026; LGSS, disposición transitoria 41.ª
+- Activa y parcial desde abril de 2025 [criterios-inss-jubilacion] → criterio 5/2025
+- Aquí tienes 30 criterios y 3 sentencias que afectan a la jubilación. [criterios-inss-jubilacion] → recuento de la propia página
+- Artistas que se adelantan: el 8 % por año [criterios-inss-jubilacion] → sentencia 145/2023
+- Artistas y autores pueden cobrar el 100 % de la pensión y seguir con su actividad, con los derechos de autor y de imagen que salgan de ella. [criterios-inss-jubilacion] → criterio 15/2023; LGSS, art. 249 quater
+- Basta con estar de alta en cualquier trabajo o en situación asimilada (criterio 20/2026). [criterios-inss-jubilacion] → criterio 20/2026 y notas de octubre de 2026
+- Basta con estar de alta en cualquier trabajo o en situación asimilada, por ejemplo apuntado al paro (criterio 20/2026). [criterios-inss-jubilacion] → criterio 20/2026 y notas de octubre de 2026
+- Criterio 1/2026 (PDF) Ver la explicación [criterios-inss-jubilacion] → su propio PDF, leído entero (el nombre y la fecha coinciden)
+- Criterio 10/2025 (PDF) Ver la explicación [criterios-inss-jubilacion] → su propio PDF, leído entero (el nombre y la fecha coinciden)
+- Criterio 10/2026 (PDF) Ver la explicación [criterios-inss-jubilacion] → su propio PDF, leído entero (el nombre y la fecha coinciden)
+- Criterio 12/2024 (PDF) Ver la explicación [criterios-inss-jubilacion] → su propio PDF, leído entero (el nombre y la fecha coinciden)
+- Criterio 12/2025 (PDF) Ver la explicación [criterios-inss-jubilacion] → su propio PDF, leído entero (el nombre y la fecha coinciden)
+- Criterio 13/2026 (PDF) Ver la explicación [criterios-inss-jubilacion] → su propio PDF, leído entero (el nombre y la fecha coinciden)
+- Criterio 15/2022 (PDF) Ver la explicación [criterios-inss-jubilacion] → su propio PDF, leído entero (el nombre y la fecha coinciden)
+- Criterio 15/2023 (PDF) Ver la explicación [criterios-inss-jubilacion] → su propio PDF, leído entero (el nombre y la fecha coinciden)
+- Criterio 15/2025 (PDF) Ver la explicación [criterios-inss-jubilacion] → criterio 5/2025
+- Criterio 16/2024 (PDF) Ver la explicación [criterios-inss-jubilacion] → su propio PDF, leído entero (el nombre y la fecha coinciden)
+- Criterio 16/2025 (PDF) Ver la explicación [criterios-inss-jubilacion] → su propio PDF, leído entero (el nombre y la fecha coinciden)
+- Criterio 17/2026 (PDF) Ver la explicación [criterios-inss-jubilacion] → su propio PDF, leído entero (el nombre y la fecha coinciden)
+- Criterio 19/2020 (PDF) Ver la explicación [criterios-inss-jubilacion] → su propio PDF, leído entero (el nombre y la fecha coinciden)
+- Criterio 19/2026 (PDF) Ver la explicación [criterios-inss-jubilacion] → su propio PDF, leído entero (el nombre y la fecha coinciden)
+- Criterio 2/2026 (PDF) Ver la explicación [criterios-inss-jubilacion] → su propio PDF, leído entero (el nombre y la fecha coinciden)
+- Criterio 20/2026 (PDF) Ver la explicación [criterios-inss-jubilacion] → su propio PDF, leído entero (el nombre y la fecha coinciden)
+- Criterio 21/2022 (PDF) Ver la explicación [criterios-inss-jubilacion] → su propio PDF, leído entero (el nombre y la fecha coinciden)
+- Criterio 21/2025 (PDF) Ver la explicación [criterios-inss-jubilacion] → su propio PDF, leído entero (el nombre y la fecha coinciden)
+- Criterio 22/2026 (PDF) Ver la explicación [criterios-inss-jubilacion] → su propio PDF, leído entero (el nombre y la fecha coinciden)
+- Criterio 23/2023 (PDF) Ver la explicación [criterios-inss-jubilacion] → su propio PDF, leído entero (el nombre y la fecha coinciden)
+- Criterio 23/2026 (PDF) Ver la explicación [criterios-inss-jubilacion] → su propio PDF, leído entero (el nombre y la fecha coinciden)
+- Criterio 24/2026 (PDF) Ver la explicación [criterios-inss-jubilacion] → su propio PDF, leído entero (el nombre y la fecha coinciden)
+- Criterio 27/2023 (PDF) Ver la explicación [criterios-inss-jubilacion] → su propio PDF, leído entero (el nombre y la fecha coinciden)
+- Criterio 3/2020 (PDF) Ver la explicación [criterios-inss-jubilacion] → criterio 3/2020; LGSS, arts. 207.1.c, 208.1.b y 215.2.a
+- Criterio 4/2019 (PDF) Ver la explicación [criterios-inss-jubilacion] → su propio PDF, leído entero (el nombre y la fecha coinciden)
+- Criterio 5/2025 (PDF) Ver la explicación [criterios-inss-jubilacion] → criterio 5/2025
+- Criterio 6/2020 (PDF) Ver la explicación [criterios-inss-jubilacion] → criterio 6/2020
+- Criterio 7/2019 (PDF) Ver la explicación [criterios-inss-jubilacion] → criterio 7/2019
+- Criterio 7/2025 (PDF) Ver la explicación [criterios-inss-jubilacion] → su propio PDF, leído entero (el nombre y la fecha coinciden)
+- Criterio 9/2026 (PDF) Ver la explicación [criterios-inss-jubilacion] → su propio PDF, leído entero (el nombre y la fecha coinciden)
+- Cuenta igual que la mili: hasta un año para llegar a los 35 cotizados de la anticipada voluntaria, o a los 33 de la involuntaria y de la parcial. [criterios-inss-jubilacion] → criterio 3/2020; LGSS, arts. 207.1.c, 208.1.b y 215.2.a
+- Cómo se aplica el coeficiente 0,20 de la policía local (Real Decreto 1449/2018) y cómo se le suma la rebaja de otro cuerpo. [criterios-inss-jubilacion] → criterio 4/2019
+- De esta sentencia del Tribunal Supremo salió el criterio 20/2026. [criterios-inss-jubilacion] → criterio 20/2026; sentencia 1347/2024
+- El Tribunal Supremo dijo que no abría la puerta a la anticipada involuntaria, pero juzgaba un caso de la ley anterior. [criterios-inss-jubilacion] → sentencia 304/2024
+- En el PDF, lo de los años de interino sale como derogado, pero desde 2026 vuelven a contar (criterio 23/2026). [criterios-inss-jubilacion] → criterio 4/2019 (sello) y criterio 23/2026
+- En las pensiones que empiezan desde 2024, los meses sin cotizar de las empleadas de hogar se rellenan como a cualquier asalariado. [criterios-inss-jubilacion] → criterio 27/2023
+- Hoy la regula el Real Decreto 416/2026. [criterios-inss-jubilacion] → RD 416/2026
+- Jubilarse con la ley anterior a 2013 [criterios-inss-jubilacion] → LGSS, disposición transitoria 4.ª, apartado 5; letra a
+- Las bajas médicas (hasta los 18 meses), los permisos retribuidos y la representación sindical cuentan para el coeficiente. [criterios-inss-jubilacion] → criterio 21/2022, apartado 1
+- Muestra cómo hizo el INSS la cuenta a una artista que se jubiló antes de su edad: un 8 % por año, y el año empezado contó entero. [criterios-inss-jubilacion] → sentencia 145/2023
+- No es una ley, y un juez puede decir otra cosa. [criterios-inss-jubilacion] → los propios criterios: «no produce más efectos que los puramente ilustrativos y de orientación»
+- Ojo: desde el 1 de enero de 2022 vale cualquier despido objetivo, también por ineptitud (Ley 21/2021). [criterios-inss-jubilacion] → sentencia 304/2024; Ley 21/2021
+- Ojo: el Tribunal Supremo dijo lo contrario en su sentencia 1007/2024. [criterios-inss-jubilacion] → criterio 13/2026, que cita la sentencia
+- Ojo: el Tribunal Supremo fue más allá en 2023 (sentencia 974/2023). [criterios-inss-jubilacion] → sentencia del Tribunal Supremo 974/2023, de 14-11-2023 (ECLI:ES:TS:2023:4767)
+- Ojo: lo que decía de los interinos y los contratados lo cambian en general los criterios 23/2026 y 24/2026. [criterios-inss-jubilacion] → criterios 23/2026 y 24/2026
+- Pensión mínima con incapacidad total antes de los 60 [criterios-inss-jubilacion] → criterio 13/2026
+- Quien ya está jubilado puede pedirlo si su pensión empezó el 4 de febrero de 2021 o después. [criterios-inss-jubilacion] → criterio 12/2025
+- Qué pasa si ya estabas en jubilación activa, cuándo suben los 5 puntos y cuándo se pierden, y cuándo puedes cambiar la reducción de jornada de la parcial. [criterios-inss-jubilacion] → criterio 5/2025, I.5 a I.8; LGSS, art. 214.2
+- Sentencia 1347/2024 (PDF) Ver la explicación [criterios-inss-jubilacion] → su propio PDF, leído entero (el nombre y la fecha coinciden)
+- Sentencia 145/2023 (PDF) Ver la explicación [criterios-inss-jubilacion] → su propio PDF, leído entero (el nombre y la fecha coinciden)
+- Sentencia 304/2024 (PDF) Ver la explicación [criterios-inss-jubilacion] → su propio PDF, leído entero (el nombre y la fecha coinciden)
+- Sentencia del Tribunal Supremo 1347/2024 [criterios-inss-jubilacion] → su propio PDF, leído entero (el nombre y la fecha coinciden)
+- Sentencia del Tribunal Supremo 145/2023 [criterios-inss-jubilacion] → su propio PDF, leído entero (el nombre y la fecha coinciden)
+- Si has pasado de los 545 días de baja y el INSS aún no ha decidido si te da una incapacidad, puedes pedir la jubilación anticipada sin volver antes al trabajo. [criterios-inss-jubilacion] → criterio 9/2026
+- Si también cotizaste en Clases Pasivas, esos años cuentan para fijar tu edad ordinaria, pero no para los 33 años que pide la parcial ni para su cuantía. [criterios-inss-jubilacion] → criterio 16/2025
+- Si te quedaste sin trabajo antes del 1 de abril de 2013, puedes jubilarte con la ley anterior, a los 65 años, aunque después hayas trabajado, si entre todo no pasas de 12 meses. [criterios-inss-jubilacion] → LGSS, disposición transitoria 4.ª, apartado 5; criterio 12/2024
+- Un criterio del INSS es el documento donde la Seguridad Social explica cómo aplica la ley en los casos dudosos. [criterios-inss-jubilacion] → los propios criterios
+- Última revisión: 25 de diciembre de 2026. [criterios-inss-jubilacion] → fecha de hoy
+- Los arts. 207.1.c), 208.1.b) y 215.2.a) de la LGSS permiten computar el tiempo de servicio militar, de prestación social sustitutoria o del Servicio Social de la Mujer, hasta un máximo de un año, exclusivamente para completar el periodo mínimo de cotización que exige cada una de esas modalidades. [jubilacion-ordinaria/preguntas-frecuentes] → criterio 3/2020; LGSS, arts. 207.1.c, 208.1.b y 215.2.a
+- Si te quedaste sin trabajo antes del 1 de abril de 2013, puede que te toque la ley anterior: 65 años en cualquier caso (quién y cómo). [jubilacion-ordinaria/preguntas-frecuentes] → LGSS, disposición transitoria 4.ª, apartado 5; letra a
+- Al llegar a 12 meses, subes los 5 puntos. [normativa] → criterio 5/2025, I.5 a I.8; LGSS, art. 214.2
+- Al pedir la pensión, di que te apliquen la legislación anterior a 2013. [normativa y 1 más] → LGSS, disposición transitoria 4.ª, apartado 5; letra a
+- Cada 12 meses seguidos subes 5 puntos, hasta el 100 %, aunque cambies de trabajo o de régimen, si no hay parón. [normativa] → criterio 5/2025, I.5 a I.8; LGSS, art. 214.2
+- Con contrato fijo discontinuo no puedes pedir la parcial con relevo, porque la ley pide estar a tiempo completo (art. 215.2). [normativa] → criterio 19/2020; LGSS, art. 215.2
+- Copia sin modificar del documento original de la Seguridad Social (12 de marzo de 2025, con cambios de 25 de abril). [normativa] → criterio 5/2025, notas 1 y 2
+- Criterio de gestión 5/2025 (PDF) [normativa] → criterio 5/2025
+- Cuentan enteros desde que entraste, también los meses entre campañas (criterio 19/2020 del INSS). [normativa] → criterio 19/2020; LGSS, art. 215.2
+- El INSS era más estricto: en su criterio 6/2020 solo lo admitía si había concurso de acreedores y el juez había extinguido los contratos. [normativa] → criterio 6/2020
+- El INSS lo admitió en 2020, tras una sentencia del Tribunal Supremo (criterio 3/2020), y hoy lo dice la propia ley. [normativa] → criterio 3/2020; LGSS, arts. 207.1.c, 208.1.b y 215.2.a
+- El mínimo sigue siendo de 15, y dos de ellos tienen que estar en los 15 años anteriores a jubilarte. [normativa] → Ley 40/2007, art. 3 (LGSS de 1994, arts. 161 y 161 bis.2); LGSS, art. 205.1.b
+- En su criterio 5/2025, de 12 de marzo de 2025, el INSS aclara cómo las aplica: [normativa] → criterio 5/2025
+- Es así siempre que después no hayas trabajado más de 12 meses (disposición transitoria 34.ª, apartado 3; criterio 12/2024 del INSS). [normativa] → criterio 12/2024
+- Exige haberse jubilado al menos un año después de la edad ordinaria (salvo si tu pensión es anterior a 2022: aquí lo explicamos), sin bonificaciones ni anticipaciones de edad (art. 214.1.a), así que no sirve a quien se jubiló antes con un coeficiente. [normativa] → criterio 5/2025, I.1
+- Jubilación activa: lo que aclara el INSS desde 2025 [normativa] → criterio 5/2025
+- La base reguladora (la media de tus cotizaciones con la que se calcula la pensión) se hace con los últimos 15 años, si te sale mejor que con la cuenta de hoy. [normativa] → seg-social.es, cuantía de la jubilación (legislación anterior a 1-1-2013): 180 meses entre 210, la más beneficiosa
+- La pensión baja entre un 6 % y un 7,5 % por cada año o parte de año que te falte para los 65. [normativa] → Ley 40/2007, art. 3 (LGSS de 1994, arts. 161 y 161 bis.2)
+- Las calculadoras de esta web usan la ley de hoy. [normativa] → las calculadoras aplican el art. 205 y la disposición transitoria 7.ª
+- Las reglas de la jubilación activa (cobrar la pensión y seguir trabajando) cambiaron el 1 de abril de 2025 (Real Decreto-ley 11/2024). [normativa] → RDL 11/2024, disposición final 3.ª; LGSS, art. 214
+- Lo fijó el Tribunal Supremo en 2023, y sin exigirte haber cobrado la indemnización de un despido, que un socio no cobra (sentencia 974/2023, de 14 de noviembre). [normativa] → sentencia del Tribunal Supremo 974/2023, de 14-11-2023 (ECLI:ES:TS:2023:4767)
+- Lo que dice sobre la opción mixta de la jubilación demorada ya no vale: hoy la regula el Real Decreto 416/2026. [normativa] → RD 416/2026
+- No la pierdes si todos esos trabajos juntos, también los de media jornada o por tu cuenta, no pasan de 12 meses (criterio 12/2024 del INSS). [normativa] → LGSS, disposición transitoria 4.ª, apartado 5; criterio 12/2024
+- Para cobrar más por retrasar la jubilación (el 4 %), en cambio, sí cuentan solo los años cotizados. [normativa] → criterio 5/2025, III.2; LGSS, art. 210.2.a
+- Puede tocarte todavía la ley de antes de la reforma de 2011. [normativa] → LGSS, disposición transitoria 4.ª, apartado 5; letra a
+- Puedes cambiarla, de acuerdo con la empresa, en cuanto te falten dos años para tu edad ordinaria, aunque no haya pasado ese primer año (criterio 5/2025 del INSS). [normativa] → criterio 5/2025, II.1; LGSS, art. 215.2.c
+- Si desde que dejaste de cotizar has seguido apuntado al paro, se miran los 15 anteriores a ese momento. [normativa] → Ley 40/2007, art. 3 (LGSS de 1994, arts. 161 y 161 bis.2)
+- Si eres fijo discontinuo, se suman los periodos de alta de todas las campañas y se multiplican por 1,5. [normativa] → criterio 5/2025, I.7; LGSS, art. 247.2
+- Si la cooperativa eligió el régimen de autónomos, esta vía no existe (art. 318.d). [normativa] → LGSS, arts. 14 y 318.d
+- Si no la retrasaste, empiezas cobrando el 45 %, o el 75 % si trabajas por tu cuenta con un empleado fijo que cumpla el art. 214.3. [normativa] → criterio 5/2025, I.3; LGSS, art. 214.2 y 214.3
+- Si perdiste el trabajo sin quererlo (te despidieron o se te acabó el contrato), puedes adelantarla desde los 61, con 30 años cotizados y seis meses apuntado al paro como demandante de empleo. [normativa] → Ley 40/2007, art. 3 (LGSS de 1994, arts. 161 y 161 bis.2); LGSS de 1994, art. 208.1.1
+- Si te adelantas más de dos años, el primer año la reducción va del 20 % al 33 %. [normativa] → LGSS, art. 215.2.c
+- Si te la niegan por eso, cita la sentencia al reclamar. [normativa] → Ley 36/2011, art. 71 (reclamación previa)
+- Si te quedaste sin trabajo antes del 1 de abril de 2013 [normativa] → LGSS, disposición transitoria 4.ª, apartado 5; letra a
+- Si tu pensión es anterior al 1 de enero de 2022, no te piden haberla retrasado un año, pero no vale si te jubilaste antes de tu edad ordinaria. [normativa] → criterio 5/2025, I.1
+- Si tu pensión pasa del tope máximo y te quedaste sin trabajo antes de 2022, te aplican las reglas que había hasta 2021, que recortan menos: la pensión no puede pasar de la máxima rebajada un 0,50 % por cada trimestre de adelanto. [normativa] → LGSS, disposición transitoria 34.ª, apartado 3, y art. 210.3 (redacción original); criterio 12/2024
+- TRLGSS, artículos 207.1.c, 208.1.b y 215.2.a. [normativa] → LGSS
+- TRLGSS, artículos 210.2, 214 y 247.2; y Criterio de gestión del INSS 5/2025. [normativa] → criterio 5/2025
+- TRLGSS, disposición transitoria cuarta, apartado 5; Ley 40/2007, artículo 3. [normativa] → LGSS, disposición transitoria 4.ª, apartado 5; Ley 40/2007, art. 3 (LGSS de 1994, arts. 161 y 161 bis.2)
+- Te jubilas a los 65 años, aunque no llegues a los 38 años y 6 meses cotizados. [normativa] → LGSS, disposición transitoria 4.ª, apartado 5; seg-social.es, requisitos: se mantienen los 65 años
+- Vale también si saliste, aunque fuera después, por un ERE, un convenio, un acuerdo de empresa o un concurso de acreedores anterior a esa fecha. [normativa] → LGSS, disposición transitoria 4.ª, apartado 5; letra b
+- Y si la ley de hoy te conviene más, te tienen que aplicar la de hoy. [normativa] → LGSS, disposición transitoria 4.ª, apartado 5; letra c
+- Copia sin modificar del documento original de la Seguridad Social (3 de abril de 2019). [policia-local/normativa] → criterio 7/2019
+- Criterio de gestión 7/2019 (PDF) [policia-local/normativa] → criterio 7/2019
+- Criterio de gestión del INSS 7/2019 — Policía local [policia-local/normativa] → criterio 7/2019
+- El INSS amplió en abril de 2019 su primer criterio sobre la policía local con tres dudas concretas: [policia-local/normativa] → criterio 7/2019, que amplía el 4/2019
+- El INSS dejó de admitirlo en 2022 y ha vuelto a hacerlo en 2026 (criterio 24/2026). [policia-local/normativa] → criterio 13/2022 (copiado en el 21/2022, apartado 6) y criterio 24/2026
+- Servicios especiales, auxiliares y contratados: qué cuenta para el 0,20 [policia-local/normativa] → criterio 7/2019
+- No cuentan los servicios especiales por otro motivo, como un cargo político, ni los años de auxiliar de policía local (criterio 7/2019 del INSS). [policia-local/preguntas-frecuentes] → criterio 7/2019
+- Base legal: TRLGSS, disposición transitoria cuarta, apartado 5; Ley 40/2007, artículo 3. [preguntas-frecuentes] → LGSS, disposición transitoria 4.ª, apartado 5; Ley 40/2007, art. 3 (LGSS de 1994, arts. 161 y 161 bis.2)
+- Con la ley anterior te jubilas a los 65 años, aunque no llegues a los 38 años y 6 meses cotizados. [preguntas-frecuentes] → LGSS, disposición transitoria 4.ª, apartado 5; seg-social.es, requisitos: se mantienen los 65 años
+- El INSS solo lo admitía antes con concurso de acreedores (criterio 6/2020). [preguntas-frecuentes] → criterio 6/2020
+- El Servicio Social de la Mujer cuenta igual: hasta un año y para lo mismo (criterio 3/2020 del INSS). [preguntas-frecuentes] → criterio 3/2020; LGSS, arts. 207.1.c, 208.1.b y 215.2.a
+- En la activa ya cobras la pensión y sigues trabajando: tienes que haber retrasado la jubilación al menos un año (no te lo piden si tu pensión es anterior a 2022 y no te jubilaste antes de tu edad ordinaria) y recibes del 45 % al 100 % de la pensión según los años de retraso. [preguntas-frecuentes] → criterio 5/2025, I.3; LGSS, art. 214.2 y 214.3
+- Es la jubilación anticipada involuntaria: hasta cuatro años antes de tu edad ordinaria, con 33 años cotizados y seis meses como demandante de empleo. [preguntas-frecuentes] → LGSS, art. 207.1
+- Las calculadoras de esta web usan la ley de hoy, así que tu fecha puede ser anterior a la que te sale. [preguntas-frecuentes] → las calculadoras aplican el art. 205 y la disposición transitoria 7.ª
+- Me quedé sin trabajo antes de abril de 2013, ¿me jubilo con la ley antigua? [preguntas-frecuentes] → LGSS, disposición transitoria 4.ª, apartado 5; letra a
+- Necesitas al menos 15, dos de ellos en los 15 años anteriores a jubilarte. [preguntas-frecuentes] → Ley 40/2007, art. 3 (LGSS de 1994, arts. 161 y 161 bis.2); LGSS, art. 205.1.b
+- No te pueden exigir haber cobrado la indemnización de un despido: lo dijo el Tribunal Supremo en 2023 (sentencia 974/2023, de 14 de noviembre). [preguntas-frecuentes] → sentencia del Tribunal Supremo 974/2023, de 14-11-2023 (ECLI:ES:TS:2023:4767)
+- Si después trabajaste, no la pierdes mientras todos esos trabajos juntos no pasen de 12 meses (criterio 12/2024 del INSS). [preguntas-frecuentes] → LGSS, disposición transitoria 4.ª, apartado 5; criterio 12/2024
+- Si fuiste fijo discontinuo y ahora estás a jornada completa, esos años cuentan enteros para la antigüedad, también los meses entre campañas (criterio 19/2020 del INSS). [preguntas-frecuentes] → criterio 19/2020; LGSS, art. 215.2
+- Si la cooperativa cotiza por ti en el régimen de autónomos, no puedes pedir la involuntaria, solo la voluntaria (TRLGSS, artículo 318.d). [preguntas-frecuentes] → LGSS, arts. 14 y 318.d
+- Si la ley de hoy te conviene más, te aplican la de hoy. [preguntas-frecuentes] → LGSS, disposición transitoria 4.ª, apartado 5; letra c
+- Si perdiste el trabajo sin quererlo (te despidieron o se te acabó el contrato), puedes adelantarla desde los 61 con 30 años cotizados y seis meses apuntado al paro como demandante de empleo. [preguntas-frecuentes] → Ley 40/2007, art. 3 (LGSS de 1994, arts. 161 y 161 bis.2); LGSS de 1994, art. 208.1.1
+- Si te la niegan por eso, cita la sentencia al reclamar (pregunta 62). [preguntas-frecuentes] → Ley 36/2011, art. 71 (reclamación previa)
+- Si te quedaste sin trabajo antes del 1 de abril de 2013, puede que te toque la ley anterior: 65 años en cualquier caso (pregunta 67). [preguntas-frecuentes] → LGSS, disposición transitoria 4.ª, apartado 5; letra a
+- Tienen que ser años cotizados, seguidos o no (criterio 5/2025 del INSS). [preguntas-frecuentes] → criterio 5/2025, III.2; LGSS, art. 210.2.a

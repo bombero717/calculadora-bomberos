@@ -90,3 +90,6 @@ Cada línea es algo que el usuario (Salvador Martín) ya decidió o dijo. Si una
 
 ## Aprobadas el 2026-12-12
 - **Ilustraciones con caras o con el logo de la web, en WebP (OK del usuario):** el logo de cabecera que sea una ilustración con personas o con el logo de calculatujubilacion.es (p. ej. el del surtidor de gasolineras) va como WebP con transparencia, no como SVG: el calco a SVG desfigura las caras y rompe el texto del logo, y pesa mucho más (gasolineras: WebP 83 KB frente a 480-650 KB comprimido en SVG). Se carga con `<img>` como los logos pesados. Iconos y dibujos sencillos siguen en SVG. El usuario pasa la imagen original (PNG o JPG), sin Illustrator; aquí se quita el fondo azul conectado al borde y los huecos grandes de fondo encerrados, se recorta al dibujo y se guarda a 880 px de ancho, calidad 85.
+
+## Aprobadas el 2026-12-25
+- **Candado de sentencias (OK del usuario: «vale»):** ninguna sentencia va en la web ni en el chat si no está en `docs/sentencias.csv` con su enlace, después de buscarla y leer qué dice. Lo comprueba `comprobar-sentencias.py` antes de cada subida. Origen: un número de sentencia sin comprobar en la ficha de administradores de fincas.

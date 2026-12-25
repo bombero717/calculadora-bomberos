@@ -5,6 +5,8 @@ cd "$(git rev-parse --show-toplevel)" || exit 1
 # Control de calidad (pedido por el usuario el 2026-12-24): texto nuevo con datos, con nombres nuevos o en 5 páginas o más
 # no se sube sin su hoja en docs/control/ (fuente de cada frase, cinco preguntas y revisor aparte).
 python3 control-calidad.py --comprobar || exit 1
+# Sentencias (OK del usuario, 2026-12-25): ninguna en la web ni en el chat si no está en docs/sentencias.csv con su fuente.
+python3 comprobar-sentencias.py || exit 1
 fichas=$(git diff --cached --name-only --diff-filter=AM | grep -E '^jubilacion-[^/]+/index\.html$' | cut -d/ -f1 | sort -u | grep -v -x -E 'jubilacion-(discapacidad|ordinaria|autonomos)')
 # Excepción (autorizada por el usuario el 2026-10-20): discapacidad y ordinaria son páginas de calculadora, no fichas de oficio.
 # Añadida autonomos (autorizada por el usuario el 2026-10-30): calculadora general del RETA, no ficha de oficio.

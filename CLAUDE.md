@@ -11,7 +11,7 @@ El usuario (Salvador Martín, bombero) lo ha pedido con mucho énfasis: **esto s
 4. Decir al usuario en una línea qué se va a hacer hoy.
 
 **Mientras se escribe**
-5. Todo dato legal: citar la línea exacta del archivo del usuario o el artículo comprobado. Si no se puede citar, no se afirma.
+5. Todo dato legal: citar la línea exacta del archivo del usuario o el artículo comprobado. Si no se puede citar, no se afirma. **Sentencias: nunca de memoria.** Se buscan, se lee qué dicen de verdad y se apuntan con su enlace en `docs/sentencias.csv`; el hook (`comprobar-sentencias.py`) no deja subir ninguna que no esté.
 6. Si el archivo se contradice o marca `[SIN FUENTE]`/`[PRÁCTICA]`, no escoger: diseñar la ficha para que valga con la duda.
 7. Antes de decidir un destino de calculadora o cómo resolver algo, abrir la ficha hermana más parecida y copiar su solución.
 8. Una ley puede estar sustituida por otra posterior: preguntarse siempre si el texto del BOE sigue mandando (caso: el «65» de artistas).

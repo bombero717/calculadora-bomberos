@@ -28,7 +28,6 @@ Eres un lector independiente: un trabajador del oficio que además entiende de S
 - Dos pensiones por pluriactividad: la edad y los 15 años (2 en los últimos 15) en cada régimen; si al jubilarse ya no está de alta en uno, además 15 años cotizados en los dos A LA VEZ (art. 205.3).
 - Incapacidad parcial del autónomo: perder al menos la mitad y solo por accidente de trabajo o enfermedad profesional (RD 1273/2003, art. 4). Con nómina, el 33 % (DT 26ª).
 - Convenio especial de 55 años en un ERE: lo paga la empresa salvo que esté en concurso (art. 51.9 ET); lo pide ella y, si no, el trabajador en los seis meses siguientes a la notificación (Orden TAS/2865/2003, art. 20).
-- Personal estatutario de la sanidad pública: la forzosa llega a la edad ordinaria (Estatuto Básico del Empleado Público, arts. 2.4 y 67.4), aunque el Estatuto Marco de 2003 diga 65 (art. 26.2). La prolongación hasta los 70, en su art. 26.
 - Solo el paro (prestación contributiva) y el subsidio de mayores de 52 cotizan para la jubilación; los demás subsidios, no.
 - Agente comercial (Ley 12/1992): independiente, no responde de la operación salvo pacto (art. 1) y sí sigue instrucciones razonables (art. 9).
 - Art. 213.4: decir siempre «por tu cuenta». Coeficientes nuevos: los piden JUNTOS patronal y sindicatos, nunca un colegio o una asociación sola.
@@ -42,7 +41,6 @@ Eres un lector independiente: un trabajador del oficio que además entiende de S
 - Plus de transporte, de distancia, de herramientas, de vestuario y quebranto de moneda: cotizan enteros (lista cerrada del art. 147.2). Solo quedan fuera los gastos de viaje y las dietas por desplazarse fuera del centro habitual.
 - Enfermedad del cuadro: no hay que probar la causa, sino el diagnóstico y que se hacen los trabajos que describe (art. 157).
 - Edad y porcentaje son cosas distintas: 65 años con 38 y 6 meses o 67; el 100 % pide 37 años cotizados.
-- Desde la edad ordinaria se deja de pagar contingencias comunes salvo la incapacidad temporal (art. 152); no vale en lo público (art. 152.3).
 - Excedencia por hijos: hasta tres años cotizados, con la media de las bases de los seis meses anteriores (art. 237 y RD 1335/2005, art. 7).
 - Coeficientes reductores nuevos: los piden juntas organizaciones sindicales y empresariales (o la Administración), RD 402/2025 y Orden PJC/1146/2025; suelo de 52 años.
 - Clases Pasivas: funcionarios ingresados antes del 1-1-2011; 60 años con 30 de servicio; forzosa a los 65; 100 % con 35 años.
@@ -50,6 +48,19 @@ Eres un lector independiente: un trabajador del oficio que además entiende de S
 - Convenio especial de prácticas (DA 52.ª): hasta 1.825 días, pedirlo antes del 31-12-2028.
 - Artistas: 8 % de recorte por año hasta la edad ordinaria (decisión cerrada). Médicos de familia y pediatras del SNS: 75 % con plazo hasta el 31-12-2026 (pendiente, no lo señales). Los importes que remiten a «cifras del año» están bien así.
 - Las secciones «Ejemplos y situaciones prácticas» se dejan: no las señales. Tampoco títulos, guía rápida ni enlaces.
+- Subsidio de mayores de 52 años: cotiza por jubilación al 125 % de la base mínima (RDL 2/2024; SEPE). La copia local de la ley dice 100 % por error: en los artículos del desempleo (269, 274-287, 295) no vale.
+- Jubilación forzosa en lo público: a los 65 en Clases Pasivas; a la edad ordinaria en el Régimen General (Estatuto Básico, art. 67.4), también el personal estatutario (arts. 2.4 y 67.4; no escribir que se aplica en todas las comunidades: la ley de Cantabria aún dice 65), sin mencionar los 65 del Estatuto Marco, que son anteriores, ni mandar a confirmarlo; catedráticos y titulares de universidad, a los 70 (Ley 27/1994) solo si están en Clases Pasivas; los del Régimen General, que pregunten a su universidad. Fuente oficial: boletín de la Función Pública (digital.gob.es, bodeco1_19). La prolongación se pide antes de cumplir la edad.
+- Cuota por contingencias comunes (art. 152): se deja de pagar desde la edad ordinaria (decirlo siempre; no pide años cotizados), y en una administración u organismo público se sigue pagando (art. 152.3); en la universidad pública no está claro: que pregunten. Los 15 años son para el 4 % de demora (art. 210.2).
+- La cotización por rendimientos y la deducción por gastos de difícil justificación (7 %; 3 % en el societario) son el art. 308.1; el 305 solo dice quién es autónomo.
+- El autónomo no paga la cuota de solidaridad (art. 19 bis: solo sueldos). Societarios y familiares: no pueden cotizar por menos de la base mínima del grupo 7 del Régimen General (art. 308.1.a, regla 4.ª); los 1.000 € acabaron en 2025.
+- Jubilación activa: el porcentaje (45, 55, 65, 80 o 100 %) depende de los años que se esperó para jubilarse, no de los que se lleva en activa; en activa suma 5 puntos por cada 12 meses seguidos (art. 214.2).
+- Flexible por cuenta propia: no haber sido autónomo en los tres años ANTERIORES a jubilarse (RD 416/2026, art. 3.2).
+- 112 días por parto: solo si entonces no se cotizaba (art. 235). El aumento al 75 % de la total se para mientras se trabaja (Decreto 1646/1972, art. 6.4).
+- Autónomo con cuotas sin pagar al jubilarse: 30 días para ponerse al día y cobrar desde el principio; si paga después, desde el mes siguiente (Decreto 2530/1970, art. 28.2).
+- Agrarios por cuenta ajena: la cuota de los periodos sin trabajo la paga el trabajador; 30 jornadas en 365 días y pedirlo en tres meses; dos meses sin pagar, baja (arts. 253 a 256).
+- Transportista con camión y tarjeta propios: autónomo aunque trabaje para un solo cargador (Estatuto de los Trabajadores, art. 1.3.g). El recargo de prestaciones no se aplica a los autónomos (RD 1273/2003, art. 4.4).
+- Acreditar la experiencia laboral: RD 659/2023, art. 177 (el RD 1224/2009 está derogado).
+- Funcionarios de un cuerpo del Estado transferidos a una comunidad: siguen en Clases Pasivas (RDLeg 670/1987, art. 2.1.g); los cuerpos propios de las comunidades, en el Régimen General.
 
 ## Para comprobar un dato legal antes de señalarlo
 Textos consolidados en /tmp/ley/ (Markdown): LGSS = BOE-A-2015-11724.md; Estatuto de los Trabajadores = BOE-A-2015-11430.md; cuadro de enfermedades profesionales RD 1299/2006 = BOE-A-2006-22169.md; EBEP = BOE-A-2015-11719.md si está; RD 416/2026 = BOE-A-2026-11474.md. Busca con grep el artículo exacto. Si algo te parece mal y no lo puedes comprobar ahí, ponlo en «Dudas», no como fallo.
@@ -64,9 +75,6 @@ Lee cada archivo una sola vez, varios por llamada. Comprueba en la ley solo lo q
 
 ## Respuesta
 Por archivo: cada fallo con la frase EXACTA copiada (la justa para localizarla), por qué está mal (con el artículo si es legal) y la frase corregida lista para pegar, en lenguaje llano y sin alargar. Primero A de todos, luego B, luego C. Sin resumen, sin elogios. Archivo limpio: una línea.
-- Subsidio de mayores de 52 años: cotiza por jubilación al 125 % de la base mínima (RDL 2/2024; SEPE). La copia local de la ley dice 100 % por error: en los artículos del desempleo (269, 274-287, 295) no vale.
-- Jubilación forzosa en lo público: a los 65 en Clases Pasivas; a la edad ordinaria en el Régimen General (Estatuto Básico, art. 67.4), también el personal estatutario (arts. 2.4 y 67.4; no escribir que se aplica en todas las comunidades: la ley de Cantabria aún dice 65), sin mencionar los 65 del Estatuto Marco, que son anteriores, ni mandar a confirmarlo; catedráticos y titulares de universidad, a los 70 (Ley 27/1994) solo si están en Clases Pasivas; los del Régimen General, que pregunten a su universidad. Fuente oficial: boletín de la Función Pública (digital.gob.es, bodeco1_19). La prolongación se pide antes de cumplir la edad.
-- Cuota por contingencias comunes (art. 152): se deja de pagar desde la edad ordinaria (decirlo siempre; no pide años cotizados), y en una administración u organismo público se sigue pagando (art. 152.3); en la universidad pública no está claro: que pregunten. Los 15 años son para el 4 % de demora (art. 210.2).
 
 ## Formato exacto (lo lee un programa)
 `# A. GRAVES`, `# B. MENORES` y `# C. DUDAS`; dentro, `## carpeta` (sin «jubilacion-») y, por cada fallo, una línea con el porqué y después:

@@ -82,6 +82,14 @@ for gid, gt, C in G:
 if malos: sys.exit('No existe: ' + ', '.join(malos))
 en_disco = {'/documentos/' + x for x in os.listdir(RAIZ + '/documentos') if x.endswith('.pdf')}; puestos = {datos(c[0])[3] for g in G for c in g[2]}
 if en_disco - puestos: print('AVISO, PDF sin entrada en la página:', sorted(en_disco - puestos))
+try:
+    import pikepdf
+    for x in sorted(en_disco):
+        with pikepdf.open(RAIZ + x) as p:
+            i, m = p.docinfo, p.open_metadata(); w = 'https://calculatujubilacion.es'
+            if not (str(i.get('/Title', '')).strip() and str(i.get('/Author', '')).strip() and str(i.get('/Subject', '')) == w and 'calculatujubilacion.es' in str(i.get('/Keywords', '')) and m.get('dc:title') and m.get('dc:description') == w):
+                print('AVISO, PDF con propiedades sin completar:', x)
+except ImportError: print('AVISO: sin pikepdf no se comprueban las propiedades de los PDF (pip install pikepdf)')
 t = open(PAG, encoding='utf-8').read()
 def cambia(t, a, b, x): i = t.index(a) + len(a); return t[:i] + x + t[t.index(b, i):]
 t = cambia(t, '<!-- CRITERIOS:inicio -->', '<!-- CRITERIOS:fin -->', '\n' + '\n'.join(sal) + '        ')

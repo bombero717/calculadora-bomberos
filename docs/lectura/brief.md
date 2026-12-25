@@ -100,6 +100,15 @@ Eres un lector independiente: un trabajador del oficio que además entiende de S
 - Agentes forestales transferidos: pueden seguir en Clases Pasivas si entraron antes de 2011.
 - Frase aprobada para la flexible (una vez por ficha, donde se explica volver con contrato): «Si esperas al menos seis meses desde que te jubilas para volver con contrato, cobras más: te añaden un 25 % de la pensión con jornadas del 55 % al 80 %, o un 15 % si son más cortas» (RD 416/2026, art. 4.2). No vale para el trabajo por cuenta propia ni existe en Clases Pasivas (art. 2): avisarlo en las fichas con lectores de los dos regímenes. Detrás de la frase, no dejar un «25 %» a secas ni un «no vale», «en ese periodo» o «esos meses» sin sujeto. Si el párrafo habla también de la activa, empieza por «Con la flexible».
 - Fijos discontinuos: el 1,5 cuenta también para las campañas de antes de abril de 2025 (art. 247.2, «todo el período»).
+- Mutualidad en vez del RETA (médicos, abogados, arquitectos…): hoy no suma; la Ley 2/2026 (disposición transitoria 47.ª) permite pasarla al RETA, sin vuelta atrás, cuando salga el reglamento; no puede pedirlo quien ya cobre una pensión pública o de la mutualidad (salvo viudedad). Con 52 años cumplidos a 31-12-2026 y jubilándose a la edad ordinaria, cada mes cuenta para el porcentaje, no para los 15 años ni dos veces si coincide con otra cotización; si exige el traspaso lo dirá el reglamento.
+- Plaza y consulta a la vez: dos pensiones si se tiene derecho en los dos regímenes; si solo en uno, las bases del otro se añaden hasta la máxima (art. 49).
+- Personal estatutario: lo jubilan a su edad ordinaria (Estatuto Básico, arts. 2.4 y 67.4); seguir hasta los 70 hay que pedirlo antes y lo autoriza el servicio de salud (Ley 55/2003, art. 26.2). La parcial la nombra el art. 26.4, pero depende de cada servicio de salud.
+- Clases Pasivas solo para cuerpos DEL ESTADO de antes de 2011, no «cualquier cuerpo funcionarial».
+- Coeficiente nuevo: lo piden JUNTOS sindicatos y patronal (en lo público, sindicatos y Administración). No está «abierto a cualquier colectivo» ni lo pide un colegio.
+- Funciones de un grupo superior: el ascenso, tras seis meses en un año u ocho en dos; la diferencia de sueldo, desde el primer día (Estatuto de los Trabajadores, art. 39.2 y 39.3). Salarios: un año para reclamar cada mes (art. 59.2, no 59.1). Fogasa: otro año desde que se reconoce la deuda (art. 33.7).
+- Prácticas de un título: DA 52.ª. Becas sin título y doctorado: Orden ISM/386/2024, disposición adicional 2.ª. Cursos privados: nada.
+- Adaptar el puesto es obligación de la empresa, no del servicio de prevención (Ley 31/1995, art. 25). El RD 783/2001 está derogado: es el RD 1029/2022.
+- El art. 248.3 de la LGSS SÍ existe (RDL 11/2024): la copia local no lo trae. No señalarlo.
 - RD 691/1991 (cómputo recíproco) está en /tmp/ley como BOE-A-1991-10601.
 - No escribir «con tope de 52 años» (se entiende al revés): «sin bajar nunca de los 52 años».
 

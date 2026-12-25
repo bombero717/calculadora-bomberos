@@ -112,6 +112,13 @@ Eres un lector independiente: un trabajador del oficio que además entiende de S
 - RD 691/1991 (cómputo recíproco) está en /tmp/ley como BOE-A-1991-10601.
 - No escribir «con tope de 52 años» (se entiende al revés): «sin bajar nunca de los 52 años».
 
+- Mutualidad en lugar del RETA: solo abogados, procuradores, médicos, arquitectos, aparejadores, químicos, gestores administrativos, ingenieros industriales, ICAI, aeronáuticos y técnicos industriales. NO la tienen: agrónomos, caminos, economistas, veterinarios, graduados sociales, farmacéuticos, trabajadores sociales, ópticos.
+- Notarios y registradores: forzosa a los 70, o a los 72 si lo piden dos meses antes (Ley 29/1983, art. 1). Registradores: Clases Pasivas hasta 2014, RETA desde 2015.
+- Cuerpos de la Seguridad Social (INSS, Tesorería): Régimen General aunque entraran antes de 2011.
+- Despedido a los 55-60: decir desde cuándo («como pronto, a los 61»), no solo «hasta cuatro años antes».
+- Pasada la edad ordinaria no se cotiza por contingencias comunes, tenga o no 15 años cotizados (art. 152).
+- Traslado por tu empresa a un país sin convenio: sigues asimilado al alta (RD 84/1996, art. 36.1.5.º).
+
 ## Para comprobar un dato legal antes de señalarlo
 Textos consolidados en /tmp/ley/ (Markdown): LGSS = BOE-A-2015-11724.md; Estatuto de los Trabajadores = BOE-A-2015-11430.md; cuadro de enfermedades profesionales RD 1299/2006 = BOE-A-2006-22169.md; EBEP = BOE-A-2015-11719.md si está; RD 416/2026 = BOE-A-2026-11474.md. Busca con grep el artículo exacto. Si algo te parece mal y no lo puedes comprobar ahí, ponlo en «Dudas», no como fallo.
 

@@ -2,15 +2,18 @@
 """pagina-criterios.py: rehace la lista de /criterios-inss-jubilacion.html (y su lista para Google).
 Para añadir un criterio: una entrada más en su grupo (el más nuevo, arriba) y ejecutar esto.
 Entrada: (número, fecha, título corto, qué dice, ha cambiado o '', dónde lo explicamos, texto de ese enlace, palabras para el buscador)
-Las sentencias llevan 's' delante del número y el nombre del PDF en SENT."""
+Las sentencias llevan delante del número 's' (Tribunal Supremo) o 'c' (Tribunal Constitucional) y el nombre del PDF en SENT."""
 import html, json, os, re, sys
 RAIZ = os.path.dirname(os.path.abspath(__file__)); PAG = os.path.join(RAIZ, 'criterios-inss-jubilacion.html')
-SENT = {'s304/2024': 'sentencia-ts-304-2024-ineptitud-jubilacion-anticipada.pdf', 's1347/2024': 'sentencia-ts-1347-2024-jubilacion-bomberos-sin-alta.pdf', 's145/2023': 'sentencia-ts-145-2023-jubilacion-anticipada-artistas.pdf'}
+SENT = {'s304/2024': 'sentencia-ts-304-2024-ineptitud-jubilacion-anticipada.pdf', 's1347/2024': 'sentencia-ts-1347-2024-jubilacion-bomberos-sin-alta.pdf', 's145/2023': 'sentencia-ts-145-2023-jubilacion-anticipada-artistas.pdf', 'c91/2019': 'sentencia-tc-91-2019-jubilacion-tiempo-parcial.pdf', 'c155/2021': 'sentencia-tc-155-2021-incapacidad-tiempo-parcial.pdf'}
+TRIB = {'s': 'Sentencia del Tribunal Supremo', 'c': 'Sentencia del Tribunal Constitucional'}
 G = [
-('edad', 'Edad y meses sin cotizar', [
+('edad', 'Edad, meses sin cotizar y tiempo parcial', [
  ('1/2026', '22 de enero de 2026', 'Lagunas de cotización, igual para hombres y mujeres', 'A los asalariados, los meses sin cotizar se les rellenan mejor al calcular la pensión: con el 100 % de la base mínima hasta el mes 60 y con el 80 % del 61 al 84. El INSS lo aplica igual a hombres y a mujeres.', '', '/normativa.html#lagunas', 'Lagunas de cotización', 'huecos paro base reguladora'),
  ('12/2024', '4 de julio de 2024', 'Jubilarse con la ley anterior a 2013', 'Si te quedaste sin trabajo antes del 1 de abril de 2013, puedes jubilarte con la ley anterior, a los 65 años, aunque después hayas trabajado, si entre todo no pasas de 12 meses.', '', '/normativa.html#antes-de-2013', 'Quién puede y qué gana', 'trabajos irrelevantes despido desempleo ere 2022'),
  ('27/2023', '26 de diciembre de 2023', 'Empleadas de hogar: los meses sin cotizar se rellenan', 'En las pensiones que empiezan desde 2024, los meses sin cotizar de las empleadas de hogar se rellenan como a cualquier asalariado. Antes no se hacía.', '', '/jubilacion-empleadas-hogar/#paro-lagunas-y-anos-anteriores-a-2012', 'Empleadas de hogar', 'lagunas limpiadora domestica casa'),
+ ('c155/2021', '13 de septiembre de 2021', 'La incapacidad permanente de quien trabajó a tiempo parcial', 'Al calcular la pensión de incapacidad permanente por enfermedad común, los días que trabajaste a tiempo parcial cuentan enteros. Antes te los reducían según tu jornada, y el Tribunal Constitucional lo anuló, como ya había hecho con la jubilación.', 'no cambió las pensiones que ya eran firmes (las que ya no se podían recurrir).', '/normativa.html#tiempo-parcial', 'Trabajo a tiempo parcial', 'media jornada horas parcialidad invalidez discriminacion mujeres'),
+ ('c91/2019', '3 de julio de 2019', 'La jubilación de quien trabajó a tiempo parcial', 'Al calcular tu pensión de jubilación, los días que trabajaste a media jornada cuentan enteros. Antes te descontaban una parte, y el Tribunal Constitucional lo anuló: era una discriminación que sufrían sobre todo las mujeres. Lo que sí baja la pensión es haber cotizado por un sueldo menor.', 'no cambió las pensiones que ya eran firmes (las que ya no se podían recurrir). Desde octubre de 2023, esos días cuentan enteros también para llegar a los 15 años cotizados.', '/normativa.html#tiempo-parcial', 'Trabajo a tiempo parcial', 'media jornada horas parcialidad discriminacion'),
 ]),
 ('anticipada', 'Jubilación anticipada', [
  ('9/2026', '24 de marzo de 2026', 'Más de 545 días de baja', 'Si has pasado de los 545 días de baja y el INSS aún no ha decidido si te da una incapacidad, puedes pedir la jubilación anticipada sin volver antes al trabajo.', '', '/normativa.html#baja-545-dias', 'Baja de más de 545 días', 'baja medica enfermedad incapacidad temporal asimilada alta'),
@@ -57,18 +60,18 @@ PDF = '<span class="pdf-marca" aria-hidden="true">PDF</span>'
 HOJA = '<svg class="pdf-hoja" width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14.5 1H6a2.5 2.5 0 0 0-2.5 2.5v17A2.5 2.5 0 0 0 6 23h12a2.5 2.5 0 0 0 2.5-2.5V7z" fill="#d9141c"/><path d="M14.5 1v4.5A1.5 1.5 0 0 0 16 7h4.5z" fill="#ffb3b3"/><path d="M12 10.5v7.5M8.7 14.9l3.3 3.3 3.3-3.3" stroke="#fff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg>'
 def nb(s): return html.escape(s, quote=False).replace(' %', '&nbsp;%')
 def datos(n):
-    s = n[0] == 's'; num = n[1:] if s else n
+    s = n[0] in TRIB; num = n[1:] if s else n
     return s, num, ('sentencia-' if s else 'criterio-') + num.replace('/', '-'), '/documentos/' + (SENT[n] if s else f"criterio-gestion-inss-{num.replace('/', '-')}.pdf")
 sal, lista, malos = [], [], []
 for gid, gt, C in G:
     sal.append(f'''        <section id="{gid}" class="grupo scroll-mt-6 bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
             <h2 class="text-2xl font-bold text-slate-900">{gt}</h2>''')
     for n, fecha, tit, dice, ojo, url, enl, pal in C:
-        s, num, id_, pdf = datos(n); nom = ('Sentencia del Tribunal Supremo ' if s else 'Criterio ') + num
+        s, num, id_, pdf = datos(n); nom = (TRIB[n[0]] + ' ' if s else 'Criterio ') + num
         if not os.path.exists(RAIZ + pdf): malos.append(pdf)
         pag, _, anc = url.partition('#'); f = RAIZ + (pag + 'index.html' if pag.endswith('/') else pag)
         if not os.path.exists(f) or (anc and f'id="{anc}"' not in open(f, encoding='utf-8').read()): malos.append(url)
-        lista.append({'@type': 'ListItem', 'position': len(lista) + 1, 'item': {'@type': 'DigitalDocument', 'name': f"{'Sentencia del Tribunal Supremo' if s else 'Criterio de gestión del INSS'} {num}: {tit}", 'description': dice, 'url': f'https://calculatujubilacion.es/criterios-inss-jubilacion.html#{id_}', 'encoding': {'@type': 'MediaObject', 'encodingFormat': 'application/pdf', 'contentUrl': 'https://calculatujubilacion.es' + pdf}}})
+        lista.append({'@type': 'ListItem', 'position': len(lista) + 1, 'item': {'@type': 'DigitalDocument', 'name': f"{TRIB[n[0]] if s else 'Criterio de gestión del INSS'} {num}: {tit}", 'description': dice, 'url': f'https://calculatujubilacion.es/criterios-inss-jubilacion.html#{id_}', 'encoding': {'@type': 'MediaObject', 'encodingFormat': 'application/pdf', 'contentUrl': 'https://calculatujubilacion.es' + pdf}}})
         sal.append(f'''            <article id="{id_}" class="criterio scroll-mt-6 mt-5 border border-slate-200 rounded-xl p-5" data-b="{html.escape(pal)}">
                 <h3 class="text-xl font-bold text-slate-900"><span class="block text-lg text-sky-700">{nom}</span> {nb(tit)}</h3>
                 <p class="text-base text-slate-500 mt-1">{fecha}</p>
@@ -95,5 +98,5 @@ t = open(PAG, encoding='utf-8').read()
 def cambia(t, a, b, x): i = t.index(a) + len(a); return t[:i] + x + t[t.index(b, i):]
 t = cambia(t, '<!-- CRITERIOS:inicio -->', '<!-- CRITERIOS:fin -->', '\n' + '\n'.join(sal) + '        ')
 t = cambia(t, '<script type="application/ld+json" id="lista-criterios">', '</script>', '\n' + json.dumps({'@context': 'https://schema.org', '@type': 'ItemList', 'name': 'Criterios del INSS y sentencias sobre jubilación', 'numberOfItems': len(lista), 'itemListElement': lista}, ensure_ascii=False, indent=1) + '\n    ')
-nc = sum(1 for g in G for c in g[2] if c[0][0] != 's'); t = re.sub(r'(<strong id="cuantos">)[^<]*', rf'\g<1>{nc} criterios y {len(lista) - nc} sentencias', t)
+nc = sum(1 for g in G for c in g[2] if c[0][0] not in TRIB); t = re.sub(r'(<strong id="cuantos">)[^<]*', rf'\g<1>{nc} criterios y {len(lista) - nc} sentencias', t)
 open(PAG, 'w', encoding='utf-8').write(t); print(nc, 'criterios y', len(lista) - nc, 'sentencias')

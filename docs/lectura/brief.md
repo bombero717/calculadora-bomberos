@@ -119,6 +119,13 @@ Eres un lector independiente: un trabajador del oficio que además entiende de S
 - Pasada la edad ordinaria no se cotiza por contingencias comunes, tenga o no 15 años cotizados (art. 152).
 - Traslado por tu empresa a un país sin convenio: sigues asimilado al alta (RD 84/1996, art. 36.1.5.º).
 
+- Quien perdió el trabajo antes del 1-4-2013 (y desde entonces no ha trabajado más de 12 meses en total) puede jubilarse con la ley anterior: 65 años, y desde los 61 si fue sin quererlo y con 30 años cotizados (DT 4.ª.5; criterio INSS 12/2024). Está en `/normativa.html#antes-de-2013`: no hace falta ponerlo en cada ficha.
+- Socio trabajador de cooperativa en el Régimen General: la involuntaria vale si la Asamblea General acuerda el cese por la mala situación económica, sin indemnización (Tribunal Supremo 974/2023). Si la cooperativa eligió autónomos, no hay involuntaria.
+- Para el 4 % de demora, los años de retraso tienen que ser cotizados (art. 210.2.a); para la jubilación activa basta con que pase el año (criterio INSS 5/2025). Si la activa se interrumpe, se pierden las subidas de 5 puntos.
+- Demandar por despido: 20 días hábiles, hoy en el art. 59.4 del Estatuto de los Trabajadores (no 59.3).
+- Fijo discontinuo: no puede pedir la parcial con relevo desde ese contrato (art. 215.2: a tiempo completo); los años de fijo discontinuo sí cuentan enteros para los seis de antigüedad (criterio 19/2020).
+- El Servicio Social de la Mujer cuenta igual que la mili (criterio 3/2020 y arts. 207, 208 y 215).
+
 ## Para comprobar un dato legal antes de señalarlo
 Textos consolidados en /tmp/ley/ (Markdown): LGSS = BOE-A-2015-11724.md; Estatuto de los Trabajadores = BOE-A-2015-11430.md; cuadro de enfermedades profesionales RD 1299/2006 = BOE-A-2006-22169.md; EBEP = BOE-A-2015-11719.md si está; RD 416/2026 = BOE-A-2026-11474.md. Busca con grep el artículo exacto. Si algo te parece mal y no lo puedes comprobar ahí, ponlo en «Dudas», no como fallo.
 
@@ -138,3 +145,19 @@ Por archivo: cada fallo con la frase EXACTA copiada (la justa para localizarla),
 BUSCAR: «frase exacta tal como sale en el archivo, en una sola línea»
 PONER: «frase corregida» (o `(nada)` si se quita)
 FUENTE: artículo leído y sus palabras clave, o «redacción» si no hay ningún dato. Sin fuente no se puede subir.
+
+- TRADE: «al menos el 75 %» de los ingresos de un solo cliente, sin empleados y sin local abierto al público (Ley 20/2007, art. 11). No escribir «más del 75 %».
+- Desistimiento del empresario en la alta dirección: no abre la involuntaria; la lista del art. 207.1.d es cerrada. La jubilación del dueño sí es causa si el dueño es una persona, no si es una sociedad.
+- Patentes: no entran en la regla de los autores (art. 249 quater.1.b), que es de obras literarias, artísticas o científicas.
+- Indemnización por cese: no cotiza hasta la cuantía obligatoria que fija la ley; lo que se pacta por encima, sí (art. 147.2.c).
+- Jubilación forzosa por convenio: desde los 68 años, o a la edad ordinaria en actividades con menos de un 20 % de mujeres; siempre con derecho al 100 % (disposición adicional 10.ª del Estatuto).
+- Seguro médico, guardería y tickets de comida: cotizan como salario en especie; no son «exentos».
+- Riesgo durante el embarazo: el derecho está en el art. 186 y el 100 % en el 187.3.
+- Al jubilado que fue autónomo no se le manda sin más a la flexible: es para volver con contrato a tiempo parcial. Por su cuenta, el límite del salario mínimo (art. 213.4) o la activa.
+- El complemento por hijos se cobra aparte del tope de la pensión máxima (art. 60).
+- La regla de los 68 años de la jubilación por convenio es para los convenios firmados desde el 1-1-2022; en los anteriores, la cláusula puede valer hasta tres años después de acabar su vigencia inicial (disposición transitoria 9.ª del Estatuto).
+- Deuda de cuotas al jubilarse: los 30 días para pagar sin perder dinero son para quien ya tiene los 15 años sin contar lo que debe (Decreto 2530/1970, art. 28.2).
+- Cesar como consejero no es causa de la involuntaria (art. 207.1.d), aunque se cotice como asimilado (art. 136.2.c).
+- Jubilación activa con el 75 % por tener un empleado: no vale si lo contrata una sociedad (Tribunal Supremo 842/2021) o una comunidad de bienes (119/2022).
+- Programas de ordenador propios: son obra de autor (Ley de Propiedad Intelectual, art. 10.1.i), pero no hay criterio del INSS; decirlo así.
+- En oficios sobre todo de autónomos, el coeficiente lo piden también las asociaciones de autónomos junto a sindicatos y patronal (art. 206.2).

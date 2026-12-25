@@ -53,7 +53,7 @@ G = [
  ('s145/2023', '21 de febrero de 2023', 'Artistas que se adelantan: el 8 % por año', 'Muestra cómo hizo el INSS la cuenta a una artista que se jubiló antes de su edad: un 8 % por año, y el año empezado contó entero.', '', '/artistas/normativa.html#como-se-aplica', 'Cómo se aplica el 8 %', 'reduccion anticipada actriz'),
 ]),
 ]
-AZ = 'text-blue-700 hover:text-blue-900 underline underline-offset-2'
+HOJA = '<svg class="w-6 h-6 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M12 11v6"/><path d="M9 14.5l3 3 3-3"/></svg>'
 def nb(s): return html.escape(s, quote=False).replace(' %', '&nbsp;%')
 def datos(n):
     s = n[0] == 's'; num = n[1:] if s else n
@@ -74,7 +74,7 @@ for gid, gt, C in G:
                 <p class="text-lg text-slate-600 leading-7 mt-3">{nb(dice)}</p>''' + (f'''
                 <p class="text-lg text-slate-600 leading-7 mt-3"><strong class="text-amber-800">Ojo:</strong> {nb(ojo)}</p>''' if ojo else '') + f'''
                 <div class="mt-4 flex flex-wrap gap-3">
-                    <a href="{pdf}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-4 py-2 rounded-lg bg-slate-900 text-white text-lg font-semibold hover:bg-slate-700">{'Sentencia' if s else 'Criterio'} {num} (PDF)</a>
+                    <a href="{pdf}" target="_blank" rel="noopener noreferrer" class="btn-pdf inline-flex items-center gap-2 px-4 py-2 rounded-lg text-white text-lg font-semibold">{HOJA}{'Sentencia' if s else 'Criterio'} {num} (PDF)</a>
                     <a href="{url}" class="inline-flex items-center px-4 py-2 rounded-lg bg-white text-slate-900 border border-slate-300 hover:bg-slate-100 text-lg font-semibold" aria-label="Ver la explicación: {html.escape(enl)}">Ver la explicación</a>
                 </div>
             </article>''')

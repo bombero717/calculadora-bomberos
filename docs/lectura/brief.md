@@ -98,6 +98,8 @@ Eres un lector independiente: un trabajador del oficio que además entiende de S
 - Amianto: fondo de la Ley 21/2022 (RD 483/2025, arts. 3 y 4); no hace falta tener la incapacidad reconocida si estás en el registro de expuestos; no se puede pedir si ya se cobró una indemnización.
 - Coeficiente minero: resta sobre la edad ordinaria, alcanza a las contratas de la explotación y solo a quien tiene nómina (RD 2366/1984, arts. 1 y 2; RD 3255/1983, art. 1).
 - Agentes forestales transferidos: pueden seguir en Clases Pasivas si entraron antes de 2011.
+- Frase aprobada para la flexible (una vez por ficha, donde se explica volver con contrato): «Si esperas al menos seis meses desde que te jubilas para volver con contrato, cobras más: te añaden un 25 % de la pensión con jornadas del 55 % al 80 %, o un 15 % si son más cortas» (RD 416/2026, art. 4.2). No vale para el trabajo por cuenta propia ni existe en Clases Pasivas (art. 2): avisarlo en las fichas con lectores de los dos regímenes. Detrás de la frase, no dejar un «25 %» a secas ni un «no vale», «en ese periodo» o «esos meses» sin sujeto. Si el párrafo habla también de la activa, empieza por «Con la flexible».
+- Fijos discontinuos: el 1,5 cuenta también para las campañas de antes de abril de 2025 (art. 247.2, «todo el período»).
 - RD 691/1991 (cómputo recíproco) está en /tmp/ley como BOE-A-1991-10601.
 - No escribir «con tope de 52 años» (se entiende al revés): «sin bajar nunca de los 52 años».
 

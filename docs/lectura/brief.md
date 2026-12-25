@@ -69,6 +69,19 @@ Eres un lector independiente: un trabajador del oficio que además entiende de S
 - Docentes de cuerpos estatales (maestros, secundaria) ingresados antes de 2011: Clases Pasivas, aunque trabajen para una comunidad.
 - Agresión como atentado (Código Penal, art. 550): solo en la sanidad y la enseñanza públicas.
 - Correos es una sociedad mercantil estatal: no es organismo público (Ley 40/2015, art. 84.1.c), así que sí se deja de cotizar por contingencias comunes desde la edad ordinaria. El CSIC sí es organismo público (agencia estatal): se sigue pagando (art. 152.3). La Ley 14/2011 no pone edad de jubilación propia a los científicos: la del Estatuto Básico.
+- «Ingresos netos» en el art. 213.4 está bien (STS de 10-7-2025): no señalarlo.
+- Libros y derechos de autor con la pensión entera (art. 249 quater.1.b): si la jubilación fue anticipada, solo desde la edad ordinaria (art. 249 quater.4). Las charlas sueltas valen solo si tienen que ver con la obra propia (criterio 15/2023).
+- Jubilación por discapacidad (65 % y 45 %): además de los 15 años, hay que estar de alta o en situación asimilada al jubilarse (LGSS, arts. 165.1 y 205.3; RD 1851/2009, art. 6). No confundir con la anticipada voluntaria, que no lo pide.
+- Cuotas sin ingresar: se reclaman hasta cuatro años atrás (art. 24); el año del art. 59 del Estatuto de los Trabajadores es para el salario no pagado.
+- Becas y doctorado (Orden ISM/386/2024, disposición adicional 2.ª): convenio de hasta 1.825 días para becas de programas sin título y otro, también de 1.825, para la investigación de doctorado anterior al 4-2-2006.
+- Profesor asociado (LOSU, art. 79 y DA 12.ª): contrato indefinido; con otro empleo por cuenta ajena, una sola pensión con las bases sumadas (art. 209.5); en Clases Pasivas no se le da de alta. Clases Pasivas: ni 112 días por parto, ni mili, ni flexible, ni art. 213.4.
+- Clases Pasivas, incapacidad: la acuerda la administración y la pensión la reconoce el INSS; trabajando en algo distinto se cobra el 75 % (más de 20 años de servicio) o el 55 % (art. 33.4).
+- Residentes (MIR, EIR…): no pueden tener otra actividad profesional (RD 1146/2006, art. 4.2.a); guardias, según el RD 951/2026 desde el 1-9-2027.
+- Universidad pública y cuota desde la edad ordinaria: buscado el 25-12-2026 sin respuesta expresa. La Ley 40/2015 (art. 2.3) no llama Administración Pública a la universidad, pero el Supremo la trata como tal en otras exenciones (STS 1029/2019). Se deja «pregunta a tu servicio de personal».
+- Catedráticos y titulares en Clases Pasivas: forzosa a los 70 sin prórroga (Ley 27/1994), así que al jubilarse no cumplen el «un año después de la edad» del art. 33.2; no decirles que basta con esperar a los 66.
+- Involuntaria (art. 207): decir también que es como mucho cuatro años antes (61 o 63) si se habla de alguien de 58 o 60. Que acabe una contrata no basta «por sí solo»: si la empresa despide por causas objetivas, sí vale.
+- El 1,5 es solo del contrato fijo discontinuo (art. 247.2), no de los temporales sueltos.
+- No escribir «con tope de 52 años» (se entiende al revés): «sin bajar nunca de los 52 años».
 
 ## Para comprobar un dato legal antes de señalarlo
 Textos consolidados en /tmp/ley/ (Markdown): LGSS = BOE-A-2015-11724.md; Estatuto de los Trabajadores = BOE-A-2015-11430.md; cuadro de enfermedades profesionales RD 1299/2006 = BOE-A-2006-22169.md; EBEP = BOE-A-2015-11719.md si está; RD 416/2026 = BOE-A-2026-11474.md. Busca con grep el artículo exacto. Si algo te parece mal y no lo puedes comprobar ahí, ponlo en «Dudas», no como fallo.

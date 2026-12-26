@@ -33,6 +33,7 @@ Todo texto nuevo pasa cinco filtros antes de subirse. No los hace el usuario, lo
 - **Legalidad:** leer hoy el artículo, mirar si una ley posterior lo cambió y a quién se aplica y a quién no.
 - **Calidad:** no mezclar casos distintos (mili, voluntario y militar profesional son tres), no chocar con otra página, no repartir una frase por muchas fichas sin enseñársela antes al usuario.
 - **Empatía:** quien lo lee sabe si va con él, qué gana, qué tiene que hacer y cuándo.
+**Vale para todo lo que pida, no solo para la web** (usuario, 2026-12-26: «sea para la web o para lo que sea no quiero cosas inventadas»): respuestas para Quora, redes, comentarios, correos o lo que sea. Se da pensado y comprobado a la primera, sin nada inventado, y releído como lo leería alguien de la calle antes de enseñárselo. Lo que no se sepa, se dice.
 Cómo: `python3 control-calidad.py --hoja TEMA` crea la hoja en `docs/control/`; se rellena, un revisor aparte que no ha visto cómo se escribió da el veredicto, y el hook no deja subir si falta algo. La hoja es pública: nada confidencial en ella.
 
 **Antes de terminar**

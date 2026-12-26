@@ -3,6 +3,7 @@
 Cada línea es algo que el usuario (Salvador Martín) ya decidió o dijo. Si una conversación quiere cambiar una, primero se lee aquí y se le pregunta solo si hay un hecho nuevo. Fecha entre paréntesis.
 
 ## Reglas de fondo
+- **Nada inventado y todo pensado, también fuera de la web (2026-12-26, orden del usuario):** «cada vez que te pido algo, dámelo pensando, no me lo des inventándote, sea para la web o para lo que sea». Quora, redes, comentarios o correos se comprueban y se releen antes de dárselos, igual que una ficha. Lo que no se sepa, se dice.
 - **Nada inventado** (2026-11-03). En una ficha solo entra: lo que dice el archivo del usuario, lo que dice la ley comprobada en BOE/Seguridad Social con su artículo, y plazos y porcentajes legales estables. Nunca ejemplos con cifras, casos de un trabajador ficticio ni relleno.
 - **Nunca inventar normas por mucha lógica que parezcan** (2026-11-17): ir a la literalidad de la ley. Pero un BOE desfasado no manda sobre la edad ordinaria vigente: hay que saber si otra norma lo ha sustituido.
 - **Sin cifras que caducan** (pensión máxima, base máxima, MEI, importes anuales): se explica el mecanismo y se enlaza a `/normativa.html`. Un importe verificado puede ir con «a fecha de …» y su norma. Excepción autorizada: 150.000 € en `jubilacion-directivos-ceos`.

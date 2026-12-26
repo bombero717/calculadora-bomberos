@@ -45,7 +45,10 @@ Cómo: `python3 control-calidad.py --hoja TEMA` crea la hoja en `docs/control/`;
 12. Aprobado = subir (push), sin retener. Abrir la URL real tras desplegar.
 13. Si hay ficha nueva con preguntas: darle el enlace https://asistente.calculatujubilacion.es/admin/embeddings (pone su clave, pulsa «Generar» y pasa `vectores-chat.json`); luego `python3 chat-integrar.py vectores-chat.json`. El código del chat (worker) no se rehace: solo se toca con una razón de peso, de una en una y con pruebas.
 14. Mensaje corto en español: enlace, una línea con datos añadidos y su fuente, y lo que él deba decidir. Sin tablas ni informes.
-15. Guardar en puntos de control, no «al cerrar» (una conversación puede durar días): tras cada tarea terminada y siempre que el usuario diga «guarda» o «cierro», actualizar `docs/estado.md` y subirlo. Las decisiones nuevas se le proponen y solo entran en `docs/decisiones.md` con su OK (ver `docs/que-se-guarda.md`); hasta entonces van a «Por confirmar» en `estado.md`.
+15. **Una ventana, una tarea.** Al terminarla: guardar, dejar en `estado.md` solo lo pendiente (dos páginas como máximo), pasar lo hecho a `historial.md` y decirle al usuario «cierra esta ventana y abre otra con /web». Las decisiones nuevas solo entran en `decisiones.md` con su OK.
+16. **No llegar nunca a la compresión.** Si la tarea se alarga, parar en un punto seguro, guardar y avisar antes de seguir. Si aparece un resumen automático, no continuar: guardar y avisar.
+17. **Un fallo que encuentra el usuario** se corrige, se busca en toda la web y, si se puede, se añade al verificador. Si afecta a muchas fichas, se le pregunta antes de cambiarlas.
+18. **Modelo (orden del usuario, 2026-12-26).** Al empezar cada tarea, y si cambia a mitad, decirle qué modelo le conviene y si ya está en él. Opus: fichas, leyes, revisiones, calculadoras, normas y todo texto que se publique. Sonnet: lo mecánico ya decidido (integrar vectores, recortar logos, cambios iguales ya aprobados, guardar y subir).
 
 **Cuando el usuario diga «¿no era X?»**: releer la fuente y `docs/decisiones.md` antes de contestar.
 

@@ -3,7 +3,7 @@
 Actualizado: 26-12-2026. Máximo dos páginas (el control de subida avisa). Lo hecho va a `historial.md`; allí se busca, no se lee entero. Reglas, en `CLAUDE.md` y `decisiones.md`.
 
 ## Qué toca
-1. **Pulidores de Suelos: publicada el 26-12-2026.** Falta que el usuario pase `vectores-chat.json` (28 preguntas, `nb633`). **Siguiente ficha: Controladores de Calidad Industrial**, cuando pase el archivo.
+1. **Siguiente ficha: Controladores de Calidad Industrial**, cuando el usuario pase el archivo. (Pulidores de Suelos, terminada el 26-12-2026, con su chat.)
 2. **Lectura de fichas por tandas de 15** (método en `docs/lectura/README.md`; leídas, en `leidas.txt`): 13 tandas publicadas, quedan 256 fichas. Parada por el usuario hasta que se renueve la cuota (martes 29-12); lo de esta semana, para fichas nuevas y logos.
 
 ## Espera respuesta del usuario
@@ -14,7 +14,7 @@ Actualizado: 26-12-2026. Máximo dos páginas (el control de subida avisa). Lo h
 - **Search Console:** falta que exporte la lista de las 121 páginas «rastreadas, sin indexar».
 - **Logos:** a 30-11, 52 fichas con icono genérico (lista en `historial.md`); se cambian cuando él traiga el dibujo. Pendientes también siete dibujos de cabecera (23-12).
 - **Idea sin decidir:** apuntar en Cloudflare cada pregunta del chat y la respuesta que dio.
-- **Silicosis leve (sentencia del Supremo 542/2026, de 16 de junio):** ya está en Pulidores de Suelos. Proponerle llevarla a canteros, marmolistas, soladores, albañiles y demás oficios con sílice.
+- **Silicosis leve (sentencia del Supremo 542/2026, de 16 de junio):** ya está en Pulidores de Suelos. Propuesta el 26-12-2026 para canteros, marmolistas, soladores y albañiles; falta su respuesta.
 
 ## Con fecha
 - **CAMBIO A 2027: PUBLICADO el 24-12-2026.** Queda para la tarea programada del 4-1-2027 (partir de main; la rama `enero-2027` es vieja):

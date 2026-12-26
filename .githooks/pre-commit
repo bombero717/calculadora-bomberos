@@ -7,6 +7,9 @@ cd "$(git rev-parse --show-toplevel)" || exit 1
 python3 control-calidad.py --comprobar || exit 1
 # Sentencias (OK del usuario, 2026-12-25): ninguna en la web ni en el chat si no está en docs/sentencias.csv con su fuente.
 python3 comprobar-sentencias.py || exit 1
+# estado.md, dos páginas como máximo (OK del usuario, 2026-12-26): solo avisa, no bloquea.
+largo=$(python3 -c "print(len(open('docs/estado.md', encoding='utf-8').read()))" 2>/dev/null || echo 0)
+[ "$largo" -gt 8000 ] && echo "⚠ docs/estado.md pasa de dos páginas ($largo letras; tope, 8000): deja solo lo pendiente y pasa lo hecho a docs/historial.md."
 fichas=$(git diff --cached --name-only --diff-filter=AM | grep -E '^jubilacion-[^/]+/index\.html$' | cut -d/ -f1 | sort -u | grep -v -x -E 'jubilacion-(discapacidad|ordinaria|autonomos)')
 # Excepción (autorizada por el usuario el 2026-10-20): discapacidad y ordinaria son páginas de calculadora, no fichas de oficio.
 # Añadida autonomos (autorizada por el usuario el 2026-10-30): calculadora general del RETA, no ficha de oficio.

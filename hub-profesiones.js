@@ -1546,6 +1546,15 @@ const HUB_PROFESIONES = [
     "alias": "parquetista, instalador de parquet, instaladora de parquet, instaladores de parquet, instalador de suelos de madera, instalador de suelos laminados, instalador de tarima, instalador de tarima flotante, colocador de parquet, colocador de tarima, montador de parquet, entarimador, acuchillador, acuchillador de suelos, acuchilladores de parquet, barnizador de suelos"
   },
   {
+    "nombre": "Pulidores de Suelos",
+    "slug": "pulidores-suelos",
+    "propia": false,
+    "categoria": "Construcción y Reformas",
+    "color": "orange",
+    "cotizacion": "Mixto",
+    "alias": "pulidor de suelos, pulidora de suelos, pulidor, pulidora, pulidor de terrazo, pulidor de mármol, pulidor de hormigón, pulidor de pavimentos, abrillantador, abrillantadora, abrillantador de suelos, abrillantador de terrazo, cristalizador, cristalizadora, cristalizador de suelos, cristalizador de pavimentos, vitrificador de suelos, diamantador, decapador de suelos"
+  },
+  {
     "nombre": "Persianistas",
     "slug": "persianistas",
     "propia": false,

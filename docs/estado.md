@@ -3,17 +3,18 @@
 Actualizado: 26-12-2026. Máximo dos páginas (el control de subida avisa). Lo hecho va a `historial.md`; allí se busca, no se lee entero. Reglas, en `CLAUDE.md` y `decisiones.md`.
 
 ## Qué toca
-1. **Siguiente ficha: Pulidores de Suelos**, cuando el usuario pase el archivo. Quiere que salga bien sin que él encuentre los fallos: inicio que cuente también la anticipada y la parcial, sin repetir un tema en varios apartados y con los códigos explicados.
+1. **Pulidores de Suelos: publicada el 26-12-2026.** Falta que el usuario pase `vectores-chat.json` (28 preguntas, `nb633`). **Siguiente ficha: Controladores de Calidad Industrial**, cuando pase el archivo.
 2. **Lectura de fichas por tandas de 15** (método en `docs/lectura/README.md`; leídas, en `leidas.txt`): 13 tandas publicadas, quedan 256 fichas. Parada por el usuario hasta que se renueve la cuota (martes 29-12); lo de esta semana, para fichas nuevas y logos.
 
 ## Espera respuesta del usuario
-- **«Jefe»:** programa que lleve los pasos de cada ficha y no deje subir sin dos revisores distintos (uno, los datos en la ley; otro, el examen). Se probaría con Pulidores de Suelos y, si no evita que él encuentre fallos, se quita.
+- **«Jefe»:** programa que lleve los pasos de cada ficha y no deje subir sin dos revisores distintos (uno, los datos en la ley; otro, el examen). No se probó con Pulidores de Suelos (allí un solo revisor hizo el examen y comprobó la ley).
 - **Examen:** un lector que solo recibe el texto de la página contesta seis preguntas como un trabajador de 58 años (están en `historial.md`, «Prueba del examen»). Probado en cuatro fichas: útil para calidad y empatía, no ve errores legales.
 - **Fallos que encontró el examen, sin corregir:** ventanas, envasadores y frigoristas no dicen al principio que se puede salir antes ni cuánto se pierde. Detalle, en el mismo sitio.
 - **Recuadro de la calculadora:** 187 fichas dicen aún «entre los 65 y los 67». Preguntarle antes de cambiarlas.
 - **Search Console:** falta que exporte la lista de las 121 páginas «rastreadas, sin indexar».
 - **Logos:** a 30-11, 52 fichas con icono genérico (lista en `historial.md`); se cambian cuando él traiga el dibujo. Pendientes también siete dibujos de cabecera (23-12).
 - **Idea sin decidir:** apuntar en Cloudflare cada pregunta del chat y la respuesta que dio.
+- **Silicosis leve (sentencia del Supremo 542/2026, de 16 de junio):** ya está en Pulidores de Suelos. Proponerle llevarla a canteros, marmolistas, soladores, albañiles y demás oficios con sílice.
 
 ## Con fecha
 - **CAMBIO A 2027: PUBLICADO el 24-12-2026.** Queda para la tarea programada del 4-1-2027 (partir de main; la rama `enero-2027` es vieja):

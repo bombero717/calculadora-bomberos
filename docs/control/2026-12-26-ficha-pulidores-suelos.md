@@ -1,0 +1,137 @@
+# Control de calidad: ficha-pulidores-suelos
+
+La web y esta hoja son públicas: aquí no se escribe nada contado en confianza.
+
+- **REALIDAD.** ¿De dónde sale cada dato? ¿Algo es solo suposición mía o de una persona? → Del archivo de investigación del oficio y de la ley leída en el BOE. Los porcentajes de sílice, del INSST; los convenios, de su publicación en el BOE. Lo que en el archivo iba sin fuente solo se usa como aviso condicional (metros pagados como dietas, dos convenios posibles).
+- **AUTENTICIDAD.** ¿Hay algún detalle contado en confianza, un nombre, un caso o un ejemplo inventado? → No hay casos contados en confianza ni ejemplos inventados. La embaladora de pizarra es la de una sentencia pública.
+- **LEGALIDAD.** ¿He leído hoy el artículo? ¿Lo ha cambiado una ley posterior? ¿A quién se aplica y a quién no? → Artículos leídos el 26-12-2026 en el texto consolidado. RD 1539/2003, RD 371/2023, RD 402/2025 y Decreto 1646/1972, según el archivo del oficio y lo ya comprobado en docs/lectura/brief.md. Los códigos de enfermedades del archivo estaban equivocados: se ponen los del cuadro. Fuera: Clases Pasivas, activa al 100 % por tener un empleado, hernia y artrosis como enfermedades del cuadro, patentes.
+- **CALIDAD.** ¿Mezcla casos distintos? ¿Choca con otra página de la web? ¿Sobra algo? → Texto propio en un 90 % (lo repetido es la pregunta aprobada de los militares). Base reguladora y recortes mes a mes se enlazan a normativa. No choca con soladores, parquetistas ni marmolistas, que la enlazan.
+- **EMPATÍA.** Quien lo lee, ¿sabe si va con él, qué gana, qué tiene que hacer y cuándo? → El pulidor ve al principio a qué edad sale y cómo salir antes; sabe que la lista nombra su trabajo, qué papeles guardar del polvo, que una silicosis leve puede darle la incapacidad total y qué puede hacer con la máquina y los clientes al dejarlo.
+
+- **REVISOR APARTE** (no ha visto cómo se escribió; veredicto y fecha) → 26-12-2026: «se puede publicar con cambios (13: 3 graves y 10 menores)», aplicados los 13.
+
+## Nombres que la web no había usado nunca
+- Pulidores de Suelos → nombre de la ficha
+- Seguridad Social e INSST → organismos citados como fuente
+
+## Frases nuevas con datos y su fuente
+Vale una línea por página («PÁGINA: carpeta → fuente») si todas salen del mismo sitio.
+- Es una de las categorías más grandes: 42 profesiones, 19 de empleado (peones, encofradores, andamistas, operadores de grúa, asfaltadores, operarios de conservación de carreteras y de vía, canteros, marmolistas, artilleros, sondistas, peones de perforación, operadores de tuneladora, entre otros) y 23 mixtas (albañiles, ferrallistas, electricistas, fontaneros, pintores, carpinteros, instaladores y otros oficios que pueden ser de plantilla o de cuenta propia). [categoria-construccion-reformas] → recuento de las fichas de la web
+- Obra gruesa, acabados e instalaciones: albañiles, fontaneros, electricistas y más. 42 profesiones, cada una con su ficha y su calculadora. [categoria-construccion-reformas] → recuento de las fichas de la web
+- Todas las profesiones de esta categoría (42) [categoria-construccion-reformas] → recuento de las fichas de la web
+- Las 478 profesiones por orden alfabético, con filtros. [index] → recuento de las fichas de la web
+- calculadoras específicas · 452 [index] → recuento de las fichas de la web
+- 15, y dos de ellos dentro de los 15 últimos (art. 205.1.b). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: LGSS, art. 205.1.b
+- A cambio, no pagas cuota: con hasta tres altas y tres bajas al año se pagan solo los días de alta, y desde la cuarta, el mes entero (Real Decreto 84/1996, art. 46). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: Real Decreto 84/1996, art. 46
+- Al autónomo que cierra porque se queda sin obras no le vale esta salida (art. 318.d). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: LGSS, art. 318.d
+- Apurar los dos años sale muy caro: con menos de 38 años y 6 meses cotizados, si esperas solo tres meses más, el recorte baja del 21 % al 12,57 %. [jubilacion-pulidores-suelos] → LGSS, art. 208.2, tabla (24 meses, 21,00; 21 meses, 12,57)
+- Aunque se aprobara, nadie podría jubilarse con menos de 52 años (art. 206.6). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: LGSS, art. 206.6
+- BOE de 23 de mayo de 2013, art. 17: qué pasa contigo si cambia la contrata. [jubilacion-pulidores-suelos] → I Convenio sectorial de limpieza, BOE de 23-5-2013, art. 17
+- Bursitis de rodilla (2C0101). [jubilacion-pulidores-suelos] → RD 1299/2006, 2C0101
+- Cada día de alta vale un día entero, por pocas horas que trabajes (art. 247.1). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: LGSS, art. 247.1
+- Cobras la pensión entera y no pagas cuota (art. 213.4). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: LGSS, art. 213.4
+- Como la artrosis no está en la lista, lo normal es que vaya como enfermedad común, y ahí sí piden años cotizados: desde los 31 años de edad, una cuarta parte del tiempo pasado desde que cumpliste 20, y nunca menos de cinco. [jubilacion-pulidores-suelos] → LGSS, art. 195.3.b
+- Con 15 años en cada régimen puedes tener dos pensiones, si al jubilarte sigues de alta en los dos; si ya dejaste uno, esos 15 años tienen que haber coincidido en el tiempo (art. 205.3). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: LGSS, art. 205.3
+- Con 15 cobras el 50 % de la base reguladora, y con 37, el 100 % (art. 210.1 y disposición transitoria 9.ª). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: LGSS, art. 210.1
+- Con 38 años y 6 meses cotizados te jubilas a los 65; si no llegas, cuando los reúnas o, como tarde, a los 67. [jubilacion-pulidores-suelos] → LGSS, art. 205.1.a
+- Con cuatro años de espera, el 80 %. [jubilacion-pulidores-suelos] → LGSS, art. 214.2
+- Con derecho solo en uno, lo que cotizaste a la vez en el otro te sube la base, hasta la máxima (art. 49). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: LGSS, art. 49
+- Con el 45 % por una enfermedad de la lista de esa rebaja, desde los 56 años, también de autónomo, si has trabajado 15 años teniéndola ya y al menos cinco de ellos con ese grado (Real Decreto 1851/2009). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: Real Decreto 1851/2009
+- Con el 65 %, la edad baja tres meses por cada año trabajado en nómina con ese grado, o seis si necesitas ayuda de otra persona (Real Decreto 1539/2003). [jubilacion-pulidores-suelos] → ley, según el archivo del oficio y brief.md: Real Decreto 1539/2003
+- Con ella puedes trabajar en otra cosa y cobrar el sueldo y la pensión, por ejemplo en un almacén o vendiendo maquinaria y productos (art. 198.1). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: LGSS, art. 198.1
+- Con las mismas máquinas puedes estar en dos convenios distintos: el de la construcción, si tu empresa hace pavimentos y reformas, o el de limpieza de edificios, si es una empresa de limpieza. [jubilacion-pulidores-suelos] → archivo del oficio, apartado 2 (sin fuente: por eso se manda a preguntar en la empresa)
+- Con una discapacidad del 65 %, o del 45 % por algunas enfermedades, se sale antes y sin recorte. [jubilacion-pulidores-suelos] → LGSS, art. 206 bis; RD 1539/2003 y RD 1851/2009
+- Convenio estatal de limpieza de edificios y locales [jubilacion-pulidores-suelos] → I Convenio sectorial de limpieza, BOE de 23-5-2013, art. 17
+- Cuidado si te pagan el complemento que la sube hasta la mínima: lo que ganes cuenta como ingreso y puedes perderlo ese año (art. 59). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: LGSS, art. 59
+- Daños por vibración en la mano y el brazo (2B0101 y 2B0201). [jubilacion-pulidores-suelos] → RD 1299/2006, 2B0101 y 2B0201
+- De autónomo también, pero tienes que probar que estabas trabajando: guarda el parte de urgencias, el presupuesto firmado y los mensajes con el cliente (Real Decreto 1273/2003, art. 3). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: Real Decreto 1273/2003, art. 3
+- De autónomo, pasados 60 días la cuota la paga la mutua (art. 309.2). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: LGSS, art. 309.2
+- Dermatitis (5A0129) y asma (4I0330). [jubilacion-pulidores-suelos] → RD 1299/2006, 5A0129 y 4I0330
+- Desde los 55 años puede subir al 75 % mientras no trabajes (art. 196.2 y Decreto 1646/1972, art. 6). [jubilacion-pulidores-suelos] → ley, según el archivo del oficio y brief.md: LGSS, art. 196.2; Decreto 1646/1972, art. 6
+- Desde tu edad de jubilación puedes trabajar entre un 25 % y un 75 % menos y cobrar esa parte de la pensión, sin que tengan que contratar a nadie (art. 215.1). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: LGSS, art. 215.1
+- El 75 % de tu base desde el día siguiente a la baja, como accidente de trabajo (art. 173.1). [jubilacion-pulidores-suelos] → LGSS, art. 173.1; RD 1273/2003
+- El Tribunal Supremo se la reconoció el 16 de junio de 2026 (sentencia 542/2026) a una embaladora de pizarra que aún respiraba bien y estaba en paro: con silicosis no se puede seguir respirando sílice, y en su oficio era inevitable. [jubilacion-pulidores-suelos] → STS 542/2026, de 16-6-2026 (rec. 4192/2024), resumen de Iberley; docs/sentencias.csv
+- El autónomo cotiza por lo que gana en el año, ya descontados los gastos, como discos, productos o furgoneta (art. 308.1). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: LGSS, art. 308.1
+- El oficio no tiene rebaja de edad (coeficiente reductor), pero no siempre hay que esperar a los 67. [jubilacion-pulidores-suelos] → LGSS, arts. 205.1.a, 207, 208 y 215
+- El polvo de sílice cuenta como cancerígeno y la empresa tiene que evitarlo o aspirarlo donde sale (Real Decreto 665/1997, art. 5). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: Real Decreto 665/1997, art. 5
+- En esos mismos dos casos serían los 61 o, como tarde, los 63. [jubilacion-pulidores-suelos] → LGSS, arts. 205.1.a y 207.1.a
+- Es la jubilación flexible (Real Decreto 416/2026, arts. 3 y 4). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: Real Decreto 416/2026, arts. 3 y 4
+- Hace falta estar en nómina a jornada completa, tener 33 años cotizados y llevar seis en la empresa, que debe contratar a otra persona, fija y a jornada completa (art. 215.2). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: LGSS, art. 215.2
+- La baja dura como mucho 545 días; después el INSS decide si te queda una incapacidad, y en esa espera ya no se cotiza (art. 174.2). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: LGSS, art. 174.2
+- La baja no te deja hueco: se sigue cotizando (art. 144.4). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: LGSS, art. 144.4
+- La baja se paga al 75 % desde el día siguiente y, si te queda una incapacidad, no te piden años cotizados (arts. 173.1 y 195.1). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: LGSS, arts. 173.1 y 195.1
+- La empresa tiene que conservar tu historial médico cuarenta años desde que dejas de estar expuesto a la sílice (Real Decreto 665/1997, art. 9.3): pide una copia al irte. [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: Real Decreto 665/1997, art. 9.3
+- La incapacidad total paga el 55 % de tu base reguladora, que se calcula con lo que cotizabas en los últimos años. [jubilacion-pulidores-suelos] → LGSS, arts. 196.2 y 197.1; Decreto 2530/1970, art. 38
+- La incapacidad total: cuenta lo que ya no puedes hacer, no el nombre de la lesión (art. 194). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: LGSS, art. 194
+- La pensión, ya recortada, tiene que quedar por encima de la mínima que te tocaría a los 65 años (art. 208.1.c). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: LGSS, art. 208.1.c
+- La silicosis puede salir cuando ya no estás de alta, y aun así puedes pedir la incapacidad (Real Decreto 84/1996, art. 36.1.9.º). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: Real Decreto 84/1996, art. 36.1.9.º
+- Las dos están en la lista oficial de enfermedades profesionales (Real Decreto 1299/2006), que nombra el «pulido de rocas silíceas», como el granito, con los códigos 4A0102 y 6R0102. [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: Real Decreto 1299/2006
+- Lo que choca con la pensión es trabajar (art. 213.1). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: LGSS, art. 213.1
+- Lo que cobras por metro pulido cotiza entero, igual que el plus por pulir de noche un banco o un centro comercial (art. 147.1). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: LGSS, art. 147.1
+- Lo tienen que pedir juntos los sindicatos y la patronal y, para los autónomos, también sus asociaciones, con datos de bajas e incapacidades (Real Decreto 402/2025). [jubilacion-pulidores-suelos] → ley, según el archivo del oficio y brief.md: Real Decreto 402/2025
+- Los cuatro años cuestan entre un 24 % y un 30 % (art. 207). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: LGSS, art. 207
+- Los dos son para siempre. [jubilacion-pulidores-suelos] → LGSS, arts. 208.2 y 210
+- Luego sube cinco puntos por cada año seguido que trabajes (art. 214.2). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: LGSS, art. 214.2
+- Metros, convenio y cuota: de ahí sale tu pensión [jubilacion-pulidores-suelos] → título del apartado
+- Mientras tanto dejas de pagar la mayor parte de la cuota (arts. 152 y 311). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: LGSS, arts. 152 y 311
+- Mientras trabajes, el aumento del 55 % al 75 % se para. [jubilacion-pulidores-suelos] → Decreto 1646/1972, art. 6; Decreto 2530/1970, art. 38
+- No cuentan para la jubilación las horas extra ni las dietas y el kilometraje que no pasan del límite exento de Hacienda (art. 147.2). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: LGSS, art. 147.2
+- No del todo: se miran al menos los 25 últimos años, y todos los meses pesan igual. [jubilacion-pulidores-suelos] → LGSS, disposiciones transitorias 4.ª y 40.ª
+- No nombra tu oficio, pero vale para cualquier trabajo con un ruido medio de 80 decibelios o más en la jornada. [jubilacion-pulidores-suelos] → RD 1299/2006, grupo 2A
+- No sube la pensión ni cuenta para los 38 años y 6 meses. [jubilacion-pulidores-suelos] → LGSS, arts. 207.1.c y 208.1.b («a estos exclusivos efectos»)
+- No, si el contrato es de entre el 33 % y el 80 % de una jornada completa: cobras el sueldo y la pensión baja en la misma parte que trabajes. [jubilacion-pulidores-suelos] → RD 416/2026, arts. 3.1 y 4.1
+- Orden de 15 de abril de 1969, art. 11.2: qué profesión se tiene en cuenta. [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: Orden de 15 de abril de 1969, art. 11.2
+- Paga un 20 % más de salario base por los trabajos excepcionalmente penosos, tóxicos o peligrosos, o un 10 % si ocupan media jornada o menos, y ese plus cotiza. [jubilacion-pulidores-suelos] → BOE de 23-9-2023, VII Convenio General de la Construcción, art. 62; cotiza, LGSS, art. 147.1
+- Para ganar más está la jubilación activa, que solo pueden pedir quienes se jubilan al menos un año después de su edad (art. 214.1). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: LGSS, art. 214.1
+- Para seguir en tu empresa, pídelo por escrito en los diez días naturales desde que te notifican la incapacidad; ella tiene tres meses para adaptarte el puesto o darte otro, si puede (Estatuto de los Trabajadores, art. 49.1.n). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: Estatuto de los Trabajadores, art. 49.1.n
+- Pasa a llamarse jubilación y cobras lo mismo (art. 200.4). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: LGSS, art. 200.4
+- Pero al autónomo no le suben la pensión al 75 % mientras tenga un negocio a su nombre (Decreto 2530/1970, art. 38). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: Decreto 2530/1970, art. 38
+- Pero el contratado tiene tres ventajas: le rellenan en parte los meses sin cotizar (art. 209.1.b), puede adelantar la jubilación si lo despiden (art. 207) y puede jubilarse en parte antes de su edad (art. 215.2). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: LGSS, art. 209.1.b; LGSS, art. 207; LGSS, art. 215.2
+- Por cada año completo te dan un 4 % más de pensión o un pago único; con dos años completos o más, también una mezcla de los dos (art. 210.2 y Real Decreto 371/2023). [jubilacion-pulidores-suelos] → ley, según el archivo del oficio y brief.md: LGSS, art. 210.2; Real Decreto 371/2023
+- Por los dos años completos pierdes entre un 13 % y un 21 % de la pensión, según lo que tengas cotizado; por uno, entre un 4,75 % y un 5,50 % (mes a mes). [jubilacion-pulidores-suelos] → LGSS, art. 208.2, tabla
+- Porque hace falta un real decreto para cada oficio, y el de pulidor no lo tiene (art. 206). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: LGSS, art. 206
+- Serían los 63 si a los 65 vas a tener 38 años y 6 meses cotizados; si no, como tarde, los 65. [jubilacion-pulidores-suelos] → LGSS, arts. 205.1.a y 208.1.a
+- Primero se aplica el porcentaje por tus años, que con menos de 37 no llega al 100 %. [jubilacion-pulidores-suelos] → LGSS, art. 210.1 y disposición transitoria 9.ª
+- Puedes venderla, alquilarla o contratar a quien la maneje y ocuparte tú de los clientes y los presupuestos (art. 198.1). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: LGSS, art. 198.1
+- Que te falten cuatro años o menos, 33 cotizados y seis meses seguidos apuntado al paro justo antes de pedirla. [jubilacion-pulidores-suelos] → LGSS, art. 207.1
+- Real Decreto 1299/2006: los códigos 2C0101, 2F0201, 2B0101, 2B0201, 4A0102 y 6R0102 nombran el pulido o las pulidoras. [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: Real Decreto 1299/2006
+- Real Decreto 665/1997: medidas contra los agentes cancerígenos e historial médico guardado cuarenta años. [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: Real Decreto 665/1997
+- Real Decreto Legislativo 8/2015: jubilación, incapacidad, cotización y autónomos. [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: Real Decreto Legislativo 8/2015
+- Revisado en diciembre de 2026 · Fuentes: BOE, Seguridad Social e INSST [jubilacion-pulidores-suelos] → fecha de la revisión
+- Según el Instituto Nacional de Seguridad y Salud en el Trabajo, el mármol puede tener hasta un 5 %, el granito hasta un 30 % y los aglomerados de cuarzo, entre un 70 % y un 90 %. [jubilacion-pulidores-suelos] → INSST, BASEQUIM 005, anexo 2
+- Si el contrato es fijo discontinuo, cada día de alta vale día y medio, sin pasar de los días que tiene el año (art. 247.2). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: LGSS, art. 247.2
+- Si enfermas por esa falta, te paga de su bolsillo entre un 30 % y un 50 % más en la baja y en la pensión (art. 164). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: LGSS, art. 164
+- Si eres autónomo y has cotizado siempre por la base mínima, puede que no te dejen adelantarla. [jubilacion-pulidores-suelos] → LGSS, art. 208.1.c
+- Si esperas de uno a tres, cobras el 75 % con un trabajador fijo contratado a tu nombre, no por una sociedad: tiene que llevar 18 meses contigo, o ser nuevo y no haber trabajado para ti en los dos años anteriores (art. 214.3). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: LGSS, art. 214.3
+- Si falta dinero, denúncialo a la Inspección de Trabajo: a la empresa se le pueden reclamar las cuotas de los cuatro últimos años (art. 24). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: LGSS, art. 24
+- Si has seguido cotizando en otro trabajo, pide que te calculen también la jubilación: puedes quedarte con la más alta de las dos (art. 163.1). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: LGSS, art. 163.1
+- Si la contrata donde trabajas pasa a otra empresa, la nueva tiene que quedarse contigo y respetar los derechos que tenías, si llevas en ella al menos los cuatro últimos meses (convenio estatal de limpieza de edificios y locales, art. 17). [jubilacion-pulidores-suelos] → I Convenio sectorial de limpieza, BOE de 23-5-2013, art. 17
+- Si la mutua lo niega, pide al INSS que decida en cuanto tengas un parte de baja: se llama determinación de contingencia (Real Decreto 1430/2009, art. 6). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: Real Decreto 1430/2009, art. 6
+- Si llevas tú el negocio y entregas, reparas y buscas clientes, ya es trabajo por tu cuenta y vale el tope del salario mínimo (art. 213.4). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: LGSS, art. 213.4
+- Si me voy antes y no llego a 37 años cotizados, ¿me recortan dos veces? [jubilacion-pulidores-suelos] → pregunta
+- Si no alcanza la mínima de ese año y tienes pocos ingresos más, puedes pedir un complemento que la acerca a ella (art. 59). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: LGSS, art. 59
+- Si pagas más tarde, la cobras desde el mes siguiente al pago (Decreto 2530/1970, art. 28.2). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: Decreto 2530/1970, art. 28.2
+- Si te dio el tirón trabajando en nómina, se presume accidente de trabajo (art. 156.3); de autónomo, te toca demostrarlo (Real Decreto 1273/2003, art. 3). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: LGSS, art. 156.3; Real Decreto 1273/2003, art. 3
+- Si te queda una incapacidad total por accidente de trabajo o enfermedad profesional, te corresponde además una indemnización (VII Convenio General, arts. 62 y 69). [jubilacion-pulidores-suelos] → BOE de 23-9-2023, VII Convenio General de la Construcción, arts. 62 y 69
+- Si tu enfermedad está en la lista y haces ese trabajo, no tienes que demostrar que la culpa es del oficio, tampoco de autónomo (arts. 157 y 316.2). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: LGSS, arts. 157 y 316.2
+- Si vuelves a tu puesto de pulidor adaptado, la pensión se para mientras tanto (art. 174.5). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: LGSS, art. 174.5
+- Si ya reúnes los años sin contar los que debes, la Seguridad Social te da 30 días naturales para pagar y cobras la pensión desde el principio. [jubilacion-pulidores-suelos] → Decreto 2530/1970, art. 28.2
+- Sin empleados, el 45 % por un año, el 55 % por dos y el 65 % por tres. [jubilacion-pulidores-suelos] → LGSS, art. 214.2
+- Sobre lo que salga va el recorte por adelantarla (art. 210). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: LGSS, art. 210
+- Solo afecta a quien cobra el complemento que sube la pensión hasta la mínima, porque ese dinero cuenta como ingreso del año (art. 59). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: LGSS, art. 59
+- Solo para llegar a los años que piden para adelantarla: los 35 de la voluntaria y los 33 de la de despido y de la parcial. [jubilacion-pulidores-suelos] → LGSS, arts. 207.1.c, 208.1.b y 215.2.a
+- Solo se rellenan los seis que siguen a agotar el cese de actividad, que es el paro del autónomo (art. 322). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: LGSS, art. 322
+- Sordera por ruido (grupo 2A). [jubilacion-pulidores-suelos] → RD 1299/2006, grupo 2A
+- Suma lo que duró, hasta un año (arts. 207.1.c, 208.1.b y 215.2.a). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: LGSS, arts. 207.1.c, 208.1.b y 215.2.a
+- Sí, cobras el sueldo y la pensión, porque son tareas distintas (art. 198.1). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: LGSS, art. 198.1
+- Sí, pero primero tienes que ponerte al día (art. 47). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: LGSS, art. 47
+- También haber cobrado la indemnización o haberla reclamado en el juzgado (art. 207.1). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: LGSS, art. 207.1
+- Traspasarla no es trabajar (art. 213.1). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: LGSS, art. 213.1
+- Una quinta parte de esos años tiene que ser de los diez últimos (art. 195.3). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: LGSS, art. 195.3
+- VII Convenio General del sector (BOE de 23 de septiembre de 2023), arts. 62 y 69: plus e indemnización. [jubilacion-pulidores-suelos] → BOE de 23-9-2023, VII Convenio General de la Construcción, arts. 62 y 69
+- Vale igual para autónomos y para asalariados (Ley General de la Seguridad Social, art. 208; los artículos que van sin nombre son de esta ley). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: LGSS, art. 208
+- Y se fija en lo que hacías en los doce meses antes de la baja (Orden de 15 de abril de 1969, art. 11.2). [jubilacion-pulidores-suelos] → BOE, leído el 26-12-2026: Orden de 15 de abril de 1969, art. 11.2
+- Y se puede salir antes cobrando menos para siempre: hasta dos años si lo decides tú, con 35 cotizados, y hasta cuatro si estás en nómina y te despiden por causas objetivas o por cierre, con 33. [jubilacion-pulidores-suelos] → LGSS, arts. 207 y 208
+- ¿Qué pasa con la incapacidad cuando cumplo 67? [jubilacion-pulidores-suelos] → pregunta
+- 478 Profesiones de la A a la Z - Calculadora de Jubilación [profesiones-a-z] → recuento de las fichas de la web
+- Las 478 profesiones de la web: busca la tuya por letra o filtra por coeficiente reductor o por cómo se cotiza. [profesiones-a-z] → recuento de las fichas de la web

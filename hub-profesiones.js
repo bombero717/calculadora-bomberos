@@ -1537,6 +1537,15 @@ const HUB_PROFESIONES = [
     "alias": "toldero, toldera, instalador de toldos, instaladora de toldos, montador de toldos, montadora de toldos, instalador de pérgolas, montador de pérgolas, instalador de pérgolas bioclimáticas, instalador de lonas, confeccionista de toldos, operario de toldos"
   },
   {
+    "nombre": "Parquetistas",
+    "slug": "parquetistas",
+    "propia": false,
+    "categoria": "Construcción y Reformas",
+    "color": "orange",
+    "cotizacion": "Mixto",
+    "alias": "parquetista, instalador de parquet, instaladora de parquet, instaladores de parquet, instalador de suelos de madera, instalador de suelos laminados, instalador de tarima, instalador de tarima flotante, colocador de parquet, colocador de tarima, montador de parquet, entarimador, acuchillador, acuchillador de suelos, acuchilladores de parquet, barnizador de suelos"
+  },
+  {
     "nombre": "Persianistas",
     "slug": "persianistas",
     "propia": false,

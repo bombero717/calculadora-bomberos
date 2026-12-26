@@ -1,0 +1,141 @@
+# Control de calidad: ficha-parquetistas
+
+La web y esta hoja son públicas: aquí no se escribe nada contado en confianza.
+
+- **REALIDAD.** ¿De dónde sale cada dato? ¿Algo es solo suposición mía o de una persona? → Del archivo de investigación del oficio y de la ley leída en el BOE. Lo que en el archivo iba sin fuente solo se usa para describir el trabajo (arrodillado, cobro por metro). El convenio de la madera de Madrid, del boletín oficial de la Comunidad de 1-8-2026.
+- **AUTENTICIDAD.** ¿Hay algún detalle contado en confianza, un nombre, un caso o un ejemplo inventado? → No hay casos contados en confianza ni ejemplos inventados.
+- **LEGALIDAD.** ¿He leído hoy el artículo? ¿Lo ha cambiado una ley posterior? ¿A quién se aplica y a quién no? → Artículos leídos el 26-12-2026. Los códigos de enfermedades del archivo estaban equivocados: se ponen los del cuadro. Se separa nómina y autónomo. Fuera: artrosis de rodilla, hernia y lumbalgia como enfermedades del cuadro, activa al 100 % por tener un empleado, lagunas rellenas en autónomos, importes de la demora y Clases Pasivas.
+- **CALIDAD.** ¿Mezcla casos distintos? ¿Choca con otra página de la web? ¿Sobra algo? → Texto propio en un 99 %. Lagunas, base reguladora y anticipada se resumen y enlazan a normativa. Enlazada con soladores, carpinteros, montadores de muebles e instaladores de cocinas.
+- **EMPATÍA.** Quien lo lee, ¿sabe si va con él, qué gana, qué tiene que hacer y cuándo? → El parquetista sabe que la lista nombra su oficio, cómo pedir que se lo reconozcan, qué papeles guardar del polvo, qué pasa si la rodilla no le deja trabajar y cuándo puede dejarlo.
+
+- **REVISOR APARTE** (no ha visto cómo se escribió; veredicto y fecha) → 26-12-2026: «se puede publicar con cambios (25)», aplicados tras leer cada artículo.
+
+## Nombres que la web no había usado nunca
+- Parquetistas → nombre de la ficha
+
+## Frases nuevas con datos y su fuente
+Vale una línea por página («PÁGINA: carpeta → fuente») si todas salen del mismo sitio.
+- Es una de las categorías más grandes: 41 profesiones, 19 de empleado (peones, encofradores, andamistas, operadores de grúa, asfaltadores, operarios de conservación de carreteras y de vía, canteros, marmolistas, artilleros, sondistas, peones de perforación, operadores de tuneladora, entre otros) y 22 mixtas (albañiles, ferrallistas, electricistas, fontaneros, pintores, carpinteros, instaladores y otros oficios que pueden ser de plantilla o de cuenta propia). [categoria-construccion-reformas] → recuento de las fichas de la web
+- Obra gruesa, acabados e instalaciones: albañiles, fontaneros, electricistas y más. 41 profesiones, cada una con su ficha y su calculadora. [categoria-construccion-reformas] → recuento de las fichas de la web
+- Todas las profesiones de esta categoría (41) [categoria-construccion-reformas] → recuento de las fichas de la web
+- Las 477 profesiones por orden alfabético, con filtros. [index] → recuento de las fichas de la web
+- calculadoras específicas · 451 [index] → recuento de las fichas de la web
+- 15 años cotizados, dos de ellos dentro de los 15 últimos (art. 205.1.b). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 205.1.b
+- Además, si te queda una incapacidad, no te piden años cotizados (art. 195.1). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 195.1
+- Al autónomo se le pide haber perdido la mitad, y solo si viene del trabajo (Real Decreto 1273/2003, art. 4.2). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: Real Decreto 1273/2003, art. 4.2
+- Boletín de 1 de agosto de 2026, art. 40: tres o cuatro mensualidades al jubilarte, y tres si te dan la incapacidad total o absoluta. [jubilacion-parquetistas] → Boletín Oficial de la Comunidad de Madrid, 1-8-2026, art. 40
+- Bursitis crónica de rodilla 2C0101 [jubilacion-parquetistas] → BOE, leído el 26-12-2026: Real Decreto 1299/2006, 2C0101
+- Cambia de nombre y pasa a llamarse jubilación, con la misma cantidad (art. 200.4). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 200.4
+- Con 15 años cobras la mitad de la base reguladora y con 37, el 100 %. [jubilacion-parquetistas] → BOE, leído el 26-12-2026: Ley General de la Seguridad Social, art. 210.1 y disposición transitoria 9.ª (37 años desde 2027)
+- Con contrato fijo discontinuo vale día y medio, sin pasar de los días del año (art. 247.2). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 247.2
+- Con ella puedes ganarte la vida en algo que no sea poner suelos: encargado de tienda, venta de tarimas, mediciones o presupuestos (art. 198.1). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 198.1
+- Con tu edad ya cumplida es más fácil: reduces la jornada entre un 25 % y un 75 % y no tienen que contratar a nadie (art. 215.1). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 215.1
+- Con un 45 % o más por una enfermedad de la lista oficial, desde los 56 años, también de autónomo, si has cotizado 15 con ella y en cinco ya tenías ese grado (Real Decreto 1851/2009). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: Real Decreto 1851/2009
+- Con un 65 % o más, se restan tres meses por cada año trabajado así en nómina, y seis si necesitas a otra persona para valerte (Real Decreto 1539/2003). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: Real Decreto 1539/2003
+- Con un trabajador fijo contratado por ti, el 75 % de la pensión, si te jubilaste entre uno y tres años después de tu edad (art. 214.3). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 214.3
+- Convenio de la madera de la Comunidad de Madrid [jubilacion-parquetistas] → título de la fuente
+- Cáncer de la cavidad nasal 6L0109 [jubilacion-parquetistas] → BOE, leído el 26-12-2026: Real Decreto 1299/2006, 6L0109
+- Decreto 2530/1970, art. 35: suma de los años de autónomo y los de nómina. [jubilacion-parquetistas] → BOE, leído el 26-12-2026: Decreto 2530/1970, art. 35
+- Desde los 55 años puede pasar al 75 %, si no trabajas (art. 196.2). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 196.2
+- Desde los 55 años puede subir al 75 %, mientras no trabajes (art. 196.2). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 196.2
+- El 55 % de tu base reguladora cada mes. [jubilacion-parquetistas] → BOE, leído el 26-12-2026: Decreto 2530/1970, art. 38, y Ley General de la Seguridad Social, art. 196.2
+- El 75 % de tu base desde el día siguiente a la baja (Real Decreto 1273/2003). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: Real Decreto 1273/2003
+- El autónomo cotiza según lo que gana en el año, ya restados los gastos (art. 308.1). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 308.1
+- El cuadro de enfermedades profesionales (Real Decreto 1299/2006) va lesión por lesión y pone ejemplos de oficios. [jubilacion-parquetistas] → BOE, leído el 26-12-2026: Real Decreto 1299/2006
+- El de la madera de la Comunidad de Madrid, que nombra a los instaladores de suelos de madera, paga tres mensualidades del salario de convenio, con diez años en la empresa, a quien se jubila a su edad o recibe la incapacidad total o absoluta. [jubilacion-parquetistas] → Boletín Oficial de la Comunidad de Madrid, 1-8-2026, arts. 2, 14 y 40
+- El polvo de las maderas duras, como el roble o el haya, está entre los agentes que provocan cáncer (Real Decreto 665/1997, anexos I y III). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: Real Decreto 665/1997
+- En el régimen de autónomos (RETA), según tus ganancias del año sin contar los gastos (art. 308.1). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 308.1
+- En la lista hay más que te pueden tocar aunque no te nombre: el asma por barnices o por acabar madera (4I0309 y 4I0315), la dermatitis por colas y barnices (5A0109), la sordera por sierras y cepilladoras (2A0116) y las lesiones de mano y brazo por la vibración de las pulidoras (2B0101 y 2B0201). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: Real Decreto 1299/2006, esos códigos
+- En nómina, el destajo y las primas por metros cotizan enteros (art. 147.1). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 147.1
+- En una enfermedad se mira el trabajo que hacías en los doce meses antes de la baja (Orden de 15 de abril de 1969, art. 11.2): si te pasas a la tienda antes de pedirla, pueden valorarte como vendedor. [jubilacion-parquetistas] → BOE, leído el 26-12-2026: Orden de 15 de abril de 1969, art. 11.2
+- Enfermedades por isocianatos 1Q0102 [jubilacion-parquetistas] → BOE, leído el 26-12-2026: Real Decreto 1299/2006, 1Q0102
+- Es la ley de todos los artículos que van sin nombre. [jubilacion-parquetistas] → aclaración de cómo se cita
+- Es la parcial con relevo: hasta tres años antes de tu edad, con 33 cotizados y seis en la empresa, que contrata a otra persona fija (art. 215.2). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 215.2
+- Es una pensión del 55 % de la base reguladora, la cantidad con la que se hacen las cuentas. [jubilacion-parquetistas] → BOE, leído el 26-12-2026: Ley General de la Seguridad Social, art. 196.2
+- Ese trabajador tiene que llevar 18 meses contigo o ser nuevo y no haber trabajado para ti en los dos años anteriores. [jubilacion-parquetistas] → BOE, leído el 26-12-2026: Ley General de la Seguridad Social, art. 214.3
+- Eso es lo que se valora: qué tareas de tu oficio ya no puedes hacer (art. 194). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 194
+- Esto último, si la pensión te la da el Régimen General, el de los trabajadores en nómina: si tienes ahí 15 años, dos de ellos en los 15 últimos, o si no llegas a los 15 en ninguno y es donde más has cotizado. [jubilacion-parquetistas] → BOE, leído el 26-12-2026: Decreto 2530/1970, art. 35.Dos
+- Hay dos excepciones: si también tienes bursitis o el menisco roto, que sí están, o si un golpe en la obra te empeora la artrosis que ya tenías, que puede ser accidente de trabajo (art. 156.2.f), también de autónomo (Real Decreto 1273/2003, art. 3.2.d). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 156.2.f; Real Decreto 1273/2003, art. 3.2.d
+- Hay dos formas de irte antes de tu edad, y las dos te bajan la pensión para siempre (cuánto). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: Ley General de la Seguridad Social, arts. 207 y 208
+- Hay que llevar los seis últimos meses apuntado al paro y, si fue un despido, haber cobrado la indemnización o haber ido al juzgado (art. 207.1). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 207.1
+- He puesto suelos casi siempre cotizando por la mínima, ¿qué pensión me espera? [jubilacion-parquetistas] → pregunta
+- La Seguridad Social hace dos cuentas y se queda con la mejor: los últimos 25 años, o unos meses más quitando los peores (las dos cuentas). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: Ley General de la Seguridad Social, disposiciones transitorias 4.ª y 40.ª
+- La base depende de la causa: en la enfermedad común es la media de lo cotizado en los ocho últimos años, y baja si has cotizado poco (art. 197.1); en la profesional o el accidente, lo que ganabas en nómina o, de autónomo, la base por la que cotizabas entonces (Real Decreto 1273/2003, art. 7). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 197.1; Real Decreto 1273/2003, art. 7
+- La edad solo baja con un real decreto para cada oficio (art. 206). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 206
+- La empresa no puede dejar que respires, de media en la jornada, más de 2 miligramos por metro cúbico de aire; si lijas maderas mezcladas, cuenta todo el polvo. [jubilacion-parquetistas] → BOE, leído el 26-12-2026: Real Decreto 665/1997, anexo III y nota 9
+- Lo cotizado se conserva y se suma (Decreto 2530/1970, art. 35). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: Decreto 2530/1970, art. 35
+- Lo tienen que pedir juntos los sindicatos y la patronal y, para los autónomos, también sus asociaciones, con datos de bajas e incapacidades del oficio, y aprobarlo el Gobierno (art. 206 y Real Decreto 402/2025). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 206; Real Decreto 402/2025
+- Los meses sin cotizar cuentan como cero en la media, salvo los seis que siguen a agotar el cese de actividad, el paro del autónomo (art. 322). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 322
+- Mira tu convenio antes de jubilarte, porque puede darte dinero. [jubilacion-parquetistas] → Boletín Oficial de la Comunidad de Madrid, 1-8-2026, art. 40
+- Nervio de la pierna comprimido 2F0401 [jubilacion-parquetistas] → BOE, leído el 26-12-2026: Real Decreto 1299/2006, 2F0401
+- No aumenta la pensión ni ayuda a llegar a los 38 años y 6 meses. [jubilacion-parquetistas] → BOE, leído el 26-12-2026: Ley General de la Seguridad Social, arts. 207.1.c, 208.1.b y 215.2.a («a los exclusivos efectos»)
+- No hay coeficiente reductor para el oficio, así que tu edad es la de todos: los 65 si llegas con 38 años y 6 meses cotizados y, si no, algo más tarde, hasta los 67. [jubilacion-parquetistas] → BOE, leído el 26-12-2026: Ley General de la Seguridad Social, art. 205.1.a y 206; Real Decreto 402/2025
+- Ojo con el orden: con la edad cumplida y derecho a jubilarte ya no dan la incapacidad por enfermedad común (art. 195.1). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 195.1
+- Para las lesiones está la incapacidad permanente, y te interesa que te la den por enfermedad profesional: así no hacen falta años cotizados (art. 195.1). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 195.1
+- Para trabajar sin ese tope está la jubilación activa, para quien se jubiló al menos un año después de su edad (art. 214.1). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 214.1
+- Por horas, cada día que estás de alta vale un día entero (art. 247.1). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 247.1
+- Por tu cuenta, con el tope del salario mínimo al año (art. 213.4), porque medir también es trabajar. [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 213.4
+- Primero, el porcentaje por años: con menos de 37 no llegas al 100 % de la base reguladora (art. 210.1). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 210.1
+- Profesional, si viene de años en cuclillas: el código 2G0101 nombra a los instaladores de suelos de madera. [jubilacion-parquetistas] → BOE, leído el 26-12-2026: Real Decreto 1299/2006, 2G0101
+- Puedes acabar con dos pensiones si llegas a los 15 años en cada régimen y sigues de alta en los dos al pedirlas; si ya dejaste uno, hacen falta 15 años cotizando en los dos a la vez (art. 205.3). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 205.3
+- Puedes darte de alta y de baja hasta tres veces al año pagando solo los días de alta; a partir de la cuarta se paga el mes entero (Real Decreto 84/1996, art. 46). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: Real Decreto 84/1996, art. 46
+- Que te falten dos años o menos para tu edad, 35 cotizados, dos de ellos en los 15 últimos, y que la pensión te quede por encima de la mínima (art. 208.1). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 208.1
+- Qué ganas si te dan la razón: la baja se paga al 75 % desde el día siguiente, y no desde el cuarto día como en la enfermedad común (art. 173.1). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 173.1
+- Real Decreto 1299/2006: los cinco códigos que nombran el parquet son 2C0101, 2G0101, 2F0401, 1Q0102 y 6L0109. [jubilacion-parquetistas] → BOE, leído el 26-12-2026: Real Decreto 1299/2006
+- Real Decreto 1430/2009, art. 6: cómo pedírselo al INSS. [jubilacion-parquetistas] → BOE, leído el 26-12-2026: Real Decreto 1430/2009, art. 6
+- Real Decreto 665/1997: límite del polvo de madera dura, revisiones médicas e historial guardado 40 años. [jubilacion-parquetistas] → BOE, leído el 26-12-2026: Real Decreto 665/1997
+- Se llama determinación de contingencia y se pide desde el día en que tienes el parte de baja (Real Decreto 1430/2009, art. 6). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: Real Decreto 1430/2009, art. 6
+- Se suma a los 35 que pide la voluntaria, a los 33 de la de despido y a los 33 de la parcial con relevo (arts. 208.1.b, 207.1.c y 215.2.a). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: arts. 208.1.b, 207.1.c y 215.2.a
+- Si al final no llegas a la pensión mínima y apenas tienes otros ingresos, hay un complemento para acercarte a ella (art. 59). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 59
+- Si el desgaste ha llegado poco a poco, tienes que probar que la única causa es el trabajo (art. 156.2.e). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 156.2.e
+- Si enfermas o te lesionas por esa falta, tiene que pagarte entre un 30 % y un 50 % más en la baja y en la pensión que te quede, de su bolsillo (art. 164). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 164
+- Si eres autónomo, para llegar a ese 75 % tampoco puedes tener una tienda o un taller a tu nombre (Decreto 2530/1970, art. 38). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: Decreto 2530/1970, art. 38
+- Si es por despido, dos años cuestan del 15 % al 12 %, y cuatro, del 30 % al 24 % (art. 207.2). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 207.2
+- Si es por enfermedad común, piden 1.800 días cotizados en los diez últimos años (art. 195.2). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 195.2
+- Si esperaste entre uno y cuatro, cobras del 45 % al 80 %, y sube cinco puntos por cada año seguido que trabajes (art. 214.2). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 214.2
+- Si estás en nómina y faltaban medidas de seguridad, la empresa paga además entre un 30 % y un 50 % más (art. 164). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 164
+- Si has seguido cotizando en otro trabajo, puedes pedir que calculen tu jubilación y quedarte con la pensión más alta de las dos (art. 163.1). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 163.1
+- Si la empresa cierra, tiene que entregarlo y acaba guardándolo la autoridad sanitaria (Real Decreto 665/1997, art. 9.3). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: Real Decreto 665/1997, art. 9.3
+- Si la enfermedad sale cuando ya lo has dejado, puedes pedir la incapacidad aunque no estés de alta (Real Decreto 84/1996, art. 36.1.9.º), y esos papeles demuestran que respiraste ese polvo. [jubilacion-parquetistas] → BOE, leído el 26-12-2026: Real Decreto 84/1996, art. 36.1.9.º
+- Si llegas a 38 años y 6 meses, sí. [jubilacion-parquetistas] → BOE, leído el 26-12-2026: Ley General de la Seguridad Social, arts. 207.2 y 208.2
+- Si lo decides tú, puedes adelantarte hasta dos años con 35 cotizados, también de autónomo (art. 208). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 208
+- Si no esperaste, te queda la jubilación flexible: entre el 33 % y el 80 % de la jornada, y la pensión baja lo mismo que trabajes (Real Decreto 416/2026). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: Real Decreto 416/2026
+- Si no, la baja dura hasta 545 días y después el INSS decide si te queda una incapacidad (art. 174.2). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 174.2
+- Si quieres quedarte en tu empresa, díselo por escrito en los diez días naturales siguientes a la notificación: tiene tres meses para adaptarte el puesto o darte otro, salvo que no haya vacante o le cueste demasiado (Estatuto de los Trabajadores, art. 49.1.n). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: Estatuto de los Trabajadores, art. 49.1.n
+- Si se descubre, el INSS puede revisarla (art. 200.2) y pedirte lo cobrado de más en los cuatro últimos años (art. 55). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 200.2; art. 55
+- Si sigues en tu mismo puesto, aunque sea adaptado, la pensión se para (art. 174.5); con un trabajo distinto cobras las dos cosas. [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 174.5
+- Si solo llegas en uno, lo que cotizaste a la vez en el otro sube tu base, hasta la máxima (art. 49). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 49
+- Si te despiden porque la empresa cierra o se queda sin obra, hasta cuatro con 33 cotizados, pero solo si estabas en nómina (art. 207). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 207
+- Si te faltan cuatro años o menos para tu edad y tienes 33 cotizados, sí. [jubilacion-parquetistas] → BOE, leído el 26-12-2026: Ley General de la Seguridad Social, art. 207.1
+- Si te la dan por enfermedad común, sí tienes que haber cotizado un mínimo, que depende de tu edad (art. 195.3). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 195.3
+- Si te queda una incapacidad, tampoco te piden años cotizados (art. 195.1). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 195.1
+- Si te vas porque quieres, los dos años completos cuestan del 21 %, con menos de 38 años y 6 meses, al 13 %, con 44 y medio o más (art. 208.2). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 208.2
+- Si tienes la edad y los años, sí, estando de baja (art. 174.1). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 174.1
+- Si tienes negocio, puedes dejarlo en manos de otros y seguir siendo el dueño con la pensión entera (Orden de 24 de septiembre de 1970, art. 93.2). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: Orden de 24 de septiembre de 1970, art. 93.2
+- Si tienes una de ellas y haces o has hecho ese trabajo, no tienes que demostrar que la causa es el oficio, ni en nómina ni de autónomo (Ley General de la Seguridad Social, arts. 157 y 316.2; los artículos que van sin nombre son de esta ley). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: arts. 157 y 316.2
+- Sin empleados, el 45 % por un año de espera, el 55 % por dos, el 65 % por tres, el 80 % por cuatro y el 100 % por cinco. [jubilacion-parquetistas] → BOE, leído el 26-12-2026: Ley General de la Seguridad Social, art. 214.2
+- Solo cuentan en lo que cobras de baja por accidente o enfermedad del trabajo (arts. 147.2.e y 171.2). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: arts. 147.2.e y 171.2
+- Solo se para el aumento del 55 % al 75 %, que vuelve si dejas de trabajar. [jubilacion-parquetistas] → BOE, leído el 26-12-2026: Ley General de la Seguridad Social, art. 198.1
+- Son 24 mensualidades de una vez, calculadas con la base de la baja, y sigues trabajando (Decreto 1646/1972, art. 9). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: Decreto 1646/1972, art. 9
+- Son cuatro si te jubilas un año antes y lo dejas en los tres meses siguientes a cumplir esa edad (convenio de 2026, arts. 14 y 40, que vale hasta que se firme otro). [jubilacion-parquetistas] → Boletín Oficial de la Comunidad de Madrid, 1-8-2026, arts. 2 y 40
+- Suma a lo cotizado lo que te falta hasta los 65. [jubilacion-parquetistas] → BOE, leído el 26-12-2026: Ley General de la Seguridad Social, arts. 207.2 y 208.2
+- Sí, si en el año no ganas más que el salario mínimo: pensión entera y sin pagar cuota (art. 213.4). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 213.4
+- Sí, y cobras el sueldo y la pensión (art. 198.1), mientras tu trabajo sea vender, organizar o presupuestar y no colocar. [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 198.1
+- También tiene que vigilar tu salud mientras lijas y decirte qué revisiones médicas te convienen después de dejarlo (art. 8 de esa norma). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 8
+- También vale el paro, aunque se te haya acabado, si sigues apuntado, o pagar un convenio especial (Real Decreto 84/1996, art. 36). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: Real Decreto 84/1996, art. 36
+- Te jubilas entre los 65 y los 67 años, según tus años cotizados. [jubilacion-parquetistas] → BOE, leído el 26-12-2026: Ley General de la Seguridad Social, art. 205.1.a
+- Tu historial médico tiene que guardarse 40 años desde que dejas de estar expuesto. [jubilacion-parquetistas] → BOE, leído el 26-12-2026: Real Decreto 665/1997, art. 9.3
+- Un 4 % más de pensión por cada año completo, o un cheque de una sola vez; con dos años o más, también una mezcla (art. 210.2). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 210.2
+- Un año, del 5,50 % al 4,75 %. [jubilacion-parquetistas] → BOE, leído el 26-12-2026: Ley General de la Seguridad Social, art. 208.2
+- Un tirón en la espalda al bajar la lijadora por la escalera se presume accidente de trabajo si estás en nómina (art. 156.3). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 156.3
+- Ve a tu médico de cabecera para que te dé la baja, y con ese parte pide al INSS que decida si es del trabajo (Real Decreto 1430/2009, art. 6). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: Real Decreto 1430/2009, art. 6
+- Y desde que cumples la edad deja de pagarse la mayor parte de la cuota (arts. 152 y 311). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: arts. 152 y 311
+- Y no deber cuotas a la Seguridad Social (art. 47). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 47
+- Y si entre los dos pagas de más, te devuelven una parte sin que la pidas (art. 313). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 313
+- Y si la mutua te da el alta y no puedes trabajar, tienes diez días hábiles para pedir al INSS que la revise (art. 4 de esa norma). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: art. 4
+- Y si te jubilaste en nómina y no fuiste autónomo en los tres años anteriores, puedes trabajar por tu cuenta cobrando el 25 % de la pensión (Real Decreto 416/2026, arts. 3.2 y 4.3). [jubilacion-parquetistas] → BOE, leído el 26-12-2026: Real Decreto 416/2026, arts. 3.2 y 4.3
+- ¿Puedes irte a los 63 porque quieres, o a los 61 por despido? [jubilacion-parquetistas] → BOE, leído el 26-12-2026: Ley General de la Seguridad Social, arts. 207 y 208
+- ¿Qué pasa con la incapacidad cuando llego a los 67? [jubilacion-parquetistas] → pregunta
+- ¿Y si me voy antes y tampoco llego a 37 años cotizados? [jubilacion-parquetistas] → pregunta
+- 477 Profesiones de la A a la Z - Calculadora de Jubilación [profesiones-a-z] → recuento de las fichas de la web
+- Las 477 profesiones de la web: busca la tuya por letra o filtra por coeficiente reductor o por cómo se cotiza. [profesiones-a-z] → recuento de las fichas de la web

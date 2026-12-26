@@ -36,19 +36,5 @@ Actualizado: 26-12-2026. Máximo dos páginas (el control de subida avisa). Lo h
 - Barrenderos (convenio en ayuntamientos), encofradores (porcentajes del convenio), directivos (consejero sin funciones ejecutivas), analistas financieros (CNMV y Banco de España), tramitadores de siniestros (teletrabajo).
 - `docs/notas-revision-negritas.md`: notas de noviembre; mirar las de cada ficha al leerla en su tanda.
 
-## Por confirmar (reglas que estaban repartidas; pasan a `decisiones.md` con el OK del usuario)
-1. Recuadro de la calculadora: solo «Introduce tu fecha de nacimiento y tu cotización real acreditada.».
-2. Ilustraciones de cabecera: no se les quita el fondo, solo se recortan. Si el fondo no es #0f172a, decirle qué color trae. Si la IA escribe mal el nombre de la web, que la regenere.
-3. Mili, voluntario y militar profesional, por separado. La pregunta de la mili repetida y «Pregunta al INSS por las dos opciones» se dejan. La pensión aparte, «desde la edad de jubilación», sin 65 ni 60.
-4. Guía de cómputo recíproco: no añadir las reglas de los arts. 4.3.b y 5.1 («liaría»).
-5. El nombre del autor no va en las fichas.
-6. Femenino («cajeros y cajeras») solo en plural y en oficios con muchas mujeres; sin barras; en el H1, si cabe en tres líneas en móvil.
-7. PDF nuevo en `/documentos/`: con sus propiedades y su entrada en `pagina-criterios.py`. Sentencias bajadas del CENDOJ: no subir más sin hablarlo.
-8. Informe PDF: dos hojas llenas, cabecera blanca, sin enlaces. Si cambia el logo de una calculadora, mirar cómo queda en el informe.
-9. Imagen con licencia que pida crédito: en `/aviso-legal.html#creditos` y «Créditos» al pie de su página.
-10. Agentes: ninguno o uno (lo dijo el 24-12; `decisiones.md` dice tres como máximo).
-11. «Última revisión» visible: solo se cambia si se ha revisado de verdad contra el BOE.
-12. No tocar: certificado de GitHub Pages y Cloudflare, los tres 404 de plantillas, los avisos ya aceptados de la auditoría semanal y `bombero-escalera.webp`.
-
 ## Ideas vivas
 Trámites para pedir un coeficiente nuevo; «Análisis de mejora» por profesión (empezó en bomberos); Deportista Profesional; portada de Marina Mercante; más criterios del INSS en PDF (lista en `criterios-seguridad-social.csv`).

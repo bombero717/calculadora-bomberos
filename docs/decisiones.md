@@ -62,7 +62,7 @@ Cada línea es algo que el usuario (Salvador Martín) ya decidió o dijo. Si una
 
 ## Aprobadas el 2026-11-22
 - **Negritas en las respuestas de preguntas frecuentes:** se siguen las reglas de `docs/negritas-regla-v2.md`. Son la prueba de la diagonal, qué se marca según el tipo de pregunta y las formas fijas. Se aplicaron así en las 379 fichas.
-- **Tareas grandes con agentes:** lo mecánico se hace con scripts. El lector independiente revisa una muestra aleatoria y los casos de riesgo, no todo. Como máximo 3 agentes a la vez. Un lote cortado no se relanza sin mirar antes lo que dejó guardado.
+- **Tareas grandes con agentes:** lo mecánico se hace con scripts. El lector independiente revisa una muestra aleatoria y los casos de riesgo, no todo. Agentes: ninguno o uno a la vez (2026-12-24; antes, tres como máximo). Un lote cortado no se relanza sin mirar antes lo que dejó guardado.
 - **Subtítulos de cabecera de las calculadoras específicas:** se dejan cortos, sin «y el porcentaje de pensión (estimado)», para que no choquen el logo y el chatbot.
 
 ## Aprobadas el 2026-11-30
@@ -97,3 +97,16 @@ Cada línea es algo que el usuario (Salvador Martín) ya decidió o dijo. Si una
 - **Sentencias a favor (OK del usuario: «si»; lo pidió él: «lo que le ayuda a conseguir derechos es cualquier conquista»):** se nombran las que reconocen derechos al trabajador y no las contrarias. Si el derecho no está asegurado, se avisa sin nombrar la contraria. Si el Supremo ya lo ha cerrado en contra, se dice, para que nadie cuente con algo que no tiene. Para comprobarlas valen los resúmenes publicados.
 - **Media jornada en Clases Pasivas (OK del usuario):** no quita años (15 mínimos, 30 de la voluntaria y porcentaje); un año o más de jornada reducida baja el haber regulador de ese tiempo como bajó el sueldo (RDLeg 670/1987, art. 30.4). Las sentencias 91/2019 y 155/2021 son de la Seguridad Social: no citarlas para Clases Pasivas.
 - **Menos avisos de «consulta», «comprueba» o «confírmalo» (orden del usuario: «somos nosotros los que buscamos y damos información, que la gente no sienta que está incompleto»):** la respuesta se busca y se pone. Si ya está completa, el aviso se quita. Se queda solo cuando de verdad depende de algo suyo: su empresa, su convenio, su nómina, su vida laboral, una ordenanza de su ayuntamiento o ir a juicio (abogado o sindicato). Si algo no está asegurado, se dice como dato («no siempre se gana»), no como «consulta».
+
+## Aprobadas el 2026-12-26 (OK del usuario: «ok pásalas»)
+- **Recuadro de la calculadora:** lleva solo «Introduce tu fecha de nacimiento y tu cotización real acreditada.», sin inventar frases.
+- **Ilustraciones de cabecera** (sustituye a lo del 2026-12-12 sobre quitar el fondo): no se les quita el fondo, solo se recortan. Antes de tocarlas, mirar si el fondo es exactamente #0f172a y, si no, decirle qué color trae. Si la IA escribe mal el nombre de la web, avisarle para que la regenere.
+- **Militares:** mili, voluntario y militar profesional van por separado. La pregunta de la mili repetida en las fichas y «Pregunta al INSS por las dos opciones» se dejan. La pensión aparte se cobra «desde la edad de jubilación», sin nombrar 65 ni 60.
+- **Guía de cómputo recíproco:** no se añaden las reglas de los arts. 4.3.b y 5.1 del RD 691/1991 («liaría»).
+- **El nombre del autor no va en las fichas.**
+- **Femenino** («cajeros y cajeras»): solo en plural y en oficios con muchas mujeres; sin barras; en el H1, solo si cabe en tres líneas en móvil.
+- **PDF nuevos en `/documentos/`:** con sus propiedades y su entrada en la lista de `pagina-criterios.py`. Sentencias bajadas del CENDOJ (no permite uso comercial): no subir más sin hablarlo.
+- **Informe PDF de las calculadoras:** dos hojas llenas, cabecera blanca, sin enlaces ni nada añadido. Si cambia el logo de una calculadora, mirar cómo queda en el informe.
+- **Imágenes con licencia que pida crédito:** en `/aviso-legal.html#creditos` y «Créditos» al pie de su página.
+- **«Última revisión» visible:** solo se cambia si se ha revisado de verdad contra el BOE.
+- **No tocar:** certificado de GitHub Pages y Cloudflare (nunca nube gris), los tres 404 de plantillas de Search Console (`/${folder}/`, `/${base}/`, `/jubilacion-`), los avisos ya aceptados de la auditoría semanal (redirecciones de varios cuerpos, alt vacío de los logos, títulos «Guía rápida» repetidos) y `bombero-escalera.webp`.

@@ -489,6 +489,12 @@ def verificar_ficha(slug, palabras, fuente, navegador, mostradas=()):
     if malos65:
         err('Jubilación forzosa «a los 65» en la sanidad pública, o «aún dice 65»: la decisión cerrada es la edad ordinaria (Estatuto Básico, arts. 2.4 y 67.4; ver docs/decisiones.md): ' + ' | '.join(m[:120] for m in malos65[:3]), 'cerrada')
 
+    # ---- Retrasar la jubilación: la mezcla pide dos años completos de demora (RD 371/2023, art. 3; 2026-12-26)
+    mezcla = [m.group(0) for m in re.finditer(r'(?:pago único|tanto alzado|cobro único|cantidad única|de una (?:sola )?vez)[^.;]{0,70}?[ ,](?:o|y) (?:una (?:mezcla|combinación|fórmula mixta|opción mixta)|parte y parte|mixto|ambas cosas|ambos|ambas|combinar)', txt_cal)
+              if not re.search(r'dos años', m.group(0)) and not re.search(r'flexible', txt_cal[max(0, m.start() - 160):m.end() + 60])]
+    if mezcla:
+        err('Al retrasar la jubilación, la mezcla de porcentaje y pago único solo se puede elegir «con dos años completos o más» (RD 371/2023, art. 3): ' + ' | '.join(m[:110] for m in mezcla[:2]), 'cerrada')
+
     # ---- Registro
     print('\n[Registro en el sitio]')
     if cat:

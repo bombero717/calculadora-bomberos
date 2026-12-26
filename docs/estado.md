@@ -10,7 +10,6 @@ Actualizado: 26-12-2026. Máximo dos páginas (el control de subida avisa). Lo h
 - **«Jefe»:** programa que lleve los pasos de cada ficha y no deje subir sin dos revisores distintos (uno, los datos en la ley; otro, el examen). Se probaría con Pulidores de Suelos y, si no evita que él encuentre fallos, se quita.
 - **Examen:** un lector que solo recibe el texto de la página contesta seis preguntas como un trabajador de 58 años (están en `historial.md`, «Prueba del examen»). Probado en cuatro fichas: útil para calidad y empatía, no ve errores legales.
 - **Fallos que encontró el examen, sin corregir:** ventanas, envasadores y frigoristas no dicen al principio que se puede salir antes ni cuánto se pierde. Detalle, en el mismo sitio.
-- **Mezcla al retrasar la jubilación:** unas 85 fichas dicen que se puede elegir con cada año, y pide al menos dos años completos (LGSS, art. 210.2.c; RD 371/2023, art. 3). Corregido en toldos. Preguntado el 26-12-2026.
 - **Recuadro de la calculadora:** 187 fichas dicen aún «entre los 65 y los 67». Preguntarle antes de cambiarlas.
 - **Search Console:** falta que exporte la lista de las 121 páginas «rastreadas, sin indexar».
 - **Logos:** a 30-11, 52 fichas con icono genérico (lista en `historial.md`); se cambian cuando él traiga el dibujo. Pendientes también siete dibujos de cabecera (23-12).

@@ -1537,6 +1537,15 @@ const HUB_PROFESIONES = [
     "alias": "toldero, toldera, instalador de toldos, instaladora de toldos, montador de toldos, montadora de toldos, instalador de pérgolas, montador de pérgolas, instalador de pérgolas bioclimáticas, instalador de lonas, confeccionista de toldos, operario de toldos"
   },
   {
+    "nombre": "Persianistas",
+    "slug": "persianistas",
+    "propia": false,
+    "categoria": "Construcción y Reformas",
+    "color": "orange",
+    "cotizacion": "Mixto",
+    "alias": "persianista, instalador de persianas, instaladora de persianas, instaladores de persianas, reparador de persianas, reparadora de persianas, montador de persianas, técnico de persianas, instalador de mosquiteras, instalador de motores de persiana"
+  },
+  {
     "nombre": "Instaladores de Ventanas y Cerramientos",
     "slug": "instaladores-ventanas-cerramientos",
     "propia": false,

@@ -1,0 +1,131 @@
+# Control de calidad: ficha-persianistas
+
+La web y esta hoja son públicas: aquí no se escribe nada contado en confianza.
+
+- **REALIDAD.** ¿De dónde sale cada dato? ¿Algo es solo suposición mía o de una persona? → Del archivo de investigación del oficio y de la ley leída en el BOE. Lo que en el archivo iba sin fuente solo se usa para describir el trabajo.
+- **AUTENTICIDAD.** ¿Hay algún detalle contado en confianza, un nombre, un caso o un ejemplo inventado? → No hay casos contados en confianza ni ejemplos inventados.
+- **LEGALIDAD.** ¿He leído hoy el artículo? ¿Lo ha cambiado una ley posterior? ¿A quién se aplica y a quién no? → Artículos leídos el 26-12-2026. Se separa lo que vale en nómina y lo que vale para el autónomo. Fuera: hernia, lumbalgia y cervicalgia como enfermedades del cuadro, activa al 100 % por tener un empleado y Clases Pasivas.
+- **CALIDAD.** ¿Mezcla casos distintos? ¿Choca con otra página de la web? ¿Sobra algo? → Texto propio en un 91 %. Lagunas, base reguladora y anticipada se resumen y enlazan a normativa. De paso se completa en la ficha de toldos que con el cese de actividad no se puede trabajar para otros clientes (art. 337.3).
+- **EMPATÍA.** Quien lo lee, ¿sabe si va con él, qué gana, qué tiene que hacer y cuándo? → El persianista sabe qué suman sus urgencias, qué pasa si le corta los avisos una aseguradora, de qué régimen le sale la pensión y qué pedir cuando no puede subir a la escalera.
+
+- **REVISOR APARTE** (no ha visto cómo se escribió; veredicto y fecha) → 26-12-2026: «apta con cambios (27)», aplicados.
+
+## Nombres que la web no había usado nunca
+- Persianistas → nombre de la ficha
+
+## Frases nuevas con datos y su fuente
+Vale una línea por página («PÁGINA: carpeta → fuente») si todas salen del mismo sitio.
+- Es una de las categorías más grandes: 40 profesiones, 19 de empleado (peones, encofradores, andamistas, operadores de grúa, asfaltadores, operarios de conservación de carreteras y de vía, canteros, marmolistas, artilleros, sondistas, peones de perforación, operadores de tuneladora, entre otros) y 21 mixtas (albañiles, ferrallistas, electricistas, fontaneros, pintores, carpinteros, instaladores y otros oficios que pueden ser de plantilla o de cuenta propia). [categoria-construccion-reformas] → recuento de las fichas de la web
+- Obra gruesa, acabados e instalaciones: albañiles, fontaneros, electricistas y más. 40 profesiones, cada una con su ficha y su calculadora. [categoria-construccion-reformas] → recuento de las fichas de la web
+- Todas las profesiones de esta categoría (40) [categoria-construccion-reformas] → recuento de las fichas de la web
+- Las 476 profesiones por orden alfabético, con filtros. [index] → recuento de las fichas de la web
+- calculadoras específicas · 450 [index] → recuento de las fichas de la web
+- Durante ese tiempo no puedes montar para nadie más (art. 337.3). [jubilacion-instaladores-toldos] → BOE, leído el 26-12-2026: art. 337.3
+- 35 años cotizados, dos de ellos en los 15 últimos, estar a dos años o menos de tu edad y que la pensión que te salga sea mayor que la mínima (art. 208.1). [jubilacion-persianistas] → BOE, leído el 26-12-2026: art. 208.1
+- 65, 67 o antes: cuándo puedes dejarlo [jubilacion-persianistas] → título
+- A los 67 pasa a llamarse jubilación y sigues cobrando lo mismo (art. 200.4). [jubilacion-persianistas] → BOE, leído el 26-12-2026: art. 200.4
+- A media jornada, cada día de alta cuenta entero (art. 247.1). [jubilacion-persianistas] → BOE, leído el 26-12-2026: art. 247.1
+- Al autónomo le piden más: perder al menos la mitad, y por un accidente o una enfermedad del trabajo (Real Decreto 1273/2003, art. 4). [jubilacion-persianistas] → BOE, leído el 26-12-2026: Real Decreto 1273/2003, art. 4
+- Al autónomo tampoco se la dan si tiene una tienda o un taller a su nombre (Decreto 2530/1970, art. 38). [jubilacion-persianistas] → BOE, leído el 26-12-2026: Decreto 2530/1970, art. 38
+- Arts. 1.1 y 49.1.n: cuándo hay contrato de trabajo y cómo seguir en la empresa con una incapacidad. [jubilacion-persianistas] → BOE, leído el 26-12-2026: Estatuto de los Trabajadores, arts. 1.1 y 49.1.n
+- Cobras cada mes el 55 % de la base reguladora (la cantidad de la que parte el cálculo de la pensión), y desde los 55 años puede subir al 75 % mientras no trabajes (art. 196.2). [jubilacion-persianistas] → BOE, leído el 26-12-2026: art. 196.2
+- Como mucho, cuatro años antes de tu edad: entre los 61 y los 63, según lo que lleves cotizado. [jubilacion-persianistas] → BOE, leído el 26-12-2026: Ley General de la Seguridad Social, art. 207.1.a y 207.2
+- Con 15 años de nómina, dos de ellos recientes, te puede salir mejor jubilarte estando contratado que hacerlo como autónomo. [jubilacion-persianistas] → BOE, leído el 26-12-2026: Decreto 2530/1970, art. 35; Ley General de la Seguridad Social, arts. 209.1.b y 322
+- Con 38 años y 6 meses cotizados, los 65 (disposición transitoria 7.ª). [jubilacion-persianistas] → BOE, leído el 26-12-2026: disposición transitoria 7.ª
+- Con un 45 % o más por una de las enfermedades de la lista oficial, puedes jubilarte desde los 56: hacen falta 15 años cotizados con esa enfermedad, y en cinco de ellos el grado ya reconocido (Real Decreto 1851/2009). [jubilacion-persianistas] → BOE, leído el 26-12-2026: Real Decreto 1851/2009
+- Con un 65 % o más, tres meses por cada año que hayas trabajado en nómina con ella, o seis meses si necesitas ayuda de otra persona (Real Decreto 1539/2003). [jubilacion-persianistas] → BOE, leído el 26-12-2026: Real Decreto 1539/2003
+- Con un empleado fijo contratado a tu nombre, el 75 % si esperaste entre uno y tres años; tiene que llevar 18 meses contigo o ser nuevo y no haber trabajado para ti en los dos años anteriores (art. 214.3). [jubilacion-persianistas] → BOE, leído el 26-12-2026: art. 214.3
+- Con un fijo discontinuo, cada día de alta cuenta por uno y medio, hasta completar el año (art. 247.2). [jubilacion-persianistas] → BOE, leído el 26-12-2026: art. 247.2
+- Con una de ellas y ese trabajo de forma habitual, se da por hecho que la causa es el oficio, también si eres autónomo (arts. 157 y 316.2). [jubilacion-persianistas] → BOE, leído el 26-12-2026: arts. 157 y 316.2
+- Cuando trabajas para una empresa, se cotiza por todo lo que te paga por tu trabajo (Ley General de la Seguridad Social, art. 147.1; los artículos sin nombre son de esta ley). [jubilacion-persianistas] → BOE, leído el 26-12-2026: Ley General de la Seguridad Social, art. 147.1; los artículos sin nombre son de esta ley
+- Cuando un artículo va sin el nombre de la norma, es de esta ley. [jubilacion-persianistas] → aclaración de cómo se cita
+- Decreto 2530/1970, art. 35: cómo se suman los años de nómina y los de autónomo. [jubilacion-persianistas] → BOE, leído el 26-12-2026: esa norma
+- El 21 % es para quien tiene menos de 38 años y 6 meses cotizados; el 13 %, para quien llega a 44 años y 6 meses. [jubilacion-persianistas] → BOE, leído el 26-12-2026: Ley General de la Seguridad Social, art. 208.2
+- El autónomo cotiza por lo que le queda después de restar los gastos del negocio (art. 308.1). [jubilacion-persianistas] → BOE, leído el 26-12-2026: art. 308.1
+- El autónomo tiene que demostrar que le pasó trabajando (Real Decreto 1273/2003, art. 3). [jubilacion-persianistas] → BOE, leído el 26-12-2026: Real Decreto 1273/2003, art. 3
+- El convenio fija tu sueldo y tus pluses, y con ellos lo que cotizas. [jubilacion-persianistas] → BOE, leído el 26-12-2026: Ley General de la Seguridad Social, arts. 147.1 y 205
+- El del despido pide 33 y te deja salir hasta cuatro años antes, pero es solo para quien estaba en nómina y lo echan por causas económicas o por cierre (art. 207). [jubilacion-persianistas] → BOE, leído el 26-12-2026: art. 207
+- El kilometraje y las comidas fuera de tu municipio tampoco cotizan, porque compensan un gasto; solo cotiza lo que pase del tope que fija Hacienda (art. 147.2.b). [jubilacion-persianistas] → BOE, leído el 26-12-2026: art. 147.2.b
+- El problema viene cuando una parte fija del sueldo sale siempre como kilometraje, viajes o no: estás cotizando de menos. [jubilacion-persianistas] → BOE, leído el 26-12-2026: Ley General de la Seguridad Social, art. 147.2.b y 24.1
+- El voluntario pide 35 años cotizados y te deja salir hasta dos años antes de tu edad; sirve también para el autónomo (art. 208). [jubilacion-persianistas] → BOE, leído el 26-12-2026: art. 208
+- En autónomos cuentan como cero, menos los seis meses siguientes a agotar el cese de actividad (art. 322). [jubilacion-persianistas] → BOE, leído el 26-12-2026: art. 322
+- En el cálculo de la pensión, si te la da el régimen de autónomos entran como cero, salvo los seis siguientes a agotar el cese de actividad (art. 322). [jubilacion-persianistas] → BOE, leído el 26-12-2026: art. 322
+- En el régimen de autónomos (RETA), por lo que ganas al año una vez restados los gastos (art. 308.1). [jubilacion-persianistas] → BOE, leído el 26-12-2026: art. 308.1
+- En esas dos se cuenta también lo que te faltaría por cotizar hasta los 65, y pierdes una parte de la pensión. [jubilacion-persianistas] → BOE, leído el 26-12-2026: Ley General de la Seguridad Social, arts. 207.2 y 208.2
+- En ese caso lo tuyo puede ser una nómina, aunque pagues cuota de autónomo (Estatuto de los Trabajadores, art. 1.1). [jubilacion-persianistas] → BOE, leído el 26-12-2026: Estatuto de los Trabajadores, art. 1.1
+- En nómina se presume (art. 156.3). [jubilacion-persianistas] → BOE, leído el 26-12-2026: art. 156.3
+- En nómina, el plus de guardia y el incentivo por aviso, sí; las horas extra, no (art. 147). [jubilacion-persianistas] → BOE, leído el 26-12-2026: art. 147
+- En nómina, la empresa sigue cotizando por ti mientras dura la baja (art. 144.4). [jubilacion-persianistas] → BOE, leído el 26-12-2026: art. 144.4
+- Entre un 13 % y un 21 % de la pensión, para siempre (art. 208.2). [jubilacion-persianistas] → BOE, leído el 26-12-2026: art. 208.2
+- Es para contratos a jornada completa: hasta tres años antes de tu edad, con 33 cotizados y seis en la empresa, que tiene que contratar a otra persona fija (art. 215.2). [jubilacion-persianistas] → BOE, leído el 26-12-2026: art. 215.2
+- Eso sí, cuentan para el complemento a mínimos (art. 59). [jubilacion-persianistas] → BOE, leído el 26-12-2026: art. 59
+- Eso te da derecho a un contrato por escrito, a 18 días hábiles de descanso al año y a una indemnización si dejan de mandarte avisos sin un motivo justificado (arts. 12, 14 y 15 de esa ley). [jubilacion-persianistas] → BOE, leído el 26-12-2026: arts. 12, 14 y 15 de esa ley
+- Hacen falta 33 años cotizados y los seis últimos meses apuntado al paro. [jubilacion-persianistas] → BOE, leído el 26-12-2026: Ley General de la Seguridad Social, art. 207.1.b y c
+- Hacen falta doce meses cotizados como autónomo en los dos últimos años (art. 338), y vale aunque nunca te hicieran aquel contrato (art. 333.2). [jubilacion-persianistas] → BOE, leído el 26-12-2026: art. 338; art. 333.2
+- La edad de jubilación la marca la ley. [jubilacion-persianistas] → BOE, leído el 26-12-2026: Ley General de la Seguridad Social, art. 205.1.a
+- La ley hace incompatible la pensión con el trabajo, no con esos ingresos (art. 213.1). [jubilacion-persianistas] → BOE, leído el 26-12-2026: art. 213.1
+- La pensión te la da el régimen donde estés cotizando al pedirla, si con lo cotizado en él ya reúnes 15 años, dos de ellos dentro de los 15 últimos. [jubilacion-persianistas] → BOE, leído el 26-12-2026: Decreto 2530/1970, art. 35.Dos
+- Las horas extra son la excepción: no suben la pensión (art. 147.2.e). [jubilacion-persianistas] → BOE, leído el 26-12-2026: art. 147.2.e
+- Las lesiones que salen de ahí están en el cuadro de enfermedades profesionales (Real Decreto 1299/2006): la lesión crónica del manguito de los rotadores, que son los tendones del hombro (2D0101), la bursitis crónica de rodilla (2C0101) y la epicondilitis o codo de tenista (2D0201). [jubilacion-persianistas] → BOE, leído el 26-12-2026: Real Decreto 1299/2006
+- Las pensiones de un mismo régimen no se suman: te quedas con la que más te convenga (art. 163.1). [jubilacion-persianistas] → BOE, leído el 26-12-2026: art. 163.1
+- Ley 20/2007, arts. 11 a 15: derechos del autónomo que depende de un solo cliente. [jubilacion-persianistas] → BOE, leído el 26-12-2026: arts. 11 a 15
+- Lleva isocianatos, unos componentes irritantes, y se reconocen las enfermedades que causan al aplicarla (1Q0106). [jubilacion-persianistas] → BOE, leído el 26-12-2026: Real Decreto 1299/2006, 1Q01
+- Lo que existe es la incapacidad permanente, que se puede pedir mucho antes de los 60. [jubilacion-persianistas] → BOE, leído el 26-12-2026: Ley General de la Seguridad Social, arts. 193 a 195
+- Lo que se mira es qué trabajo puedes hacer con todas tus lesiones a la vez (art. 193.1). [jubilacion-persianistas] → BOE, leído el 26-12-2026: art. 193.1
+- Lo tendrían que pedir juntos los sindicatos y la patronal, con las asociaciones de autónomos, y aprobarlo el Gobierno (art. 206 y Real Decreto 402/2025). [jubilacion-persianistas] → BOE, leído el 26-12-2026: art. 206 y Real Decreto 402/2025
+- Los 63 y los 61 son lo más pronto, no la edad de todos. [jubilacion-persianistas] → BOE, leído el 26-12-2026: Ley General de la Seguridad Social, arts. 207.2 y 208.2
+- Me caí por la ventana y no había arnés, ¿tengo derecho a algo más? [jubilacion-persianistas] → BOE, leído el 26-12-2026: Ley General de la Seguridad Social, art. 164
+- Mientras lo cobras se cotiza para tu jubilación (art. 329.1), pero no puedes hacer avisos para nadie más (art. 337.3). [jubilacion-persianistas] → BOE, leído el 26-12-2026: art. 329.1; art. 337.3
+- Mientras lo estudia sigues de baja, aunque si no te da la razón puede reclamarte lo cobrado (Real Decreto 1430/2009, art. 4). [jubilacion-persianistas] → BOE, leído el 26-12-2026: Real Decreto 1430/2009, art. 4
+- Mientras tanto pagas en los dos sitios; si te pasas de la cantidad que se fija cada año, la Seguridad Social te devuelve la mitad de lo que sobra, con un tope y sin que tengas que pedirlo (art. 313). [jubilacion-persianistas] → BOE, leído el 26-12-2026: art. 313
+- Mientras trabajas se para la subida al 75 % que se cobra desde los 55 años. [jubilacion-persianistas] → BOE, leído el 26-12-2026: Ley General de la Seguridad Social, art. 196.2 y Decreto 1646/1972, art. 6.4
+- Para adelantar la jubilación hay dos caminos, y en los dos la pensión se queda más baja para siempre (cuánto se pierde). [jubilacion-persianistas] → BOE, leído el 26-12-2026: Ley General de la Seguridad Social, arts. 207 y 208
+- Para lo demás no cuenta: ni sube la pensión ni te acerca a los 38 años y 6 meses con los que te jubilas a los 65. [jubilacion-persianistas] → BOE, leído el 26-12-2026: Ley General de la Seguridad Social, arts. 207.1.c, 208.1.b y 215.2.a («a estos exclusivos efectos»)
+- Por cada año completo de más, eliges entre un 4 % más de pensión para siempre o un pago único y, si son dos años o más, también una mezcla de las dos cosas (art. 210.2). [jubilacion-persianistas] → BOE, leído el 26-12-2026: art. 210.2
+- Puedes denunciarlo a la Inspección de Trabajo, que puede exigir a la empresa las cuotas de los cuatro últimos años (art. 24.1). [jubilacion-persianistas] → BOE, leído el 26-12-2026: art. 24.1
+- Puedes jubilarte estando de baja: la baja se acaba cuando te reconocen la pensión (art. 174.1). [jubilacion-persianistas] → BOE, leído el 26-12-2026: art. 174.1
+- Puedes vender persianas en una tienda, llevar el mostrador de repuestos o hacer presupuestos, y cobrar el sueldo y la pensión (art. 198.1). [jubilacion-persianistas] → BOE, leído el 26-12-2026: art. 198.1
+- Puedes, si tienes 15 años cotizados en cada régimen, dos de ellos dentro de los 15 últimos, y sigues de alta en los dos al pedirlas. [jubilacion-persianistas] → BOE, leído el 26-12-2026: Ley General de la Seguridad Social, art. 205.1.b y 205.3
+- Real Decreto 1299/2006: hombro (2D0101), codo (2D0201), rodilla (2C0101) y espuma de poliuretano (1Q0106). [jubilacion-persianistas] → BOE, leído el 26-12-2026: esa norma
+- Real Decreto 1430/2009, art. 4: diez días hábiles para pedirla. [jubilacion-persianistas] → BOE, leído el 26-12-2026: esa norma
+- Si de uno ya te diste de baja, tienes que haber cotizado en los dos a la vez durante 15 años (art. 205.3). [jubilacion-persianistas] → BOE, leído el 26-12-2026: art. 205.3
+- Si el dolor ha ido llegando con los años, tienes que probar que la única causa es el trabajo (art. 156.2.e). [jubilacion-persianistas] → BOE, leído el 26-12-2026: art. 156.2.e
+- Si en nómina te da un tirón al levantar un paño, se presume accidente de trabajo porque te pasó en la jornada (art. 156.3). [jubilacion-persianistas] → BOE, leído el 26-12-2026: art. 156.3
+- Si eres autónomo, también, en un trabajo que tu lesión te permita (Orden de 24 de septiembre de 1970, art. 82). [jubilacion-persianistas] → BOE, leído el 26-12-2026: Orden de 24 de septiembre de 1970, art. 82
+- Si eres autónomo, tú pagas la cuota los primeros 60 días y después la paga la mutua (art. 309.2). [jubilacion-persianistas] → BOE, leído el 26-12-2026: art. 309.2
+- Si es enfermedad común, tienes que haber cotizado una cuarta parte del tiempo que ha pasado desde que cumpliste 20 años, con un mínimo de cinco, y que una quinta parte de lo que te piden esté en los diez últimos años (art. 195.3.b). [jubilacion-persianistas] → BOE, leído el 26-12-2026: art. 195.3.b
+- Si faltaban medidas de seguridad, la empresa te paga entre un 30 % y un 50 % más sobre la baja y sobre la pensión que te quede, y ningún seguro puede pagarlo por ella (art. 164). [jubilacion-persianistas] → BOE, leído el 26-12-2026: art. 164
+- Si la adelantas porque quieres, los 63. [jubilacion-persianistas] → BOE, leído el 26-12-2026: Ley General de la Seguridad Social, art. 208
+- Si la lesión es de accidente o enfermedad del trabajo, no te piden años cotizados (art. 195.1). [jubilacion-persianistas] → BOE, leído el 26-12-2026: art. 195.1
+- Si no llegas, las dos se retrasan, como mucho hasta los 65 y los 63. [jubilacion-persianistas] → BOE, leído el 26-12-2026: Ley General de la Seguridad Social, arts. 207.2 y 208.2
+- Si no vas a quedar bien, pide antes la incapacidad: al ser un accidente de trabajo, te la pueden reconocer aunque ya hayas cumplido la edad (art. 195.1). [jubilacion-persianistas] → BOE, leído el 26-12-2026: art. 195.1
+- Si prefieres seguir en tu empresa, pídeselo por escrito en los diez días naturales siguientes a que te lo notifiquen: tiene que adaptarte el puesto o darte otro que puedas hacer, si lo hay y no le supone una carga excesiva (Estatuto de los Trabajadores, art. 49.1.n). [jubilacion-persianistas] → BOE, leído el 26-12-2026: Estatuto de los Trabajadores, art. 49.1.n
+- Si sigues siendo persianista pero rindes al menos un 33 % menos, existe la incapacidad parcial: un pago único de 24 mensualidades de la base con la que te pagaron la baja, y continúas trabajando (Decreto 1646/1972, arts. 3 y 9). [jubilacion-persianistas] → BOE, leído el 26-12-2026: Decreto 1646/1972, arts. 3 y 9
+- Si solo llegas en uno, lo que cotizaste a la vez en el otro se añade a tu base, hasta la máxima (art. 49). [jubilacion-persianistas] → BOE, leído el 26-12-2026: art. 49
+- Si te despiden por causas económicas o por cierre, los 61. [jubilacion-persianistas] → BOE, leído el 26-12-2026: Ley General de la Seguridad Social, art. 207
+- Si te la da el Régimen General, se rellenan en parte: los 60 primeros con la base mínima, los 24 siguientes con el 80 % de ella y el resto con la mitad (lagunas). [jubilacion-persianistas] → BOE, leído el 26-12-2026: Ley General de la Seguridad Social, art. 209.1.b y DT 41.ª; criterio 1/2026 del INSS
+- Si te la niega, tienes 30 días para reclamar (Ley 36/2011, art. 71). [jubilacion-persianistas] → BOE, leído el 26-12-2026: Ley 36/2011, art. 71
+- Si una sola compañía de asistencia del hogar te da el 75 % o más de tus ingresos, no tienes empleados ni pasas avisos a otros, no tienes tienda o taller abierto al público y organizas tú el trabajo, eres un autónomo económicamente dependiente (Ley 20/2007, art. 11). [jubilacion-persianistas] → BOE, leído el 26-12-2026: Ley 20/2007, art. 11
+- Si ya no puedes trabajar con los brazos en alto ni subir un paño, no puedes hacer lo principal del oficio, y eso es la total (art. 194). [jubilacion-persianistas] → BOE, leído el 26-12-2026: art. 194
+- Sigues con el negocio y cobras una parte de la pensión que depende de lo que esperaste: el 45 % con un año, el 55 % con dos, el 65 % con tres, el 80 % con cuatro y el 100 % con cinco (art. 214.2). [jubilacion-persianistas] → BOE, leído el 26-12-2026: art. 214.2
+- Solo baja la edad en los oficios que tienen un real decreto propio que lo diga (art. 206), y no hay ninguno para instaladores ni reparadores de persianas, aunque trabajen en altura. [jubilacion-persianistas] → BOE, leído el 26-12-2026: art. 206
+- Sí, con el mismo límite que las reparaciones: por tu cuenta y sin pasar del salario mínimo al año (art. 213.4). [jubilacion-persianistas] → BOE, leído el 26-12-2026: art. 213.4
+- Sí, entera, si solo eres el dueño y el trabajo lo hacen y lo dirigen otros (Orden de 24 de septiembre de 1970, art. 93.2). [jubilacion-persianistas] → BOE, leído el 26-12-2026: Orden de 24 de septiembre de 1970, art. 93.2
+- Sí, los años de los dos regímenes se suman para la edad y para el porcentaje, y lo normal es cobrar una sola pensión (Decreto 2530/1970, art. 35). [jubilacion-persianistas] → BOE, leído el 26-12-2026: Decreto 2530/1970, art. 35
+- Sí, por tu cuenta y si en todo el año no ganas más que el salario mínimo (art. 213.4). [jubilacion-persianistas] → BOE, leído el 26-12-2026: art. 213.4
+- Sí: suma hasta un año para llegar a los 35 cotizados de la anticipada voluntaria, a los 33 de la de despido (arts. 207.1.c y 208.1.b) y a los 33 de la parcial con relevo (art. 215.2.a). [jubilacion-persianistas] → BOE, leído el 26-12-2026: arts. 207.1.c y 208.1.b; art. 215.2.a
+- También sirve que el dueño, si es una persona y no una sociedad, cierre porque se jubila (art. 207.1.d). [jubilacion-persianistas] → BOE, leído el 26-12-2026: art. 207.1.d
+- También tener las cuotas al día (art. 47). [jubilacion-persianistas] → BOE, leído el 26-12-2026: art. 47
+- Te salen si, de haber seguido cotizando, llegarías a los 65 con 38 años y 6 meses. [jubilacion-persianistas] → BOE, leído el 26-12-2026: Ley General de la Seguridad Social, arts. 207.2 y 208.2
+- Te toca la edad ordinaria: 65 años con 38 años y 6 meses cotizados o, si llevas menos, más tarde, hasta los 67. [jubilacion-persianistas] → BOE, leído el 26-12-2026: Ley General de la Seguridad Social, art. 205.1.a y DT 7.ª
+- Trabajas entre el 33 % y el 80 % de la jornada y te bajan la pensión en esa proporción (Real Decreto 416/2026). [jubilacion-persianistas] → BOE, leído el 26-12-2026: Real Decreto 416/2026
+- Tu edad de jubilación está entre los 65 y los 67 años. [jubilacion-persianistas] → BOE, leído el 26-12-2026: Ley General de la Seguridad Social, DT 7.ª
+- Una pensión baja, porque sale de la media de tus bases de los últimos 25 años o, si te conviene más, de unos meses más quitando los peores (los dos cálculos). [jubilacion-persianistas] → BOE, leído el 26-12-2026: Ley General de la Seguridad Social, DT 40.ª
+- Vender, atender el mostrador o preparar presupuestos no es montar ni reparar (art. 198.1). [jubilacion-persianistas] → BOE, leído el 26-12-2026: art. 198.1
+- Y desde que cumples tu edad pagas menos cuota, tanto en nómina como de autónomo, porque dejas de cotizar por la jubilación (arts. 152 y 311). [jubilacion-persianistas] → BOE, leído el 26-12-2026: arts. 152 y 311
+- Y si la pensión no llega a la mínima y tienes pocos ingresos más, puedes pedir un complemento (art. 59). [jubilacion-persianistas] → BOE, leído el 26-12-2026: art. 59
+- Y si no llegas en ninguno, se junta todo y te la da aquel en el que más hayas cotizado (Decreto 2530/1970, art. 35). [jubilacion-persianistas] → BOE, leído el 26-12-2026: Decreto 2530/1970, art. 35
+- ¿Qué convenio tiene un instalador de persianas y en qué cambia su jubilación? [jubilacion-persianistas] → pregunta
+- 476 Profesiones de la A a la Z - Calculadora de Jubilación [profesiones-a-z] → recuento de las fichas de la web
+- Las 476 profesiones de la web: busca la tuya por letra o filtra por coeficiente reductor o por cómo se cotiza. [profesiones-a-z] → recuento de las fichas de la web
+- Última actualización de esta página: 26 de diciembre de 2026. [profesiones-a-z] → recuento de las fichas de la web

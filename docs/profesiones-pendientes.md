@@ -3,10 +3,8 @@
 Lista del usuario, en orden de prioridad (de arriba abajo). Solo la lista: decisiones y recordatorios se hablan en el chat.
 Al publicar una ficha, se quita de aquí. Si al revisar un archivo aparece un oficio sin ficha, se añade. El número indica cuántas quedan contando esa.
 
-- [ ] Persianistas · 131
-- [ ] Parquetistas (instaladores de suelos de madera) · 130
-- [ ] Pulidores de Suelos · 129
-- [ ] Instaladores de Suelos Laminados · 128
+- [ ] Parquetistas (parquet, tarima, suelos laminados y acuchillado) · 129
+- [ ] Pulidores de Suelos · 128
 - [ ] Controladores de Calidad Industrial · 127
 - [ ] Auditores de Calidad · 126
 - [ ] Ensambladores de Equipos Electrónicos · 125

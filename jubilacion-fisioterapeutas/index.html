@@ -1,0 +1,983 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+    <link rel="icon" href="/favicon.ico" sizes="32x32">
+    <link rel="icon" href="/favicon-16x16.png" sizes="16x16" type="image/png">
+    <link rel="icon" href="/favicon-32x32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#0f172a">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#0f172a">
+    <title>Jubilación de Fisioterapeutas - Calculadora Gratuita</title>
+    <meta name="description" content="¿Cuándo te jubilas como fisioterapeuta? Pon cuándo naciste y tus años cotizados y te sale el día. Gratis.">
+    <link rel="canonical" href="https://calculatujubilacion.es/jubilacion-fisioterapeutas/">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:url" content="https://calculatujubilacion.es/jubilacion-fisioterapeutas/">
+    <meta property="og:site_name" content="calculatujubilacion.es">
+    <meta property="og:title" content="Jubilación de Fisioterapeutas - Calculadora Gratuita">
+    <meta property="og:description" content="¿Cuándo te jubilas como fisioterapeuta? Pon cuándo naciste y tus años cotizados y te sale el día. Gratis.">
+    <meta property="og:image" content="https://calculatujubilacion.es/og-sanidad.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Jubilación de Fisioterapeutas">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Jubilación de Fisioterapeutas - Calculadora Gratuita">
+    <meta name="twitter:description" content="¿Cuándo te jubilas como fisioterapeuta? Pon cuándo naciste y tus años cotizados y te sale el día. Gratis.">
+    <meta name="twitter:image" content="https://calculatujubilacion.es/og-sanidad.png">
+    <link rel="stylesheet" href="/style.css?v=7ef143a3">
+    <link rel="stylesheet" href="/calc-arriba.css?v=cf9b2968">
+    <style> body { font-family: system-ui, -apple-system, sans-serif; background-color: #f8fafc; } </style>
+    <style>
+        details[open] summary .plus { transform: rotate(180deg); }
+        .plus { transition: transform 0.15s ease; }
+    </style>
+    <style>
+        :root {
+            --waline-theme-color: #2563eb !important;
+            --waline-active-color: #1d4ed8 !important;
+            --waline-border-color: #e5e7eb !important;
+            --waline-font-size: 18px !important;
+        }
+        .wl-power,
+        .wl-subscribe,
+        .wl-card-meta .wl-subscribe,
+        .wl-meta-head .wl-subscribe,
+        .wl-card-meta .wl-user-agent,
+        .wl-addr,
+        .wl-browser,
+        .wl-os,
+        .wl-editor-meta,
+        .wl-count,
+        .wl-rss,
+        a.wl-action[href*="markdown"],
+        .wl-action[title="Markdown Guide"],
+        .wl-user,
+        .wl-card-item > .wl-user,
+        img.wl-user-avatar,
+        .wl-action[title*="RSS"],
+        .wl-meta-item a[title*="RSS"],
+        a[href*="/api/comment/rss"] {
+            display: none !important;
+        }
+        /* Comentarios: letra igual que el resto de la página y aviso de carga visible */
+        .wl-panel, .wl-panel input, .wl-panel textarea, .wl-cards, .wl-sort, .wl-meta-head { font-family: inherit !important; }
+        .wl-header label, .wl-header input, .wl-editor, .wl-input, .wl-content, .wl-content p, .wl-nick { font-size: 18px !important; }
+        .wl-content { line-height: 1.6 !important; }
+        .wl-time, .wl-sort li, .wl-meta-head, .wl-text-number { font-size: 16px !important; }
+        .wl-loading svg { width: 56px !important; height: 56px !important; color: #f5262e !important; }
+        .wl-loading::after { content: "Cargando comentarios…"; display: block; margin-top: .5rem; font-size: 18px; font-weight: 600; color: #dc2626; }
+        .cj-cargando { display: flex; flex-direction: column; align-items: center; gap: .75rem; padding: 2rem 1rem; border: 2px dashed #f5262e; border-radius: 12px; background: #fef2f2; color: #b91c1c; font-size: 18px; font-weight: 600; text-align: center; }
+        .cj-cargando .cj-rueda { width: 48px; height: 48px; border: 6px solid #fecaca; border-top-color: #f5262e; border-radius: 50%; animation: cj-gira 0.9s linear infinite; }
+        @keyframes cj-gira { to { transform: rotate(360deg); } }
+        .wl-panel {
+            border-radius: 12px !important;
+            border: 1px solid #e5e7eb !important;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05) !important;
+        }
+        .wl-btn.primary {
+            border-radius: 8px !important;
+            font-weight: 600 !important;
+            padding: 0.5rem 1.5rem !important;
+        }
+    </style>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "image": "https://calculatujubilacion.es/og-sanidad.png",
+  "headline": "Jubilación de Fisioterapeutas",
+  "description": "¿Cuándo te jubilas como fisioterapeuta? Pon cuándo naciste y tus años cotizados y te sale el día. Gratis.",
+  "inLanguage": "es-ES",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://calculatujubilacion.es/jubilacion-fisioterapeutas/"
+  },
+  "datePublished": "2026-08-24T00:00:00+02:00",
+  "dateModified": "2026-12-23T00:00:00+01:00",
+  "author": {
+    "@type": "Organization",
+    "name": "calculatujubilacion.es",
+    "url": "https://calculatujubilacion.es/sobre-el-proyecto.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "calculatujubilacion.es",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://calculatujubilacion.es/logo-calculatujubilacion.png"
+    }
+  }
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Inicio",
+      "item": "https://calculatujubilacion.es/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Sanidad",
+      "item": "https://calculatujubilacion.es/categoria-sanidad.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Fisioterapeutas",
+      "item": "https://calculatujubilacion.es/jubilacion-fisioterapeutas/"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿A qué edad se jubila un fisioterapeuta?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Desde 2027 te jubilas a los 65 años con 38 años y 6 meses cotizados. Si a esa edad te faltan, puedes jubilarte el día que los completes o, como tarde, a los 67 (art. 205.1.a TRLGSS)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Tienen coeficiente reductor los fisioterapeutas?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No hay ninguno aprobado para este oficio. El RD 402/2025 solo abre el procedimiento para pedirlo y no permite bajar de los 52 años."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Tengo plaza fija en un hospital público. ¿Puedo jubilarme a los 60?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No por ser estatutario: cotizas en el Régimen General y se aplican las edades de esta ficha. El retiro a los 60 pertenece a Clases Pasivas, solo para funcionarios de carrera del Estado desde antes de 2011; pregunta en tu unidad de personal."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cuenta mi jornada a tiempo parcial para la carencia?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. El periodo de alta cuenta entero, sea cual sea la jornada (art. 247). Eso no sube tu base: cobras y cotizas solo por las horas que trabajas."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Soy autónomo con consulta propia. ¿Cómo cotizo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cotizas por el rendimiento neto de la consulta, tras restar el porcentaje legal de gastos de difícil justificación."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Trabajo en una clínica y además tengo consulta propia. ¿Cómo cotizo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cotizas en el Régimen General y en el RETA a la vez. Si lo cotizado supera el máximo anual, la Seguridad Social te devuelve de oficio la mitad del exceso, con el tope del 50 % de lo pagado en el RETA (art. 313)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué cotiza en mi nómina?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Todo lo que cobras como retribución, también turnicidad, guardias y pluses (art. 147 TRLGSS), hasta el tope de cotización de cada año."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo se calcula la pensión?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "El INSS calcula los últimos 25 años y los últimos 308 meses (25 años y 8 meses) sin contar los 4 peores (DT 4ª.7 y 40ª) y aplica la mejor: base reguladora."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Hay un tope para la pensión?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hay un tope: aunque tu base reguladora dé más, no se cobra por encima. El importe de cada año figura en la guía de pensión máxima."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué es el MEI y me afecta?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "El MEI es una cotización adicional que va a un fondo de reserva de las pensiones; en nómina se reparte entre empresa y trabajador y el autónomo lo asume entero. El porcentaje vigente está en la guía del MEI."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Dirijo un centro y gano por encima de la base máxima. ¿Qué pasa?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Lo que supera la base máxima paga cuota de solidaridad, pero no mejora la pensión: solidaridad."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo jubilarme hasta dos años antes si lo decido yo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Con la voluntaria (art. 208): 35 años cotizados y, tras el recorte, una pensión mayor que la mínima. Los huecos largos pueden impedirlo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Me despiden en un ERE de un hospital privado. ¿Puedo jubilarme hasta cuatro años antes?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Con 33 años cotizados, seis meses como demandante y cese por despido colectivo, la involuntaria (art. 207) lo permite. Además, tienes que haber cobrado la indemnización o haberla reclamado con una demanda."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Vale el fin de una sustitución o de un contrato temporal?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. El fin de un contrato temporal no es una causa de cese de las que cuenta el art. 207."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Se rellenan los meses sin trabajar entre contratos?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "En nómina se rellenan con la base mínima (los primeros 60 meses al 100 %, del 61 al 84 al 80 % y los demás al 50 %); con paro, cotiza el SEPE. El autónomo carece de relleno: lagunas."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo reducir jornada con jubilación parcial?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Con la parcial (art. 215), si la empresa acepta el contrato de relevo: parcial con relevo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo seguir trabajando a ratos?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La activa (art. 214) paga del 45 % al 100 % de la pensión, según los años que hayas retrasado el retiro, con uno como mínimo. La flexible del RD 416/2026 es para volver con un contrato a tiempo parcial en una clínica privada, y la pensión se reduce en el porcentaje de jornada que hagas. Para seguir con tu consulta de autónomo solo te vale la activa: flexible y activa."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Se pueden recuperar las prácticas clínicas de la carrera?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, con el convenio especial de la DA 52ª, a tu cargo y antes del 31-12-2028: convenio especial."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué enfermedades profesionales se reconocen a un fisioterapeuta?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "El RD 1299/2006 recoge el manguito rotador, la epicondilitis, la tenosinovitis de De Quervain, el túnel carpiano y las infecciones del grupo 3 del cuadro, propias del personal sanitario, si haces el tipo de tareas que describe."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Tengo rizartrosis en los pulgares. ¿Es enfermedad profesional?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No figura en el cuadro. Solo se admite como enfermedad del trabajo si pruebas que el puesto fue la única causa (art. 156.2.e; si eres autónomo, RD 1273/2003, art. 3.2.c)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Me dio una lumbalgia al levantar a un paciente. ¿Es accidente de trabajo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Si eres asalariado y ocurre en tu horario y lugar de trabajo, se presume que sí (art. 156.3), salvo prueba en contra. El autónomo debe probarlo (art. 316.2)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "La clínica no tiene camillas regulables. ¿Puedo reclamar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Si la falta de medios provoca la lesión, sea grave o no, hay un recargo del 30 % al 50 % en tus prestaciones, a cargo de la empresa (art. 164). El autónomo sin empleados no lo tiene."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo pedir una incapacidad por rizartrosis bilateral?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Si no puedes hacer terapia manual, cabe pedir la total para tu profesión: 55 % de la base, o 75 % desde los 55 años mientras no trabajes. Si la deniegan, cabe reclamación."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Estoy embarazada y muevo a pacientes. ¿Qué prestación tengo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Si la evaluación del puesto detecta un riesgo y no hay adaptación, riesgo durante el embarazo al 100 % de la base (art. 186 TRLGSS)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hice la mili o fui voluntario. ¿Cuenta para mi jubilación?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Si hiciste la mili obligatoria, en general no cuenta como tiempo cotizado. Solo ayuda, hasta un año, a llegar a los 33 o 35 años que piden la jubilación anticipada y la parcial con contrato de relevo (en el que otra persona cubre la jornada que dejas).\n\nSi estuviste más tiempo del obligatorio, porque te reenganchaste o fuiste voluntario, el tiempo que pasa de la mili puede sumarse a tus años cotizados por cómputo recíproco (sumar periodos de regímenes distintos) al pedir la pensión, salvo en la jubilación parcial.\n\nCada caso se pide a Defensa con un certificado distinto (el de la jubilación anticipada o el de cómputo recíproco): cuál pedir y cómo presentarlo, en la guía del cómputo recíproco."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Fui militar profesional y luego cambié de trabajo. ¿Puedo cobrar más pensión?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Puede que sí, y tienes que pedirlo tú. Si entraste en las Fuerzas Armadas antes de 2011, de soldado, suboficial u oficial, esos años están en Clases Pasivas (el régimen de pensiones de los militares y los funcionarios del Estado) y no salen en tu vida laboral. Si después has cotizado en la Seguridad Social, tienes dos formas de aprovecharlos.\n\nCobrar dos pensiones. Con 15 años o más de servicio militar, sin contar los meses de la mili obligatoria si en tu época la había, puedes tener una pensión por esos años, aparte de la de tu trabajo. Para cobrar las dos, también tienes que llegar a los 15 años cotizados que pide la Seguridad Social. Cuánto te queda depende de tu empleo militar y de los años que serviste. Las dos juntas no pueden pasar de la pensión máxima.\n\nSumar los años en una sola pensión (cómputo recíproco). Es tu camino si no llegaste a 15 años de militar, y también sirve si te faltan años en la Seguridad Social: te ayudan a llegar al mínimo para tener pensión o suben el porcentaje que cobras, si aún no llegas al 100 %. No vale para la jubilación parcial. Se hace con un certificado que pides a Defensa y presentas al pedir la pensión.\n\n¿Cuál te conviene? Los mismos años no valen para las dos cosas. Si llegas a 15 en los dos sitios, compara: sumando, cobras una sola pensión con un porcentaje más alto; sin sumar, cobras la de tu trabajo y la militar. Pregunta al INSS por las dos opciones antes de pedir la jubilación.\n\nLa pensión aparte se pide al INSS al llegar a la edad de jubilación y, en general, no se cobra mientras sigues trabajando. Qué papeles necesitas, en la guía del cómputo recíproco.\n\nSi ahora eres funcionario del Estado en Clases Pasivas, tus años de militar y los de funcionario van a una sola pensión.\n\nSi entraste en 2011 o después, no tienes que hacer nada: cotizaste en la Seguridad Social y esos años ya están en tu vida laboral."
+      }
+    }
+  ]
+}
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <header class="bg-slate-900 text-white relative border-b-4 border-red-600">
+<button id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="menuPanel" class="absolute top-2 right-2 z-30 w-11 h-11 flex items-center justify-center rounded-lg hover:bg-slate-800 transition-colors">
+    <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+</button>
+
+<div id="menuOverlay" class="hidden fixed inset-0 bg-black/40 z-40"></div>
+<div id="menuPanel" class="hidden fixed top-0 left-0 w-full sm:w-96 h-screen bg-white text-slate-800 shadow-2xl z-50 overflow-y-auto">
+    <div class="bg-slate-900 py-4 px-4 relative flex justify-center">
+        <button id="menuCloseBtn" aria-label="Cerrar menú" class="absolute top-3 right-3 w-8 h-8 flex items-center justify-center rounded-lg hover:bg-slate-800 text-slate-300">
+            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+        <a href="/" aria-label="Ir a la página de inicio de calculatujubilacion.es">
+            <img loading="lazy" src="/logo-menu.webp" alt="calculatujubilacion.es" width="260" height="195" style="width:260px;height:auto;">
+        </a>
+    </div>
+    <div class="p-6 pt-5">
+        <div class="relative mb-6">
+            <input type="text" id="menuSearch" placeholder="Busca tu profesión (calculadora)…" autocomplete="off" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-base focus:ring-2 focus:ring-blue-500 outline-none">
+            <ul id="menuSearchResults" class="hidden absolute z-10 w-full mt-1 bg-white border border-slate-200 rounded-xl shadow-lg max-h-48 overflow-y-auto text-base"></ul>
+        </div>
+        <div id="menuResultLink" class="hidden mt-[-12px] mb-4"></div>
+
+        <nav class="space-y-1">
+            <a href="/" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-bold text-slate-900 border-b border-slate-100 mb-2 pb-4"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#f5262e" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em;margin-right:.3em"><path d="M15 4l-8 8 8 8"/></svg>Inicio (todas las profesiones)</a>
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Calcular</div>
+            <a href="/jubilacion-ordinaria/" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Calculadora general <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/profesiones-a-z.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Profesiones de la A a la Z <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/Vida+laboral+e+informes/Informes+sobre+tu+situacion+laboral/Informe+de+tu+vida+laboral" target="_blank" rel="noopener noreferrer" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Mira tus días cotizados (vida laboral) <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Entender tu jubilación</div>
+            <a href="/como-funciona.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Cómo funciona <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/preguntas-frecuentes.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Preguntas frecuentes <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/edades-de-jubilacion-por-colectivo.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Edades de jubilación por colectivo <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/normativa.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Normativa <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Lo de tu profesión</div>
+            <a href="/como-funciona-por-profesion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Cómo funciona, por profesión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/preguntas-frecuentes-por-profesion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Preguntas frecuentes, por profesión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/normativa-por-profesion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Normativa, por profesión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Después de calcular</div>
+            <a href="/como-tramitar-tu-jubilacion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Trámites para pedir la pensión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/computo-reciproco-militares-voluntarios.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Certificado de la mili, voluntarios y militares <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/mi-cuenta-atras/" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800"><span>Mi cuenta atrás<span id="menuCuentaAtrasInfo" class="block text-base font-normal text-slate-600"></span></span> <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">La web</div>
+            <a href="/sobre-el-proyecto.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Sobre el proyecto</a>
+            <a href="/contacto.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Contacto</a>
+            <a href="/privacidad.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Privacidad</a>
+            <a href="/aviso-legal.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Aviso legal</a>
+            <a href="https://buy.stripe.com/7sYdRa6twaA1aZiaDT8k800" target="_blank" rel="nofollow noopener noreferrer" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">☕ Apóyanos</a>
+        </nav>
+    </div>
+</div>
+
+<script src="/hub-profesiones.js?v=3b27c714" defer></script>
+<script src="/asistente-ia.js?v=473fc42f" defer></script>
+<script src="/cuenta-atras-menu.js?v=5" defer></script>
+<script>
+    (function () {
+        const menuBtn = document.getElementById('menuBtn');
+        const menuPanel = document.getElementById('menuPanel');
+        const menuOverlay = document.getElementById('menuOverlay');
+        const menuCloseBtn = document.getElementById('menuCloseBtn');
+        const menuSearchInput = document.getElementById('menuSearch');
+        const menuSearchResults = document.getElementById('menuSearchResults');
+        const menuResultLink = document.getElementById('menuResultLink');
+        const MENU_COLOR_HEX = {"green": "#16a34a", "orange": "#ea580c", "sky": "#0284c7", "red": "#dc2626", "pink": "#db2777", "violet": "#7c3aed", "slate": "#475569", "blue": "#2563eb", "cyan": "#0891b2", "zinc": "#52525b", "amber": "#d97706", "yellow": "#ca8a04", "lime": "#65a30d", "rose": "#e11d48", "indigo": "#4f46e5", "fuchsia": "#c026d3", "stone": "#57534e", "teal": "#0d9488", "purple": "#9333ea", "emerald": "#059669"};
+        const MENU_COTIZ_HEX = {"Autónomo": "#0284c7", "Empleado": "#ea580c", "Mixto": "#7c3aed"};
+            const MENU_BADGE_HEX = {"emerald": "#059669", "amber": "#f59e0b", "indigo": "#4338ca"};
+
+        function abrirMenu() {
+            menuPanel.classList.remove('hidden');
+            menuOverlay.classList.remove('hidden');
+            menuBtn.setAttribute('aria-expanded', 'true');
+        }
+        function cerrarMenu() {
+            menuPanel.classList.add('hidden');
+            menuOverlay.classList.add('hidden');
+            menuBtn.setAttribute('aria-expanded', 'false');
+        }
+        menuBtn.addEventListener('click', abrirMenu);
+        menuCloseBtn.addEventListener('click', cerrarMenu);
+        menuOverlay.addEventListener('click', cerrarMenu);
+
+        function normalizarTexto(s) {
+            return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+        }
+
+        function coincideBusquedaPalabras(texto, q) {
+            const palabrasTexto = normalizarTexto(texto).split(/\s+/).filter(Boolean);
+            const palabrasQuery = q.split(/\s+/).filter(Boolean);
+            return palabrasQuery.every(pq => palabrasTexto.some(pt => pt.startsWith(pq) || (pt.length >= 4 && pq.startsWith(pt) && pq.length - pt.length <= 3)));
+        }
+
+        if (menuSearchInput) {
+            menuSearchInput.addEventListener('input', () => {
+                const q = normalizarTexto(menuSearchInput.value.trim());
+                menuResultLink.classList.add('hidden');
+                if (q.length < 2) {
+                    menuSearchResults.classList.add('hidden');
+                    menuSearchResults.innerHTML = '';
+                    return;
+                }
+                const coincidencias = HUB_PROFESIONES.filter(p => coincideBusquedaPalabras(p.nombre + ' ' + (p.alias || ''), q)).slice(0, 8);
+                if (coincidencias.length === 0) {
+                    menuSearchResults.innerHTML = '<li class="px-4 py-3 text-slate-500">Sin resultados</li>';
+                    menuSearchResults.classList.remove('hidden');
+                    return;
+                }
+                menuSearchResults.innerHTML = coincidencias.map(p =>
+                    `<li class="px-4 py-3 hover:bg-slate-50 cursor-pointer border-b border-slate-100 last:border-0" data-slug="${p.slug}" data-propia="${p.propia}" data-nombre="${p.nombre}">${p.nombre}</li>`
+                ).join('');
+                menuSearchResults.classList.remove('hidden');
+            });
+
+            menuSearchResults.addEventListener('click', (e) => {
+                const li = e.target.closest('li[data-slug]');
+                if (!li) return;
+                const slug = li.dataset.slug;
+                const propia = li.dataset.propia === 'true';
+                const nombre = li.dataset.nombre;
+                const base = slug.startsWith('jubilacion-') ? slug : (propia ? slug : `jubilacion-${slug}`);
+
+                const p = HUB_PROFESIONES.find(x => x.slug === slug);
+                const hex = MENU_COLOR_HEX[(p && p.color) || 'slate'] || '#475569';
+                const badge = (p && p.cotizacion)
+                    ? `<span class="absolute top-3 right-3 text-[9px] font-bold uppercase tracking-wide text-white px-1.5 py-0.5 rounded-full" style="background-color:${MENU_COTIZ_HEX[p.cotizacion]}">${p.cotizacion}</span>`
+                    : (p && p.badge)
+                        ? `<span class="absolute top-3 right-3 text-[9px] font-bold uppercase tracking-wide text-white px-1.5 py-0.5 rounded-full" style="background-color:${MENU_BADGE_HEX[p.badgeColor] || '#475569'}">${p.badge}</span>`
+                        : '';
+                menuResultLink.innerHTML = `
+                    <a href="/${base}/" class="profession-card is-live block bg-white rounded-xl p-3 relative overflow-hidden hover:bg-slate-50" style="border:2px solid ${hex}">
+                        ${badge}
+                        <strong class="text-slate-900 text-sm block ${badge ? 'pr-16' : ''}">${nombre}</strong>
+                    </a>`;
+                menuResultLink.classList.remove('hidden');
+
+                menuSearchInput.value = nombre;
+                menuSearchResults.classList.add('hidden');
+            });
+
+            document.addEventListener('click', (e) => {
+                if (!e.target.closest('#menuSearch') && !e.target.closest('#menuSearchResults')) {
+                    menuSearchResults.classList.add('hidden');
+                }
+            });
+        }
+    })();
+</script>
+
+        <div class="max-w-5xl mx-auto px-6 py-7">
+            <a href="/" class="inline-block text-base md:text-lg font-semibold uppercase tracking-widest mb-3 no-underline"><span class="text-white">calculatujubilacion</span><span class="text-slate-400">.es</span></a>
+            <nav aria-label="Miga de pan" class="mb-3">
+                <ol class="flex items-center flex-wrap gap-1.5 text-base md:text-lg text-slate-300">
+                    <li><a href="/" class="hover:text-white transition-colors">Inicio</a></li>
+                    <li aria-hidden="true">›</li>
+                    <li><a href="/categoria-sanidad.html" class="hover:text-white transition-colors">Sanidad</a></li>
+                    <li aria-hidden="true">›</li>
+                    <li class="text-slate-300" aria-current="page">Fisioterapeutas</li>
+                </ol>
+            </nav>
+            <div class="md:relative md:pr-40">
+                <div class="flex items-center justify-between gap-1 md:block">
+                    <h1 class="text-3xl md:text-4xl font-bold">Jubilación de Fisioterapeutas</h1>
+                    <div class="shrink-0 md:absolute md:top-1/2 md:-translate-y-1/2 md:right-0 flex items-center justify-center w-[95px] h-[95px] md:w-[140px] md:h-[140px] text-red-400 drop-shadow-md" aria-hidden="true"><svg viewBox="0 0 64 64" class="w-full h-full" fill="currentColor" aria-hidden="true"><path d="M30.827 19.223a5.887 5.887 0 0 0 5.892-5.881a5.884 5.884 0 0 0-5.892-5.879c-3.255 0-5.893 2.632-5.893 5.879a5.889 5.889 0 0 0 5.893 5.881z"/><path d="M48.78 58.98H1.806c-1.323 0-1.187 1.04-1.187 1.04v1.731S.499 64 2.809 64h58.817c2.325 0 2.199-2.197 2.199-2.197v-4.794s-.197-1.516-1.98-1.516h-5.732c-1.965 0-3.589 3.486-7.332 3.486z"/><path d="M53.348 48.358c0 2.922 2.378 5.295 5.308 5.295c2.929 0 5.313-2.374 5.313-5.295c0-2.933-2.384-5.297-5.313-5.297a5.298 5.298 0 0 0-5.308 5.297z"/><path d="M35.997 38.255a3.77 3.77 0 0 1-2.269 2.36l-4.727 1.753l1.744 1.731h7.98l-.005-12.215l-2.671 6.297c-.013.03-.037.047-.053.074z"/><path d="M47.458 47.001h-16.5l-3.978-3.884l-2.769 1.02c-2.054.735-4.555-.387-5.326-2.428c-.454-1.267-.391-2.682.367-3.713c-.339-.015-10.007 0-10.007 0a2.906 2.906 0 0 0-2.915 2.898c0 1.607 1.307 2.863 2.915 2.863h9.843l3.903 5.909L2.84 51.285a2.909 2.909 0 0 0 .651 5.745l22.609.003a4.133 4.133 0 0 1-.629-2.177a4.176 4.176 0 0 1 4.173-4.173h9.046l7.331-1.531l.407 1.947l-7.533 1.573h-9.252a2.18 2.18 0 0 0-.044 4.361l17.898.002a5.014 5.014 0 0 0 4.992-5.013A5.023 5.023 0 0 0 47.458 47z"/><path d="M23.862 42.315a2.309 2.309 0 0 1-3.038-1.185a2.303 2.303 0 0 1 1.187-3.04l8.401-3.154l2.596-6.192l-1.692-.625l-2.207 5.302l-6.395 2.355v-6.482l-6.251 6.827l-7.074-.007s12.379-13.57 12.766-13.976c.513-.509 1.686-1.353 3.898-1.353h7.949c4.516 0 5.385 4.502 4.461 6.832l-4.157 10.082a2.344 2.344 0 0 1-1.338 1.261l-9.106 3.353z"/></svg></div>
+                </div>
+                <p class="mt-3 text-slate-300 max-w-3xl">Sin coeficiente reductor: manos, camilla y sustituciones.</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-6 py-10" style="padding-bottom:0">
+        <section class="calc-arriba border-red-600">
+            <div class="calc-arriba__texto">
+                <img src="/calendario-jubilacion.webp" width="180" height="206" alt="">
+                <div>
+                    <h2>Calcula tu jubilación</h2>
+                    <p>Pon tu fecha de nacimiento y tiempo cotizado.</p>
+                </div>
+            </div>
+            <a href="/jubilacion-ordinaria/">
+                Ir a la calculadora
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg>
+            </a>
+        </section>
+
+        <section id="regimen" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Sanidad pública, clínica o consulta propia</h2>
+            <p class="text-lg leading-7 text-slate-600 mb-4">La mayoría de los fisioterapeutas trabajan en <strong>clínicas, mutuas, residencias o gabinetes</strong>, y una parte por su cuenta, como <strong>autónomos</strong> en el <strong>RETA</strong>. Quienes tienen plaza en un hospital o centro de salud públicos son <strong>personal estatutario</strong> (Ley 55/2003, el Estatuto Marco) y cotizan en el <strong>Régimen General</strong>, igual que en la privada.</p>
+            <div class="mt-5 border-l-4 border-red-400 bg-red-50 p-4 text-lg text-slate-600 leading-7"><strong>Sin coeficiente reductor.</strong> Aunque el trabajo exige esfuerzo físico, para fisioterapeutas no hay ninguno aprobado. El RD 402/2025 solo regula cómo pedirlo y no permite bajar de los <strong>52 años</strong>.</div>
+        </section>
+
+
+        <nav class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6" aria-label="Guía rápida"><div data-nosnippet>
+            <h2 class="text-xl font-bold text-slate-900 mb-1">Guía rápida</h2>
+            <p class="text-lg text-slate-600 mb-4">Pulsa un apartado para ir directo.</p>
+            <ul class="grid sm:grid-cols-2 gap-3">
+                <li><a href="#oficio" class="flex items-center gap-3 h-full rounded-xl border-2 border-red-200 bg-red-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-red-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-red-600 text-white flex items-center justify-center font-bold text-base">1</span><span class="flex-1">Manos, camilla y paciente</span><svg class="w-6 h-6 flex-shrink-0 text-red-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#nomina" class="flex items-center gap-3 h-full rounded-xl border-2 border-red-200 bg-red-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-red-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-red-600 text-white flex items-center justify-center font-bold text-base">2</span><span class="flex-1">Varios trabajos, horas sueltas y consulta propia</span><svg class="w-6 h-6 flex-shrink-0 text-red-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#parones" class="flex items-center gap-3 h-full rounded-xl border-2 border-red-200 bg-red-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-red-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-red-600 text-white flex items-center justify-center font-bold text-base">3</span><span class="flex-1">Sustituciones, bolsas y huecos entre contratos</span><svg class="w-6 h-6 flex-shrink-0 text-red-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#edad" class="flex items-center gap-3 h-full rounded-xl border-2 border-red-200 bg-red-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-red-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-red-600 text-white flex items-center justify-center font-bold text-base">4</span><span class="flex-1">Edad ordinaria y vías antes de tiempo para fisioterapeutas</span><svg class="w-6 h-6 flex-shrink-0 text-red-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#salud" class="flex items-center gap-3 h-full rounded-xl border-2 border-red-200 bg-red-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-red-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-red-600 text-white flex items-center justify-center font-bold text-base">5</span><span class="flex-1">Pulgares, hombros y espalda</span><svg class="w-6 h-6 flex-shrink-0 text-red-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#final" class="flex items-center gap-3 h-full rounded-xl border-2 border-red-200 bg-red-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-red-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-red-600 text-white flex items-center justify-center font-bold text-base">6</span><span class="flex-1">Menos manos y más criterio</span><svg class="w-6 h-6 flex-shrink-0 text-red-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#preguntas-frecuentes" class="flex items-center gap-3 h-full rounded-xl border-2 border-red-200 bg-red-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-red-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-red-600 text-white flex items-center justify-center font-bold text-base">7</span><span class="flex-1">Preguntas frecuentes (25)</span><svg class="w-6 h-6 flex-shrink-0 text-red-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#normativa-de-referencia" class="flex items-center gap-3 h-full rounded-xl border-2 border-red-200 bg-red-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-red-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-red-600 text-white flex items-center justify-center font-bold text-base">8</span><span class="flex-1">Normativa de referencia</span><svg class="w-6 h-6 flex-shrink-0 text-red-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+            </ul>
+        </div></nav>
+
+        <section id="oficio" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Manos, camilla y paciente</h2>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="inline-block bg-red-50 text-red-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Terapia manual</span>
+                <span class="inline-block bg-red-50 text-red-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Transferencias</span>
+                <span class="inline-block bg-red-50 text-red-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Electroterapia</span>
+                <span class="inline-block bg-red-50 text-red-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Domicilio</span>
+                <span class="inline-block bg-red-50 text-red-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Deporte</span>
+            </div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">El fisioterapeuta, titulado del <strong>Grado en Fisioterapia</strong> (cuatro años), pasa la jornada de pie y agachado, aplicando fuerza con los pulgares, moviendo a pacientes y corrigiendo posturas. Trabaja en hospitales, centros de salud, residencias, clubes deportivos, consultas y domicilios.</p>
+        </section>
+
+        <section id="nomina" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Varios trabajos, horas sueltas y consulta propia</h2>
+            <p class="text-lg leading-7 text-slate-600 mb-4">En nómina cotiza todo lo que forma parte de tu retribución: sueldo, turnicidad, guardias, atención continuada y pluses (art. 147 de la Ley General de la Seguridad Social, TRLGSS). Si trabajas por horas o haces sustituciones, el alta cuenta entera para la carencia (los 15 años mínimos para tener pensión) con independencia de tu jornada (art. 247), pero la base solo refleja las horas que cobras.</p>
+            <div class="mt-5 border-l-4 border-red-400 bg-red-50 p-4 text-lg text-slate-600 leading-7"><strong>Los años a media jornada restan base reguladora.</strong> Los años en que cotizas por una base de media jornada bajan la suma de las bases del periodo, y con ella la base reguladora, el promedio de las bases de los últimos 25 años o de las 304 mejores bases de los últimos 308 meses (25 años y 8 meses) (DT 4ª.7 y 40ª).</div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Mucha gente trabaja en dos sitios a la vez. Con dos nóminas (pluriempleo), cada empresa cotiza por lo suyo y la pensión sale de la suma de las dos bases, hasta el tope de cotización. Con una nómina y consulta propia (pluriactividad), cotizas en el Régimen General y en el RETA; si lo cotizado supera el máximo anual, la Seguridad Social te devuelve de oficio <strong>la mitad del exceso</strong>, con el tope del 50 % de lo pagado en el RETA (art. 313), aunque ese exceso no suma pensión: <a href="/normativa.html#solidaridad" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">solidaridad</a>.</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">El autónomo parte del rendimiento neto real de su consulta, restando el porcentaje legal de gastos de difícil justificación (con otro porcentaje si diriges una sociedad con el 25 % o más del capital, art. 308.1). Pagas una cuota provisional y la Seguridad Social la regulariza cuando Hacienda le comunica tus datos. Cada vez que cambies de contrato, mira tu vida laboral y reclama los periodos que falten: la obligación de cotizar prescribe a los cuatro años (art. 24).</p>
+        </section>
+
+        <section id="parones" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Sustituciones, bolsas y huecos entre contratos</h2>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Quien alterna sustituciones públicas, contratos de clínica y temporadas por cuenta propia tiene huecos en su vida laboral. En el Régimen General, los meses sin cotizar dentro del periodo de cálculo se rellenan con la base mínima: los 60 primeros al 100 %, del 61 al 84 al 80 % y el resto al 50 % (<a href="/normativa.html#lagunas" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">lagunas</a>). El autónomo no tiene relleno, salvo los seis meses siguientes al fin de la prestación por cese de actividad.</p>
+            <div class="mt-5 border-l-4 border-red-400 bg-red-50 p-4 text-lg text-slate-600 leading-7"><strong>Pedir el paro a tiempo es cotizar.</strong> Si has cotizado 360 días dentro de los seis últimos años, la ley te da paro (arts. 266 y 269 TRLGSS). Y mientras lo cobras, quien cotiza por ti para la jubilación es el SEPE: esos meses dejan de ser huecos. Tienes 15 días hábiles desde el cese para pedirlo; si te retrasas, se descuentan de la prestación los días de demora (art. 268).</div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Hacer la prueba antes de aceptar un contrato corto es sencillo: apunta cuántos días llevas cotizados en los últimos seis años. Si no llegas a 360, al terminar no tendrás paro y esos meses quedarán como huecos: en el Régimen General se rellenan con la base mínima, mientras que el paro cotiza sobre la media de tus bases de los últimos 180 días.</p>
+        </section>
+
+        <section id="edad" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Edad ordinaria y vías antes de tiempo para fisioterapeutas</h2>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Desde 2027 te jubilas a los <strong>65 años</strong> con 38 años y 6 meses cotizados. Si a esa edad te faltan, puedes jubilarte el día que los completes o, como tarde, a los <strong>67</strong> (art. 205.1.a). Tu fecha exacta sale en la <a href="/jubilacion-ordinaria/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">calculadora de jubilación ordinaria</a>.</p>
+            <ul class="space-y-3 text-lg leading-7 text-slate-600 mb-4">
+                <li><strong>Voluntaria (art. 208):</strong> hasta dos años antes, con <strong>35 años</strong> cotizados. La pensión se recorta de por vida por cada mes de adelanto y, ya recortada, tiene que quedar por encima de la mínima que te correspondería a los 65.</li>
+                <li><strong>Involuntaria (art. 207):</strong> hasta cuatro años antes, con <strong>33 años</strong> cotizados y seis meses como demandante. El cese debe ser ajeno a ti: despido colectivo o ERE, despido objetivo (art. 52 del Estatuto de los Trabajadores), concurso. Un contrato temporal que acaba o una sustitución que termina no cuentan. Además, tienes que haber cobrado la indemnización o haberla reclamado con una demanda.</li>
+            </ul>
+            <p class="text-lg leading-7 text-slate-600 mb-4">El INSS aplica la mejor de dos medias: los <strong>25 últimos años</strong> o <strong>los últimos 308 meses</strong> (25 años y 8 meses) sin contar los <strong>4 peores</strong> (DT 4ª.7 y 40ª). Con hijos puedes tener el complemento de brecha de género; el MEI se paga, pero no sube la pensión. Si tus prácticas clínicas del Grado no cotizaron, puedes comprarlas con el <a href="/normativa.html#convenio-especial" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">convenio especial</a> de la DA 52ª, antes del 31-12-2028.</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Si eres funcionario de carrera del Estado desde antes de 2011, tu régimen es el de Clases Pasivas, con reglas propias que esta web no calcula. En el servicio público de salud, la prolongación de la actividad la regula cada comunidad: pregúntalo en tu unidad de personal.</p>
+        </section>
+
+        <section id="salud" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Pulgares, hombros y espalda</h2>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="inline-block bg-red-50 text-red-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Rizartrosis</span>
+                <span class="inline-block bg-red-50 text-red-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Hombro y codo</span>
+                <span class="inline-block bg-red-50 text-red-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Muñeca</span>
+                <span class="inline-block bg-red-50 text-red-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Espalda</span>
+                <span class="inline-block bg-red-50 text-red-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Contagios</span>
+            </div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">El cuadro del RD 1299/2006 recoge el <strong>manguito rotador</strong>, la <strong>epicondilitis</strong>, la <strong>tenosinovitis de De Quervain</strong> (la del pulgar), el <strong>túnel carpiano</strong> y las infecciones del grupo 3 del cuadro, propias del personal que presta asistencia sanitaria. La <strong>rizartrosis del pulgar</strong> no figura: el asalariado puede pedirla como <strong>enfermedad del trabajo</strong> (art. 156.2.e) si prueba que viene solo del puesto.</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Con contrato, una lumbalgia o una hernia al levantar a un paciente, en tu hora y lugar de trabajo, se presume <strong>accidente de trabajo</strong> (art. 156.3); al autónomo le toca probarlo (art. 316.2). El mismo problema que aparece poco a poco, sin un episodio concreto, no es enfermedad profesional ni se presume accidente.</p>
+            <div class="mt-5 border-l-4 border-red-400 bg-red-50 p-4 text-lg text-slate-600 leading-7"><strong>Recargo de prestaciones (art. 164 TRLGSS):</strong> si faltaban camillas regulables, grúas o ayuda para transferir al paciente, las prestaciones suben entre un <strong>30 % y un 50 %</strong> a cargo de la empresa. No lo hay para el autónomo sin empleados.</div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Si una rizartrosis bilateral te impide hacer terapia manual, cabe pedir la <strong>incapacidad permanente total</strong>: <strong>55 %</strong> de la base, o <strong>75 %</strong> desde los 55 años si cuesta recolocarte. Describe tus tareas reales. En el embarazo, si la evaluación del puesto detecta cargas, posturas o riesgo biológico y no hay adaptación, cabe el <strong>riesgo durante el embarazo</strong> al 100 % (art. 186).</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Una camilla de altura fija te obliga a trabajar encorvado. El RD 487/1997 exige a la empresa evaluar los esfuerzos de las cargas, formarte y ponerte los medios (camilla eléctrica, grúa, tabla de transferencia). Pídelos por escrito: si luego te lesionas, ese escrito respalda el recargo del art. 164.</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">En clínicas con pacientes de riesgo infeccioso, el RD 664/1997 obliga a la empresa a ofrecerte las vacunas eficaces y a dejar constancia de tu respuesta (art. 8.3), y a conservar tu historial al menos diez años tras acabar la exposición, o cuarenta si la infección tarda en manifestarse (art. 9.3).</p>
+        </section>
+
+        <section id="final" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Menos manos y más criterio</h2>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Con los años, muchos fisioterapeutas reducen la carga física: atienden menos pacientes al día, coordinan un centro, pasan a la docencia, a la fisioterapia deportiva o a la investigación clínica.</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Si te jubilas al menos un año después de tu edad ordinaria, la activa (art. 214) paga el 45 % de la pensión mientras trabajas, y llega al 100 % con cinco años de retraso; el autónomo con un empleado indefinido en la consulta (18 meses de antigüedad o recién contratado) cobra el 75 % si el retraso fue de uno a tres. La flexible (RD 416/2026) no sirve para mantener abierta tu propia consulta, pero sí para trabajar en la clínica de otro con un contrato del 33 % al 80 % de la jornada: <a href="/normativa.html#flexible" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">flexible y activa</a>. Con la flexible, si esperas al menos seis meses desde que te jubilas para volver con contrato, cobras más: te añaden un 25 % de la pensión con jornadas del 55 % al 80 %, o un 15 % si son más cortas. La <a href="/normativa.html#parcial" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">parcial con relevo</a> (art. 215) exige jornada completa previa, 33 años cotizados, seis en la empresa y que esta acepte. La parcial se puede pedir como mucho tres años antes de tu edad ordinaria.</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Un curso o una charla suelta que des por tu cuenta encajan con la pensión mientras tus ingresos netos del año no pasen del salario mínimo interprofesional (solo por cuenta propia, art. 213.4).</p>
+        </section>
+
+        <section class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Profesiones relacionadas</h2>
+            <p class="text-lg leading-7 text-slate-600">Sanidad y terapias: <a href="/jubilacion-enfermeros/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">enfermeros</a>, <a href="/jubilacion-terapeutas-ocupacionales/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">terapeutas ocupacionales</a>, <a href="/jubilacion-podologos/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">podólogos</a>, <a href="/jubilacion-osteopatas/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">osteópatas</a>, <a href="/jubilacion-quiropracticos/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">quiroprácticos</a>, <a href="/jubilacion-dietistas-nutricionistas/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">dietistas-nutricionistas</a>, <a href="/jubilacion-acupuntores/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">acupuntores</a> y <a href="/jubilacion-masajistas/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">masajistas</a>. Y quien deriva a rehabilitación tras la cirugía: <a href="/jubilacion-medicos-traumatologos/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">médicos traumatólogos</a>.</p>
+        </section>
+
+        <section id="preguntas-frecuentes" class="mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4 px-1">Preguntas frecuentes</h2>
+            <div class="space-y-3">
+                <h3 class="text-base font-bold uppercase tracking-wide text-slate-700 px-1">Edad, régimen y cotización</h3>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿A qué edad se jubila un fisioterapeuta?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Desde 2027 te jubilas a los <strong>65 años</strong> con 38 años y 6 meses cotizados. Si a esa edad te faltan, puedes jubilarte el día que los completes o, como tarde, a los <strong>67</strong> (art. 205.1.a TRLGSS).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Tienen coeficiente reductor los fisioterapeutas?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>No hay ninguno aprobado para este oficio</strong>. El RD 402/2025 solo abre el procedimiento para pedirlo y <strong>no permite bajar de los 52 años</strong>.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Tengo plaza fija en un hospital público. ¿Puedo jubilarme a los 60?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>No por ser estatutario</strong>: <strong>cotizas en el Régimen General</strong> y se aplican las edades de esta ficha. El retiro a los 60 pertenece a Clases Pasivas, <strong>solo para funcionarios de carrera del Estado</strong> desde antes de 2011; pregunta en tu unidad de personal.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cuenta mi jornada a tiempo parcial para la carencia?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí</strong>. <strong>El periodo de alta cuenta entero</strong>, sea cual sea la jornada (art. 247). <strong>Eso no sube tu base</strong>: cobras y cotizas solo por las horas que trabajas.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Soy autónomo con consulta propia. ¿Cómo cotizo?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Cotizas por el rendimiento neto de la consulta</strong>, tras restar el porcentaje legal de gastos de difícil justificación.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Trabajo en una clínica y además tengo consulta propia. ¿Cómo cotizo?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Cotizas <strong>en el Régimen General y en el RETA a la vez</strong>. Si lo cotizado supera el máximo anual, la Seguridad Social te devuelve de oficio <strong>la mitad del exceso</strong>, con el tope del 50 % de lo pagado en el RETA (art. 313).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Qué cotiza en mi nómina?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Todo lo que cobras como retribución</strong>, también turnicidad, guardias y pluses (art. 147 TRLGSS), hasta el tope de cotización de cada año.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cómo se calcula la pensión?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">El INSS calcula <strong>los últimos 25 años</strong> y <strong>los últimos 308 meses</strong> (25 años y 8 meses) sin contar los 4 peores (DT 4ª.7 y 40ª) y <strong>aplica la mejor</strong>: <a href="/normativa.html#base-reguladora" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">base reguladora</a>.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Hay un tope para la pensión?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Hay un tope</strong>: aunque tu base reguladora dé más, <strong>no se cobra por encima</strong>. El importe de cada año figura en la <a href="/normativa.html#pension-maxima" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">guía de pensión máxima</a>.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Qué es el MEI y me afecta?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">El MEI es <strong>una cotización adicional</strong> que va a un fondo de reserva de las pensiones; en nómina se reparte <strong>entre empresa y trabajador</strong> y <strong>el autónomo lo asume entero</strong>. El porcentaje vigente está en la <a href="/normativa.html#mei" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">guía del MEI</a>.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Dirijo un centro y gano por encima de la base máxima. ¿Qué pasa?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Lo que supera la base máxima paga <strong>cuota de solidaridad</strong>, pero <strong>no mejora la pensión</strong>: <a href="/normativa.html#solidaridad" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">solidaridad</a>.</div>
+                </details>
+                <h3 class="text-base font-bold uppercase tracking-wide text-slate-700 px-1">Anticipada, activa y huecos</h3>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puedo jubilarme hasta dos años antes si lo decido yo?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Con la voluntaria (art. 208): <strong>35 años cotizados</strong> y, tras el recorte, <strong>una pensión mayor que la mínima</strong>. Los huecos largos pueden impedirlo.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Me despiden en un ERE de un hospital privado. ¿Puedo jubilarme hasta cuatro años antes?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Con <strong>33 años cotizados</strong>, <strong>seis meses como demandante</strong> y cese por <strong>despido colectivo</strong>, la involuntaria (art. 207) lo permite. Además, tienes que haber cobrado la indemnización o haberla reclamado con una demanda.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Vale el fin de una sustitución o de un contrato temporal?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>No</strong>. El fin de un contrato temporal <strong>no es una causa de cese</strong> de las que cuenta el art. 207.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Se rellenan los meses sin trabajar entre contratos?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">En nómina se rellenan con la base mínima (los primeros <strong>60 meses al 100 %, del 61 al 84 al 80 %</strong> y <strong>los demás al 50 %</strong>); con paro, cotiza el SEPE. <strong>El autónomo carece de relleno</strong>: <a href="/normativa.html#lagunas" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">lagunas</a>.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puedo reducir jornada con jubilación parcial?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Con la parcial (art. 215), <strong>si la empresa acepta el contrato de relevo</strong>: <a href="/normativa.html#parcial" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">parcial con relevo</a>.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puedo seguir trabajando a ratos?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">La activa (art. 214) <strong>paga del 45 % al 100 % de la pensión</strong>, según los años que hayas retrasado el retiro, con uno como mínimo. La flexible del RD 416/2026 es para volver con un <strong>contrato a tiempo parcial</strong> en una clínica privada, y la pensión se reduce en el porcentaje de jornada que hagas. Para seguir con tu consulta de autónomo solo te vale la activa: <a href="/normativa.html#flexible" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">flexible y activa</a>.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Se pueden recuperar las prácticas clínicas de la carrera?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí</strong>, con el convenio especial de la DA 52ª, <strong>a tu cargo y antes del 31-12-2028</strong>: <a href="/normativa.html#convenio-especial" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">convenio especial</a>.</div>
+                </details>
+                <h3 class="text-base font-bold uppercase tracking-wide text-slate-700 px-1">Salud e incapacidad</h3>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Qué enfermedades profesionales se reconocen a un fisioterapeuta?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">El RD 1299/2006 recoge el <strong>manguito rotador</strong>, la <strong>epicondilitis</strong>, la <strong>tenosinovitis de De Quervain</strong>, el <strong>túnel carpiano</strong> y las infecciones del grupo 3 del cuadro, propias del personal sanitario, si haces el tipo de tareas que describe.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Tengo rizartrosis en los pulgares. ¿Es enfermedad profesional?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>No figura en el cuadro</strong>. Solo se admite como enfermedad del trabajo si pruebas que el puesto fue la única causa (art. 156.2.e; si eres autónomo, RD 1273/2003, art. 3.2.c).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Me dio una lumbalgia al levantar a un paciente. ¿Es accidente de trabajo?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Si eres asalariado y ocurre en tu horario y lugar de trabajo</strong>, se presume que sí (art. 156.3), salvo prueba en contra. El autónomo debe probarlo (art. 316.2).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>La clínica no tiene camillas regulables. ¿Puedo reclamar?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Si la falta de medios provoca la lesión, sea grave o no, hay un recargo <strong>del 30 % al 50 %</strong> en tus prestaciones, <strong>a cargo de la empresa</strong> (art. 164). El autónomo sin empleados no lo tiene.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puedo pedir una incapacidad por rizartrosis bilateral?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Si no puedes hacer terapia manual, cabe pedir <strong>la total para tu profesión</strong>: <strong>55 % de la base</strong>, o <strong>75 % desde los 55 años</strong> mientras no trabajes. Si la deniegan, cabe reclamación.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Estoy embarazada y muevo a pacientes. ¿Qué prestación tengo?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Si la evaluación del puesto detecta un riesgo y no hay adaptación, <strong>riesgo durante el embarazo al 100 % de la base</strong> (art. 186 TRLGSS).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Hice la mili o fui voluntario. ¿Cuenta para mi jubilación?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Si hiciste la mili obligatoria</strong>, en general no cuenta como tiempo cotizado. Solo ayuda, <strong>hasta un año</strong>, a llegar a los 33 o 35 años que piden la jubilación anticipada y la parcial con contrato de relevo (en el que otra persona cubre la jornada que dejas).<br><br><strong>Si estuviste más tiempo del obligatorio</strong>, porque te reenganchaste o fuiste voluntario, el tiempo que pasa de la mili puede sumarse a tus años cotizados por cómputo recíproco (sumar periodos de regímenes distintos) al pedir la pensión, salvo en la jubilación parcial.<br><br>Cada caso se pide a Defensa con un certificado distinto (el de la jubilación anticipada o el de cómputo recíproco): cuál pedir y cómo presentarlo, en la <a href="/computo-reciproco-militares-voluntarios.html" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">guía del cómputo recíproco</a>.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Fui militar profesional y luego cambié de trabajo. ¿Puedo cobrar más pensión?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Puede que sí, y tienes que pedirlo tú.</strong> Si entraste en las Fuerzas Armadas antes de 2011, de soldado, suboficial u oficial, esos años están en Clases Pasivas (el régimen de pensiones de los militares y los funcionarios del Estado) y no salen en tu vida laboral. Si después has cotizado en la Seguridad Social, tienes dos formas de aprovecharlos.<br><br><strong>Cobrar dos pensiones.</strong> Con 15 años o más de servicio militar, sin contar los meses de la mili obligatoria si en tu época la había, puedes tener una pensión por esos años, aparte de la de tu trabajo. Para cobrar las dos, también tienes que llegar a los 15 años cotizados que pide la Seguridad Social. Cuánto te queda depende de tu empleo militar y de los años que serviste. Las dos juntas no pueden pasar de la <a href="/normativa.html#pension-maxima" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">pensión máxima</a>.<br><br><strong>Sumar los años en una sola pensión</strong> (cómputo recíproco). Es tu camino si no llegaste a 15 años de militar, y también sirve si te faltan años en la Seguridad Social: te ayudan a llegar al mínimo para tener pensión o suben el porcentaje que cobras, si aún no llegas al 100 %. No vale para la jubilación parcial. Se hace con un certificado que pides a Defensa y presentas al pedir la pensión.<br><br><strong>¿Cuál te conviene?</strong> Los mismos años no valen para las dos cosas. Si llegas a 15 en los dos sitios, compara: sumando, cobras una sola pensión con un porcentaje más alto; sin sumar, cobras la de tu trabajo y la militar. Pregunta al INSS por las dos opciones antes de pedir la jubilación.<br><br>La pensión aparte se pide al INSS al llegar a la edad de jubilación y, en general, no se cobra mientras sigues trabajando. Qué papeles necesitas, en la <a href="/computo-reciproco-militares-voluntarios.html#aprovechar" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">guía del cómputo recíproco</a>.<br><br><strong>Si ahora eres funcionario del Estado en Clases Pasivas</strong>, tus años de militar y los de funcionario van a una sola pensión.<br><br><strong>Si entraste en 2011 o después</strong>, no tienes que hacer nada: cotizaste en la Seguridad Social y esos años ya están en tu vida laboral.</div>
+                </details>
+            </div>
+        </section>
+
+        <section class="calc-arriba calc-final border-red-600">
+            <h2>¿Lo calculamos con tus datos?</h2>
+            <a href="/jubilacion-ordinaria/">
+                Ir a la calculadora
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg>
+            </a>
+        </section>
+
+        <section id="normativa-de-referencia" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-1">Normativa de referencia</h2>
+            <p class="text-base text-slate-600 mb-4">Revisado en diciembre de 2026 · Fuentes: BOE y Seguridad Social</p>
+            <div class="grid md:grid-cols-2 gap-4">
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900"><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724" target="_blank" rel="noopener noreferrer" class="text-blue-700 underline underline-offset-2 hover:text-blue-900">Ley General de la Seguridad Social</a></h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">Real Decreto Legislativo 8/2015: cotización (art. 147), accidente (art. 156), recargo (art. 164), jubilación (arts. 205 a 208 y 213 a 215), tiempo parcial (art. 247), autónomos (art. 305) y DT 40ª.</p>
+                </div>
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900">Personal sanitario público</h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">Ley 55/2003, Estatuto Marco del personal estatutario de los servicios de salud, y Ley 44/2003, de Ordenación de las Profesiones Sanitarias.</p>
+                </div>
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900">Enfermedades profesionales y coeficientes</h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">Cuadro del RD 1299/2006 (incluido el grupo 3) y vía de los RD 402/2025 y Orden PJC/1146/2025 para solicitar coeficientes.</p>
+                </div>
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900">Reformas recientes</h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">Pensiones: RDL 2/2023 y RDL 11/2024. Jubilación flexible: RD 416/2026. Prácticas sin cotizar: DA 52ª TRLGSS y Orden ISM/386/2024.</p>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <section class="max-w-5xl mx-auto px-6 mt-6" style="margin-top:0">
+        <div class="bg-white rounded-2xl shadow-sm p-6 md:p-8">
+            <h2 class="text-xl font-bold text-slate-900 mb-2">¿Nos falta algo? Cuéntanoslo</h2>
+            <p class="text-base text-slate-600 mb-5">¿Tienes una duda, conoces un matiz de tu convenio, o simplemente quieres compartir tu experiencia en este oficio? Verás el comentario publicado tras su revisión.</p>
+            <div id="waline"><div class="cj-cargando" role="status"><span class="cj-rueda" aria-hidden="true"></span>Cargando comentarios…<span style="font-weight:400;font-size:16px;color:#b91c1c">En el móvil puede tardar unos segundos.</span></div></div>
+            <script type="module">
+                // Los comentarios se cargan solo cuando el lector se acerca a esta zona; antes se pedían siempre al abrir la página.
+                const cargarComentarios = async () => {
+                    const hoja = document.createElement('link');
+                    hoja.rel = 'stylesheet';
+                    hoja.href = '/vendor/waline-3.17.0/waline.css';
+                    document.head.appendChild(hoja);
+                    const { init } = await import('/vendor/waline-3.17.0/waline.js');
+                    // La lista de comentarios se pide siempre al servidor (sin copia guardada), para ver al momento los recién aprobados.
+                    const WALINE_SERVER = 'https://calculatujubilacion-comentarios.vercel.app';
+                    const fetchOriginal = window.fetch.bind(window);
+                    window.fetch = (entrada, opciones) => {
+                        try {
+                            const url = typeof entrada === 'string' ? entrada : entrada.url;
+                            const metodo = ((opciones && opciones.method) || (entrada && entrada.method) || 'GET').toUpperCase();
+                            if (url && url.indexOf(WALINE_SERVER) === 0 && metodo === 'GET') {
+                                return fetchOriginal(url + (url.indexOf('?') > -1 ? '&' : '?') + '_=' + Date.now(), Object.assign({}, opciones, { cache: 'no-store' }));
+                            }
+                        } catch (e) {}
+                        return fetchOriginal(entrada, opciones);
+                    };
+                    init({
+                        el: '#waline',
+                        serverURL: 'https://calculatujubilacion-comentarios.vercel.app',
+                        lang: 'es',
+                        meta: ['nick', 'mail', 'link'],
+                        requiredMeta: ['nick'],
+                        login: 'disable',
+                        avatar: 'hide',
+                        imageUploader: false,
+                        search: false,
+                        pageSize: 30,
+                        pageview: false,
+                        copyright: false,
+                        locale: {
+                            nick: 'Nombre o nick',
+                            nickError: 'Por favor, introduce tu nombre o apodo.',
+                            mail: 'Email',
+                            link: 'Profesión y/o ciudad',
+                        },
+                    });
+                    // El campo «Profesión y/o ciudad» es el campo de web de Waline, que convierte el nombre en un enlace.
+                    // Aquí el nombre no es nunca un enlace: ese texto se muestra como texto, junto al nombre.
+                    try {
+                        const contenedor = document.getElementById('waline');
+                        const quitarEnlaces = () => {
+                            contenedor.querySelectorAll('a.wl-nick').forEach((enlace) => {
+                                let texto = (enlace.getAttribute('href') || '').replace(/^(https?:)?\/\//i, '').replace(/\/$/, '');
+                                try { texto = decodeURIComponent(texto); } catch (e) {}
+                                const nombre = document.createElement('span');
+                                nombre.className = enlace.className;
+                                nombre.textContent = enlace.textContent;
+                                enlace.replaceWith(nombre);
+                                if (texto) {
+                                    const extra = document.createElement('span');
+                                    extra.className = 'wl-profesion';
+                                    extra.style.cssText = 'color:#6b7280;font-size:.85em;margin:0 .75em 0 .6em;display:inline-block;';
+                                    extra.textContent = '\u00a0\u00a0·\u00a0' + texto + '\u00a0\u00a0';
+                                    nombre.after(extra);
+                                }
+                            });
+                        };
+                        new MutationObserver(quitarEnlaces).observe(contenedor, { childList: true, subtree: true });
+                        quitarEnlaces();
+                    } catch (e) {}
+                };
+                const zonaComentarios = document.getElementById('waline');
+                if ('IntersectionObserver' in window) {
+                    const vigilante = new IntersectionObserver((entradas) => {
+                        if (entradas.some((e) => e.isIntersecting)) { vigilante.disconnect(); cargarComentarios().catch(() => {}); }
+                    }, { rootMargin: '2500px 0px' });
+                    vigilante.observe(zonaComentarios);
+                } else {
+                    cargarComentarios().catch(() => {});
+                }
+            </script>
+        </div>
+    </section>
+
+    <nav class="max-w-5xl mx-auto px-4 mt-8 pt-5 border-t border-slate-200 text-center" aria-label="Información del proyecto">
+        <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-3 text-lg text-slate-600">
+            <a href="/como-funciona.html" class="hover:text-slate-900 transition-colors">Cómo funciona</a>
+            <span class="text-slate-300">|</span>
+            <a href="/como-tramitar-tu-jubilacion.html" class="hover:text-slate-900 transition-colors">Trámites</a>
+            <span class="text-slate-300">|</span>
+            <a href="/edades-de-jubilacion-por-colectivo.html" class="hover:text-slate-900 transition-colors">Edades de jubilación</a>
+            <span class="text-slate-300">|</span>
+            <a href="/preguntas-frecuentes.html" class="hover:text-slate-900 transition-colors">Preguntas generales</a>
+            <span class="text-slate-300">|</span>
+            <a href="/normativa.html" class="hover:text-slate-900 transition-colors">Normativa general</a>
+            <span class="text-slate-300">|</span>
+            <a href="/privacidad.html" class="hover:text-slate-900 transition-colors">Privacidad</a>
+            <span class="text-slate-300">|</span>
+            <a href="/aviso-legal.html" class="hover:text-slate-900 transition-colors">Aviso legal</a>
+            <span class="text-slate-300">|</span>
+            <a href="/sobre-el-proyecto.html" class="hover:text-slate-900 transition-colors">Sobre el proyecto</a>
+            <span class="text-slate-300">|</span>
+        <a href="/contacto.html" class="hover:text-slate-900 transition-colors">Contacto</a>
+        <span class="text-slate-300">|</span>
+            <a href="https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/Vida+laboral+e+informes/Informes+sobre+tu+situacion+laboral/Informe+de+tu+vida+laboral"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="hover:text-slate-900 transition-colors">Consulta tu vida laboral</a>
+            <span class="text-slate-300">|</span>
+            <a href="https://buy.stripe.com/7sYdRa6twaA1aZiaDT8k800" target="_blank" rel="nofollow noopener noreferrer" class="hover:text-slate-900 transition-colors">☕ Apóyanos</a>
+        </div>
+    </nav>
+    <footer class="border-t border-slate-200 bg-white mt-10">
+        <div class="max-w-5xl mx-auto px-6 py-6 text-center text-lg">
+            <a href="/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#f5262e" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em;margin-right:.3em"><path d="M15 4l-8 8 8 8"/></svg>Todas las profesiones</a>
+            <p class="mt-3 text-base text-slate-600">© 2027 calculatujubilacion.es · <a href="/aviso-legal.html" class="hover:text-slate-900 underline underline-offset-2">Aviso legal</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>

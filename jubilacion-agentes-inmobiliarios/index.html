@@ -1,0 +1,936 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+    <link rel="icon" href="/favicon.ico" sizes="32x32">
+    <link rel="icon" href="/favicon-16x16.png" sizes="16x16" type="image/png">
+    <link rel="icon" href="/favicon-32x32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#0f172a">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#0f172a">
+    <title>Jubilación de Agentes Inmobiliarios - Calculadora Gratuita</title>
+    <meta name="description" content="¿Cuándo te jubilas como agente inmobiliario? Pon cuándo naciste y tus años cotizados y te sale el día. Gratis.">
+    <link rel="canonical" href="https://calculatujubilacion.es/jubilacion-agentes-inmobiliarios/">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:url" content="https://calculatujubilacion.es/jubilacion-agentes-inmobiliarios/">
+    <meta property="og:site_name" content="calculatujubilacion.es">
+    <meta property="og:title" content="Jubilación de Agentes Inmobiliarios - Calculadora Gratuita">
+    <meta property="og:description" content="¿Cuándo te jubilas como agente inmobiliario? Pon cuándo naciste y tus años cotizados y te sale el día. Gratis.">
+    <meta property="og:image" content="https://calculatujubilacion.es/og-comercio-venta.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Jubilación de Agentes Inmobiliarios">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Jubilación de Agentes Inmobiliarios - Calculadora Gratuita">
+    <meta name="twitter:description" content="¿Cuándo te jubilas como agente inmobiliario? Pon cuándo naciste y tus años cotizados y te sale el día. Gratis.">
+    <meta name="twitter:image" content="https://calculatujubilacion.es/og-comercio-venta.png">
+    <link rel="stylesheet" href="/style.css?v=7ef143a3">
+    <link rel="stylesheet" href="/calc-arriba.css?v=cf9b2968">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    <style> body { font-family: system-ui, -apple-system, sans-serif; background-color: #f8fafc; } </style>
+    <style>
+        details[open] summary .plus { transform: rotate(180deg); }
+        .plus { transition: transform 0.15s ease; }
+    </style>
+    <style>
+        :root {
+            --waline-theme-color: #2563eb !important;
+            --waline-active-color: #1d4ed8 !important;
+            --waline-border-color: #e5e7eb !important;
+            --waline-font-size: 18px !important;
+        }
+        .wl-power,
+        .wl-subscribe,
+        .wl-card-meta .wl-subscribe,
+        .wl-meta-head .wl-subscribe,
+        .wl-card-meta .wl-user-agent,
+        .wl-addr,
+        .wl-browser,
+        .wl-os,
+        .wl-editor-meta,
+        .wl-count,
+        .wl-rss,
+        a.wl-action[href*="markdown"],
+        .wl-action[title="Markdown Guide"],
+        .wl-user,
+        .wl-card-item > .wl-user,
+        img.wl-user-avatar,
+        .wl-action[title*="RSS"],
+        .wl-meta-item a[title*="RSS"],
+        a[href*="/api/comment/rss"] {
+            display: none !important;
+        }
+        /* Comentarios: letra igual que el resto de la página y aviso de carga visible */
+        .wl-panel, .wl-panel input, .wl-panel textarea, .wl-cards, .wl-sort, .wl-meta-head { font-family: inherit !important; }
+        .wl-header label, .wl-header input, .wl-editor, .wl-input, .wl-content, .wl-content p, .wl-nick { font-size: 18px !important; }
+        .wl-content { line-height: 1.6 !important; }
+        .wl-time, .wl-sort li, .wl-meta-head, .wl-text-number { font-size: 16px !important; }
+        .wl-loading svg { width: 56px !important; height: 56px !important; color: #f5262e !important; }
+        .wl-loading::after { content: "Cargando comentarios…"; display: block; margin-top: .5rem; font-size: 18px; font-weight: 600; color: #dc2626; }
+        .cj-cargando { display: flex; flex-direction: column; align-items: center; gap: .75rem; padding: 2rem 1rem; border: 2px dashed #f5262e; border-radius: 12px; background: #fef2f2; color: #b91c1c; font-size: 18px; font-weight: 600; text-align: center; }
+        .cj-cargando .cj-rueda { width: 48px; height: 48px; border: 6px solid #fecaca; border-top-color: #f5262e; border-radius: 50%; animation: cj-gira 0.9s linear infinite; }
+        @keyframes cj-gira { to { transform: rotate(360deg); } }
+        .wl-panel {
+            border-radius: 12px !important;
+            border: 1px solid #e5e7eb !important;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05) !important;
+        }
+        .wl-btn.primary {
+            border-radius: 8px !important;
+            font-weight: 600 !important;
+            padding: 0.5rem 1.5rem !important;
+        }
+    </style>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "image": "https://calculatujubilacion.es/og-comercio-venta.png",
+  "headline": "Jubilación de Agentes Inmobiliarios",
+  "description": "¿Cuándo te jubilas como agente inmobiliario? Pon cuándo naciste y tus años cotizados y te sale el día. Gratis.",
+  "inLanguage": "es-ES",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://calculatujubilacion.es/jubilacion-agentes-inmobiliarios/"
+  },
+  "datePublished": "2026-08-24T00:00:00+02:00",
+  "dateModified": "2026-12-23T00:00:00+01:00",
+  "author": {
+    "@type": "Organization",
+    "name": "calculatujubilacion.es",
+    "url": "https://calculatujubilacion.es/sobre-el-proyecto.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "calculatujubilacion.es",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://calculatujubilacion.es/logo-calculatujubilacion.png"
+    }
+  }
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Inicio",
+      "item": "https://calculatujubilacion.es/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Comercio y Venta",
+      "item": "https://calculatujubilacion.es/categoria-comercio-venta.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Agentes Inmobiliarios",
+      "item": "https://calculatujubilacion.es/jubilacion-agentes-inmobiliarios/"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Cotizan las comisiones y los bonus?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, como cualquier salario (art. 147 TRLGSS). Los bonus con vencimiento superior al mes se prorratean en los doce meses. Los gastos reales de desplazamiento, dentro de los límites del reglamento, no cotizan."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Un mes cobro una comisión enorme. ¿Qué pasa con mi base?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cotiza en ese mes. Si la base supera el máximo mensual, el exceso no suma a la pensión y paga cotización de solidaridad: solidaridad. Si fuera un bonus anual, se repartiría entre los doce meses."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Soy autónomo y mis comisiones son irregulares. ¿Cómo fijo mi base?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Se cotiza por los rendimientos netos reales, restada la deducción por gastos de difícil justificación que fija la ley. Puedes cambiar la base hasta seis veces al año para ajustarla a tus meses buenos y malos."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Tengo una SL de intermediación. ¿Soy autónomo societario?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Si posees el 25 % o más del capital y diriges, cotizas en el RETA societario (art. 305 TRLGSS), con una deducción del 3 %."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo se calcula mi pensión?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "El INSS compara los últimos 25 años con los últimos 308 meses (25 años y 8 meses) sin contar los 4 peores y aplica la más favorable (DT 4ª.7 y 40ª TRLGSS): base reguladora."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Hay coeficientes reductores para el sector?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. El RD 402/2025 regula quién puede pedirlos (patronal y sindicatos juntos y, para los autónomos, también con sus asociaciones) y fija un mínimo de 52 años, pero no hay nada aprobado para el sector."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Trabajo para una marca con contrato mercantil. ¿Soy realmente autónomo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Depende de cómo trabajes: horarios y reuniones obligatorias, uso del CRM y la imagen de la marca o instrucciones de precios pueden indicar relación laboral. Lo decide la Inspección de Trabajo o un juzgado de lo social."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué gano si se reconoce mi relación como laboral?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Que la relación se tenga por laboral y la empresa cotice por ti en el Régimen General, con derecho a desempleo. Consulta pronto con un sindicato o un abogado laboralista."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Me di de baja en el RETA por falta de ventas. ¿Cómo cuenta ese tiempo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Como un hueco: en el RETA no se rellena con base mínima, salvo los seis meses siguientes al fin de la prestación por cese de actividad, y no suma carencia."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo evitar los huecos si dejo de vender unos años?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Con la prestación por cese de actividad, si cumples los requisitos, o con el convenio especial, que pagas tú y se pide en el año siguiente a la baja: convenio especial."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Importa si soy API colegiado o no?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Para tu jubilación, no: desde el RDL 4/2000 no hace falta título ni colegiación para intermediar, y la Seguridad Social solo mira tu alta."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿A qué edad se jubila un agente inmobiliario?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Desde 2027 te jubilas a los 65 años con 38 años y 6 meses cotizados. Si a esa edad te faltan, puedes jubilarte el día que los completes o, como tarde, a los 67 (art. 205.1.a TRLGSS)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Mi agencia cierra y me despiden. ¿Puedo jubilarme antes?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Si el cese llega por despido objetivo o colectivo, concurso judicial, extinción de la empresa o muerte, jubilación o incapacidad del empresario individual, hasta cuatro años antes, con 33 años cotizados y seis meses como demandante de empleo (art. 207). Lo mismo si te vas tú porque no te pagan, te trasladan o te cambian las condiciones (arts. 40.1, 41.3 y 50 del Estatuto), y en caso de fuerza mayor."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Y la voluntaria?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Puedes adelantar un máximo de dos años si tienes 35 cotizados y la pensión, recortada de forma permanente, supera la mínima (art. 208)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Se puede reducir jornada antes de jubilarse?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Solo el asalariado a jornada completa, con 6 años en la empresa, 33 cotizados y relevista, entre el 25 % y el 75 % (art. 215): parcial. Se pide como mucho tres años antes de tu edad ordinaria."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Soy el titular de la agencia. ¿Puedo seguir al frente cobrando la pensión?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Con la activa, siempre que te jubiles al menos un año después de tu edad ordinaria: el 45 % de la pensión con un año de espera y hasta el 100 % con cinco (art. 214). La flexible del RD 416/2026 no vale para seguir al frente del negocio del que te jubilas: flexible."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Es accidente laboral un golpe en carretera yendo a una visita?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí: el desplazamiento para visitar un inmueble o a una reunión comercial es accidente de trabajo (art. 156 TRLGSS), con el 75 % de la base reguladora desde el día siguiente."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Se reconoce el túnel carpiano como enfermedad profesional?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Figura en el cuadro del RD 1299/2006 si acreditas que tu puesto tiene los gestos o los riesgos que describe, con pantallas y móvil; la epicondilitis también encaja."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Y el burnout o la ansiedad?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No figuran en el cuadro de enfermedades profesionales. Se tramitan como enfermedad común, salvo que se pruebe que el trabajo fue su causa exclusiva (art. 156.2.e)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Tengo las piernas y la espalda destrozadas. ¿Puedo pedir una incapacidad?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Puedes pedir la total para tu profesión habitual: el 55 % de la base reguladora, o el 75 % desde los 55 años si no trabajas ni eres autónomo con agencia a tu nombre. Depende de tus secuelas reales."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hice la mili o fui voluntario. ¿Cuenta para mi jubilación?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Si hiciste la mili obligatoria, en general no cuenta como tiempo cotizado. Solo ayuda, hasta un año, a llegar a los 33 o 35 años que piden la jubilación anticipada y la parcial con contrato de relevo (en el que otra persona cubre la jornada que dejas).\n\nSi estuviste más tiempo del obligatorio, porque te reenganchaste o fuiste voluntario, el tiempo que pasa de la mili puede sumarse a tus años cotizados por cómputo recíproco (sumar periodos de regímenes distintos) al pedir la pensión, salvo en la jubilación parcial.\n\nCada caso se pide a Defensa con un certificado distinto (el de la jubilación anticipada o el de cómputo recíproco): cuál pedir y cómo presentarlo, en la guía del cómputo recíproco."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Fui militar profesional y luego cambié de trabajo. ¿Puedo cobrar más pensión?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Puede que sí, y tienes que pedirlo tú. Si entraste en las Fuerzas Armadas antes de 2011, de soldado, suboficial u oficial, esos años están en Clases Pasivas (el régimen de pensiones de los militares y los funcionarios del Estado) y no salen en tu vida laboral. Si después has cotizado en la Seguridad Social, tienes dos formas de aprovecharlos.\n\nCobrar dos pensiones. Con 15 años o más de servicio militar, sin contar los meses de la mili obligatoria si en tu época la había, puedes tener una pensión por esos años, aparte de la de tu trabajo. Para cobrar las dos, también tienes que llegar a los 15 años cotizados que pide la Seguridad Social. Cuánto te queda depende de tu empleo militar y de los años que serviste. Las dos juntas no pueden pasar de la pensión máxima.\n\nSumar los años en una sola pensión (cómputo recíproco). Es tu camino si no llegaste a 15 años de militar, y también sirve si te faltan años en la Seguridad Social: te ayudan a llegar al mínimo para tener pensión o suben el porcentaje que cobras, si aún no llegas al 100 %. No vale para la jubilación parcial. Se hace con un certificado que pides a Defensa y presentas al pedir la pensión.\n\n¿Cuál te conviene? Los mismos años no valen para las dos cosas. Si llegas a 15 en los dos sitios, compara: sumando, cobras una sola pensión con un porcentaje más alto; sin sumar, cobras la de tu trabajo y la militar. Pregunta al INSS por las dos opciones antes de pedir la jubilación.\n\nLa pensión aparte se pide al INSS al llegar a la edad de jubilación y, en general, no se cobra mientras sigues trabajando. Qué papeles necesitas, en la guía del cómputo recíproco.\n\nSi ahora eres funcionario del Estado en Clases Pasivas, tus años de militar y los de funcionario van a una sola pensión.\n\nSi entraste en 2011 o después, no tienes que hacer nada: cotizaste en la Seguridad Social y esos años ya están en tu vida laboral."
+      }
+    }
+  ]
+}
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <header class="bg-slate-900 text-white relative border-b-4 border-violet-600">
+<button id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="menuPanel" class="absolute top-2 right-2 z-30 w-11 h-11 flex items-center justify-center rounded-lg hover:bg-slate-800 transition-colors">
+    <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+</button>
+
+<div id="menuOverlay" class="hidden fixed inset-0 bg-black/40 z-40"></div>
+<div id="menuPanel" class="hidden fixed top-0 left-0 w-full sm:w-96 h-screen bg-white text-slate-800 shadow-2xl z-50 overflow-y-auto">
+    <div class="bg-slate-900 py-4 px-4 relative flex justify-center">
+        <button id="menuCloseBtn" aria-label="Cerrar menú" class="absolute top-3 right-3 w-8 h-8 flex items-center justify-center rounded-lg hover:bg-slate-800 text-slate-300">
+            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+        <a href="/" aria-label="Ir a la página de inicio de calculatujubilacion.es">
+            <img loading="lazy" src="/logo-menu.webp" alt="calculatujubilacion.es" width="260" height="195" style="width:260px;height:auto;">
+        </a>
+    </div>
+    <div class="p-6 pt-5">
+        <div class="relative mb-6">
+            <input type="text" id="menuSearch" placeholder="Busca tu profesión (calculadora)…" autocomplete="off" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-base focus:ring-2 focus:ring-blue-500 outline-none">
+            <ul id="menuSearchResults" class="hidden absolute z-10 w-full mt-1 bg-white border border-slate-200 rounded-xl shadow-lg max-h-48 overflow-y-auto text-base"></ul>
+        </div>
+        <div id="menuResultLink" class="hidden mt-[-12px] mb-4"></div>
+
+        <nav class="space-y-1">
+            <a href="/" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-bold text-slate-900 border-b border-slate-100 mb-2 pb-4"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#f5262e" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em;margin-right:.3em"><path d="M15 4l-8 8 8 8"/></svg>Inicio (todas las profesiones)</a>
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Calcular</div>
+            <a href="/jubilacion-ordinaria/" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Calculadora general <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/profesiones-a-z.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Profesiones de la A a la Z <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/Vida+laboral+e+informes/Informes+sobre+tu+situacion+laboral/Informe+de+tu+vida+laboral" target="_blank" rel="noopener noreferrer" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Mira tus días cotizados (vida laboral) <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Entender tu jubilación</div>
+            <a href="/como-funciona.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Cómo funciona <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/preguntas-frecuentes.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Preguntas frecuentes <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/edades-de-jubilacion-por-colectivo.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Edades de jubilación por colectivo <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/normativa.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Normativa <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Lo de tu profesión</div>
+            <a href="/como-funciona-por-profesion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Cómo funciona, por profesión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/preguntas-frecuentes-por-profesion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Preguntas frecuentes, por profesión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/normativa-por-profesion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Normativa, por profesión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Después de calcular</div>
+            <a href="/como-tramitar-tu-jubilacion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Trámites para pedir la pensión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/computo-reciproco-militares-voluntarios.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Certificado de la mili, voluntarios y militares <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/mi-cuenta-atras/" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800"><span>Mi cuenta atrás<span id="menuCuentaAtrasInfo" class="block text-base font-normal text-slate-600"></span></span> <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">La web</div>
+            <a href="/sobre-el-proyecto.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Sobre el proyecto</a>
+            <a href="/contacto.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Contacto</a>
+            <a href="/privacidad.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Privacidad</a>
+            <a href="/aviso-legal.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Aviso legal</a>
+            <a href="https://buy.stripe.com/7sYdRa6twaA1aZiaDT8k800" target="_blank" rel="nofollow noopener noreferrer" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">☕ Apóyanos</a>
+        </nav>
+    </div>
+</div>
+
+<script src="/hub-profesiones.js?v=3b27c714" defer></script>
+<script src="/asistente-ia.js?v=473fc42f" defer></script>
+<script src="/cuenta-atras-menu.js?v=5" defer></script>
+<script>
+    (function () {
+        const menuBtn = document.getElementById('menuBtn');
+        const menuPanel = document.getElementById('menuPanel');
+        const menuOverlay = document.getElementById('menuOverlay');
+        const menuCloseBtn = document.getElementById('menuCloseBtn');
+        const menuSearchInput = document.getElementById('menuSearch');
+        const menuSearchResults = document.getElementById('menuSearchResults');
+        const menuResultLink = document.getElementById('menuResultLink');
+        const MENU_COLOR_HEX = {"green": "#16a34a", "orange": "#ea580c", "sky": "#0284c7", "red": "#dc2626", "pink": "#db2777", "violet": "#7c3aed", "slate": "#475569", "blue": "#2563eb", "cyan": "#0891b2", "zinc": "#52525b", "amber": "#d97706", "yellow": "#ca8a04", "lime": "#65a30d", "rose": "#e11d48", "indigo": "#4f46e5", "fuchsia": "#c026d3", "stone": "#57534e", "teal": "#0d9488", "purple": "#9333ea", "emerald": "#059669"};
+        const MENU_COTIZ_HEX = {"Autónomo": "#0284c7", "Empleado": "#ea580c", "Mixto": "#7c3aed"};
+            const MENU_BADGE_HEX = {"emerald": "#059669", "amber": "#f59e0b", "indigo": "#4338ca"};
+
+        function abrirMenu() {
+            menuPanel.classList.remove('hidden');
+            menuOverlay.classList.remove('hidden');
+            menuBtn.setAttribute('aria-expanded', 'true');
+        }
+        function cerrarMenu() {
+            menuPanel.classList.add('hidden');
+            menuOverlay.classList.add('hidden');
+            menuBtn.setAttribute('aria-expanded', 'false');
+        }
+        menuBtn.addEventListener('click', abrirMenu);
+        menuCloseBtn.addEventListener('click', cerrarMenu);
+        menuOverlay.addEventListener('click', cerrarMenu);
+
+        function normalizarTexto(s) {
+            return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+        }
+
+        function coincideBusquedaPalabras(texto, q) {
+            const palabrasTexto = normalizarTexto(texto).split(/\s+/).filter(Boolean);
+            const palabrasQuery = q.split(/\s+/).filter(Boolean);
+            return palabrasQuery.every(pq => palabrasTexto.some(pt => pt.startsWith(pq) || (pt.length >= 4 && pq.startsWith(pt) && pq.length - pt.length <= 3)));
+        }
+
+        if (menuSearchInput) {
+            menuSearchInput.addEventListener('input', () => {
+                const q = normalizarTexto(menuSearchInput.value.trim());
+                menuResultLink.classList.add('hidden');
+                if (q.length < 2) {
+                    menuSearchResults.classList.add('hidden');
+                    menuSearchResults.innerHTML = '';
+                    return;
+                }
+                const coincidencias = HUB_PROFESIONES.filter(p => coincideBusquedaPalabras(p.nombre + ' ' + (p.alias || ''), q)).slice(0, 8);
+                if (coincidencias.length === 0) {
+                    menuSearchResults.innerHTML = '<li class="px-4 py-3 text-slate-500">Sin resultados</li>';
+                    menuSearchResults.classList.remove('hidden');
+                    return;
+                }
+                menuSearchResults.innerHTML = coincidencias.map(p =>
+                    `<li class="px-4 py-3 hover:bg-slate-50 cursor-pointer border-b border-slate-100 last:border-0" data-slug="${p.slug}" data-propia="${p.propia}" data-nombre="${p.nombre}">${p.nombre}</li>`
+                ).join('');
+                menuSearchResults.classList.remove('hidden');
+            });
+
+            menuSearchResults.addEventListener('click', (e) => {
+                const li = e.target.closest('li[data-slug]');
+                if (!li) return;
+                const slug = li.dataset.slug;
+                const propia = li.dataset.propia === 'true';
+                const nombre = li.dataset.nombre;
+                const base = slug.startsWith('jubilacion-') ? slug : (propia ? slug : `jubilacion-${slug}`);
+
+                const p = HUB_PROFESIONES.find(x => x.slug === slug);
+                const hex = MENU_COLOR_HEX[(p && p.color) || 'slate'] || '#475569';
+                const badge = (p && p.cotizacion)
+                    ? `<span class="absolute top-3 right-3 text-[9px] font-bold uppercase tracking-wide text-white px-1.5 py-0.5 rounded-full" style="background-color:${MENU_COTIZ_HEX[p.cotizacion]}">${p.cotizacion}</span>`
+                    : (p && p.badge)
+                        ? `<span class="absolute top-3 right-3 text-[9px] font-bold uppercase tracking-wide text-white px-1.5 py-0.5 rounded-full" style="background-color:${MENU_BADGE_HEX[p.badgeColor] || '#475569'}">${p.badge}</span>`
+                        : '';
+                menuResultLink.innerHTML = `
+                    <a href="/${base}/" class="profession-card is-live block bg-white rounded-xl p-3 relative overflow-hidden hover:bg-slate-50" style="border:2px solid ${hex}">
+                        ${badge}
+                        <strong class="text-slate-900 text-sm block ${badge ? 'pr-16' : ''}">${nombre}</strong>
+                    </a>`;
+                menuResultLink.classList.remove('hidden');
+
+                menuSearchInput.value = nombre;
+                menuSearchResults.classList.add('hidden');
+            });
+
+            document.addEventListener('click', (e) => {
+                if (!e.target.closest('#menuSearch') && !e.target.closest('#menuSearchResults')) {
+                    menuSearchResults.classList.add('hidden');
+                }
+            });
+        }
+    })();
+</script>
+
+        <div class="max-w-5xl mx-auto px-6 py-7">
+            <a href="/" class="inline-block text-base md:text-lg font-semibold uppercase tracking-widest mb-3 no-underline"><span class="text-white">calculatujubilacion</span><span class="text-slate-400">.es</span></a>
+            <nav aria-label="Miga de pan" class="mb-3">
+                <ol class="flex items-center flex-wrap gap-1.5 text-base md:text-lg text-slate-300">
+                    <li><a href="/" class="hover:text-white transition-colors">Inicio</a></li>
+                    <li aria-hidden="true">›</li>
+                    <li><a href="/categoria-comercio-venta.html" class="hover:text-white transition-colors">Comercio y Venta</a></li>
+                    <li aria-hidden="true">›</li>
+                    <li class="text-slate-300" aria-current="page">Agentes Inmobiliarios</li>
+                </ol>
+            </nav>
+            <div class="md:relative md:pr-40">
+                <div class="flex items-center justify-between gap-1 md:block">
+                    <h1 class="text-3xl md:text-4xl font-bold">Jubilación de Agentes Inmobiliarios</h1>
+                    <div class="shrink-0 md:absolute md:top-1/2 md:-translate-y-1/2 md:right-0 flex items-center justify-center w-[95px] h-[95px] md:w-[140px] md:h-[140px] text-violet-400 text-7xl md:text-9xl drop-shadow-md" aria-hidden="true"><i class="fa-solid fa-house"></i></div>
+                </div>
+                <p class="mt-3 text-slate-300 max-w-3xl">Comisiones, RETA y lagunas: la pensión depende de cotizar sin huecos.</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-6 py-10" style="padding-bottom:0">
+        <section class="calc-arriba border-violet-600">
+            <div class="calc-arriba__texto">
+                <img src="/calendario-jubilacion.webp" width="180" height="206" alt="">
+                <div>
+                    <h2>Calcula tu jubilación</h2>
+                    <p>Pon tu fecha de nacimiento y tiempo cotizado.</p>
+                </div>
+            </div>
+            <a href="/jubilacion-ordinaria/">
+                Ir a la calculadora
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg>
+            </a>
+        </section>
+
+        <section id="regimen" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">¿Cómo cotiza un agente inmobiliario?</h2>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Con contrato en una agencia o promotora eres asalariado del <strong>Régimen General</strong>, bajo el convenio del sector. Si captas y vendes por tu cuenta, o para una marca con contrato mercantil, cotizas en el <strong>RETA</strong> (el régimen de autónomos).</p>
+            <div class="mt-5 border-l-4 border-violet-400 bg-violet-50 p-4 text-lg text-slate-600 leading-7"><strong>Vender bajo presión no adelanta la edad.</strong> No hay coeficiente reductor para el oficio. Lo que más pesa en tu pensión es cotizar sin huecos y no pasar años en la base mínima.</div>
+        </section>
+
+
+        <nav class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6" aria-label="Guía rápida"><div data-nosnippet>
+            <h2 class="text-xl font-bold text-slate-900 mb-1">Guía rápida</h2>
+            <p class="text-lg text-slate-600 mb-4">Pulsa un apartado para ir directo.</p>
+            <ul class="grid sm:grid-cols-2 gap-3">
+                <li><a href="#oficio" class="flex items-center gap-3 h-full rounded-xl border-2 border-violet-200 bg-violet-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-violet-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-violet-600 text-white flex items-center justify-center font-bold text-base">1</span><span class="flex-1">Objetivos, visitas y una venta que se cae</span><svg class="w-6 h-6 flex-shrink-0 text-violet-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#nomina" class="flex items-center gap-3 h-full rounded-xl border-2 border-violet-200 bg-violet-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-violet-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-violet-600 text-white flex items-center justify-center font-bold text-base">2</span><span class="flex-1">Comisiones y bases: qué cotiza y qué no</span><svg class="w-6 h-6 flex-shrink-0 text-violet-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#falso" class="flex items-center gap-3 h-full rounded-xl border-2 border-violet-200 bg-violet-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-violet-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-violet-600 text-white flex items-center justify-center font-bold text-base">3</span><span class="flex-1">Autónomo para una marca: ¿de verdad lo eres?</span><svg class="w-6 h-6 flex-shrink-0 text-violet-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#carrera" class="flex items-center gap-3 h-full rounded-xl border-2 border-violet-200 bg-violet-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-violet-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-violet-600 text-white flex items-center justify-center font-bold text-base">4</span><span class="flex-1">Sequía de ventas, bajas y huecos en la vida laboral</span><svg class="w-6 h-6 flex-shrink-0 text-violet-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#edad" class="flex items-center gap-3 h-full rounded-xl border-2 border-violet-200 bg-violet-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-violet-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-violet-600 text-white flex items-center justify-center font-bold text-base">5</span><span class="flex-1">Edad de retiro y salida anticipada de agentes inmobiliarios</span><svg class="w-6 h-6 flex-shrink-0 text-violet-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#salud" class="flex items-center gap-3 h-full rounded-xl border-2 border-violet-200 bg-violet-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-violet-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-violet-600 text-white flex items-center justify-center font-bold text-base">6</span><span class="flex-1">Kilómetros, visitas y burnout</span><svg class="w-6 h-6 flex-shrink-0 text-violet-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#final" class="flex items-center gap-3 h-full rounded-xl border-2 border-violet-200 bg-violet-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-violet-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-violet-600 text-white flex items-center justify-center font-bold text-base">7</span><span class="flex-1">Seguir al frente de la agencia tras los 65</span><svg class="w-6 h-6 flex-shrink-0 text-violet-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#preguntas-frecuentes" class="flex items-center gap-3 h-full rounded-xl border-2 border-violet-200 bg-violet-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-violet-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-violet-600 text-white flex items-center justify-center font-bold text-base">8</span><span class="flex-1">Preguntas frecuentes (21)</span><svg class="w-6 h-6 flex-shrink-0 text-violet-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#normativa-de-referencia" class="flex items-center gap-3 h-full rounded-xl border-2 border-violet-200 bg-violet-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-violet-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-violet-600 text-white flex items-center justify-center font-bold text-base">9</span><span class="flex-1">Normativa de referencia</span><svg class="w-6 h-6 flex-shrink-0 text-violet-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+            </ul>
+        </div></nav>
+
+        <section id="oficio" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Objetivos, visitas y una venta que se cae</h2>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="inline-block bg-violet-50 text-violet-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Comisiones</span>
+                <span class="inline-block bg-violet-50 text-violet-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Visitas y captación</span>
+                <span class="inline-block bg-violet-50 text-violet-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Presión de objetivos</span>
+                <span class="inline-block bg-violet-50 text-violet-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Pantallas</span>
+            </div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">El desgaste del agente es sobre todo <strong>psicosocial</strong>: objetivos mensuales, cobros irregulares y operaciones que se caen (la reserva o las arras) tras meses de trabajo. Se suman las horas de pie en visitas y captación en la calle, los kilómetros en coche y mucha pantalla, con el CRM (el programa de gestión de clientes) y los portales.</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Desde el Real Decreto-ley 4/2000 no hace falta título ni colegiación para intermediar, así que la Seguridad Social solo mira cómo estás dado de alta, no si eres API colegiado o captador.</p>
+        </section>
+
+        <section id="nomina" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Comisiones y bases: qué cotiza y qué no</h2>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Si eres asalariado, cotiza todo lo salarial (art. 147 de la Ley General de la Seguridad Social, TRLGSS): el fijo, las comisiones, los bonus por volumen y las primas. Lo que compensa gastos reales de desplazamiento queda fuera de la base dentro de los límites del reglamento; un importe fijo mensual no ligado a gastos reales se trata como salario.</p>
+            <div class="mt-5 border-l-4 border-violet-400 bg-violet-50 p-4 text-lg text-slate-600 leading-7"><strong>Un bonus anual se reparte en doce meses.</strong> Las percepciones con vencimiento superior al mes se prorratean a lo largo del año (art. 147.1). En cambio, una comisión que se liquida en el mes en que cierras la venta cotiza en ese mes, y si supera la base máxima mensual, lo que sobra no suma a la pensión y paga cotización de solidaridad.</div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Por eso conviene saber cómo liquida tu agencia: comisiones trimestrales o anuales reparten bien la base; comisiones mensuales muy desiguales, no. Los topes de cada año, en <a href="/normativa.html#cifras-2026" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">cifras del año</a> y <a href="/normativa.html#solidaridad" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">solidaridad</a>; el techo de la pensión, en <a href="/normativa.html#pension-maxima" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">pensión máxima</a>.</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">El agente autónomo cotiza por sus rendimientos netos reales (comisiones menos gastos) y puede cambiar su base hasta seis veces al año para seguir los picos y valles de ventas. La deducción por gastos de difícil justificación la fija la ley. Con una sociedad en la que tienes una participación relevante y diriges, pasas al RETA societario (art. 305), con deducción propia.</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">La pensión sale de los últimos 25 años, o de los últimos 308 meses (25 años y 8 meses) sin contar los 4 peores (DT 4ª.7 y 40ª). Una base ajustada a lo que ganas y mantenida pesa más que subirla al final: <a href="/normativa.html#base-reguladora" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">base reguladora</a>.</p>
+        </section>
+
+        <section id="falso" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Autónomo para una marca: ¿de verdad lo eres?</h2>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Muchas redes de agencias firman contratos mercantiles con sus agentes. Si en la práctica fichas, vas a reuniones obligatorias, usas el CRM y la imagen de la marca y sigues sus instrucciones de precios, puede haber ajenidad y dependencia (las notas de una relación laboral, art. 1 del Estatuto de los Trabajadores) y tu alta como autónomo sería la de un falso autónomo.</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Quien lo resuelve es la Inspección de Trabajo o el juzgado de lo social, según cada caso. Si prospera, la relación se tiene por laboral y la empresa debe cotizar por ti en el Régimen General, con derecho a desempleo. Pide tu informe de vida laboral y consulta pronto con un sindicato o un abogado laboralista.</p>
+        </section>
+
+        <section id="carrera" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Sequía de ventas, bajas y huecos en la vida laboral</h2>
+            <p class="text-lg leading-7 text-slate-600 mb-4">En un oficio a comisión es frecuente darse de baja en el RETA cuando las ventas se paran. Cada mes sin alta es un hueco: en el RETA no se rellena con base mínima (solo se integran los seis meses siguientes al fin de la prestación por cese de actividad) y no suma para los 15 años de carencia ni para los 35 de la voluntaria (<a href="/normativa.html#lagunas" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">lagunas</a>).</p>
+            <div class="mt-5 border-l-4 border-violet-400 bg-violet-50 p-4 text-lg text-slate-600 leading-7"><strong>Una temporada sin alta resta.</strong> Los meses de baja dentro del periodo de cálculo no se rellenan con base mínima en el RETA: entran con base cero y bajan la media de las bases.</div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Antes de darte de baja, comprueba si tienes derecho a la prestación por cese de actividad, que cotiza para tu pensión. Y si dejas de vender tras años de buenas bases y no hay prestación, el <a href="/normativa.html#convenio-especial" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">convenio especial</a>, si lo pides en el año siguiente a la baja, permite seguir cotizando por tu cuenta hasta jubilarte.</p>
+        </section>
+
+        <section id="edad" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Edad de retiro y salida anticipada de agentes inmobiliarios</h2>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Desde 2027 te jubilas a los <strong>65 años</strong> con 38 años y 6 meses cotizados. Si a esa edad te faltan, puedes jubilarte el día que los completes o, como tarde, a los <strong>67</strong> (art. 205.1.a). Calcula la tuya en la <a href="/jubilacion-ordinaria/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">calculadora de jubilación ordinaria</a>.</p>
+            <ul class="space-y-3 text-lg leading-7 text-slate-600 mb-4">
+                <li><strong>Involuntaria (art. 207):</strong> hasta cuatro años antes, si acreditas 33 años cotizados y medio año inscrito como demandante. Sirve un despido colectivo, un despido objetivo, un concurso resuelto por el juez, la extinción de la personalidad jurídica de la agencia o la muerte, jubilación o incapacidad del empresario individual. Lo mismo si te vas tú porque no te pagan, te trasladan o te cambian las condiciones (arts. 40.1, 41.3 y 50 del Estatuto), y en caso de fuerza mayor. En los despidos, con la indemnización cobrada o reclamada en el juzgado. El autónomo no tiene esta vía, cierre por lo que cierre (art. 318.d).</li>
+                <li><strong>Voluntaria (art. 208):</strong> hasta dos años antes, con 35 años cotizados, un recorte permanente y una pensión que aun así supere la mínima. Con huecos en la vida laboral, esos 35 años son el principal obstáculo.</li>
+            </ul>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Hay también el <a href="/normativa.html#mei" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">MEI</a> (que en el RETA paga íntegro el autónomo) y, con hijos, la <a href="/normativa.html#brecha-genero" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">brecha de género</a>. Para prácticas o becas sin cotizar, la DA 52ª permite un convenio especial con plazo hasta el 31-12-2028.</p>
+        </section>
+
+        <section id="salud" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Kilómetros, visitas y burnout</h2>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="inline-block bg-violet-50 text-violet-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Accidente en misión</span>
+                <span class="inline-block bg-violet-50 text-violet-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Enfermedad profesional</span>
+                <span class="inline-block bg-violet-50 text-violet-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Estrés</span>
+                <span class="inline-block bg-violet-50 text-violet-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Incapacidad</span>
+            </div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Un accidente de tráfico yendo a mostrar un piso, a una firma en la notaría o a una reunión de captación es accidente de trabajo (art. 156): cobras el 75 % de la base reguladora desde el día siguiente a la baja.</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Del cuadro de enfermedades profesionales (RD 1299/2006) encajan, si tus tareas son de las que describe, el túnel carpiano y la epicondilitis por pantallas y móvil. El estrés no figura: si eres asalariado, un infarto o una crisis de ansiedad sufridos en el trabajo y en horario laboral se presumen accidente (art. 156.3), y un <em>burnout</em> solo cuenta si el trabajo es su causa exclusiva (art. 156.2.e). Al autónomo no se le aplica esa presunción: su accidente debe ser consecuencia directa e inmediata de su trabajo (art. 316.2).</p>
+            <div class="mt-5 border-l-4 border-violet-400 bg-violet-50 p-4 text-lg text-slate-600 leading-7"><strong>La espalda o la ansiedad suelen tramitarse como enfermedad común.</strong> La incapacidad permanente total para tu profesión es el 55 % de la base reguladora, o el 75 % desde los 55 años si no trabajas (y, si eres autónomo, si no tienes agencia a tu nombre), y la decide el INSS según tus secuelas.</div>
+        </section>
+
+        <section id="final" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Seguir al frente de la agencia tras los 65</h2>
+            <p class="text-lg leading-7 text-slate-600 mb-4">La <a href="/normativa.html#parcial" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">parcial con relevo</a> (art. 215) existe solo para el asalariado a jornada completa, con reducción del 25 % al 75 %. La parcial se pide como mucho tres años antes de tu edad ordinaria.</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">La <strong>activa</strong> (art. 214) te deja seguir con tu agencia si te jubilas un año o más después de tu edad ordinaria: del 45 % de la pensión con un año de demora al 100 % con cinco. Con un empleado indefinido (18 meses de antigüedad o contrato nuevo), cobras el 75 % con una demora de uno a tres años. La <a href="/normativa.html#flexible" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">flexible</a> (RD 416/2026) no permite conservar la agencia que ya llevabas como autónomo. Y si solo haces alguna operación suelta por tu cuenta, sin alta y con la pensión entera, tus ingresos netos del año no pueden superar el salario mínimo (art. 213.4).</p>
+        </section>
+
+        <section class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Profesiones relacionadas</h2>
+            <p class="text-lg leading-7 text-slate-600">Intermediación y gestión: <a href="/jubilacion-peritos-tasadores-inmobiliarios/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">peritos tasadores inmobiliarios</a>, <a href="/jubilacion-agentes-seguros/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">agentes de seguros</a>, <a href="/jubilacion-asesores-fiscales/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">asesores fiscales</a>, <a href="/jubilacion-agentes-de-viajes/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">agentes de viajes</a> y <a href="/jubilacion-autonomos/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">autónomos</a>.</p>
+        </section>
+
+        <section id="preguntas-frecuentes" class="mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4 px-1">Preguntas frecuentes</h2>
+            <div class="space-y-3">
+                <h3 class="text-base font-bold uppercase tracking-wide text-slate-700 px-1">Cotización y comisiones</h3>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cotizan las comisiones y los bonus?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí</strong>, como cualquier salario (art. 147 TRLGSS). Los bonus con vencimiento superior al mes <strong>se prorratean en los doce meses</strong>. Los gastos reales de desplazamiento, dentro de los límites del reglamento, <strong>no cotizan</strong>.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Un mes cobro una comisión enorme. ¿Qué pasa con mi base?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Cotiza en ese mes</strong>. Si la base supera el máximo mensual, <strong>el exceso no suma a la pensión</strong> y paga cotización de solidaridad: <a href="/normativa.html#solidaridad" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">solidaridad</a>. Si fuera un bonus anual, se repartiría entre los doce meses.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Soy autónomo y mis comisiones son irregulares. ¿Cómo fijo mi base?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Se cotiza por los <strong>rendimientos netos reales</strong>, restada la deducción por gastos de difícil justificación que fija la ley. Puedes cambiar la base <strong>hasta seis veces al año</strong> para ajustarla a tus meses buenos y malos.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Tengo una SL de intermediación. ¿Soy autónomo societario?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Si posees el <strong>25 % o más del capital</strong> y diriges, cotizas en el <strong>RETA societario</strong> (art. 305 TRLGSS), con una <strong>deducción del 3 %</strong>.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cómo se calcula mi pensión?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">El INSS compara <strong>los últimos 25 años</strong> con los últimos <strong>308 meses (25 años y 8 meses) sin contar los 4 peores</strong> y aplica <strong>la más favorable</strong> (DT 4ª.7 y 40ª TRLGSS): <a href="/normativa.html#base-reguladora" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">base reguladora</a>.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Hay coeficientes reductores para el sector?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>No</strong>. El RD 402/2025 regula quién puede pedirlos (patronal y sindicatos juntos y, para los autónomos, también con sus asociaciones) y fija un <strong>mínimo de 52 años</strong>, pero <strong>no hay nada aprobado para el sector</strong>.</div>
+                </details>
+                <h3 class="text-base font-bold uppercase tracking-wide text-slate-700 px-1">Autónomo, franquicia y huecos</h3>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Trabajo para una marca con contrato mercantil. ¿Soy realmente autónomo?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Depende de cómo trabajes</strong>: horarios y reuniones obligatorias, uso del CRM y la imagen de la marca o instrucciones de precios pueden indicar relación laboral. <strong>Lo decide la Inspección de Trabajo o un juzgado de lo social</strong>.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Qué gano si se reconoce mi relación como laboral?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Que la relación se tenga por laboral y <strong>la empresa cotice por ti en el Régimen General</strong>, <strong>con derecho a desempleo</strong>. Consulta pronto con un sindicato o un abogado laboralista.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Me di de baja en el RETA por falta de ventas. ¿Cómo cuenta ese tiempo?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Como un hueco</strong>: en el RETA no se rellena con base mínima, <strong>salvo los seis meses siguientes al fin de la prestación por cese de actividad</strong>, y no suma carencia.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puedo evitar los huecos si dejo de vender unos años?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Con la <strong>prestación por cese de actividad</strong>, si cumples los requisitos, o con el convenio especial, que pagas tú y se pide en el año siguiente a la baja: <a href="/normativa.html#convenio-especial" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">convenio especial</a>.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Importa si soy API colegiado o no?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Para tu jubilación, no</strong>: desde el RDL 4/2000 <strong>no hace falta título ni colegiación</strong> para intermediar, y la Seguridad Social solo mira tu alta.</div>
+                </details>
+                <h3 class="text-base font-bold uppercase tracking-wide text-slate-700 px-1">Edad, anticipada y seguir trabajando</h3>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿A qué edad se jubila un agente inmobiliario?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Desde 2027 te jubilas a los <strong>65 años</strong> con 38 años y 6 meses cotizados. Si a esa edad te faltan, puedes jubilarte el día que los completes o, como tarde, a los <strong>67</strong> (art. 205.1.a TRLGSS).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Mi agencia cierra y me despiden. ¿Puedo jubilarme antes?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Si el cese llega por despido objetivo o colectivo, concurso judicial, extinción de la empresa o muerte, jubilación o incapacidad del empresario individual, <strong>hasta cuatro años antes</strong>, con <strong>33 años cotizados</strong> y <strong>seis meses como demandante de empleo (art. 207)</strong>. Lo mismo si te vas tú porque no te pagan, te trasladan o te cambian las condiciones (arts. 40.1, 41.3 y 50 del Estatuto), y en caso de fuerza mayor.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Y la voluntaria?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Puedes adelantar un <strong>máximo de dos años</strong> si tienes <strong>35 cotizados</strong> y la pensión, recortada de forma permanente, supera la mínima (art. 208).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Se puede reducir jornada antes de jubilarse?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Solo el asalariado a jornada completa, con 6 años en la empresa, 33 cotizados y relevista, <strong>entre el 25 % y el 75 %</strong> (art. 215): <a href="/normativa.html#parcial" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">parcial</a>. Se pide como mucho tres años antes de tu edad ordinaria.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Soy el titular de la agencia. ¿Puedo seguir al frente cobrando la pensión?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Con la activa</strong>, siempre que te jubiles al menos un año después de tu edad ordinaria: <strong>el 45 % de la pensión con un año de espera y hasta el 100 % con cinco</strong> (art. 214). La flexible del RD 416/2026 no vale para seguir al frente del negocio del que te jubilas: <a href="/normativa.html#flexible" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">flexible</a>.</div>
+                </details>
+                <h3 class="text-base font-bold uppercase tracking-wide text-slate-700 px-1">Salud e incapacidad</h3>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Es accidente laboral un golpe en carretera yendo a una visita?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí</strong>: el desplazamiento para visitar un inmueble o a una reunión comercial <strong>es accidente de trabajo</strong> (art. 156 TRLGSS), con el <strong>75 % de la base reguladora desde el día siguiente</strong>.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Se reconoce el túnel carpiano como enfermedad profesional?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Figura en el cuadro del RD 1299/2006</strong> si acreditas que tu puesto tiene los gestos o los riesgos que describe, con pantallas y móvil; la epicondilitis también encaja.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Y el burnout o la ansiedad?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>No figuran en el cuadro</strong> de enfermedades profesionales. Se tramitan como <strong>enfermedad común</strong>, salvo que se pruebe que el trabajo fue su <strong>causa exclusiva (art. 156.2.e)</strong>.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Tengo las piernas y la espalda destrozadas. ¿Puedo pedir una incapacidad?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Puedes pedir <strong>la total para tu profesión habitual</strong>: el <strong>55 % de la base reguladora</strong>, o el <strong>75 % desde los 55 años</strong> si no trabajas ni eres autónomo con agencia a tu nombre. Depende de tus secuelas reales.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Hice la mili o fui voluntario. ¿Cuenta para mi jubilación?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Si hiciste la mili obligatoria</strong>, en general no cuenta como tiempo cotizado. Solo ayuda, <strong>hasta un año</strong>, a llegar a los 33 o 35 años que piden la jubilación anticipada y la parcial con contrato de relevo (en el que otra persona cubre la jornada que dejas).<br><br><strong>Si estuviste más tiempo del obligatorio</strong>, porque te reenganchaste o fuiste voluntario, el tiempo que pasa de la mili puede sumarse a tus años cotizados por cómputo recíproco (sumar periodos de regímenes distintos) al pedir la pensión, salvo en la jubilación parcial.<br><br>Cada caso se pide a Defensa con un certificado distinto (el de la jubilación anticipada o el de cómputo recíproco): cuál pedir y cómo presentarlo, en la <a href="/computo-reciproco-militares-voluntarios.html" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">guía del cómputo recíproco</a>.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Fui militar profesional y luego cambié de trabajo. ¿Puedo cobrar más pensión?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Puede que sí, y tienes que pedirlo tú.</strong> Si entraste en las Fuerzas Armadas antes de 2011, de soldado, suboficial u oficial, esos años están en Clases Pasivas (el régimen de pensiones de los militares y los funcionarios del Estado) y no salen en tu vida laboral. Si después has cotizado en la Seguridad Social, tienes dos formas de aprovecharlos.<br><br><strong>Cobrar dos pensiones.</strong> Con 15 años o más de servicio militar, sin contar los meses de la mili obligatoria si en tu época la había, puedes tener una pensión por esos años, aparte de la de tu trabajo. Para cobrar las dos, también tienes que llegar a los 15 años cotizados que pide la Seguridad Social. Cuánto te queda depende de tu empleo militar y de los años que serviste. Las dos juntas no pueden pasar de la <a href="/normativa.html#pension-maxima" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">pensión máxima</a>.<br><br><strong>Sumar los años en una sola pensión</strong> (cómputo recíproco). Es tu camino si no llegaste a 15 años de militar, y también sirve si te faltan años en la Seguridad Social: te ayudan a llegar al mínimo para tener pensión o suben el porcentaje que cobras, si aún no llegas al 100 %. No vale para la jubilación parcial. Se hace con un certificado que pides a Defensa y presentas al pedir la pensión.<br><br><strong>¿Cuál te conviene?</strong> Los mismos años no valen para las dos cosas. Si llegas a 15 en los dos sitios, compara: sumando, cobras una sola pensión con un porcentaje más alto; sin sumar, cobras la de tu trabajo y la militar. Pregunta al INSS por las dos opciones antes de pedir la jubilación.<br><br>La pensión aparte se pide al INSS al llegar a la edad de jubilación y, en general, no se cobra mientras sigues trabajando. Qué papeles necesitas, en la <a href="/computo-reciproco-militares-voluntarios.html#aprovechar" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">guía del cómputo recíproco</a>.<br><br><strong>Si ahora eres funcionario del Estado en Clases Pasivas</strong>, tus años de militar y los de funcionario van a una sola pensión.<br><br><strong>Si entraste en 2011 o después</strong>, no tienes que hacer nada: cotizaste en la Seguridad Social y esos años ya están en tu vida laboral.</div>
+                </details>
+            </div>
+        </section>
+
+        <section class="calc-arriba calc-final border-violet-600">
+            <h2>¿Lo calculamos con tus datos?</h2>
+            <a href="/jubilacion-ordinaria/">
+                Ir a la calculadora
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg>
+            </a>
+        </section>
+
+        <section id="normativa-de-referencia" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-1">Normativa de referencia</h2>
+            <p class="text-base text-slate-600 mb-4">Revisado en diciembre de 2026 · Fuentes: BOE y Seguridad Social</p>
+            <div class="grid md:grid-cols-2 gap-4">
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900"><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724" target="_blank" rel="noopener noreferrer" class="text-blue-700 underline underline-offset-2 hover:text-blue-900">Ley General de la Seguridad Social</a></h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">Real Decreto Legislativo 8/2015. Cotización: art. 147 y prorrata de pagos superiores al mes. También accidente (art. 156), incapacidad (art. 195), jubilación (arts. 205 a 208 y 213 a 215), RETA (art. 305) y DT 40ª.</p>
+                </div>
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900">Cotización de los autónomos</h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">Real Decreto-ley 13/2022: cotización por rendimientos netos reales y cambios de base hasta seis veces al año.</p>
+                </div>
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900">Relación laboral y falsos autónomos</h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">Estatuto de los Trabajadores, art. 1: ajenidad y dependencia como notas de la relación laboral. Lo resuelven la Inspección de Trabajo y la jurisdicción social.</p>
+                </div>
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900">Liberalización del sector inmobiliario</h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">Real Decreto-ley 4/2000, de 23 de junio: la colegiación como API pasa a ser voluntaria y se elimina la reserva de actividad.</p>
+                </div>
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900">Salud y coeficientes</h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">Reconocimiento de enfermedades profesionales: RD 1299/2006. Trámite para pedir coeficientes reductores: RD 402/2025 y Orden PJC/1146/2025.</p>
+                </div>
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900">Reformas recientes</h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">Pensiones: RDL 2/2023 y RDL 11/2024. Flexible: RD 416/2026. Prácticas: DA 52ª y Orden ISM/386/2024.</p>
+                </div>
+            </div>
+
+
+        </section>
+
+    </main>
+
+    <section class="max-w-5xl mx-auto px-6 mt-6" style="margin-top:0">
+        <div class="bg-white rounded-2xl shadow-sm p-6 md:p-8">
+            <h2 class="text-xl font-bold text-slate-900 mb-2">¿Nos falta algo? Cuéntanoslo</h2>
+            <p class="text-base text-slate-600 mb-5">¿Tienes una duda, conoces un matiz de tu convenio, o simplemente quieres compartir tu experiencia en este oficio? Verás el comentario publicado tras su revisión.</p>
+            <div id="waline"><div class="cj-cargando" role="status"><span class="cj-rueda" aria-hidden="true"></span>Cargando comentarios…<span style="font-weight:400;font-size:16px;color:#b91c1c">En el móvil puede tardar unos segundos.</span></div></div>
+            <script type="module">
+                // Los comentarios se cargan solo cuando el lector se acerca a esta zona; antes se pedían siempre al abrir la página.
+                const cargarComentarios = async () => {
+                    const hoja = document.createElement('link');
+                    hoja.rel = 'stylesheet';
+                    hoja.href = '/vendor/waline-3.17.0/waline.css';
+                    document.head.appendChild(hoja);
+                    const { init } = await import('/vendor/waline-3.17.0/waline.js');
+                    // La lista de comentarios se pide siempre al servidor (sin copia guardada), para ver al momento los recién aprobados.
+                    const WALINE_SERVER = 'https://calculatujubilacion-comentarios.vercel.app';
+                    const fetchOriginal = window.fetch.bind(window);
+                    window.fetch = (entrada, opciones) => {
+                        try {
+                            const url = typeof entrada === 'string' ? entrada : entrada.url;
+                            const metodo = ((opciones && opciones.method) || (entrada && entrada.method) || 'GET').toUpperCase();
+                            if (url && url.indexOf(WALINE_SERVER) === 0 && metodo === 'GET') {
+                                return fetchOriginal(url + (url.indexOf('?') > -1 ? '&' : '?') + '_=' + Date.now(), Object.assign({}, opciones, { cache: 'no-store' }));
+                            }
+                        } catch (e) {}
+                        return fetchOriginal(entrada, opciones);
+                    };
+                    init({
+                        el: '#waline',
+                        serverURL: 'https://calculatujubilacion-comentarios.vercel.app',
+                        lang: 'es',
+                        meta: ['nick', 'mail', 'link'],
+                        requiredMeta: ['nick'],
+                        login: 'disable',
+                        avatar: 'hide',
+                        imageUploader: false,
+                        search: false,
+                        pageSize: 30,
+                        pageview: false,
+                        copyright: false,
+                        locale: {
+                            nick: 'Nombre o nick',
+                            nickError: 'Por favor, introduce tu nombre o apodo.',
+                            mail: 'Email',
+                            link: 'Profesión y/o ciudad',
+                        },
+                    });
+                    // El campo «Profesión y/o ciudad» es el campo de web de Waline, que convierte el nombre en un enlace.
+                    // Aquí el nombre no es nunca un enlace: ese texto se muestra como texto, junto al nombre.
+                    try {
+                        const contenedor = document.getElementById('waline');
+                        const quitarEnlaces = () => {
+                            contenedor.querySelectorAll('a.wl-nick').forEach((enlace) => {
+                                let texto = (enlace.getAttribute('href') || '').replace(/^(https?:)?\/\//i, '').replace(/\/$/, '');
+                                try { texto = decodeURIComponent(texto); } catch (e) {}
+                                const nombre = document.createElement('span');
+                                nombre.className = enlace.className;
+                                nombre.textContent = enlace.textContent;
+                                enlace.replaceWith(nombre);
+                                if (texto) {
+                                    const extra = document.createElement('span');
+                                    extra.className = 'wl-profesion';
+                                    extra.style.cssText = 'color:#6b7280;font-size:.85em;margin:0 .75em 0 .6em;display:inline-block;';
+                                    extra.textContent = '\u00a0\u00a0·\u00a0' + texto + '\u00a0\u00a0';
+                                    nombre.after(extra);
+                                }
+                            });
+                        };
+                        new MutationObserver(quitarEnlaces).observe(contenedor, { childList: true, subtree: true });
+                        quitarEnlaces();
+                    } catch (e) {}
+                };
+                const zonaComentarios = document.getElementById('waline');
+                if ('IntersectionObserver' in window) {
+                    const vigilante = new IntersectionObserver((entradas) => {
+                        if (entradas.some((e) => e.isIntersecting)) { vigilante.disconnect(); cargarComentarios().catch(() => {}); }
+                    }, { rootMargin: '2500px 0px' });
+                    vigilante.observe(zonaComentarios);
+                } else {
+                    cargarComentarios().catch(() => {});
+                }
+            </script>
+        </div>
+    </section>
+
+    <nav class="max-w-5xl mx-auto px-4 mt-8 pt-5 border-t border-slate-200 text-center" aria-label="Información del proyecto">
+        <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-3 text-lg text-slate-600">
+            <a href="/como-funciona.html" class="hover:text-slate-900 transition-colors">Cómo funciona</a>
+            <span class="text-slate-300">|</span>
+            <a href="/como-tramitar-tu-jubilacion.html" class="hover:text-slate-900 transition-colors">Trámites</a>
+            <span class="text-slate-300">|</span>
+            <a href="/edades-de-jubilacion-por-colectivo.html" class="hover:text-slate-900 transition-colors">Edades de jubilación</a>
+            <span class="text-slate-300">|</span>
+            <a href="/preguntas-frecuentes.html" class="hover:text-slate-900 transition-colors">Preguntas generales</a>
+            <span class="text-slate-300">|</span>
+            <a href="/normativa.html" class="hover:text-slate-900 transition-colors">Normativa general</a>
+            <span class="text-slate-300">|</span>
+            <a href="/privacidad.html" class="hover:text-slate-900 transition-colors">Privacidad</a>
+            <span class="text-slate-300">|</span>
+            <a href="/aviso-legal.html" class="hover:text-slate-900 transition-colors">Aviso legal</a>
+            <span class="text-slate-300">|</span>
+            <a href="/sobre-el-proyecto.html" class="hover:text-slate-900 transition-colors">Sobre el proyecto</a>
+            <span class="text-slate-300">|</span>
+        <a href="/contacto.html" class="hover:text-slate-900 transition-colors">Contacto</a>
+        <span class="text-slate-300">|</span>
+            <a href="https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/Vida+laboral+e+informes/Informes+sobre+tu+situacion+laboral/Informe+de+tu+vida+laboral"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="hover:text-slate-900 transition-colors">Consulta tu vida laboral</a>
+            <span class="text-slate-300">|</span>
+            <a href="https://buy.stripe.com/7sYdRa6twaA1aZiaDT8k800" target="_blank" rel="nofollow noopener noreferrer" class="hover:text-slate-900 transition-colors">☕ Apóyanos</a>
+        </div>
+    </nav>
+    <footer class="border-t border-slate-200 bg-white mt-10">
+        <div class="max-w-5xl mx-auto px-6 py-6 text-center text-lg">
+            <a href="/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#f5262e" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em;margin-right:.3em"><path d="M15 4l-8 8 8 8"/></svg>Todas las profesiones</a>
+            <p class="mt-3 text-base text-slate-600">© 2027 calculatujubilacion.es · <a href="/aviso-legal.html" class="hover:text-slate-900 underline underline-offset-2">Aviso legal</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>

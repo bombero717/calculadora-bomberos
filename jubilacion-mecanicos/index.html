@@ -1,0 +1,977 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+    <link rel="icon" href="/favicon.ico" sizes="32x32">
+    <link rel="icon" href="/favicon-16x16.png" sizes="16x16" type="image/png">
+    <link rel="icon" href="/favicon-32x32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#0f172a">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#0f172a">
+    <title>Jubilación de Mecánicos - Calculadora Gratuita</title>
+    <meta name="description" content="¿Cuándo te jubilas como mecánico? Pon cuándo naciste y tus años cotizados y te sale el día. Gratis.">
+    <link rel="canonical" href="https://calculatujubilacion.es/jubilacion-mecanicos/">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:url" content="https://calculatujubilacion.es/jubilacion-mecanicos/">
+    <meta property="og:site_name" content="calculatujubilacion.es">
+    <meta property="og:title" content="Jubilación de Mecánicos - Calculadora Gratuita">
+    <meta property="og:description" content="¿Cuándo te jubilas como mecánico? Pon cuándo naciste y tus años cotizados y te sale el día. Gratis.">
+    <meta property="og:image" content="https://calculatujubilacion.es/og-transporte-automocion.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Jubilación de Mecánicos">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Jubilación de Mecánicos - Calculadora Gratuita">
+    <meta name="twitter:description" content="¿Cuándo te jubilas como mecánico? Pon cuándo naciste y tus años cotizados y te sale el día. Gratis.">
+    <meta name="twitter:image" content="https://calculatujubilacion.es/og-transporte-automocion.png">
+    <link rel="stylesheet" href="/style.css?v=7ef143a3">
+    <link rel="stylesheet" href="/calc-arriba.css?v=cf9b2968">
+    <style> body { font-family: system-ui, -apple-system, sans-serif; background-color: #f8fafc; } </style>
+    <style>
+        details[open] summary .plus { transform: rotate(180deg); }
+        .plus { transition: transform 0.15s ease; }
+    </style>
+    <style>
+        :root {
+            --waline-theme-color: #2563eb !important;
+            --waline-active-color: #1d4ed8 !important;
+            --waline-border-color: #e5e7eb !important;
+            --waline-font-size: 18px !important;
+        }
+        .wl-power,
+        .wl-subscribe,
+        .wl-card-meta .wl-subscribe,
+        .wl-meta-head .wl-subscribe,
+        .wl-card-meta .wl-user-agent,
+        .wl-addr,
+        .wl-browser,
+        .wl-os,
+        .wl-editor-meta,
+        .wl-count,
+        .wl-rss,
+        a.wl-action[href*="markdown"],
+        .wl-action[title="Markdown Guide"],
+        .wl-user,
+        .wl-card-item > .wl-user,
+        img.wl-user-avatar,
+        .wl-action[title*="RSS"],
+        .wl-meta-item a[title*="RSS"],
+        a[href*="/api/comment/rss"] {
+            display: none !important;
+        }
+        /* Comentarios: letra igual que el resto de la página y aviso de carga visible */
+        .wl-panel, .wl-panel input, .wl-panel textarea, .wl-cards, .wl-sort, .wl-meta-head { font-family: inherit !important; }
+        .wl-header label, .wl-header input, .wl-editor, .wl-input, .wl-content, .wl-content p, .wl-nick { font-size: 18px !important; }
+        .wl-content { line-height: 1.6 !important; }
+        .wl-time, .wl-sort li, .wl-meta-head, .wl-text-number { font-size: 16px !important; }
+        .wl-loading svg { width: 56px !important; height: 56px !important; color: #f5262e !important; }
+        .wl-loading::after { content: "Cargando comentarios…"; display: block; margin-top: .5rem; font-size: 18px; font-weight: 600; color: #dc2626; }
+        .cj-cargando { display: flex; flex-direction: column; align-items: center; gap: .75rem; padding: 2rem 1rem; border: 2px dashed #f5262e; border-radius: 12px; background: #fef2f2; color: #b91c1c; font-size: 18px; font-weight: 600; text-align: center; }
+        .cj-cargando .cj-rueda { width: 48px; height: 48px; border: 6px solid #fecaca; border-top-color: #f5262e; border-radius: 50%; animation: cj-gira 0.9s linear infinite; }
+        @keyframes cj-gira { to { transform: rotate(360deg); } }
+        .wl-panel {
+            border-radius: 12px !important;
+            border: 1px solid #e5e7eb !important;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05) !important;
+        }
+        .wl-btn.primary {
+            border-radius: 8px !important;
+            font-weight: 600 !important;
+            padding: 0.5rem 1.5rem !important;
+        }
+    </style>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "image": "https://calculatujubilacion.es/og-transporte-automocion.png",
+  "headline": "Jubilación de Mecánicos",
+  "description": "¿Cuándo te jubilas como mecánico? Pon cuándo naciste y tus años cotizados y te sale el día. Gratis.",
+  "inLanguage": "es-ES",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://calculatujubilacion.es/jubilacion-mecanicos/"
+  },
+  "datePublished": "2026-08-24T00:00:00+02:00",
+  "dateModified": "2026-12-23T00:00:00+01:00",
+  "author": {
+    "@type": "Organization",
+    "name": "calculatujubilacion.es",
+    "url": "https://calculatujubilacion.es/sobre-el-proyecto.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "calculatujubilacion.es",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://calculatujubilacion.es/logo-calculatujubilacion.png"
+    }
+  }
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Inicio",
+      "item": "https://calculatujubilacion.es/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Transporte y Automoción",
+      "item": "https://calculatujubilacion.es/categoria-transporte-automocion.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Mecánicos",
+      "item": "https://calculatujubilacion.es/jubilacion-mecanicos/"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿A qué edad me jubilo como mecánico?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Desde 2027 te jubilas a los 65 años con 38 años y 6 meses cotizados. Si a esa edad te faltan, puedes jubilarte el día que los completes o, como tarde, a los 67 (art. 205.1.a TRLGSS). Cabe adelantarla con la voluntaria o la involuntaria si cumples sus requisitos."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Soy autónomo con taller propio. ¿Cómo me afecta cotizar por ingresos reales?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tu cuota sale de tus rendimientos netos del año, tras los gastos y la deducción genérica que prevé la ley. La pensión sale de las bases por las que cotizaste en los últimos 25 años. Cotizar alto sube la pensión, pero también la cuota."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cotizan los pluses de foso, toxicidad, nocturnidad y los incentivos de taller?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí: son salario y entran en la base de cotización (art. 147 TRLGSS). La asistencia en carretera también. Las horas extra cotizan aparte y no suman a la base de la jubilación."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Parte de mis horas extra me las pagan fuera de nómina. ¿Qué pierdo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Las horas extra no suman a tu base reguladora aunque figuren en nómina (art. 147.2.e TRLGSS); cotizan aparte y cuentan para accidente de trabajo y enfermedad profesional. Lo que sí baja tu pensión es lo que cobras fuera de nómina como plus o salario ordinario: no cotiza y tu base reguladora quedará por debajo de tu salario real. Compara tu nómina con tu informe de bases y plantea la regularización cuanto antes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Soy dueño de una SL de taller y cobro como administrador. ¿Cuál es mi tope?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Aunque cotices por la base máxima, la pensión pública tiene un tope anual que se fija cada año: pensión máxima."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Tienen los mecánicos coeficiente reductor por trabajo penoso?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. El procedimiento del RD 402/2025 exige que lo promuevan juntas patronal y sindicatos del sector, y no hay ninguno aprobado para talleres. En cualquier caso, la edad nunca bajaría de 52 años."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Mi taller cierra. ¿Puedo jubilarme antes?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Si te faltan como máximo cuatro años para tu edad ordinaria, tienes 33 años cotizados, 6 meses como demandante de empleo y el cierre no depende de ti, puedes pedir la anticipada involuntaria (art. 207)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Tengo 63 años y 36 cotizados. ¿Puedo jubilarme voluntariamente?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Todavía no, pero te falta poco. El art. 208 deja adelantar como máximo dos años sobre tu edad ordinaria, y esa edad se calcula como si siguieras cotizando. Con 36 años a los 63, llegarías a los 38 años y 6 meses a los 65 y medio: si sigues cotizando, puedes pedirla a los 63 y medio. La pensión se recorta de forma permanente según los meses de adelanto."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Trabajo en el taller de una flota de autobuses con turnos de noche. ¿Me jubilo antes?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No: la nocturnidad sube tu base de cotización, pero no adelanta la edad. Solo existiría un coeficiente si se aprobara tras el procedimiento del RD 402/2025."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo se calcula la base reguladora?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "El INSS elige de oficio la mejor entre los últimos 25 años y los últimos 308 meses (25 años y 8 meses) sin contar los 4 peores (DT 4ª.7 y 40ª TRLGSS). Ayuda a quien tuvo bajas o cierres. Detalle en base reguladora."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué pasa con los meses sin cotizar entre taller y taller?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "En el Régimen General se rellenan con la base mínima: 60 meses al 100%, los 24 siguientes al 80% y el resto al 50%: lagunas."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo afecta el MEI a mi nómina?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Es una cotización adicional que reparten taller y trabajador (tipo vigente en las cifras del año); el autónomo la paga entera. No sube tu pensión: MEI."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Tengo hernias discales por años en el foso. ¿Puedo pedir la incapacidad?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Puedes pedir la incapacidad permanente total para tu profesión habitual. Si te la reconocen cobras el 55% de la base reguladora (75% desde los 55 mientras no trabajes). El INSS valorará si tu puesto exige aún esas cargas."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Tengo túnel carpiano por años con pistola de impacto. ¿Es enfermedad profesional?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Puede serlo: el cuadro del RD 1299/2006 recoge el túnel carpiano por movimientos repetidos de muñeca. Tienes que acreditar el diagnóstico, con informes médicos, y que en el taller repites esos gestos."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Trabajé años con frenos y embragues antiguos y me han diagnosticado asbestosis. ¿Qué puedo hacer?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Además de la incapacidad permanente, hay una compensación pública del fondo de la Ley 21/2022 (RD 483/2025) que se pide al INSS con certificado de los equipos médicos de víctimas del amianto: la cuantía depende de la enfermedad y está fijada en el RD 483/2025. Hoy llega a quien tiene incapacidad permanente por enfermedad profesional del amianto, sentencia firme sin cobrar o inscripción en el Registro de Trabajadores Expuestos al Amianto (RETEA) con diagnóstico."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Un elevador se cayó por falta de mantenimiento. ¿Hay recargo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Si la Inspección de Trabajo comprueba que faltaban medidas de seguridad, las prestaciones suben entre un 30% y un 50%, a cargo del taller (art. 164 TRLGSS)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo reducir jornada con relevo en un taller?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, entre el 25% y el 75%, con 33 años cotizados, 6 en el taller y si este acepta el relevo. Se puede pedir como mucho tres años antes de tu edad ordinaria. Es más habitual en concesionarios y flotas que en talleres pequeños: parcial."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Soy titular de un taller, me he jubilado y quiero seguir. ¿Puedo cobrar la pensión?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, con la activa, si te jubilaste al menos un año después de la edad ordinaria; la jubilación flexible del RD 416/2026 no admite al autónomo que quiere continuar con su taller. Con ingresos netos anuales por debajo del SMI, los arreglos puntuales no exigen alta (art. 213.4): flexible y activa."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hice la mili o fui voluntario. ¿Cuenta para mi jubilación?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Si hiciste la mili obligatoria, en general no cuenta como tiempo cotizado. Solo ayuda, hasta un año, a llegar a los 33 o 35 años que piden la jubilación anticipada y la parcial con contrato de relevo (en el que otra persona cubre la jornada que dejas).\n\nSi estuviste más tiempo del obligatorio, porque te reenganchaste o fuiste voluntario, el tiempo que pasa de la mili puede sumarse a tus años cotizados por cómputo recíproco (sumar periodos de regímenes distintos) al pedir la pensión, salvo en la jubilación parcial.\n\nCada caso se pide a Defensa con un certificado distinto (el de la jubilación anticipada o el de cómputo recíproco): cuál pedir y cómo presentarlo, en la guía del cómputo recíproco."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Fui militar profesional y luego cambié de trabajo. ¿Puedo cobrar más pensión?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Puede que sí, y tienes que pedirlo tú. Si entraste en las Fuerzas Armadas antes de 2011, de soldado, suboficial u oficial, esos años están en Clases Pasivas (el régimen de pensiones de los militares y los funcionarios del Estado) y no salen en tu vida laboral. Si después has cotizado en la Seguridad Social, tienes dos formas de aprovecharlos.\n\nCobrar dos pensiones. Con 15 años o más de servicio militar, sin contar los meses de la mili obligatoria si en tu época la había, puedes tener una pensión por esos años, aparte de la de tu trabajo. Para cobrar las dos, también tienes que llegar a los 15 años cotizados que pide la Seguridad Social. Cuánto te queda depende de tu empleo militar y de los años que serviste. Las dos juntas no pueden pasar de la pensión máxima.\n\nSumar los años en una sola pensión (cómputo recíproco). Es tu camino si no llegaste a 15 años de militar, y también sirve si te faltan años en la Seguridad Social: te ayudan a llegar al mínimo para tener pensión o suben el porcentaje que cobras, si aún no llegas al 100 %. No vale para la jubilación parcial. Se hace con un certificado que pides a Defensa y presentas al pedir la pensión.\n\n¿Cuál te conviene? Los mismos años no valen para las dos cosas. Si llegas a 15 en los dos sitios, compara: sumando, cobras una sola pensión con un porcentaje más alto; sin sumar, cobras la de tu trabajo y la militar. Pregunta al INSS por las dos opciones antes de pedir la jubilación.\n\nLa pensión aparte se pide al INSS al llegar a la edad de jubilación y, en general, no se cobra mientras sigues trabajando. Qué papeles necesitas, en la guía del cómputo recíproco.\n\nSi ahora eres funcionario del Estado en Clases Pasivas, tus años de militar y los de funcionario van a una sola pensión.\n\nSi entraste en 2011 o después, no tienes que hacer nada: cotizaste en la Seguridad Social y esos años ya están en tu vida laboral."
+      }
+    }
+  ]
+}
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <header class="bg-slate-900 text-white relative border-b-4 border-sky-600">
+<button id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="menuPanel" class="absolute top-2 right-2 z-30 w-11 h-11 flex items-center justify-center rounded-lg hover:bg-slate-800 transition-colors">
+    <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+</button>
+
+<div id="menuOverlay" class="hidden fixed inset-0 bg-black/40 z-40"></div>
+<div id="menuPanel" class="hidden fixed top-0 left-0 w-full sm:w-96 h-screen bg-white text-slate-800 shadow-2xl z-50 overflow-y-auto">
+    <div class="bg-slate-900 py-4 px-4 relative flex justify-center">
+        <button id="menuCloseBtn" aria-label="Cerrar menú" class="absolute top-3 right-3 w-8 h-8 flex items-center justify-center rounded-lg hover:bg-slate-800 text-slate-300">
+            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+        <a href="/" aria-label="Ir a la página de inicio de calculatujubilacion.es">
+            <img loading="lazy" src="/logo-menu.webp" alt="calculatujubilacion.es" width="260" height="195" style="width:260px;height:auto;">
+        </a>
+    </div>
+    <div class="p-6 pt-5">
+        <div class="relative mb-6">
+            <input type="text" id="menuSearch" placeholder="Busca tu profesión (calculadora)…" autocomplete="off" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-base focus:ring-2 focus:ring-blue-500 outline-none">
+            <ul id="menuSearchResults" class="hidden absolute z-10 w-full mt-1 bg-white border border-slate-200 rounded-xl shadow-lg max-h-48 overflow-y-auto text-base"></ul>
+        </div>
+        <div id="menuResultLink" class="hidden mt-[-12px] mb-4"></div>
+
+        <nav class="space-y-1">
+            <a href="/" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-bold text-slate-900 border-b border-slate-100 mb-2 pb-4"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#f5262e" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em;margin-right:.3em"><path d="M15 4l-8 8 8 8"/></svg>Inicio (todas las profesiones)</a>
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Calcular</div>
+            <a href="/jubilacion-ordinaria/" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Calculadora general <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/profesiones-a-z.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Profesiones de la A a la Z <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/Vida+laboral+e+informes/Informes+sobre+tu+situacion+laboral/Informe+de+tu+vida+laboral" target="_blank" rel="noopener noreferrer" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Mira tus días cotizados (vida laboral) <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Entender tu jubilación</div>
+            <a href="/como-funciona.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Cómo funciona <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/preguntas-frecuentes.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Preguntas frecuentes <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/edades-de-jubilacion-por-colectivo.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Edades de jubilación por colectivo <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/normativa.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Normativa <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Lo de tu profesión</div>
+            <a href="/como-funciona-por-profesion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Cómo funciona, por profesión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/preguntas-frecuentes-por-profesion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Preguntas frecuentes, por profesión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/normativa-por-profesion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Normativa, por profesión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Después de calcular</div>
+            <a href="/como-tramitar-tu-jubilacion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Trámites para pedir la pensión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/computo-reciproco-militares-voluntarios.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Certificado de la mili, voluntarios y militares <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/mi-cuenta-atras/" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800"><span>Mi cuenta atrás<span id="menuCuentaAtrasInfo" class="block text-base font-normal text-slate-600"></span></span> <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">La web</div>
+            <a href="/sobre-el-proyecto.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Sobre el proyecto</a>
+            <a href="/contacto.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Contacto</a>
+            <a href="/privacidad.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Privacidad</a>
+            <a href="/aviso-legal.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Aviso legal</a>
+            <a href="https://buy.stripe.com/7sYdRa6twaA1aZiaDT8k800" target="_blank" rel="nofollow noopener noreferrer" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">☕ Apóyanos</a>
+        </nav>
+    </div>
+</div>
+
+<script src="/hub-profesiones.js?v=3b27c714" defer></script>
+<script src="/asistente-ia.js?v=473fc42f" defer></script>
+<script src="/cuenta-atras-menu.js?v=5" defer></script>
+<script>
+    (function () {
+        const menuBtn = document.getElementById('menuBtn');
+        const menuPanel = document.getElementById('menuPanel');
+        const menuOverlay = document.getElementById('menuOverlay');
+        const menuCloseBtn = document.getElementById('menuCloseBtn');
+        const menuSearchInput = document.getElementById('menuSearch');
+        const menuSearchResults = document.getElementById('menuSearchResults');
+        const menuResultLink = document.getElementById('menuResultLink');
+        const MENU_COLOR_HEX = {"green": "#16a34a", "orange": "#ea580c", "sky": "#0284c7", "red": "#dc2626", "pink": "#db2777", "violet": "#7c3aed", "slate": "#475569", "blue": "#2563eb", "cyan": "#0891b2", "zinc": "#52525b", "amber": "#d97706", "yellow": "#ca8a04", "lime": "#65a30d", "rose": "#e11d48", "indigo": "#4f46e5", "fuchsia": "#c026d3", "stone": "#57534e", "teal": "#0d9488", "purple": "#9333ea", "emerald": "#059669"};
+        const MENU_COTIZ_HEX = {"Autónomo": "#0284c7", "Empleado": "#ea580c", "Mixto": "#7c3aed"};
+            const MENU_BADGE_HEX = {"emerald": "#059669", "amber": "#f59e0b", "indigo": "#4338ca"};
+
+        function abrirMenu() {
+            menuPanel.classList.remove('hidden');
+            menuOverlay.classList.remove('hidden');
+            menuBtn.setAttribute('aria-expanded', 'true');
+        }
+        function cerrarMenu() {
+            menuPanel.classList.add('hidden');
+            menuOverlay.classList.add('hidden');
+            menuBtn.setAttribute('aria-expanded', 'false');
+        }
+        menuBtn.addEventListener('click', abrirMenu);
+        menuCloseBtn.addEventListener('click', cerrarMenu);
+        menuOverlay.addEventListener('click', cerrarMenu);
+
+        function normalizarTexto(s) {
+            return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+        }
+
+        function coincideBusquedaPalabras(texto, q) {
+            const palabrasTexto = normalizarTexto(texto).split(/\s+/).filter(Boolean);
+            const palabrasQuery = q.split(/\s+/).filter(Boolean);
+            return palabrasQuery.every(pq => palabrasTexto.some(pt => pt.startsWith(pq) || (pt.length >= 4 && pq.startsWith(pt) && pq.length - pt.length <= 3)));
+        }
+
+        if (menuSearchInput) {
+            menuSearchInput.addEventListener('input', () => {
+                const q = normalizarTexto(menuSearchInput.value.trim());
+                menuResultLink.classList.add('hidden');
+                if (q.length < 2) {
+                    menuSearchResults.classList.add('hidden');
+                    menuSearchResults.innerHTML = '';
+                    return;
+                }
+                const coincidencias = HUB_PROFESIONES.filter(p => coincideBusquedaPalabras(p.nombre + ' ' + (p.alias || ''), q)).slice(0, 8);
+                if (coincidencias.length === 0) {
+                    menuSearchResults.innerHTML = '<li class="px-4 py-3 text-slate-500">Sin resultados</li>';
+                    menuSearchResults.classList.remove('hidden');
+                    return;
+                }
+                menuSearchResults.innerHTML = coincidencias.map(p =>
+                    `<li class="px-4 py-3 hover:bg-slate-50 cursor-pointer border-b border-slate-100 last:border-0" data-slug="${p.slug}" data-propia="${p.propia}" data-nombre="${p.nombre}">${p.nombre}</li>`
+                ).join('');
+                menuSearchResults.classList.remove('hidden');
+            });
+
+            menuSearchResults.addEventListener('click', (e) => {
+                const li = e.target.closest('li[data-slug]');
+                if (!li) return;
+                const slug = li.dataset.slug;
+                const propia = li.dataset.propia === 'true';
+                const nombre = li.dataset.nombre;
+                const base = slug.startsWith('jubilacion-') ? slug : (propia ? slug : `jubilacion-${slug}`);
+
+                const p = HUB_PROFESIONES.find(x => x.slug === slug);
+                const hex = MENU_COLOR_HEX[(p && p.color) || 'slate'] || '#475569';
+                const badge = (p && p.cotizacion)
+                    ? `<span class="absolute top-3 right-3 text-[9px] font-bold uppercase tracking-wide text-white px-1.5 py-0.5 rounded-full" style="background-color:${MENU_COTIZ_HEX[p.cotizacion]}">${p.cotizacion}</span>`
+                    : (p && p.badge)
+                        ? `<span class="absolute top-3 right-3 text-[9px] font-bold uppercase tracking-wide text-white px-1.5 py-0.5 rounded-full" style="background-color:${MENU_BADGE_HEX[p.badgeColor] || '#475569'}">${p.badge}</span>`
+                        : '';
+                menuResultLink.innerHTML = `
+                    <a href="/${base}/" class="profession-card is-live block bg-white rounded-xl p-3 relative overflow-hidden hover:bg-slate-50" style="border:2px solid ${hex}">
+                        ${badge}
+                        <strong class="text-slate-900 text-sm block ${badge ? 'pr-16' : ''}">${nombre}</strong>
+                    </a>`;
+                menuResultLink.classList.remove('hidden');
+
+                menuSearchInput.value = nombre;
+                menuSearchResults.classList.add('hidden');
+            });
+
+            document.addEventListener('click', (e) => {
+                if (!e.target.closest('#menuSearch') && !e.target.closest('#menuSearchResults')) {
+                    menuSearchResults.classList.add('hidden');
+                }
+            });
+        }
+    })();
+</script>
+
+        <div class="max-w-5xl mx-auto px-6 py-7">
+            <a href="/" class="inline-block text-base md:text-lg font-semibold uppercase tracking-widest mb-3 no-underline"><span class="text-white">calculatujubilacion</span><span class="text-slate-400">.es</span></a>
+            <nav aria-label="Miga de pan" class="mb-3">
+                <ol class="flex items-center flex-wrap gap-1.5 text-base md:text-lg text-slate-300">
+                    <li><a href="/" class="hover:text-white transition-colors">Inicio</a></li>
+                    <li aria-hidden="true">›</li>
+                    <li><a href="/categoria-transporte-automocion.html" class="hover:text-white transition-colors">Transporte y Automoción</a></li>
+                    <li aria-hidden="true">›</li>
+                    <li class="text-slate-300" aria-current="page">Mecánicos</li>
+                </ol>
+            </nav>
+            <div class="md:relative md:pr-40">
+                <div class="flex items-center justify-between gap-1 md:block">
+                    <h1 class="text-3xl md:text-4xl font-bold">Jubilación de Mecánicos</h1>
+                    <div class="shrink-0 md:absolute md:top-1/2 md:-translate-y-1/2 md:right-0 flex items-center justify-center w-[95px] h-[95px] md:w-[140px] md:h-[140px] text-sky-400 drop-shadow-md" aria-hidden="true"><!-- Icono de SVG Repo (www.svgrepo.com) --><svg viewBox="-30 -43 572 598" class="w-full h-full" fill="currentColor" aria-hidden="true"><path d="M368.359,481.005h-51.493V451.46c-3.516,1.078-7.24,1.72-11.096,1.873c-1.814,0.072-10.131,0.248-19.896,0.412v22.832 c3.521,8.895,8.023,17.473,3.809,30.078c2.841,3.267,7.018,5.343,11.687,5.343h66.989c8.557,0,15.496-6.938,15.496-15.496 C383.855,487.942,376.916,481.005,368.359,481.005z"/><path d="M305.612,320.076l-6.581,0.047l9.397,14.764c0,0-8.706-8.43-50.508-46.681l-20.582-48.023 c-2.809-6.555-10.398-9.592-16.955-6.782c-6.555,2.809-9.591,10.4-6.782,16.955l21.691,50.611 c0.731,1.705,1.821,3.234,3.196,4.479c37.863,34.271,51.57,46.544,51.57,46.544l-25.088-14.342v68.78l-35.327-0.105 c-0.006,0-0.011,0-0.017,0c-0.01,0-0.019,0-0.029,0c-10.923,0-18.43,11.032-14.408,21.198l29.551,74.68 c3.159,7.982,12.456,12.17,20.798,8.393c7.484-3.387,11.074-12.076,8.019-19.796l-21.139-53.416c0,0,39.67,0.116,53.416,0 c11.262-0.095,21.319-9.706,21.354-22.283l0.201-73.34C327.423,329.64,317.505,319.983,305.612,320.076z"/><path d="M307.03,277.526c-2.377-15.56-16.919-26.248-32.478-23.871c-4.859,0.742-9.241,2.671-12.901,5.445l10.756,25.097 l17.667,23.84C301.744,303.051,309.035,290.652,307.03,277.526z"/><path d="M492.927,484.979h-16.685V267.248h12.792c6.301,0,11.41-5.109,11.41-11.41c0-6.301-5.109-11.41-11.41-11.41h-12.792 V16.685C476.242,7.47,468.772,0,459.557,0s-16.685,7.47-16.685,16.685v227.742h-66.696v-12.295 c15.029,0,23.325-10.518,23.325-21.622v-44.95c0-15.885-6.415-30.27-16.791-40.714l-0.725-3.89l11.602-12.232h23.001 c6.757,0,12.236-5.478,12.236-12.236v-9.31c0-6.757-5.478-12.236-12.236-12.236h-24.16c-6.757,0-12.236,5.478-12.236,12.236 c0,9.456-0.038,9.574,0.067,10.581l-2.172,2.29l-15.434-82.741c-1.008-5.401-5.723-9.318-11.217-9.318H160.808 c-5.494,0-10.209,3.917-11.217,9.318l-15.475,82.955l-2.375-2.504c0.103-1.004,0.066-1.127,0.066-10.581 c0-6.757-5.478-12.236-12.236-12.236h-24.16c-6.757,0-12.236,5.478-12.236,12.236v9.31c0,6.757,5.478,12.236,12.236,12.236h23.001 l11.804,12.446l-0.686,3.677c-10.376,10.444-16.79,24.828-16.79,40.714v44.95c0,10.866,8.041,21.622,23.326,21.622v12.295H69.127 V16.685C69.127,7.47,61.656,0,52.442,0S35.757,7.47,35.757,16.685v227.742H22.965c-6.301,0-11.41,5.109-11.41,11.41 c0,6.301,5.109,11.41,11.41,11.41h12.792v217.731H19.072c-3.071,0-5.562,2.491-5.562,5.562v15.573 c0,3.071,2.491,5.562,5.562,5.562h33.37h33.37c3.071,0,5.562-2.491,5.562-5.562v-15.573c0-3.071-2.491-5.562-5.562-5.562H69.127 V267.248h69.244c4.19,9.458,13.654,16.061,24.665,16.061c14.895,0,26.97-12.074,26.97-26.97v-24.207h10.962 c2.874-5.368,7.516-9.836,13.548-12.423c13.366-5.727,28.725-0.166,35.457,12.423h72.264v24.207 c0,14.895,12.074,26.97,26.97,26.97c11.011,0,20.475-6.603,24.665-16.061h69.001v217.731h-16.685 c-3.071,0-5.562,2.491-5.562,5.562v15.573c0,3.071,2.491,5.562,5.562,5.562h33.37h33.37c3.071,0,5.562-2.491,5.562-5.562v-15.573 C498.489,487.47,495.999,484.979,492.927,484.979z M162.32,194.887c-13.067,0-23.659-10.599-23.659-23.674 s10.593-23.674,23.659-23.674s23.659,10.599,23.659,23.674S175.386,194.887,162.32,194.887z M282.726,213.426h-53.211 c-4.754,0-8.608-3.854-8.608-8.609s3.854-8.609,8.608-8.609h53.211c4.754,0,8.608,3.854,8.608,8.609 S287.481,213.426,282.726,213.426z M296.94,180.625h-81.639c-4.754,0-8.608-3.854-8.608-8.609s3.854-8.609,8.608-8.609h81.639 c4.754,0,8.608,3.854,8.608,8.609S301.694,180.625,296.94,180.625z M283.34,107.79c1.307-9.064,9.104-16.06,18.525-16.06 c9.42,0,17.217,6.994,18.524,16.06H283.34z M301.865,72.713c-19.916,0-36.269,15.505-37.649,35.076h-93.703 c-5.172,0-10.181,0.69-14.951,1.964l14.726-78.944h63.601c-1.076,1.592-1.704,3.51-1.704,5.576c0,5.506,4.464,9.97,9.97,9.97 h27.935c5.506,0,9.97-4.464,9.97-9.97c0-2.066-0.628-3.984-1.704-5.576h63.601l14.725,78.944 c-7.455-1.992-12.9-1.964-17.168-1.964C338.133,88.218,321.782,72.713,301.865,72.713z M349.922,194.887 c-13.067,0-23.659-10.599-23.659-23.674s10.593-23.674,23.659-23.674c13.067,0,23.659,10.599,23.659,23.674 S362.989,194.887,349.922,194.887z"/></svg></div>
+                </div>
+                <p class="mt-3 text-slate-300 max-w-3xl">Sin coeficiente reductor: manda la edad ordinaria, incluso bajo el elevador.</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-6 py-10" style="padding-bottom:0">
+        <section class="calc-arriba border-sky-600">
+            <div class="calc-arriba__texto">
+                <img src="/calendario-jubilacion.webp" width="180" height="206" alt="">
+                <div>
+                    <h2>Calcula tu jubilación</h2>
+                    <p>Pon tu fecha de nacimiento y tiempo cotizado.</p>
+                </div>
+            </div>
+            <a href="/jubilacion-ordinaria/">
+                Ir a la calculadora
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg>
+            </a>
+        </section>
+
+        <section id="regimen" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Jubilación de un mecánico: con nómina o con taller propio</h2>
+            <p class="text-lg leading-7 text-slate-600">El mecánico asalariado de un taller, un concesionario o una flota cotiza en el Régimen General, con el convenio del metal de su provincia; el dueño de un taller propio, en el RETA. Ninguno de los dos tiene coeficiente reductor ni anticipada por ser mecánico. Lo que sí pesa mucho es cuánto se ha cotizado en realidad, porque en un taller pequeño los pluses no siempre llegan a la base.</p>
+            <div class="mt-5 border-l-4 border-sky-400 bg-sky-50 p-4 text-lg text-slate-600 leading-7"><strong>Un mito habitual:</strong> «a los 65 traspaso el taller y me retiro con lo que saque». Un taller moderno exige diagnosis, calibración de sistemas de ayuda a la conducción y equipos para gases nuevos, y no es fácil de traspasar.</div>
+        </section>
+
+
+        <nav class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6" aria-label="Guía rápida"><div data-nosnippet>
+            <h2 class="text-xl font-bold text-slate-900 mb-1">Guía rápida</h2>
+            <p class="text-lg text-slate-600 mb-4">Pulsa un apartado para ir directo.</p>
+            <ul class="grid sm:grid-cols-2 gap-3">
+                <li><a href="#oficio" class="flex items-center gap-3 h-full rounded-xl border-2 border-sky-200 bg-sky-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-sky-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-sky-600 text-white flex items-center justify-center font-bold text-base">1</span><span class="flex-1">Del amianto de los frenos al coche eléctrico</span><svg class="w-6 h-6 flex-shrink-0 text-sky-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#encuadre" class="flex items-center gap-3 h-full rounded-xl border-2 border-sky-200 bg-sky-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-sky-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-sky-600 text-white flex items-center justify-center font-bold text-base">2</span><span class="flex-1">Taller, concesionario o negocio propio de mecánicos</span><svg class="w-6 h-6 flex-shrink-0 text-sky-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#salario" class="flex items-center gap-3 h-full rounded-xl border-2 border-sky-200 bg-sky-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-sky-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-sky-600 text-white flex items-center justify-center font-bold text-base">3</span><span class="flex-1">Qué entra en tu base: pluses y especie</span><svg class="w-6 h-6 flex-shrink-0 text-sky-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#carrera" class="flex items-center gap-3 h-full rounded-xl border-2 border-sky-200 bg-sky-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-sky-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-sky-600 text-white flex items-center justify-center font-bold text-base">4</span><span class="flex-1">Años en taller, microempresa y huecos de cotización</span><svg class="w-6 h-6 flex-shrink-0 text-sky-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#pension" class="flex items-center gap-3 h-full rounded-xl border-2 border-sky-200 bg-sky-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-sky-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-sky-600 text-white flex items-center justify-center font-bold text-base">5</span><span class="flex-1">Cómo se calcula la pensión de mecánicos</span><svg class="w-6 h-6 flex-shrink-0 text-sky-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#edad" class="flex items-center gap-3 h-full rounded-xl border-2 border-sky-200 bg-sky-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-sky-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-sky-600 text-white flex items-center justify-center font-bold text-base">6</span><span class="flex-1">Edad de jubilación y salidas anticipadas de mecánicos</span><svg class="w-6 h-6 flex-shrink-0 text-sky-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#coeficientes" class="flex items-center gap-3 h-full rounded-xl border-2 border-sky-200 bg-sky-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-sky-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-sky-600 text-white flex items-center justify-center font-bold text-base">7</span><span class="flex-1">Sin coeficiente reductor para mecánicos</span><svg class="w-6 h-6 flex-shrink-0 text-sky-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#desgaste" class="flex items-center gap-3 h-full rounded-xl border-2 border-sky-200 bg-sky-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-sky-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-sky-600 text-white flex items-center justify-center font-bold text-base">8</span><span class="flex-1">Espalda, hombro, ruido, aceites y amianto</span><svg class="w-6 h-6 flex-shrink-0 text-sky-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#despues" class="flex items-center gap-3 h-full rounded-xl border-2 border-sky-200 bg-sky-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-sky-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-sky-600 text-white flex items-center justify-center font-bold text-base">9</span><span class="flex-1">Del foso a la recepción: reconvertirse, reducir jornada o seguir</span><svg class="w-6 h-6 flex-shrink-0 text-sky-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#preguntas-frecuentes" class="flex items-center gap-3 h-full rounded-xl border-2 border-sky-200 bg-sky-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-sky-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-sky-600 text-white flex items-center justify-center font-bold text-base">10</span><span class="flex-1">Preguntas frecuentes (19)</span><svg class="w-6 h-6 flex-shrink-0 text-sky-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#normativa-de-referencia" class="flex items-center gap-3 h-full rounded-xl border-2 border-sky-200 bg-sky-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-sky-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-sky-600 text-white flex items-center justify-center font-bold text-base">11</span><span class="flex-1">Normativa de referencia</span><svg class="w-6 h-6 flex-shrink-0 text-sky-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+            </ul>
+        </div></nav>
+
+        <section id="oficio" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Del amianto de los frenos al coche eléctrico</h2>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="inline-block bg-sky-50 text-sky-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Amianto</span>
+                <span class="inline-block bg-sky-50 text-sky-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Alta tensión</span>
+                <span class="inline-block bg-sky-50 text-sky-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Sector</span>
+            </div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">El amianto se usó en zapatas de freno y embragues hasta su prohibición en España (Orden de 7 de diciembre de 2001, en vigor seis meses después de su publicación), así que los mecánicos que se jubilan ahora lo respiraron años.</p>
+            <ul class="space-y-3 text-lg leading-7 text-slate-600 mb-4">
+                <li><strong>La transición eléctrica.</strong> Trabajar con baterías de 400 a 800 voltios exige formación en alta tensión. Hay una cualificación oficial de mantenimiento de vehículos híbridos y eléctricos (RD 884/2022), un curso de especialización de FP y, para los centros de tratamiento de vehículos, una certificación obligatoria por el RD 265/2021.</li>
+                <li><strong>Empleo.</strong> Un informe de Boston Consulting Group para AEDIVE (la asociación de la movilidad eléctrica), presentado el 20 de enero de 2022, calcula 29.000 empleos menos en 2030 (un 8%) en el conjunto de la industria de automoción, no en los talleres de reparación. Patronales como ANFAC sostienen que, con la política industrial adecuada, la transición puede crear empleo neto.</li>
+                <li><strong>Sector.</strong> El parque de vehículos envejecido sostiene la demanda de reparación.</li>
+            </ul>
+        </section>
+
+        <section id="encuadre" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Taller, concesionario o negocio propio de mecánicos</h2>
+            <ul class="space-y-3 text-lg leading-7 text-slate-600 mb-4">
+                <li><strong>Con contrato en un taller, concesionario, flota de transporte o centro de neumáticos: Régimen General</strong> (art. 136 TRLGSS). El convenio suele ser provincial, del metal o de talleres de reparación; no hay un convenio estatal único.</li>
+                <li><strong>Titular de un taller: RETA</strong> (art. 305 TRLGSS), con tu cuota calculada sobre rendimientos netos reales (RDL 13/2022) y una deducción genérica por gastos. Si diriges una sociedad que controlas, RETA societario, con su propia deducción genérica.</li>
+                <li><strong>Servicio oficial y taller multimarca.</strong> Un concesionario grande suele tener nómina más regular y departamento de personal; en un taller de pocos empleados la nómina depende mucho de lo que pacte cada dueño.</li>
+            </ul>
+        </section>
+
+        <section id="salario" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Qué entra en tu base: pluses y especie</h2>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="inline-block bg-sky-50 text-sky-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Pluses</span>
+                <span class="inline-block bg-sky-50 text-sky-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Horas extra</span>
+                <span class="inline-block bg-sky-50 text-sky-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Incentivos</span>
+                <span class="inline-block bg-sky-50 text-sky-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Especie</span>
+            </div>
+            <ul class="space-y-3 text-lg leading-7 text-slate-600 mb-4">
+                <li><strong>Todo lo salarial cotiza</strong> (art. 147 TRLGSS): salario base, antigüedad, plus de foso o toxicidad, nocturnidad en flotas y talleres de guardia y asistencia en carretera.</li>
+                <li><strong>Incentivos por horas facturadas.</strong> Si el taller te paga una parte por producción, esa parte es salario y cuenta en la base.</li>
+                <li><strong>En especie.</strong> El uso de un vehículo de empresa o un seguro médico pagado por el taller son retribución y deben cotizar según su valoración.</li>
+                <li><strong>Techo de cotización.</strong> Hay una base máxima de cotización (<a href="/normativa.html#cifras-2026" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">cifras del año</a>); lo que cobres por encima no suma a tu pensión: <a href="/normativa.html#pension-maxima" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">pensión máxima</a>.</li>
+            </ul>
+            <div class="mt-5 border-l-4 border-sky-400 bg-sky-50 p-4 text-lg text-slate-600 leading-7"><strong>Lo que no figura en nómina no cuenta.</strong> Si parte de tus horas se paga fuera de recibo o como dietas o transporte que no corresponden, tu base reguladora será más baja que tu salario real. Revisa tu informe de bases en Mi Seguridad Social.</div>
+        </section>
+
+        <section id="carrera" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Años en taller, microempresa y huecos de cotización</h2>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="inline-block bg-sky-50 text-sky-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Carencia</span>
+                <span class="inline-block bg-sky-50 text-sky-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Lagunas</span>
+                <span class="inline-block bg-sky-50 text-sky-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Autónomo</span>
+                <span class="inline-block bg-sky-50 text-sky-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Contratos</span>
+            </div>
+            <ul class="space-y-3 text-lg leading-7 text-slate-600 mb-4">
+                <li><strong>Carencia.</strong> 15 años cotizados, 2 de ellos en los últimos 15.</li>
+                <li><strong>Cierres y cambios de taller.</strong> Los meses sin alta ni prestación se rellenan, en el Régimen General, con la base mínima, los 60 primeros meses enteros, los 24 siguientes al 80 % y el resto a la mitad: <a href="/normativa.html#lagunas" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">lagunas</a>.</li>
+                <li><strong>Autónomo con base mínima.</strong> Quien cotizó años por la cuota baja llega al final con una pensión baja. Cada uno de los últimos 25 años pesa igual. Puedes subir la base, pero solo dentro del tramo que corresponde a tus rendimientos netos (art. 308).</li>
+                <li><strong>Jornada parcial.</strong> Desde octubre de 2023 cada día de alta cuenta como completo para la carencia (RDL 2/2023). Vale también para los años de antes.</li>
+            </ul>
+        </section>
+
+        <section id="pension" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Cómo se calcula la pensión de mecánicos</h2>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="inline-block bg-sky-50 text-sky-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Base reguladora</span>
+                <span class="inline-block bg-sky-50 text-sky-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Pensión máxima</span>
+                <span class="inline-block bg-sky-50 text-sky-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">MEI</span>
+            </div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">El INSS aplica de oficio la mejor fórmula de las DT 4ª.7 y 40ª TRLGSS: los últimos 25 años, o los últimos 308 meses (25 años y 8 meses) sin contar los 4 peores. El descarte ayuda a quien tuvo un hueco por cierre o por baja. Ejemplos en <a href="/normativa.html#base-reguladora" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">base reguladora</a>.</p>
+            <ul class="space-y-3 text-lg leading-7 text-slate-600 mb-4">
+                <li><strong>Techos.</strong> La pensión también tiene un máximo anual, con importe fijado cada año (<a href="/normativa.html#pension-maxima" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">pensión máxima</a>).</li>
+                <li><strong>MEI.</strong> Se reparte entre taller y mecánico, y lo paga entero el autónomo (tipo vigente en las <a href="/normativa.html#cifras-2026" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">cifras del año</a>); no sube la pensión: <a href="/normativa.html#mei" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">MEI</a>.</li>
+                <li>Por hijos puedes tener el <a href="/normativa.html#brecha-genero" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">complemento de brecha de género</a>; las prácticas de FP de electromecánica sin cotizar antes de 2024 se recuperan, como tarde el 31-12-2028, con el <a href="/normativa.html#convenio-especial" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">convenio especial</a>.</li>
+            </ul>
+        </section>
+
+        <section id="edad" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Edad de jubilación y salidas anticipadas de mecánicos</h2>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="inline-block bg-sky-50 text-sky-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">65 años</span>
+                <span class="inline-block bg-sky-50 text-sky-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">67 años</span>
+                <span class="inline-block bg-sky-50 text-sky-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Voluntaria</span>
+                <span class="inline-block bg-sky-50 text-sky-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Involuntaria</span>
+            </div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Desde 2027 te jubilas a los <strong>65 años</strong> con 38 años y 6 meses cotizados. Si a esa edad te faltan, puedes jubilarte el día que los completes o, como tarde, a los <strong>67</strong> (art. 205.1.a TRLGSS). Tu fecha, en la <a href="/jubilacion-ordinaria/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">calculadora de jubilación ordinaria</a>.</p>
+            <ul class="space-y-3 text-lg leading-7 text-slate-600 mb-4">
+                <li><strong>Voluntaria</strong> (art. 208). Hasta dos años antes, con 35 años cotizados efectivos. El recorte es definitivo y, con bases bajas, puede dejar la pensión por debajo de la mínima, y en ese caso no se concede.</li>
+                <li><strong>Involuntaria</strong> (art. 207). Hasta cuatro años antes de tu edad ordinaria, con 33 años cotizados y 6 meses como demandante de empleo, si el taller cierra, hay un despido colectivo o cualquier despido objetivo del art. 52 del Estatuto (económico, técnico, por ineptitud o falta de adaptación), con la indemnización cobrada o demandada.</li>
+            </ul>
+        </section>
+
+        <section id="coeficientes" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Sin coeficiente reductor para mecánicos</h2>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="inline-block bg-sky-50 text-sky-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Sin coeficiente</span>
+                <span class="inline-block bg-sky-50 text-sky-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">RD 402/2025</span>
+                <span class="inline-block bg-sky-50 text-sky-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">52 años</span>
+            </div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Las posturas bajo el elevador, las cargas de cajas de cambio y neumáticos, el ruido, los aceites y las vibraciones no dan hoy derecho a jubilarse antes. Existe el procedimiento del RD 402/2025, pero lo tienen que promover juntas las organizaciones empresariales y sindicales más representativas del sector (los autónomos, a través de sus asociaciones profesionales), y lo evalúa la <a href="/normativa.html#comision-evaluacion" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">comisión de evaluación</a>. No hay ningún coeficiente aprobado para talleres.</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Aunque algún día se aprobara, nunca se podría anticipar por debajo de los 52 años (art. 206.6 TRLGSS).</p>
+        </section>
+
+        <section id="desgaste" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Espalda, hombro, ruido, aceites y amianto</h2>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="inline-block bg-sky-50 text-sky-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Columna y hombro</span>
+                <span class="inline-block bg-sky-50 text-sky-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Vibraciones</span>
+                <span class="inline-block bg-sky-50 text-sky-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Amianto</span>
+                <span class="inline-block bg-sky-50 text-sky-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Incapacidad</span>
+            </div>
+            <ul class="space-y-3 text-lg leading-7 text-slate-600 mb-4">
+                <li><strong>Músculo y hueso.</strong> El manguito rotador, por trabajar con los brazos por encima de la cabeza bajo el chasis, figura en el cuadro de enfermedades profesionales. Las hernias y las radiculopatías (nervios pinzados) lumbares o cervicales, por cargas y posturas forzadas, no figuran.</li>
+                <li><strong>Vibraciones y ruido.</strong> Llaves de impacto, amoladoras y pulidoras castigan la muñeca (el túnel carpiano figura en el cuadro del RD 1299/2006) y el oído. Lo que no figura en el cuadro solo se reconoce como enfermedad del trabajo si pruebas que el trabajo fue su causa exclusiva (art. 156.2.e).</li>
+                <li><strong>Piel y pulmón.</strong> Dermatitis por aceites minerales, disolventes y limpiadores, y afecciones respiratorias por gases de escape o por el polvo de frenos y embragues antiguos. El grupo 6 del cuadro recoge además las lesiones precancerosas y el carcinoma de piel por alquitranes y aceites minerales, y cita a los mecánicos de reparación de vehículos.</li>
+                <li><strong>Amianto.</strong> La asbestosis, el mesotelioma y los cánceres de pulmón y laringe por amianto cuentan con una compensación pública (Ley 21/2022, RD 483/2025): la cuantía depende de la enfermedad y está fijada en el RD 483/2025. Hoy llega a quien tiene incapacidad permanente por enfermedad profesional causada por el amianto, a quien tiene una sentencia firme sin cobrar y a los inscritos en el Registro de Trabajadores Expuestos al Amianto (RETEA) con ese diagnóstico, y se pide al INSS con certificado de los equipos médicos especializados. En mayo de 2022, el INSS de Bizkaia reconoció una incapacidad permanente total a un mecánico con cáncer de pulmón por amianto de frenos y embragues.</li>
+                <li><strong>Incapacidad permanente.</strong> La total para tu profesión habitual paga el 55% de la base reguladora (75% desde los 55 años mientras no trabajes). El INSS suele valorar si con elevadores, gatos y grúas de motor tu puesto aún exige el esfuerzo que alegas: reúne informes médicos y de la mutua.</li>
+                <li><strong>Recargo de prestaciones</strong> (art. 164 TRLGSS). Entre el 30% y el 50% a cargo del taller si el accidente o la enfermedad se debió a un elevador sin mantenimiento, un foso sin protecciones o la falta de extracción de humos.</li>
+            </ul>
+        </section>
+
+        <section id="despues" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Del foso a la recepción: reconvertirse, reducir jornada o seguir</h2>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="inline-block bg-sky-50 text-sky-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Asesor de servicio</span>
+                <span class="inline-block bg-sky-50 text-sky-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Jefe de taller</span>
+                <span class="inline-block bg-sky-50 text-sky-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Parcial</span>
+                <span class="inline-block bg-sky-50 text-sky-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Activa</span>
+                <span class="inline-block bg-sky-50 text-sky-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Flexible</span>
+            </div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">El mecánico veterano suele pasar a asesor de servicio (atiende al cliente y hace presupuestos) o a jefe de taller (reparte el trabajo y prueba los coches). Esos puestos están más a mano en un concesionario grande que en un taller pequeño. Quien además se forma en alta tensión se asegura un hueco con el coche eléctrico.</p>
+            <ul class="space-y-3 text-lg leading-7 text-slate-600 mb-4">
+                <li><strong>Parcial con relevo</strong> (art. 215 TRLGSS). Entre el 25% y el 75% de reducción: <a href="/normativa.html#parcial" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">requisitos</a>. Depende de que el taller acepte el relevo, así que es más habitual en concesionarios y flotas que en un taller de pocos empleados.</li>
+                <li><strong>Activa</strong> (art. 214). Con la edad ordinaria cumplida, cobras el 45 % de la pensión al año de demora y el 100 % a los cinco, y pagas la cotización especial de <a href="/normativa.html#solidaridad" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">solidaridad</a>.</li>
+                <li><strong>Flexible</strong> (RD 416/2026). Para el mecánico ya jubilado que vuelve como empleado a tiempo parcial; cuanta más jornada hace, menos pensión cobra. Si eres titular de taller en el RETA, no puedes mantenerlo con ella: <a href="/normativa.html#flexible" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">flexible y activa</a>.</li>
+                <li><strong>Arreglos puntuales</strong> (solo por cuenta propia, art. 213.4). Con ingresos netos anuales por debajo del SMI, no hace falta alta en el RETA.</li>
+            </ul>
+        </section>
+
+        <section class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Profesiones relacionadas</h2>
+            <p class="text-lg leading-7 text-slate-600">Para otros oficios del automóvil, consulta <a href="/jubilacion-chapistas-automocion/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">chapistas</a>, <a href="/jubilacion-pintores-coches/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">pintores de coches</a>, <a href="/jubilacion-electricistas-automocion/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">electricistas de automoción</a>, <a href="/jubilacion-inspectores-itv/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">inspectores de ITV</a> o <a href="/jubilacion-peritos-seguros/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">peritos de seguros</a>.</p>
+        </section>
+
+        <section id="preguntas-frecuentes" class="mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4 px-1">Preguntas frecuentes</h2>
+            <div class="space-y-3">
+                <h3 class="text-base font-bold uppercase tracking-wide text-slate-700 px-1">Régimen, nómina y taller</h3>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿A qué edad me jubilo como mecánico?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Desde 2027 te jubilas a los <strong>65 años</strong> con 38 años y 6 meses cotizados. Si a esa edad te faltan, puedes jubilarte el día que los completes o, como tarde, a los <strong>67</strong> (art. 205.1.a TRLGSS). Cabe adelantarla con la voluntaria o la involuntaria si cumples sus requisitos.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Soy autónomo con taller propio. ¿Cómo me afecta cotizar por ingresos reales?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Tu cuota sale de tus rendimientos netos del año</strong>, tras los gastos y la deducción genérica que prevé la ley. La pensión sale de las bases por las que cotizaste en los últimos 25 años. <strong>Cotizar alto sube la pensión, pero también la cuota</strong>.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cotizan los pluses de foso, toxicidad, nocturnidad y los incentivos de taller?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí</strong>: <strong>son salario</strong> y entran en la base de cotización (art. 147 TRLGSS). La asistencia en carretera también. <strong>Las horas extra cotizan aparte</strong> y no suman a la base de la jubilación.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Parte de mis horas extra me las pagan fuera de nómina. ¿Qué pierdo?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Las horas extra <strong>no suman a tu base reguladora aunque figuren en nómina</strong> (art. 147.2.e TRLGSS); cotizan aparte y cuentan para accidente de trabajo y enfermedad profesional. Lo que sí baja tu pensión es <strong>lo que cobras fuera de nómina</strong> como plus o salario ordinario: <strong>no cotiza</strong> y tu base reguladora quedará por debajo de tu salario real. Compara tu nómina con tu informe de bases y plantea la regularización cuanto antes.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Soy dueño de una SL de taller y cobro como administrador. ¿Cuál es mi tope?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Aunque cotices por la base máxima, <strong>la pensión pública tiene un tope anual</strong> que se fija cada año: <a href="/normativa.html#pension-maxima" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">pensión máxima</a>.</div>
+                </details>
+                <h3 class="text-base font-bold uppercase tracking-wide text-slate-700 px-1">Edad y salidas anticipadas</h3>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Tienen los mecánicos coeficiente reductor por trabajo penoso?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>No</strong>. El procedimiento del RD 402/2025 exige que lo promuevan juntas patronal y sindicatos del sector, y <strong>no hay ninguno aprobado para talleres</strong>. En cualquier caso, la edad <strong>nunca bajaría de 52 años</strong>.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Mi taller cierra. ¿Puedo jubilarme antes?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Si te faltan <strong>como máximo cuatro años</strong> para tu edad ordinaria, tienes <strong>33 años cotizados</strong>, 6 meses como demandante de empleo y el cierre no depende de ti, puedes pedir la <strong>anticipada involuntaria</strong> (art. 207).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Tengo 63 años y 36 cotizados. ¿Puedo jubilarme voluntariamente?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Todavía no, pero te falta poco.</strong> El art. 208 deja adelantar como máximo dos años sobre tu edad ordinaria, y esa edad se calcula como si siguieras cotizando. Con 36 años a los 63, llegarías a los 38 años y 6 meses a los 65 y medio: si sigues cotizando, puedes pedirla a los 63 y medio. La pensión se recorta de forma permanente según los meses de adelanto.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Trabajo en el taller de una flota de autobuses con turnos de noche. ¿Me jubilo antes?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>No</strong>: la nocturnidad sube tu base de cotización, pero <strong>no adelanta la edad</strong>. Solo existiría un coeficiente si se aprobara tras el procedimiento del RD 402/2025.</div>
+                </details>
+                <h3 class="text-base font-bold uppercase tracking-wide text-slate-700 px-1">Pensión y cotización</h3>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cómo se calcula la base reguladora?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">El INSS elige de oficio <strong>la mejor entre los últimos 25 años y los últimos 308 meses</strong> (25 años y 8 meses) <strong>sin contar los 4 peores</strong> (DT 4ª.7 y 40ª TRLGSS). Ayuda a quien tuvo bajas o cierres. Detalle en <a href="/normativa.html#base-reguladora" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">base reguladora</a>.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Qué pasa con los meses sin cotizar entre taller y taller?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">En el Régimen General se rellenan con la <strong>base mínima</strong>: 60 meses al 100%, los 24 siguientes al 80% y el resto al 50%: <a href="/normativa.html#lagunas" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">lagunas</a>.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cómo afecta el MEI a mi nómina?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Es una cotización adicional que reparten taller y trabajador (tipo vigente en las <a href="/normativa.html#cifras-2026" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">cifras del año</a>); <strong>el autónomo la paga entera</strong>. <strong>No sube tu pensión</strong>: <a href="/normativa.html#mei" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">MEI</a>.</div>
+                </details>
+                <h3 class="text-base font-bold uppercase tracking-wide text-slate-700 px-1">Salud, amianto y después del taller</h3>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Tengo hernias discales por años en el foso. ¿Puedo pedir la incapacidad?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Puedes pedir la <strong>incapacidad permanente total</strong> para tu profesión habitual. Si te la reconocen cobras <strong>el 55% de la base reguladora</strong> (75% desde los 55 mientras no trabajes). El INSS valorará si tu puesto exige aún esas cargas.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Tengo túnel carpiano por años con pistola de impacto. ¿Es enfermedad profesional?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Puede serlo</strong>: el cuadro del RD 1299/2006 recoge el túnel carpiano por movimientos repetidos de muñeca. <strong>Tienes que acreditar el diagnóstico</strong>, con informes médicos, y que en el taller repites esos gestos.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Trabajé años con frenos y embragues antiguos y me han diagnosticado asbestosis. ¿Qué puedo hacer?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Además de la incapacidad permanente, hay una <strong>compensación pública del fondo de la Ley 21/2022</strong> (RD 483/2025) que <strong>se pide al INSS con certificado de los equipos médicos de víctimas del amianto</strong>: la cuantía depende de la enfermedad y está fijada en el RD 483/2025. Hoy llega a quien tiene incapacidad permanente por enfermedad profesional del amianto, sentencia firme sin cobrar o inscripción en el Registro de Trabajadores Expuestos al Amianto (RETEA) con diagnóstico.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Un elevador se cayó por falta de mantenimiento. ¿Hay recargo?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Si la Inspección de Trabajo comprueba que faltaban medidas de seguridad, las prestaciones suben <strong>entre un 30% y un 50%, a cargo del taller</strong> (art. 164 TRLGSS).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puedo reducir jornada con relevo en un taller?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Sí, <strong>entre el 25% y el 75%</strong>, con 33 años cotizados, 6 en el taller y si este acepta el relevo. Se puede pedir como mucho tres años antes de tu edad ordinaria. Es más habitual en concesionarios y flotas que en talleres pequeños: <a href="/normativa.html#parcial" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">parcial</a>.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Soy titular de un taller, me he jubilado y quiero seguir. ¿Puedo cobrar la pensión?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí, con la activa</strong>, si te jubilaste al menos un año después de la edad ordinaria; la <strong>jubilación flexible</strong> del RD 416/2026 no admite al autónomo que quiere continuar con su taller. Con ingresos netos anuales <strong>por debajo del SMI</strong>, los arreglos puntuales no exigen alta (art. 213.4): <a href="/normativa.html#flexible" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">flexible y activa</a>.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Hice la mili o fui voluntario. ¿Cuenta para mi jubilación?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Si hiciste la mili obligatoria</strong>, en general no cuenta como tiempo cotizado. Solo ayuda, <strong>hasta un año</strong>, a llegar a los 33 o 35 años que piden la jubilación anticipada y la parcial con contrato de relevo (en el que otra persona cubre la jornada que dejas).<br><br><strong>Si estuviste más tiempo del obligatorio</strong>, porque te reenganchaste o fuiste voluntario, el tiempo que pasa de la mili puede sumarse a tus años cotizados por cómputo recíproco (sumar periodos de regímenes distintos) al pedir la pensión, salvo en la jubilación parcial.<br><br>Cada caso se pide a Defensa con un certificado distinto (el de la jubilación anticipada o el de cómputo recíproco): cuál pedir y cómo presentarlo, en la <a href="/computo-reciproco-militares-voluntarios.html" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">guía del cómputo recíproco</a>.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Fui militar profesional y luego cambié de trabajo. ¿Puedo cobrar más pensión?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Puede que sí, y tienes que pedirlo tú.</strong> Si entraste en las Fuerzas Armadas antes de 2011, de soldado, suboficial u oficial, esos años están en Clases Pasivas (el régimen de pensiones de los militares y los funcionarios del Estado) y no salen en tu vida laboral. Si después has cotizado en la Seguridad Social, tienes dos formas de aprovecharlos.<br><br><strong>Cobrar dos pensiones.</strong> Con 15 años o más de servicio militar, sin contar los meses de la mili obligatoria si en tu época la había, puedes tener una pensión por esos años, aparte de la de tu trabajo. Para cobrar las dos, también tienes que llegar a los 15 años cotizados que pide la Seguridad Social. Cuánto te queda depende de tu empleo militar y de los años que serviste. Las dos juntas no pueden pasar de la <a href="/normativa.html#pension-maxima" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">pensión máxima</a>.<br><br><strong>Sumar los años en una sola pensión</strong> (cómputo recíproco). Es tu camino si no llegaste a 15 años de militar, y también sirve si te faltan años en la Seguridad Social: te ayudan a llegar al mínimo para tener pensión o suben el porcentaje que cobras, si aún no llegas al 100 %. No vale para la jubilación parcial. Se hace con un certificado que pides a Defensa y presentas al pedir la pensión.<br><br><strong>¿Cuál te conviene?</strong> Los mismos años no valen para las dos cosas. Si llegas a 15 en los dos sitios, compara: sumando, cobras una sola pensión con un porcentaje más alto; sin sumar, cobras la de tu trabajo y la militar. Pregunta al INSS por las dos opciones antes de pedir la jubilación.<br><br>La pensión aparte se pide al INSS al llegar a la edad de jubilación y, en general, no se cobra mientras sigues trabajando. Qué papeles necesitas, en la <a href="/computo-reciproco-militares-voluntarios.html#aprovechar" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">guía del cómputo recíproco</a>.<br><br><strong>Si ahora eres funcionario del Estado en Clases Pasivas</strong>, tus años de militar y los de funcionario van a una sola pensión.<br><br><strong>Si entraste en 2011 o después</strong>, no tienes que hacer nada: cotizaste en la Seguridad Social y esos años ya están en tu vida laboral.</div>
+                </details>
+            </div>
+        </section>
+
+        <section class="calc-arriba calc-final border-sky-600">
+            <h2>¿Lo calculamos con tus datos?</h2>
+            <a href="/jubilacion-ordinaria/">
+                Ir a la calculadora
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg>
+            </a>
+        </section>
+
+        <section id="normativa-de-referencia" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-1">Normativa de referencia</h2>
+            <p class="text-base text-slate-600 mb-4">Revisado en diciembre de 2026 · Fuentes: BOE y Seguridad Social</p>
+            <div class="grid md:grid-cols-2 gap-4">
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900"><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724" target="_blank" rel="noopener noreferrer" class="text-blue-700 underline underline-offset-2 hover:text-blue-900">Texto Refundido de la Ley General de la Seguridad Social</a></h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">Real Decreto Legislativo 8/2015. Encuadre, bases (art. 147), edades (arts. 205, 207 y 208), parcial, activa, incapacidad y recargo (art. 164).</p>
+                </div>
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900">Convenios del metal y talleres</h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">Convenios provinciales de talleres de reparación de vehículos y del metal: grupos, pluses, antigüedad y horas extra; no hay uno estatal único.</p>
+                </div>
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900">Procedimiento de coeficientes reductores</h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">RD 402/2025 y Orden PJC/1146/2025: quién lo inicia, comisión de evaluación y suelo de 52 años.</p>
+                </div>
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900">Amianto</h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">RD 396/2006 sobre trabajos con riesgo de amianto, Ley 21/2022 de compensación a las víctimas y RD 483/2025 que la desarrolla.</p>
+                </div>
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900">Vehículos híbridos y eléctricos</h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">RD 265/2021 (certificación de personas para alta tensión en centros de tratamiento) y RD 884/2022 (cualificación de mantenimiento de híbridos y eléctricos).</p>
+                </div>
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900">Reforma de pensiones, flexible y prácticas</h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">RDL 2/2023, RDL 11/2024, RD 416/2026 y convenio especial de prácticas.</p>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <section class="max-w-5xl mx-auto px-6 mt-6" style="margin-top:0">
+        <div class="bg-white rounded-2xl shadow-sm p-6 md:p-8">
+            <h2 class="text-xl font-bold text-slate-900 mb-2">¿Nos falta algo? Cuéntanoslo</h2>
+            <p class="text-base text-slate-600 mb-5">¿Tienes una duda, conoces un matiz de tu convenio, o simplemente quieres compartir tu experiencia en este oficio? Verás el comentario publicado tras su revisión.</p>
+            <div id="waline"><div class="cj-cargando" role="status"><span class="cj-rueda" aria-hidden="true"></span>Cargando comentarios…<span style="font-weight:400;font-size:16px;color:#b91c1c">En el móvil puede tardar unos segundos.</span></div></div>
+            <script type="module">
+                // Los comentarios se cargan solo cuando el lector se acerca a esta zona; antes se pedían siempre al abrir la página.
+                const cargarComentarios = async () => {
+                    const hoja = document.createElement('link');
+                    hoja.rel = 'stylesheet';
+                    hoja.href = '/vendor/waline-3.17.0/waline.css';
+                    document.head.appendChild(hoja);
+                    const { init } = await import('/vendor/waline-3.17.0/waline.js');
+                    // La lista de comentarios se pide siempre al servidor (sin copia guardada), para ver al momento los recién aprobados.
+                    const WALINE_SERVER = 'https://calculatujubilacion-comentarios.vercel.app';
+                    const fetchOriginal = window.fetch.bind(window);
+                    window.fetch = (entrada, opciones) => {
+                        try {
+                            const url = typeof entrada === 'string' ? entrada : entrada.url;
+                            const metodo = ((opciones && opciones.method) || (entrada && entrada.method) || 'GET').toUpperCase();
+                            if (url && url.indexOf(WALINE_SERVER) === 0 && metodo === 'GET') {
+                                return fetchOriginal(url + (url.indexOf('?') > -1 ? '&' : '?') + '_=' + Date.now(), Object.assign({}, opciones, { cache: 'no-store' }));
+                            }
+                        } catch (e) {}
+                        return fetchOriginal(entrada, opciones);
+                    };
+                    init({
+                        el: '#waline',
+                        serverURL: 'https://calculatujubilacion-comentarios.vercel.app',
+                        lang: 'es',
+                        meta: ['nick', 'mail', 'link'],
+                        requiredMeta: ['nick'],
+                        login: 'disable',
+                        avatar: 'hide',
+                        imageUploader: false,
+                        search: false,
+                        pageSize: 30,
+                        pageview: false,
+                        copyright: false,
+                        locale: {
+                            nick: 'Nombre o nick',
+                            nickError: 'Por favor, introduce tu nombre o apodo.',
+                            mail: 'Email',
+                            link: 'Profesión y/o ciudad',
+                        },
+                    });
+                    // El campo «Profesión y/o ciudad» es el campo de web de Waline, que convierte el nombre en un enlace.
+                    // Aquí el nombre no es nunca un enlace: ese texto se muestra como texto, junto al nombre.
+                    try {
+                        const contenedor = document.getElementById('waline');
+                        const quitarEnlaces = () => {
+                            contenedor.querySelectorAll('a.wl-nick').forEach((enlace) => {
+                                let texto = (enlace.getAttribute('href') || '').replace(/^(https?:)?\/\//i, '').replace(/\/$/, '');
+                                try { texto = decodeURIComponent(texto); } catch (e) {}
+                                const nombre = document.createElement('span');
+                                nombre.className = enlace.className;
+                                nombre.textContent = enlace.textContent;
+                                enlace.replaceWith(nombre);
+                                if (texto) {
+                                    const extra = document.createElement('span');
+                                    extra.className = 'wl-profesion';
+                                    extra.style.cssText = 'color:#6b7280;font-size:.85em;margin:0 .75em 0 .6em;display:inline-block;';
+                                    extra.textContent = '\u00a0\u00a0·\u00a0' + texto + '\u00a0\u00a0';
+                                    nombre.after(extra);
+                                }
+                            });
+                        };
+                        new MutationObserver(quitarEnlaces).observe(contenedor, { childList: true, subtree: true });
+                        quitarEnlaces();
+                    } catch (e) {}
+                };
+                const zonaComentarios = document.getElementById('waline');
+                if ('IntersectionObserver' in window) {
+                    const vigilante = new IntersectionObserver((entradas) => {
+                        if (entradas.some((e) => e.isIntersecting)) { vigilante.disconnect(); cargarComentarios().catch(() => {}); }
+                    }, { rootMargin: '2500px 0px' });
+                    vigilante.observe(zonaComentarios);
+                } else {
+                    cargarComentarios().catch(() => {});
+                }
+            </script>
+        </div>
+    </section>
+
+    <nav class="max-w-5xl mx-auto px-4 mt-8 pt-5 border-t border-slate-200 text-center" aria-label="Información del proyecto">
+        <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-3 text-lg text-slate-600">
+            <a href="/como-funciona.html" class="hover:text-slate-900 transition-colors">Cómo funciona</a>
+            <span class="text-slate-300">|</span>
+            <a href="/como-tramitar-tu-jubilacion.html" class="hover:text-slate-900 transition-colors">Trámites</a>
+            <span class="text-slate-300">|</span>
+            <a href="/edades-de-jubilacion-por-colectivo.html" class="hover:text-slate-900 transition-colors">Edades de jubilación</a>
+            <span class="text-slate-300">|</span>
+            <a href="/preguntas-frecuentes.html" class="hover:text-slate-900 transition-colors">Preguntas generales</a>
+            <span class="text-slate-300">|</span>
+            <a href="/normativa.html" class="hover:text-slate-900 transition-colors">Normativa general</a>
+            <span class="text-slate-300">|</span>
+            <a href="/privacidad.html" class="hover:text-slate-900 transition-colors">Privacidad</a>
+            <span class="text-slate-300">|</span>
+            <a href="/aviso-legal.html" class="hover:text-slate-900 transition-colors">Aviso legal</a>
+            <span class="text-slate-300">|</span>
+            <a href="/sobre-el-proyecto.html" class="hover:text-slate-900 transition-colors">Sobre el proyecto</a>
+            <span class="text-slate-300">|</span>
+        <a href="/contacto.html" class="hover:text-slate-900 transition-colors">Contacto</a>
+        <span class="text-slate-300">|</span>
+            <a href="https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/Vida+laboral+e+informes/Informes+sobre+tu+situacion+laboral/Informe+de+tu+vida+laboral"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="hover:text-slate-900 transition-colors">Consulta tu vida laboral</a>
+            <span class="text-slate-300">|</span>
+            <a href="https://buy.stripe.com/7sYdRa6twaA1aZiaDT8k800" target="_blank" rel="nofollow noopener noreferrer" class="hover:text-slate-900 transition-colors">☕ Apóyanos</a>
+        </div>
+    </nav>
+    <footer class="border-t border-slate-200 bg-white mt-10">
+        <div class="max-w-5xl mx-auto px-6 py-6 text-center text-lg">
+            <a href="/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#f5262e" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em;margin-right:.3em"><path d="M15 4l-8 8 8 8"/></svg>Todas las profesiones</a>
+            <p class="mt-3 text-base text-slate-600">© 2027 calculatujubilacion.es · <a href="/aviso-legal.html" class="hover:text-slate-900 underline underline-offset-2">Aviso legal</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,1364 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+    <link rel="icon" href="/favicon.ico" sizes="32x32">
+    <link rel="icon" href="/favicon-16x16.png" sizes="16x16" type="image/png">
+    <link rel="icon" href="/favicon-32x32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#0f172a">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#0f172a">
+    <title>Jubilación de Agricultores - Calculadora Gratuita</title>
+    <meta name="description" content="¿Cuándo te jubilas como agricultor o agricultora? Pon cuándo naciste y tus años cotizados y te sale el día. Gratis.">
+    <link rel="canonical" href="https://calculatujubilacion.es/jubilacion-agricultores/">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:url" content="https://calculatujubilacion.es/jubilacion-agricultores/">
+    <meta property="og:site_name" content="calculatujubilacion.es">
+    <meta property="og:title" content="Jubilación de Agricultores - Calculadora Gratuita">
+    <meta property="og:description" content="¿Cuándo te jubilas como agricultor o agricultora? Pon cuándo naciste y tus años cotizados y te sale el día. Gratis.">
+    <meta property="og:image" content="https://calculatujubilacion.es/og-agrario-ganadero.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Jubilación de Agricultores">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Jubilación de Agricultores - Calculadora Gratuita">
+    <meta name="twitter:description" content="¿Cuándo te jubilas como agricultor o agricultora? Pon cuándo naciste y tus años cotizados y te sale el día. Gratis.">
+    <meta name="twitter:image" content="https://calculatujubilacion.es/og-agrario-ganadero.png">
+    <link rel="stylesheet" href="/style.css?v=7ef143a3">
+    <link rel="stylesheet" href="/calc-arriba.css?v=cf9b2968">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    <style> body { font-family: system-ui, -apple-system, sans-serif; background-color: #f8fafc; } </style>
+    <style>
+        details[open] summary .plus { transform: rotate(180deg); }
+        .plus { transition: transform 0.15s ease; }
+    </style>
+    <style>
+        :root {
+            --waline-theme-color: #2563eb !important;
+            --waline-active-color: #1d4ed8 !important;
+            --waline-border-color: #e5e7eb !important;
+            --waline-font-size: 18px !important;
+        }
+        .wl-power,
+        .wl-subscribe,
+        .wl-card-meta .wl-subscribe,
+        .wl-meta-head .wl-subscribe,
+        .wl-card-meta .wl-user-agent,
+        .wl-addr,
+        .wl-browser,
+        .wl-os,
+        .wl-editor-meta,
+        .wl-count,
+        .wl-rss,
+        a.wl-action[href*="markdown"],
+        .wl-action[title="Markdown Guide"],
+        .wl-user,
+        .wl-card-item > .wl-user,
+        img.wl-user-avatar,
+        .wl-action[title*="RSS"],
+        .wl-meta-item a[title*="RSS"],
+        a[href*="/api/comment/rss"] {
+            display: none !important;
+        }
+        /* Comentarios: letra igual que el resto de la página y aviso de carga visible */
+        .wl-panel, .wl-panel input, .wl-panel textarea, .wl-cards, .wl-sort, .wl-meta-head { font-family: inherit !important; }
+        .wl-header label, .wl-header input, .wl-editor, .wl-input, .wl-content, .wl-content p, .wl-nick { font-size: 18px !important; }
+        .wl-content { line-height: 1.6 !important; }
+        .wl-time, .wl-sort li, .wl-meta-head, .wl-text-number { font-size: 16px !important; }
+        .wl-loading svg { width: 56px !important; height: 56px !important; color: #f5262e !important; }
+        .wl-loading::after { content: "Cargando comentarios…"; display: block; margin-top: .5rem; font-size: 18px; font-weight: 600; color: #dc2626; }
+        .cj-cargando { display: flex; flex-direction: column; align-items: center; gap: .75rem; padding: 2rem 1rem; border: 2px dashed #f5262e; border-radius: 12px; background: #fef2f2; color: #b91c1c; font-size: 18px; font-weight: 600; text-align: center; }
+        .cj-cargando .cj-rueda { width: 48px; height: 48px; border: 6px solid #fecaca; border-top-color: #f5262e; border-radius: 50%; animation: cj-gira 0.9s linear infinite; }
+        @keyframes cj-gira { to { transform: rotate(360deg); } }
+        .wl-panel {
+            border-radius: 12px !important;
+            border: 1px solid #e5e7eb !important;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05) !important;
+        }
+        .wl-btn.primary {
+            border-radius: 8px !important;
+            font-weight: 600 !important;
+            padding: 0.5rem 1.5rem !important;
+        }
+    </style>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "image": "https://calculatujubilacion.es/og-agrario-ganadero.png",
+  "headline": "Jubilación de Agricultores",
+  "description": "¿Cuándo te jubilas como agricultor o agricultora? Pon cuándo naciste y tus años cotizados y te sale el día. Gratis.",
+  "inLanguage": "es-ES",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://calculatujubilacion.es/jubilacion-agricultores/"
+  },
+  "datePublished": "2026-08-24T00:00:00+02:00",
+  "dateModified": "2026-12-26T00:00:00+01:00",
+  "author": {
+    "@type": "Organization",
+    "name": "calculatujubilacion.es",
+    "url": "https://calculatujubilacion.es/sobre-el-proyecto.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "calculatujubilacion.es",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://calculatujubilacion.es/logo-calculatujubilacion.png"
+    }
+  }
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Inicio",
+      "item": "https://calculatujubilacion.es/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Agrario y Ganadero",
+      "item": "https://calculatujubilacion.es/categoria-agrario-ganadero.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Agricultores",
+      "item": "https://calculatujubilacion.es/jubilacion-agricultores/"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Los agricultores y ganaderos tienen coeficiente reductor?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Al no tratarse de un colectivo con régimen especial de reducción de edad, se jubilan con las mismas reglas que el resto del sistema: sin coeficiente reductor, edad ordinaria según lo cotizado."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué es \"cotizar por jornadas reales\" y me afecta a mí?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Si eres titular de la explotación, no: tú cotizas cada mes según tus rendimientos. Por jornadas reales se cotiza por muchos eventuales del campo. A ti te afecta si contratas: para seguir en el sistema especial, tus jornaleros no pueden sumar más de 546 jornadas al año entre todos, 273 más por cada titular adicional (art. 324.1.c). Es una particularidad de cómo cotizas — no cambia en nada la fórmula de edad y porcentaje que usa esta calculadora."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Mi cónyuge o un familiar me ayuda en la explotación, ¿también cotiza aquí?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, puede incluirse en este mismo sistema especial el cónyuge del titular y otros parientes hasta tercer grado (por consanguinidad o afinidad), siempre que sean mayores de 18 años, trabajen de forma personal y directa en la explotación familiar, y no tengan la consideración de trabajadores por cuenta ajena."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Es lo mismo que ser autónomo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "En esencia sí — el Sistema Especial para Trabajadores por Cuenta Propia Agrarios está integrado dentro del RETA, con reglas de cotización adaptadas a la actividad agraria (bases y bonificaciones distintas). A efectos de esta calculadora (edad y porcentaje), da igual: aplican las mismas reglas generales — ver también la página de autónomos."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Trabajo como pastor de ovejas, ¿tengo página propia?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí — el pastoreo tiene su propia página, con contenido específico sobre la trashumancia (el traslado del ganado a otros pastos según la estación): Pastores. El régimen de jubilación es el mismo explicado aquí."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo jubilarme antes si cedo mi explotación a un hijo o a un joven agricultor?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Existe esa figura (el \"cese anticipado en la actividad agraria\"), pero la línea de ayudas de ámbito nacional dejó de convocarse en 2011. Hoy sobrevive en variantes autonómicas con requisitos y plazos propios — conviene consultar directamente con la consejería de agricultura de tu comunidad autónoma para saber si existe una convocatoria activa y qué condiciones exige."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "A los 65 y con 39 años cotizados, ¿tengo derecho al 100 %?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. Al acreditar 39 años cotizados (superando los 38 años y 6 meses exigidos desde 2027), tienes derecho a acceder a la jubilación ordinaria con el 100% de tu base reguladora al cumplir los 65 años de edad. El 100 % se alcanza con 37 años."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cuánto baja la pensión por adelantarla voluntariamente?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "El recorte lo marca la tabla del art. 208.2 TRLGSS según tus años cotizados y los meses que adelantes, y no se recupera. Detalle en jubilación anticipada."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿En qué régimen cotizo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Si eres titular de una explotación y trabajas en ella, cotizas en el Sistema Especial para Trabajadores por Cuenta Propia Agrarios, dentro del RETA. Si trabajas como asalariado del campo, la cotización es la del Régimen General (sistema agrario por cuenta ajena). En ninguno de los dos hay bonificación de edad."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Hay forma de trabajar sin perder la pensión?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Puedes acogerte a la Jubilación Activa (art. 214 TRLGSS / RDL 11/2024) tras 1 año de demora desde la edad ordinaria: cobras el 45 % de la pensión y, con cinco años de demora, el 100 %. La jubilación flexible del RD 416/2026 no te deja seguir con tu explotación si la llevabas como autónomo. Es para el jubilado que vuelve con un contrato del 33 % al 80 % de la jornada, y la pensión le baja en esa proporción. Si esperas al menos seis meses desde que te jubilas para volver con contrato, cobras más: te añaden un 25 % de la pensión con jornadas del 55 % al 80 %, o un 15 % si son más cortas."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Estuve meses sin cotizar entre trabajos, ¿en qué me afecta?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Si eres autónomo del campo (RETA), se quedan \"en blanco\": no se rellenan (art. 318.d), salvo los seis meses tras la prestación por cese de actividad (art. 322). Si eres asalariado del campo, los huecos del sistema agrario tampoco se rellenan (art. 256.7). Solo se rellenan los de otros empleos del Régimen General (art. 209.1.b y disposición transitoria 41.ª; lagunas): los primeros 60 meses sin cotizar con el 100% de la base mínima, los 24 siguientes con el 80% y a partir del mes 85 con el 50%."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Si mi pensión sale muy baja, ¿me la completan?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, el complemento a mínimos: de acuerdo con el artículo 59 del Texto Refundido de la Ley General de la Seguridad Social, los pensionistas de la modalidad contributiva cuya pensión resultante sea inferior a la mínima legal garantizada tienen derecho al complemento por mínimos siempre que residan en España y sus ingresos anuales no superen el límite fijado cada año para este complemento (más alto con cónyuge a cargo; cifras del año). El complemento por mínimos no es consolidable y se absorbe con cualquier incremento futuro de ingresos o revalorización de la pensión."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Con más de 60 años y un ERE de por medio, ¿me puedo jubilar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Solo si trabajabas como asalariado: el art. 207 TRLGSS parte de la extinción de un contrato de trabajo (despido colectivo, cualquier despido objetivo del art. 52 del Estatuto, concurso o cierre de la empresa, entre otras causas), y el cese de tu propia actividad como titular no figura entre ellas. Se exige estar a 4 años como máximo de tu edad ordinaria (61, o 63), 33 de cotización (si eres asalariado agrario, seis de los diez últimos cotizados, trabajados en el campo o en paro contributivo: art. 256.4) y 6 meses como demandante de empleo; en los despidos, haber cobrado la indemnización o presentado demanda."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo hace el INSS la media de mis bases?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Se aplica el sistema dual de cálculo de la base reguladora fijado en el artículo 209 y la Disposición Transitoria Cuadragésima del Texto Refundido de la Ley General de la Seguridad Social (RDL 2/2023). La Seguridad Social calcula de oficio la pensión por dos vías y aplica automáticamente la más favorable: 1) La regla tradicional de los últimos 25 años. 2) La regla transitoria de 2027: las 304 mejores bases de los últimos 308 meses (25 años y 8 meses)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué gano si me jubilo más tarde de mi edad?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Según el artículo 210.2 del Texto Refundido de la Ley General de la Seguridad Social, en la redacción dada por el Real Decreto-ley 11/2024, cuando se acceda a la jubilación a una edad superior a la ordinaria habiendo reunido los requisitos de cotización, el trabajador puede elegir entre tres incentivos: 1) Un porcentaje adicional del 4% por cada año completo cotizado de demora (más un 2% adicional por periodos de 6 a 11 meses a partir del segundo año). 2) Una cantidad a tanto alzado (pago único) por año cotizado. 3) Con dos años completos o más, una combinación de ambas modalidades."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Va a cambiar alguna norma que me toque de cerca?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Si las organizaciones sindicales y empresariales instan el procedimiento del Real Decreto 402/2025, la actividad agraria podría ser evaluada por la Comisión de Evaluación (Orden PJC/1146/2025) por penosidad. Mientras eso no ocurra, la profesión no tiene coeficiente reductor."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "He perdido un 35 % de rendimiento por una lesión crónica, ¿qué incapacidad es?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Si trabajas a sueldo, la parcial (arts. 194.1.a y 196.1 TRLGSS): un pago único de 24 mensualidades de la base reguladora, y sigues en tu puesto. Con explotación propia un 35 % no basta: al autónomo se le pide perder al menos el 50 %, y por causa laboral (RD 1273/2003, art. 4)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Si me conceden la total, ¿se puede cobrar trabajando en otro oficio?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. De acuerdo con el artículo 198.1 del TRLGSS, la pensión vitalicia de Incapacidad Permanente Total (55% de la base reguladora) es compatible con un empleo distinto a tus funciones en el campo. El 75% desde los 55 años es para quien no trabaja y, si es autónomo, no tiene explotación agraria a su nombre (Decreto 2530/1970, art. 38). No se puede trabajar en el mismo puesto que originó la invalidez."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿En qué se convierte la pensión de incapacidad absoluta a los 67 años?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Al cumplir 67 años, las pensiones de incapacidad permanente (también la absoluta) pasan a denominarse de jubilación (art. 200.4 TRLGSS), con la misma cuantía."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo acogerme a la anticipada voluntaria si cobré una incapacidad parcial?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí: la indemnización por IPP no interrumpe la carrera de cotización. Si sigues cotizando, la voluntaria del art. 208 TRLGSS está abierta hasta dos años antes de la edad ordinaria, con 35 años de cotización efectiva y una pensión que, ya recortada, supere la mínima."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Existe un plan de pensiones de empresa en este sector?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Si eres titular por cuenta propia, no hay convenio que lo prevea; si trabajas como asalariado, tu convenio agrario puede recoger un plan de empleo (Ley 12/2022). Fuera de eso, no existe ningún complemento público obligatorio sobre la pensión contributiva del art. 205 TRLGSS."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Paso a tener más del 50 % de la sociedad, ¿en qué cambia mi jubilación?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Si tienes el control efectivo de la sociedad (art. 305.2.b TRLGSS), tu alta pasa del Régimen General al RETA. Los años de uno y otro régimen se suman para la carencia y para fijar el porcentaje de la pensión."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Trabajo con contrato y también por mi cuenta, ¿cobraré dos pensiones?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Si cotizas a la vez como asalariado y por cuenta propia, cada régimen genera su pensión cuando cumples en él los requisitos, y la suma de las dos no puede pasar del tope de la pensión máxima."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Enfermé por fitosanitarios o vibraciones y faltaban medidas de seguridad, ¿me corresponde un recargo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, si trabajas a sueldo; el autónomo, no. Según el artículo 164 del TRLGSS, cuando tu lesión o enfermedad profesional se produzca por inobservancia de las medidas de seguridad e higiene en el trabajo, todas las prestaciones económicas derivadas (por ejemplo, la incapacidad permanente) se incrementarán de un 30% a un 50% a cargo exclusivo de la empresa infractora."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Si cumplo la edad ordinaria con 38 años y 6 meses cotizados y decido seguir trabajando, ¿mi empresa deja de pagar cotizaciones?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. Desde que cumples tu edad ordinaria dejas de pagar la cuota por contingencias comunes; solo sigues pagando la parte de la baja médica (incapacidad temporal) y la de accidentes y enfermedades profesionales. Si cotizas por cuenta propia lo dice el art. 311 del TRLGSS; si tienes contrato, el art. 152, y la empresa también deja de pagarla."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hice la mili o fui voluntario. ¿Cuenta para mi jubilación?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Si hiciste la mili obligatoria, en general no cuenta como tiempo cotizado. Solo ayuda, hasta un año, a llegar a los 33 o 35 años que piden la jubilación anticipada y la parcial con contrato de relevo (en el que otra persona cubre la jornada que dejas).\n\nSi estuviste más tiempo del obligatorio, porque te reenganchaste o fuiste voluntario, el tiempo que pasa de la mili puede sumarse a tus años cotizados por cómputo recíproco (sumar periodos de regímenes distintos) al pedir la pensión, salvo en la jubilación parcial.\n\nCada caso se pide a Defensa con un certificado distinto (el de la jubilación anticipada o el de cómputo recíproco): cuál pedir y cómo presentarlo, en la guía del cómputo recíproco."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Fui militar profesional y luego cambié de trabajo. ¿Puedo cobrar más pensión?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Puede que sí, y tienes que pedirlo tú. Si entraste en las Fuerzas Armadas antes de 2011, de soldado, suboficial u oficial, esos años están en Clases Pasivas (el régimen de pensiones de los militares y los funcionarios del Estado) y no salen en tu vida laboral. Si después has cotizado en la Seguridad Social, tienes dos formas de aprovecharlos.\n\nCobrar dos pensiones. Con 15 años o más de servicio militar, sin contar los meses de la mili obligatoria si en tu época la había, puedes tener una pensión por esos años, aparte de la de tu trabajo. Para cobrar las dos, también tienes que llegar a los 15 años cotizados que pide la Seguridad Social. Cuánto te queda depende de tu empleo militar y de los años que serviste. Las dos juntas no pueden pasar de la pensión máxima.\n\nSumar los años en una sola pensión (cómputo recíproco). Es tu camino si no llegaste a 15 años de militar, y también sirve si te faltan años en la Seguridad Social: te ayudan a llegar al mínimo para tener pensión o suben el porcentaje que cobras, si aún no llegas al 100 %. No vale para la jubilación parcial. Se hace con un certificado que pides a Defensa y presentas al pedir la pensión.\n\n¿Cuál te conviene? Los mismos años no valen para las dos cosas. Si llegas a 15 en los dos sitios, compara: sumando, cobras una sola pensión con un porcentaje más alto; sin sumar, cobras la de tu trabajo y la militar. Pregunta al INSS por las dos opciones antes de pedir la jubilación.\n\nLa pensión aparte se pide al INSS al llegar a la edad de jubilación y, en general, no se cobra mientras sigues trabajando. Qué papeles necesitas, en la guía del cómputo recíproco.\n\nSi ahora eres funcionario del Estado en Clases Pasivas, tus años de militar y los de funcionario van a una sola pensión.\n\nSi entraste en 2011 o después, no tienes que hacer nada: cotizaste en la Seguridad Social y esos años ya están en tu vida laboral."
+      }
+    }
+  ]
+}
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <header class="bg-slate-900 text-white relative border-b-4 border-green-600">
+<button id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="menuPanel" class="absolute top-2 right-2 z-30 w-11 h-11 flex items-center justify-center rounded-lg hover:bg-slate-800 transition-colors">
+    <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+</button>
+
+<div id="menuOverlay" class="hidden fixed inset-0 bg-black/40 z-40"></div>
+<div id="menuPanel" class="hidden fixed top-0 left-0 w-full sm:w-96 h-screen bg-white text-slate-800 shadow-2xl z-50 overflow-y-auto">
+    <div class="bg-slate-900 py-4 px-4 relative flex justify-center">
+        <button id="menuCloseBtn" aria-label="Cerrar menú" class="absolute top-3 right-3 w-8 h-8 flex items-center justify-center rounded-lg hover:bg-slate-800 text-slate-300">
+            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+        <a href="/" aria-label="Ir a la página de inicio de calculatujubilacion.es">
+            <img loading="lazy" src="/logo-menu.webp" alt="calculatujubilacion.es" width="260" height="195" style="width:260px;height:auto;">
+        </a>
+    </div>
+    <div class="p-6 pt-5">
+        <div class="relative mb-6">
+            <input type="text" id="menuSearch" placeholder="Busca tu profesión (calculadora)…" autocomplete="off" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-base focus:ring-2 focus:ring-blue-500 outline-none">
+            <ul id="menuSearchResults" class="hidden absolute z-10 w-full mt-1 bg-white border border-slate-200 rounded-xl shadow-lg max-h-48 overflow-y-auto text-base"></ul>
+        </div>
+        <div id="menuResultLink" class="hidden mt-[-12px] mb-4"></div>
+
+        <nav class="space-y-1">
+            <a href="/" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-bold text-slate-900 border-b border-slate-100 mb-2 pb-4"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#f5262e" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em;margin-right:.3em"><path d="M15 4l-8 8 8 8"/></svg>Inicio (todas las profesiones)</a>
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Calcular</div>
+            <a href="/jubilacion-ordinaria/" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Calculadora general <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/profesiones-a-z.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Profesiones de la A a la Z <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/Vida+laboral+e+informes/Informes+sobre+tu+situacion+laboral/Informe+de+tu+vida+laboral" target="_blank" rel="noopener noreferrer" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Mira tus días cotizados (vida laboral) <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Entender tu jubilación</div>
+            <a href="/como-funciona.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Cómo funciona <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/preguntas-frecuentes.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Preguntas frecuentes <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/edades-de-jubilacion-por-colectivo.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Edades de jubilación por colectivo <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/normativa.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Normativa <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Lo de tu profesión</div>
+            <a href="/como-funciona-por-profesion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Cómo funciona, por profesión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/preguntas-frecuentes-por-profesion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Preguntas frecuentes, por profesión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/normativa-por-profesion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Normativa, por profesión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Después de calcular</div>
+            <a href="/como-tramitar-tu-jubilacion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Trámites para pedir la pensión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/computo-reciproco-militares-voluntarios.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Certificado de la mili, voluntarios y militares <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/mi-cuenta-atras/" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800"><span>Mi cuenta atrás<span id="menuCuentaAtrasInfo" class="block text-base font-normal text-slate-600"></span></span> <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">La web</div>
+            <a href="/sobre-el-proyecto.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Sobre el proyecto</a>
+            <a href="/contacto.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Contacto</a>
+            <a href="/privacidad.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Privacidad</a>
+            <a href="/aviso-legal.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Aviso legal</a>
+            <a href="https://buy.stripe.com/7sYdRa6twaA1aZiaDT8k800" target="_blank" rel="nofollow noopener noreferrer" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">☕ Apóyanos</a>
+        </nav>
+    </div>
+</div>
+
+<script src="/hub-profesiones.js?v=3b27c714" defer></script>
+<script src="/asistente-ia.js?v=473fc42f" defer></script>
+<script src="/cuenta-atras-menu.js?v=5" defer></script>
+<script>
+    (function () {
+        const menuBtn = document.getElementById('menuBtn');
+        const menuPanel = document.getElementById('menuPanel');
+        const menuOverlay = document.getElementById('menuOverlay');
+        const menuCloseBtn = document.getElementById('menuCloseBtn');
+        const menuSearchInput = document.getElementById('menuSearch');
+        const menuSearchResults = document.getElementById('menuSearchResults');
+        const menuResultLink = document.getElementById('menuResultLink');
+        const MENU_COLOR_HEX = {"green": "#16a34a", "orange": "#ea580c", "sky": "#0284c7", "red": "#dc2626", "pink": "#db2777", "violet": "#7c3aed", "slate": "#475569", "blue": "#2563eb", "cyan": "#0891b2", "zinc": "#52525b", "amber": "#d97706", "yellow": "#ca8a04", "lime": "#65a30d", "rose": "#e11d48", "indigo": "#4f46e5", "fuchsia": "#c026d3", "stone": "#57534e", "teal": "#0d9488", "purple": "#9333ea", "emerald": "#059669"};
+        const MENU_COTIZ_HEX = {"Autónomo": "#0284c7", "Empleado": "#ea580c", "Mixto": "#7c3aed"};
+            const MENU_BADGE_HEX = {"emerald": "#059669", "amber": "#f59e0b", "indigo": "#4338ca"};
+
+        function abrirMenu() {
+            menuPanel.classList.remove('hidden');
+            menuOverlay.classList.remove('hidden');
+            menuBtn.setAttribute('aria-expanded', 'true');
+        }
+        function cerrarMenu() {
+            menuPanel.classList.add('hidden');
+            menuOverlay.classList.add('hidden');
+            menuBtn.setAttribute('aria-expanded', 'false');
+        }
+        menuBtn.addEventListener('click', abrirMenu);
+        menuCloseBtn.addEventListener('click', cerrarMenu);
+        menuOverlay.addEventListener('click', cerrarMenu);
+
+        function normalizarTexto(s) {
+            return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+        }
+
+        function coincideBusquedaPalabras(texto, q) {
+            const palabrasTexto = normalizarTexto(texto).split(/\s+/).filter(Boolean);
+            const palabrasQuery = q.split(/\s+/).filter(Boolean);
+            return palabrasQuery.every(pq => palabrasTexto.some(pt => pt.startsWith(pq) || (pt.length >= 4 && pq.startsWith(pt) && pq.length - pt.length <= 3)));
+        }
+
+        if (menuSearchInput) {
+            menuSearchInput.addEventListener('input', () => {
+                const q = normalizarTexto(menuSearchInput.value.trim());
+                menuResultLink.classList.add('hidden');
+                if (q.length < 2) {
+                    menuSearchResults.classList.add('hidden');
+                    menuSearchResults.innerHTML = '';
+                    return;
+                }
+                const coincidencias = HUB_PROFESIONES.filter(p => coincideBusquedaPalabras(p.nombre + ' ' + (p.alias || ''), q)).slice(0, 8);
+                if (coincidencias.length === 0) {
+                    menuSearchResults.innerHTML = '<li class="px-4 py-3 text-slate-500">Sin resultados</li>';
+                    menuSearchResults.classList.remove('hidden');
+                    return;
+                }
+                menuSearchResults.innerHTML = coincidencias.map(p =>
+                    `<li class="px-4 py-3 hover:bg-slate-50 cursor-pointer border-b border-slate-100 last:border-0" data-slug="${p.slug}" data-propia="${p.propia}" data-nombre="${p.nombre}">${p.nombre}</li>`
+                ).join('');
+                menuSearchResults.classList.remove('hidden');
+            });
+
+            menuSearchResults.addEventListener('click', (e) => {
+                const li = e.target.closest('li[data-slug]');
+                if (!li) return;
+                const slug = li.dataset.slug;
+                const propia = li.dataset.propia === 'true';
+                const nombre = li.dataset.nombre;
+                const base = slug.startsWith('jubilacion-') ? slug : (propia ? slug : `jubilacion-${slug}`);
+
+                const p = HUB_PROFESIONES.find(x => x.slug === slug);
+                const hex = MENU_COLOR_HEX[(p && p.color) || 'slate'] || '#475569';
+                const badge = (p && p.cotizacion)
+                    ? `<span class="absolute top-3 right-3 text-[9px] font-bold uppercase tracking-wide text-white px-1.5 py-0.5 rounded-full" style="background-color:${MENU_COTIZ_HEX[p.cotizacion]}">${p.cotizacion}</span>`
+                    : (p && p.badge)
+                        ? `<span class="absolute top-3 right-3 text-[9px] font-bold uppercase tracking-wide text-white px-1.5 py-0.5 rounded-full" style="background-color:${MENU_BADGE_HEX[p.badgeColor] || '#475569'}">${p.badge}</span>`
+                        : '';
+                menuResultLink.innerHTML = `
+                    <a href="/${base}/" class="profession-card is-live block bg-white rounded-xl p-3 relative overflow-hidden hover:bg-slate-50" style="border:2px solid ${hex}">
+                        ${badge}
+                        <strong class="text-slate-900 text-sm block ${badge ? 'pr-16' : ''}">${nombre}</strong>
+                    </a>`;
+                menuResultLink.classList.remove('hidden');
+
+                menuSearchInput.value = nombre;
+                menuSearchResults.classList.add('hidden');
+            });
+
+            document.addEventListener('click', (e) => {
+                if (!e.target.closest('#menuSearch') && !e.target.closest('#menuSearchResults')) {
+                    menuSearchResults.classList.add('hidden');
+                }
+            });
+        }
+    })();
+</script>
+
+        <div class="max-w-5xl mx-auto px-6 py-7">
+            <a href="/" class="inline-block text-base md:text-lg font-semibold uppercase tracking-widest mb-3 no-underline"><span class="text-white">calculatujubilacion</span><span class="text-slate-400">.es</span></a>
+            <nav aria-label="Miga de pan" class="mb-3">
+                <ol class="flex items-center flex-wrap gap-1.5 text-base md:text-lg text-slate-300">
+                    <li><a href="/" class="hover:text-white transition-colors">Inicio</a></li>
+                    <li aria-hidden="true">›</li>
+                    <li><a href="/categoria-agrario-ganadero.html" class="hover:text-white transition-colors">Agrario y Ganadero</a></li>
+                    <li aria-hidden="true">›</li>
+                    <li class="text-slate-300" aria-current="page">Agricultores</li>
+                </ol>
+            </nav>
+            <div class="md:relative md:pr-40">
+                <div class="flex items-center justify-between gap-1 md:block">
+                    <h1 class="text-3xl md:text-4xl font-bold">Jubilación de Agricultores</h1>
+                    <div class="shrink-0 md:absolute md:top-1/2 md:-translate-y-1/2 md:right-0 flex items-center justify-center w-[95px] h-[95px] md:w-[140px] md:h-[140px] text-green-400 text-7xl md:text-9xl drop-shadow-md" aria-hidden="true"><i class="fa-solid fa-tractor"></i></div>
+                </div>
+                <p class="mt-3 text-slate-300 max-w-3xl">
+                Titulares de explotación agraria: misma edad que el resto, con particularidades al cotizar.
+            </p>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-6 py-10" style="padding-bottom:0">
+        <section class="calc-arriba border-green-600">
+            <div class="calc-arriba__texto">
+                <img src="/calendario-jubilacion.webp" width="180" height="206" alt="">
+                <div>
+                    <h2>Calcula tu jubilación</h2>
+                    <p>Pon tu fecha de nacimiento y tiempo cotizado.</p>
+                </div>
+            </div>
+            <a href="/jubilacion-ordinaria/">
+                Ir a la calculadora
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg>
+            </a>
+        </section>
+
+
+        <section class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Cómo cotiza para su jubilación un agricultor con tierras propias</h2>            <p class="text-lg leading-7 text-slate-600">Si eres titular de una explotación agraria y trabajas en ella de forma personal y directa, cotizas en el <strong>Sistema Especial para Trabajadores por Cuenta Propia Agrarios</strong>, dentro del RETA (Ley 18/2007).</p>
+            <div class="mt-5 border-l-4 border-slate-400 bg-slate-50 p-4 text-lg text-slate-600 leading-7">
+                <strong class="text-slate-800">¿Empleas a trabajadores en tu explotación?</strong>
+                Si tienen contrato por cuenta ajena en labores agrarias,
+                están en el Sistema Especial para Trabajadores por Cuenta
+                Ajena Agrarios (SEA), integrado en el Régimen General desde
+                2012 — un sistema distinto al tuyo, con sus propias reglas de
+                cotización por jornadas reales (ver la
+                <a href="/jubilacion-peones-agricolas/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">página de trabajadores agrícolas por cuenta ajena</a>).
+            </div>
+        </section>
+
+        <nav class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6" aria-label="Guía rápida"><div data-nosnippet>
+            <h2 class="text-xl font-bold text-slate-900 mb-1">Guía rápida</h2>
+            <p class="text-lg text-slate-600 mb-4">Pulsa un apartado para ir directo.</p>
+            <ul class="grid sm:grid-cols-2 gap-3">
+                <li><a href="#detalle-encuadre" class="flex items-center gap-3 h-full rounded-xl border-2 border-green-200 bg-green-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-green-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-base">1</span><span class="flex-1">Agricultores: la edad no cambia, cambia cómo cotizas (y qué es el ATP)</span><svg class="w-6 h-6 flex-shrink-0 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#784-141-explotaciones-un-campo-con-cada" class="flex items-center gap-3 h-full rounded-xl border-2 border-green-200 bg-green-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-green-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-base">2</span><span class="flex-1">784.141 explotaciones, un campo con cada vez menos titulares</span><svg class="w-6 h-6 flex-shrink-0 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#el-campo-mas-envejecido-de-la-union-euro" class="flex items-center gap-3 h-full rounded-xl border-2 border-green-200 bg-green-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-green-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-base">3</span><span class="flex-1">El campo más envejecido de la Unión Europea</span><svg class="w-6 h-6 flex-shrink-0 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#un-sector-con-el-doble-de-riesgo-mortal" class="flex items-center gap-3 h-full rounded-xl border-2 border-green-200 bg-green-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-green-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-base">4</span><span class="flex-1">Un sector con el doble de riesgo mortal que la media</span><svg class="w-6 h-6 flex-shrink-0 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#de-la-mutualidad-nacional-agraria-de-196" class="flex items-center gap-3 h-full rounded-xl border-2 border-green-200 bg-green-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-green-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-base">5</span><span class="flex-1">De la Mutualidad Nacional Agraria de 1966 a la integración de 2012</span><svg class="w-6 h-6 flex-shrink-0 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#pensiones-un-51-por-debajo-de-la-media-d" class="flex items-center gap-3 h-full rounded-xl border-2 border-green-200 bg-green-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-green-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-base">6</span><span class="flex-1">Pensiones un 51 % por debajo de la media del sistema</span><svg class="w-6 h-6 flex-shrink-0 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#pac-2027-burocracia-y-protestas-una-nego" class="flex items-center gap-3 h-full rounded-xl border-2 border-green-200 bg-green-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-green-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-base">7</span><span class="flex-1">PAC 2027, burocracia y protestas: una negociación permanente</span><svg class="w-6 h-6 flex-shrink-0 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#casi-cuatro-decadas-de-politica-publica" class="flex items-center gap-3 h-full rounded-xl border-2 border-green-200 bg-green-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-green-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-base">8</span><span class="flex-1">Casi cuatro décadas de política pública para ceder la explotación a un joven</span><svg class="w-6 h-6 flex-shrink-0 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#drones-tractores-autonomos-y-una-brecha" class="flex items-center gap-3 h-full rounded-xl border-2 border-green-200 bg-green-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-green-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-base">9</span><span class="flex-1">Drones, tractores autónomos y una brecha de adopción</span><svg class="w-6 h-6 flex-shrink-0 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#2-3-millones-de-hectareas-en-riesgo-de-a" class="flex items-center gap-3 h-full rounded-xl border-2 border-green-200 bg-green-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-green-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-base">10</span><span class="flex-1">2,3 millones de hectáreas en riesgo de abandono para 2030</span><svg class="w-6 h-6 flex-shrink-0 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#agricultor-ganadero-peon-agricola-o-past" class="flex items-center gap-3 h-full rounded-xl border-2 border-green-200 bg-green-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-green-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-base">11</span><span class="flex-1">Agricultor, ganadero, peón agrícola o pastor: cuatro figuras distintas</span><svg class="w-6 h-6 flex-shrink-0 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#sin-titulacion-obligatoria-con-toda-una" class="flex items-center gap-3 h-full rounded-xl border-2 border-green-200 bg-green-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-green-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-base">12</span><span class="flex-1">Sin titulación obligatoria, con toda una red de formación agraria</span><svg class="w-6 h-6 flex-shrink-0 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#preguntas-frecuentes" class="flex items-center gap-3 h-full rounded-xl border-2 border-green-200 bg-green-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-green-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-base">13</span><span class="flex-1">Preguntas frecuentes (26)</span><svg class="w-6 h-6 flex-shrink-0 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+            </ul>
+        </div></nav>
+
+        <section id="detalle-encuadre" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Agricultores: la edad no cambia, cambia cómo cotizas (y qué es el ATP)</h2>
+            <p class="text-lg leading-7 text-slate-600 mb-4">La edad ordinaria y el porcentaje de pensión siguen exactamente las mismas reglas generales que el resto del sistema (art. 205 y 210 LGSS) — las particularidades de este sistema especial están en cómo cotizas, no en cómo se calcula tu jubilación.</p>
+            <div class="mt-5 border-l-4 border-slate-400 bg-slate-50 p-4 text-lg text-slate-600 leading-7">
+                <strong class="text-slate-800">¿Eres además Agricultor a Título Principal (ATP)?</strong>
+                Es un estatus legal y fiscal adicional al de estar en este
+                Sistema Especial, no un régimen distinto de Seguridad Social:
+                exige dedicar a la actividad agraria más del 50&nbsp;% de tu
+                tiempo de trabajo y obtener de ella al menos el 50 % de tu renta total. No cambia nada en el cálculo de esta
+                calculadora, pero da acceso a beneficios fiscales y a ciertas
+                ayudas — incluida, históricamente, la elegibilidad para el
+                cese anticipado en la actividad agraria (ver más abajo).
+            </div>
+        </section>
+
+        <section id="784-141-explotaciones-un-campo-con-cada" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">784.141 explotaciones, un campo con cada vez menos titulares</h2>
+            <p class="text-lg leading-7 text-slate-600">
+                Según la Encuesta sobre la Estructura de las Explotaciones
+                Agrícolas del INE, en 2023 había 784.141 explotaciones
+                agrícolas en España, un 12,4&nbsp;% menos que en el Censo
+                Agrario de 2020. La Superficie Agrícola Utilizada (SAU) se
+                mantuvo casi estable (23,5 millones de hectáreas, -1,6&nbsp;%),
+                por lo que el tamaño medio por explotación creció un
+                13,2&nbsp;%, hasta 30,46 hectáreas — menos explotaciones,
+                pero de mayor tamaño medio. 
+                Castilla y León es la comunidad con mayor superficie media
+                por explotación (74,95 ha); Canarias, con la menor (3,69 ha).
+            </p>
+        </section>
+
+        <section id="el-campo-mas-envejecido-de-la-union-euro" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">El campo más envejecido de la Unión Europea</h2>
+            <p class="text-lg leading-7 text-slate-600">
+                Este es, con diferencia, el hilo más importante que conecta
+                esta profesión con la jubilación: el relevo generacional no
+                es un problema añadido al sector, es <strong>el</strong>
+                problema estructural del sector. La edad media de los
+                titulares de explotación en España ronda los 61-62 años
+                según el último Censo Agrario, muy por encima de la media
+                europea (57 años). Los mayores de 65 años representan el
+                41,3&nbsp;% del censo agrario español, frente al 33,2&nbsp;%
+                de media en la Unión Europea, mientras que apenas el
+                8,9&nbsp;% de los titulares tiene menos de 41 años. Según
+                COAG, seis de cada diez agricultores entrarán en edad de
+                jubilación en la próxima década, y el sector necesitaría
+                incorporar unos 20.000 agricultores nuevos al año para
+                sostener el relevo. La Comisión Europea presentó en octubre
+                de 2025 su "Estrategia de relevo generacional en la
+                agricultura", con el objetivo de duplicar la proporción de
+                jóvenes agricultores en la UE de aquí a 2040. El dato más
+                citado en toda la prensa del sector procede del Censo
+                Agrario de 2020: de las 914.000 explotaciones agrarias que
+                había entonces en España, el 67&nbsp;% de sus titulares
+                tenía 55 años o más, mientras que apenas el 4&nbsp;% eran
+                menores de 35 años — una de las pirámides de edad más
+                envejecidas de cualquier sector económico español.
+            </p>
+            <div class="mt-5 border-l-4 border-slate-400 bg-slate-50 p-4 text-lg text-slate-600 leading-7">Por tipo de cultivo el envejecimiento es todavía más
+                marcado: la edad media de los titulares de cítricos alcanza
+                los 65,8 años, la de frutales no cítricos 58,6 años, y la de
+                explotaciones hortícolas 52,9 años (datos MAPA). La renta
+                neta media de las explotaciones con titulares jóvenes es un
+                10,1&nbsp;% superior a la media nacional,
+                lo que sugiere que el problema no es solo generacional sino
+                también de acceso: quien logra entrar joven, tiende a
+                gestionar mejor.</div>
+        </section>
+
+        <section id="un-sector-con-el-doble-de-riesgo-mortal" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Un sector con el doble de riesgo mortal que la media</h2>
+            <p class="text-lg leading-7 text-slate-600">
+                Según el Instituto Nacional de Seguridad y Salud en el
+                Trabajo (INSST), en 2024 el índice de incidencia de
+                accidentes mortales en el sector agrario se situó en 7,6,
+                más del doble de la media de todos los sectores (3,33) y
+                acercándose a la de la construcción (10,25). El sector
+                agrario es, junto con la construcción, uno de los pocos en
+                los que la siniestralidad ha seguido una tendencia al alza
+                en la última década. Las causas más frecuentes de accidente
+                mortal son el vuelco de tractor y el atrapamiento con el eje
+                cardánico de la maquinaria, tan recurrentes que el Ministerio
+                de Trabajo mantiene un Plan de Choque específico centrado en
+                ambos riesgos. En los datos de avance de 2025, la
+                siniestralidad mortal del sector agrario cayó un notable
+                30,4&nbsp;% respecto a 2024 (48 fallecimientos), la mayor caída de todos los sectores — aunque
+                sigue siendo, estructuralmente, uno de los más peligrosos.
+            </p>
+        </section>
+
+        <section id="de-la-mutualidad-nacional-agraria-de-196" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">De la Mutualidad Nacional Agraria de 1966 a la integración de 2012</h2>
+            <p class="text-lg leading-7 text-slate-600">El actual Sistema Especial Agrario tiene un origen concreto:
+                la Ley 38/1966 implantó el Régimen Especial Agrario de la
+                Seguridad Social (REASS), reforzado por la Ley 41/1970 y
+                refundido en el Decreto 2123/1971. Durante más de cuatro
+                décadas, agricultores y jornaleros cotizaron aparte del
+                Régimen General, con bases y prestaciones netamente
+                inferiores: a fecha de 2011, la base media de cotización en el
+                REASS era de 986&nbsp;€ frente a los 1.700&nbsp;€ del
+                Régimen General, y la pensión media de jubilación agraria, a fecha de 2011, era de 580,87&nbsp;€ mensuales frente a 1.130,33&nbsp;€ en
+                el Régimen General. El Consejo de Ministros aprobó en abril
+                de 2011 la integración de los entonces 820.000 trabajadores
+                agrarios en el Régimen General, efectiva desde el 1 de enero
+                de 2012, con el objetivo declarado de equiparar progresivamente sus prestaciones al resto del sistema. Los titulares de explotación ya habían pasado antes al régimen de autónomos, el 1 de enero de 2008 (Ley 18/2007).</p>
+            <div class="mt-5 border-l-4 border-slate-400 bg-slate-50 pl-5 pr-4 py-4 text-lg text-slate-700">
+                Una curiosidad histórica poco conocida: en paralelo a la
+                Seguridad Social agraria, España desarrolló entre 1939 y
+                1971 una ambiciosa política de colonización rural a través
+                del Instituto Nacional de Colonización, que llegó a construir
+                cerca de 300 "pueblos de colonización" completamente nuevos
+                repartidos por el país, con sus propios acueductos y obras de
+                regadío. En 1971 esa política se fusionó con el Servicio
+                Nacional de Concentración Parcelaria en el nuevo IRYDA
+                (Instituto Nacional de Reforma y Desarrollo Agrario),
+                organismo que existió hasta 1995 y que dio origen, entre
+                otras cosas, a la actual empresa pública Tragsa.
+            </div>
+        </section>
+
+        <section id="pensiones-un-51-por-debajo-de-la-media-d" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Pensiones un 51 % por debajo de la media del sistema</h2>
+            <p class="text-lg leading-7 text-slate-600">Pese a la integración de 2012, la brecha no ha desaparecido.
+                A fecha de 2022, según datos del INSS, la pensión media de jubilación
+                de agricultores y ganaderos del Régimen General se situaba
+                en 676,89&nbsp;€ y la de agricultores y ganaderos autónomos
+                en 665,50&nbsp;€; la del Régimen General, a fecha de 2022, era de 1.396,22 €, más del doble. Muchos trabajadores del sector agrario terminan
+                percibiendo el complemento a mínimos, al quedar su pensión
+                por debajo de la pensión mínima del sistema. La causa no es
+                normativa sino estructural: la estacionalidad, la
+                variabilidad de ingresos y unas bases de cotización
+                tradicionalmente más bajas condicionan toda la carrera de
+                cotización.</p>
+        </section>
+
+        <section id="pac-2027-burocracia-y-protestas-una-nego" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">PAC 2027, burocracia y protestas: una negociación permanente</h2>
+            <p class="text-lg leading-7 text-slate-600">
+                El sector vive en negociación casi constante con Bruselas y
+                el Ministerio de Agricultura. Desde febrero de 2024, ASAJA,
+                COAG y UPA organizaron, en unidad de acción, tractoradas en
+                toda España reclamando la flexibilización de la PAC, cambios en
+                la Ley de la Cadena Alimentaria y menos burocracia. El 25 de
+                marzo de 2024 el Ministerio presentó un paquete de 43
+                medidas que firmaron UPA y Unión de Uniones —una cuarta
+                organización agraria que mantuvo su propio calendario de
+                movilizaciones— pero que Asaja y COAG rechazaron, rompiendo
+                la tradicional unidad de acción del sector. Las protestas se
+                reanudaron en enero de 2026 por los recortes previstos en la próxima PAC, la que vendrá después de 2027, y por el acuerdo comercial
+                UE-Mercosur, con jornadas de movilización en más de una
+                decena de provincias. El Fondo Español de Garantía
+                Agraria (FEGA) es el organismo que gestiona en España el pago
+                de todas estas ayudas de la PAC.
+            </p>
+        </section>
+
+        <section id="casi-cuatro-decadas-de-politica-publica" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Casi cuatro décadas de política pública para ceder la explotación a un joven</h2>
+            <p class="text-lg leading-7 text-slate-600">
+                Es, con diferencia, el mecanismo que conecta de forma más
+                directa y con más recorrido histórico esta profesión con la
+                jubilación. Nace del Reglamento comunitario (CEE) n.º
+                1096/88, que España desarrolló mediante el Real Decreto
+                1178/1989: el titular de una explotación mayor de 60 años (o
+                un familiar colaborador o asalariado permanente mayor de 55)
+                que cede definitivamente su explotación a un "joven
+                agricultor" de entre 18 y 40 años —según la definición de la
+                Ley 19/1995 de Modernización de las Explotaciones Agrarias—
+                recibe a cambio una indemnización anual hasta la edad de
+                jubilación, con un "complemento de jubilación hasta los
+                setenta años". El programa se mantuvo más de veinte años a
+                través de sucesivos reglamentos europeos de desarrollo rural
+                (Reglamento CE 1698/2005 y su desarrollo posterior) y de
+                programas regionales, hasta que desapareció de la normativa
+                comunitaria y se convocó por última vez en España en 2011 —
+                desde entonces solo se siguen pagando los compromisos ya
+                adquiridos.
+            </p>
+            <div class="mt-5 border-l-4 border-slate-400 bg-slate-50 pl-5 pr-4 py-4 text-lg text-slate-700">
+                Un detalle poco conocido: como la ayuda estaba diseñada para
+                cubrir la renta solo "hasta la jubilación" en la edad vigente
+                cuando se concedió, el retraso progresivo de la edad legal de
+                jubilación en España desde 2013 dejó a algunos beneficiarios
+                sin cobrar la ayuda antes de poder acceder ya a la pensión
+                pública, obligándoles a seguir cotizando unos meses
+                adicionales sin ingreso sustitutivo — un ejemplo muy concreto
+                de cómo una reforma general del sistema puede chocar con un
+                compromiso específico adquirido años antes.
+            </div>
+            <p class="text-lg mt-4 leading-7 text-slate-600">
+                La idea no ha desaparecido: en octubre de 2024, la Junta de
+                Castilla y León lanzó, bajo el paraguas de la nueva PAC, un
+                programa de "jubilación incentivada" que retoma
+                explícitamente el espíritu del antiguo cese anticipado,
+                conectando a titulares de hasta 72 años con profesionales
+                activos menores de 57 años dispuestos a mantener la
+                explotación en marcha al menos cinco años. Es exactamente el
+                mismo mecanismo, con criterios de edad explícitos, que
+                después inspiraría el orden de prioridad por edad del Plan
+                Vitivinícola descrito en la ficha de
+                <a href="/jubilacion-viticultores/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">viticultores</a>.
+            </p>
+        </section>
+
+        <section id="drones-tractores-autonomos-y-una-brecha" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Drones, tractores autónomos y una brecha de adopción</h2>
+            <p class="text-lg leading-7 text-slate-600">
+                La llamada "agricultura de precisión" combina drones para
+                cartografiar el estado de los cultivos, software de análisis
+                basado en aprendizaje automático y maquinaria cada vez más
+                autónoma (guiado GPS, control de dosis variable,
+                monitorización en tiempo real) para producir más con menos
+                insumos. El circuito completo —dron que detecta, IA que
+                decide, tractor que ejecuta— ya funciona en pruebas piloto en
+                Andalucía, Castilla y León y el valle del Ebro. Sin embargo,
+                según ANSEMAT (Asociación Nacional de Maquinaria
+                Agropecuaria), existe una brecha real de adopción: en torno
+                al 25-30&nbsp;% de la oferta industrial ya se centra en
+                implementos inteligentes, pero la demanda del agricultor
+                español no absorbe la tecnología al mismo ritmo que la
+                industria la desarrolla, salvo en nichos muy específicos.
+            </p>
+        </section>
+
+        <section id="2-3-millones-de-hectareas-en-riesgo-de-a" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">2,3 millones de hectáreas en riesgo de abandono para 2030</h2>
+            <p class="text-lg leading-7 text-slate-600">
+                Más allá del envejecimiento, el contexto económico del
+                sector es exigente: baja rentabilidad en muchos cultivos de
+                secano, inversión inicial elevada para modernizar una
+                explotación, y una fuerte dependencia de fenómenos como la
+                sequía. Según la Unión de Uniones de Agricultores y
+                Ganaderos de Castilla-La Mancha, cerca de 2,3 millones de
+                hectáreas agrícolas están en riesgo de abandono de aquí a
+                2030 en toda España. Frente a este panorama, la agricultura
+                ecológica es uno de los pocos segmentos claramente en
+                expansión: la superficie ecológica creció un 19,2&nbsp;%
+                entre 2022 y 2023, representando ya el 9,5&nbsp;% de toda la
+                Superficie Agrícola Utilizada, con crecimientos
+                especialmente fuertes en frutales (+54,5&nbsp;%) y viñedo
+                (+29&nbsp;%).
+            </p>
+        </section>
+
+        <section id="agricultor-ganadero-peon-agricola-o-past" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Agricultor, ganadero, peón agrícola o pastor: cuatro figuras distintas</h2>
+            <p class="text-lg leading-7 text-slate-600">
+                El término "agricultor" se refiere, en sentido estricto, al
+                titular de una explotación dedicada al cultivo, que cotiza
+                por cuenta propia dentro del RETA. Si la explotación es
+                fundamentalmente ganadera, la figura equivalente es la de
+                <a href="/jubilacion-ganaderos/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">ganadero</a>,
+                con el mismo régimen de cotización pero un
+                oficio distinto — con su propia página, incluido el detalle
+                de la Peste Porcina Africana de noviembre de 2025 y el
+                liderazgo español en porcino. El
+                <a href="/jubilacion-peones-agricolas/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">peón agrícola</a>
+                es, en cambio, un trabajador por cuenta ajena contratado por
+                el titular, encuadrado en el sistema especial agrario (SEA) del Régimen General — de
+                hecho, un mismo jornalero puede pasar por ambos sistemas en
+                una sola campaña si además es titular de una pequeña finca
+                propia. El
+                <a href="/jubilacion-pastores/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">pastor</a>
+                dedicado a la trashumancia tiene su propia página, con
+                contenido específico sobre esa práctica ganadera concreta. Y
+                quien cultiva viñedo para producir uva es, específicamente,
+                un
+                <a href="/jubilacion-viticultores/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">viticultor</a>,
+                una figura con su propia ficha por las particularidades del
+                sector vitivinícola. Y el
+                <a href="/jubilacion-tractoristas/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">tractorista</a>
+                no es necesariamente una persona distinta: en muchas
+                explotaciones familiares es el propio titular quien conduce
+                el tractor, mientras que las explotaciones más grandes
+                contratan a alguien específicamente para esa tarea. En todos
+                los casos, el cónyuge y otros
+                familiares hasta tercer grado pueden incluirse como
+                colaboradores en el mismo sistema especial del titular.
+            </p>
+            <div class="mt-5 border-l-4 border-slate-400 bg-slate-50 pl-5 pr-4 py-4 text-lg text-slate-700">
+                Dos parejas de términos que se confunden con frecuencia:
+                titular de explotación y Agricultor a Título Principal (ATP)
+                no son sinónimos — todo ATP es titular, pero no todo titular
+                alcanza ese estatus, que exige los umbrales mínimos de
+                dedicación y renta explicados más arriba. Y en el marco del
+                cese anticipado, cedente y cesionario tampoco equivalen a una
+                simple compraventa o herencia: el cedente es quien se retira
+                y transmite la explotación, y el cesionario (el "joven
+                agricultor") es quien la recibe y se compromete por contrato
+                a mantenerla en activo un número mínimo de años.
+            </div>
+        </section>
+
+        <section id="sin-titulacion-obligatoria-con-toda-una" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Sin titulación obligatoria, con toda una red de formación agraria</h2>
+            <p class="text-lg leading-7 text-slate-600">
+                No existe ninguna titulación obligatoria para ser titular de
+                una explotación agraria. Aun así, España cuenta con una red
+                extensa de formación específica: las Escuelas de
+                Capacitación Agraria y los Centros Integrados de Formación
+                Profesional imparten ciclos como Técnico en Producción
+                Agropecuaria o Técnico en Producción Agroecológica, mientras
+                que las Escuelas Familiares Agrarias (con origen en los años
+                60) combinan formación técnica y alternancia con el trabajo
+                en la explotación familiar. Para quien busca asesoría técnica
+                más especializada, el Grado en Ingeniería Agrícola y
+                Agroambiental (4 años, 240 ECTS) habilita para la dirección
+                técnica de explotaciones, la gestión de cooperativas o la
+                tasación de seguros agrarios. Dentro de los mecanismos de
+                relevo generacional descritos más arriba, acceder como
+                cesionario o "joven agricultor" sí exige acreditar una
+                capacitación profesional suficiente, habitualmente mediante
+                un curso de incorporación a la empresa agraria reconocido
+                por la comunidad autónoma correspondiente.
+            </p>
+            <div class="mt-5 border-l-4 border-slate-400 bg-slate-50 pl-5 pr-4 py-4 text-lg text-slate-700">
+                <strong>Salidas hacia otros oficios:</strong> agroturismo y
+                enoturismo como vía de diversificación de ingresos,
+                conversión a agricultura ecológica (uno de los pocos
+                segmentos en expansión), venta directa y circuitos cortos de
+                comercialización, gestión de cooperativas agroalimentarias, y
+                asesoría o consultoría técnica para otras explotaciones tras
+                cursar Ingeniería Agrícola o Agronómica.
+            </div>
+        </section>
+
+
+        <section id="preguntas-frecuentes" class="mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-5">Preguntas frecuentes</h2>
+
+            <div class="space-y-3">
+
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Los agricultores y ganaderos tienen coeficiente reductor?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">
+                        <strong>No</strong>. Al no tratarse de un colectivo con régimen especial
+                        de reducción de edad, se jubilan con las mismas reglas
+                        que el resto del sistema: <strong>sin coeficiente reductor</strong>,
+                        edad ordinaria según lo cotizado.
+                    </div>
+                </details>
+
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Qué es "cotizar por jornadas reales" y me afecta a mí?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">
+                        Si eres titular de la explotación, <strong>no: tú cotizas cada mes según tus rendimientos</strong>. Por jornadas reales se cotiza por muchos eventuales del campo. A ti te afecta si contratas: para seguir en el sistema especial, tus jornaleros no pueden sumar más de 546 jornadas al año entre todos, 273 más por cada titular adicional (art. 324.1.c).
+                        Es una particularidad de <strong>cómo</strong> cotizas
+                        — no cambia en nada la fórmula de edad y porcentaje
+                        que usa esta calculadora.
+                    </div>
+                </details>
+
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Mi cónyuge o un familiar me ayuda en la explotación, ¿también cotiza aquí?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">
+                        <strong>Sí</strong>, <strong>puede incluirse en este mismo sistema especial</strong> el
+                        cónyuge del titular y otros parientes hasta tercer
+                        grado (por consanguinidad o afinidad), siempre que
+                        sean <strong>mayores de 18 años</strong>, trabajen de forma personal y
+                        directa en la explotación familiar, y no tengan la
+                        consideración de trabajadores por cuenta ajena.
+                    </div>
+                </details>
+
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Es lo mismo que ser autónomo?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">
+                        <strong>En esencia sí</strong> — el Sistema Especial para Trabajadores
+                        por Cuenta Propia Agrarios está integrado dentro del
+                        RETA, con reglas de cotización adaptadas a la
+                        actividad agraria (bases y bonificaciones distintas).
+                        A efectos de esta calculadora (edad y porcentaje), da
+                        igual: aplican <strong>las mismas reglas generales</strong> — ver
+                        también la <a href="/jubilacion-autonomos/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">página de autónomos</a>.
+                    </div>
+                </details>
+
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Trabajo como pastor de ovejas, ¿tengo página propia?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">
+                        <strong>Sí</strong> — <strong>el pastoreo tiene su propia página</strong>, con
+                        contenido específico sobre la trashumancia (el traslado del ganado a otros pastos según la estación):
+                        <a href="/jubilacion-pastores/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">Pastores</a>.
+                        El régimen de jubilación es el mismo explicado
+                        aquí.
+                    </div>
+                </details>
+
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puedo jubilarme antes si cedo mi explotación a un hijo o a un joven agricultor?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">
+                        Existe esa figura (el "cese anticipado en la actividad
+                        agraria"), pero la línea de ayudas de ámbito nacional
+                        <strong>dejó de convocarse en 2011</strong>. <strong>Hoy sobrevive en variantes
+                        autonómicas</strong> con requisitos y plazos propios — conviene
+                        consultar directamente con la consejería de
+                        agricultura de tu comunidad autónoma para saber si
+                        existe una convocatoria activa y qué condiciones exige.
+                    </div>
+                </details>
+
+            
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>A los 65 y con 39 años cotizados, ¿tengo derecho al 100 %?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">
+                        <strong>Sí</strong>. Al acreditar <strong>39 años cotizados</strong> (superando los 38 años y 6 meses exigidos desde 2027), tienes derecho a acceder a la jubilación ordinaria con <strong>el 100% de tu base reguladora al cumplir los 65 años de edad</strong>.
+                     El 100 % se alcanza con 37 años.</div>
+                </details>
+
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cuánto baja la pensión por adelantarla voluntariamente?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">
+                        El recorte lo marca la <strong>tabla del art. 208.2 TRLGSS según tus años cotizados y los meses que adelantes</strong>, y <strong>no se recupera</strong>. Detalle en <a href="/normativa.html#anticipada" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">jubilación anticipada</a>.
+                    </div>
+                </details>
+
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿En qué régimen cotizo?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">
+                        Si eres titular de una explotación y trabajas en ella, cotizas en el <strong>Sistema Especial para Trabajadores por Cuenta Propia Agrarios, dentro del RETA</strong>. Si trabajas como asalariado del campo, la cotización es la del <strong>Régimen General (sistema agrario por cuenta ajena)</strong>. En ninguno de los dos hay bonificación de edad.
+                    </div>
+                </details>
+
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Hay forma de trabajar sin perder la pensión?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">
+                        Puedes acogerte a la <strong>Jubilación Activa</strong> (art. 214 TRLGSS / RDL 11/2024) <strong>tras 1 año de demora desde la edad ordinaria</strong>: cobras el 45 % de la pensión y, con cinco años de demora, el 100 %. La <strong>jubilación flexible del RD 416/2026</strong> no te deja seguir con tu explotación si la llevabas como autónomo. Es para el jubilado que vuelve con un contrato del 33 % al 80 % de la jornada, y la pensión le baja en esa proporción. Si esperas al menos seis meses desde que te jubilas para volver con contrato, cobras más: te añaden un 25 % de la pensión con jornadas del 55 % al 80 %, o un 15 % si son más cortas.
+                    </div>
+                </details>
+
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Estuve meses sin cotizar entre trabajos, ¿en qué me afecta?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">
+                        Si eres autónomo del campo (RETA), se quedan "en blanco": no se rellenan (art. 318.d), salvo los seis meses tras la prestación por cese de actividad (art. 322). Si eres asalariado del campo, los huecos del sistema agrario tampoco se rellenan (art. 256.7). Solo se rellenan los de otros empleos del Régimen General (art. 209.1.b y disposición transitoria 41.ª; <a href="/normativa.html#lagunas" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">lagunas</a>): los primeros 60 meses sin cotizar con el 100% de la base mínima, los 24 siguientes con el 80% y a partir del mes 85 con el 50%.
+                    </div>
+                </details>
+
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Si mi pensión sale muy baja, ¿me la completan?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">
+                        <strong>Sí</strong>, el <strong>complemento a mínimos</strong>: de acuerdo con el artículo 59 del Texto Refundido de la Ley General de la Seguridad Social, los pensionistas de la modalidad contributiva cuya pensión resultante sea inferior a la mínima legal garantizada tienen derecho al complemento por mínimos siempre que <strong>residan en España y sus ingresos anuales no superen el límite</strong> fijado cada año para este complemento (más alto con cónyuge a cargo; <a href="/normativa.html#cifras-2026" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">cifras del año</a>). El complemento por mínimos <strong>no es consolidable y se absorbe</strong> con cualquier incremento futuro de ingresos o revalorización de la pensión.
+                    </div>
+                </details>
+
+
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Con más de 60 años y un ERE de por medio, ¿me puedo jubilar?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">
+                        <strong>Solo si trabajabas como asalariado</strong>: el art. 207 TRLGSS parte de la extinción de un contrato de trabajo (despido colectivo, cualquier despido objetivo del art. 52 del Estatuto, concurso o cierre de la empresa, entre otras causas), y <strong>el cese de tu propia actividad como titular no figura entre ellas</strong>. Se exige estar a 4 años como máximo de tu edad ordinaria (61, o 63), 33 de cotización (si eres asalariado agrario, seis de los diez últimos cotizados, trabajados en el campo o en paro contributivo: art. 256.4) y 6 meses como demandante de empleo; en los despidos, haber cobrado la indemnización o presentado demanda.
+                    </div>
+                </details>
+
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cómo hace el INSS la media de mis bases?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">
+                        Se aplica el sistema dual de cálculo de la base reguladora fijado en el artículo 209 y la Disposición Transitoria Cuadragésima del Texto Refundido de la Ley General de la Seguridad Social (RDL 2/2023). La Seguridad Social calcula de oficio la pensión por <strong>dos vías y aplica automáticamente la más favorable</strong>: 1) La regla tradicional de los últimos 25 años. 2) La regla transitoria de 2027: las <strong>304 mejores bases de los últimos 308 meses (25 años y 8 meses)</strong>.
+                    </div>
+                </details>
+
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Qué gano si me jubilo más tarde de mi edad?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">
+                        Según el artículo 210.2 del Texto Refundido de la Ley General de la Seguridad Social, en la redacción dada por el Real Decreto-ley 11/2024, cuando se acceda a la jubilación a una edad superior a la ordinaria habiendo reunido los requisitos de cotización, el trabajador <strong>puede elegir entre tres incentivos</strong>: 1) <strong>Un porcentaje adicional del 4% por cada año completo cotizado de demora</strong> (más un 2% adicional por periodos de 6 a 11 meses a partir del segundo año). 2) <strong>Una cantidad a tanto alzado (pago único) por año cotizado</strong>. 3) Con dos años completos o más, una combinación de ambas modalidades.
+                    </div>
+                </details>
+
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Va a cambiar alguna norma que me toque de cerca?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">
+                        Si las organizaciones sindicales y empresariales instan el procedimiento del <strong>Real Decreto 402/2025</strong>, la actividad agraria podría ser evaluada por la Comisión de Evaluación (Orden PJC/1146/2025) por penosidad. Mientras eso no ocurra, <strong>la profesión no tiene coeficiente reductor</strong>.
+                    </div>
+                </details>
+
+
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>He perdido un 35 % de rendimiento por una lesión crónica, ¿qué incapacidad es?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">
+                        Si trabajas a sueldo, la parcial (arts. 194.1.a y 196.1 TRLGSS): un pago único de <strong>24 mensualidades de la base reguladora</strong>, y sigues en tu puesto. Con explotación propia un 35 % no basta: al autónomo se le pide perder al menos el 50 %, y por causa laboral (RD 1273/2003, art. 4).
+                    </div>
+                </details>
+
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Si me conceden la total, ¿se puede cobrar trabajando en otro oficio?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">
+                        <strong>Sí</strong>. De acuerdo con el artículo 198.1 del TRLGSS, la pensión vitalicia de Incapacidad Permanente Total (55% de la base reguladora) es compatible con un empleo distinto a tus funciones en el campo. El 75% desde los 55 años es para quien no trabaja y, si es autónomo, no tiene explotación agraria a su nombre (Decreto 2530/1970, art. 38). <strong>No se puede trabajar en el mismo puesto que originó la invalidez</strong>.
+                    </div>
+                </details>
+
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿En qué se convierte la pensión de incapacidad absoluta a los 67 años?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">
+                        Al cumplir 67 años, las pensiones de incapacidad permanente (también la absoluta) <strong>pasan a denominarse de jubilación (art. 200.4 TRLGSS)</strong>, <strong>con la misma cuantía</strong>.
+                    </div>
+                </details>
+
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puedo acogerme a la anticipada voluntaria si cobré una incapacidad parcial?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">
+                        <strong>Sí</strong>: la indemnización por IPP no interrumpe la carrera de cotización. Si sigues cotizando, la voluntaria del art. 208 TRLGSS está abierta hasta dos años antes de la edad ordinaria, con <strong>35 años de cotización efectiva</strong> y una pensión que, ya recortada, supere la mínima.
+                    </div>
+                </details>
+
+
+
+
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Existe un plan de pensiones de empresa en este sector?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">
+                        Si eres titular por cuenta propia, no hay convenio que lo prevea; si trabajas como asalariado, <strong>tu convenio agrario puede recoger un plan de empleo (Ley 12/2022)</strong>. Fuera de eso, no existe ningún complemento público obligatorio sobre la pensión contributiva del art. 205 TRLGSS.
+                    </div>
+                </details>
+
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Paso a tener más del 50 % de la sociedad, ¿en qué cambia mi jubilación?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">
+                        Si tienes el control efectivo de la sociedad (art. 305.2.b TRLGSS), <strong>tu alta pasa del Régimen General al RETA</strong>. Los años de uno y otro régimen se suman para la carencia y para fijar el porcentaje de la pensión.
+                    </div>
+                </details>
+
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Trabajo con contrato y también por mi cuenta, ¿cobraré dos pensiones?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">
+                        Si cotizas a la vez como asalariado y por cuenta propia, <strong>cada régimen genera su pensión cuando cumples en él los requisitos</strong>, y la suma de las dos no puede pasar del tope de la <a href="/normativa.html#pension-maxima" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">pensión máxima</a>.
+                    </div>
+                </details>
+
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Enfermé por fitosanitarios o vibraciones y faltaban medidas de seguridad, ¿me corresponde un recargo?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">
+                        Sí, si trabajas a sueldo; el autónomo, no. Según el artículo 164 del TRLGSS, cuando tu lesión o enfermedad profesional se produzca por inobservancia de las medidas de seguridad e higiene en el trabajo, todas las prestaciones económicas derivadas (por ejemplo, la incapacidad permanente) <strong>se incrementarán de un 30% a un 50%</strong> <strong>a cargo exclusivo de la empresa infractora</strong>.
+                    </div>
+                </details>
+
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Si cumplo la edad ordinaria con 38 años y 6 meses cotizados y decido seguir trabajando, ¿mi empresa deja de pagar cotizaciones?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">
+                        <strong>Sí</strong>. Desde que cumples tu edad ordinaria <strong>dejas de pagar la cuota por contingencias comunes</strong>; solo sigues pagando la parte de la baja médica (incapacidad temporal) y la de accidentes y enfermedades profesionales. Si cotizas por cuenta propia lo dice el art. 311 del TRLGSS; si tienes contrato, el art. 152, y la empresa también deja de pagarla.
+                    </div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Hice la mili o fui voluntario. ¿Cuenta para mi jubilación?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Si hiciste la mili obligatoria</strong>, en general no cuenta como tiempo cotizado. Solo ayuda, <strong>hasta un año</strong>, a llegar a los 33 o 35 años que piden la jubilación anticipada y la parcial con contrato de relevo (en el que otra persona cubre la jornada que dejas).<br><br><strong>Si estuviste más tiempo del obligatorio</strong>, porque te reenganchaste o fuiste voluntario, el tiempo que pasa de la mili puede sumarse a tus años cotizados por cómputo recíproco (sumar periodos de regímenes distintos) al pedir la pensión, salvo en la jubilación parcial.<br><br>Cada caso se pide a Defensa con un certificado distinto (el de la jubilación anticipada o el de cómputo recíproco): cuál pedir y cómo presentarlo, en la <a href="/computo-reciproco-militares-voluntarios.html" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">guía del cómputo recíproco</a>.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Fui militar profesional y luego cambié de trabajo. ¿Puedo cobrar más pensión?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Puede que sí, y tienes que pedirlo tú.</strong> Si entraste en las Fuerzas Armadas antes de 2011, de soldado, suboficial u oficial, esos años están en Clases Pasivas (el régimen de pensiones de los militares y los funcionarios del Estado) y no salen en tu vida laboral. Si después has cotizado en la Seguridad Social, tienes dos formas de aprovecharlos.<br><br><strong>Cobrar dos pensiones.</strong> Con 15 años o más de servicio militar, sin contar los meses de la mili obligatoria si en tu época la había, puedes tener una pensión por esos años, aparte de la de tu trabajo. Para cobrar las dos, también tienes que llegar a los 15 años cotizados que pide la Seguridad Social. Cuánto te queda depende de tu empleo militar y de los años que serviste. Las dos juntas no pueden pasar de la <a href="/normativa.html#pension-maxima" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">pensión máxima</a>.<br><br><strong>Sumar los años en una sola pensión</strong> (cómputo recíproco). Es tu camino si no llegaste a 15 años de militar, y también sirve si te faltan años en la Seguridad Social: te ayudan a llegar al mínimo para tener pensión o suben el porcentaje que cobras, si aún no llegas al 100 %. No vale para la jubilación parcial. Se hace con un certificado que pides a Defensa y presentas al pedir la pensión.<br><br><strong>¿Cuál te conviene?</strong> Los mismos años no valen para las dos cosas. Si llegas a 15 en los dos sitios, compara: sumando, cobras una sola pensión con un porcentaje más alto; sin sumar, cobras la de tu trabajo y la militar. Pregunta al INSS por las dos opciones antes de pedir la jubilación.<br><br>La pensión aparte se pide al INSS al llegar a la edad de jubilación y, en general, no se cobra mientras sigues trabajando. Qué papeles necesitas, en la <a href="/computo-reciproco-militares-voluntarios.html#aprovechar" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">guía del cómputo recíproco</a>.<br><br><strong>Si ahora eres funcionario del Estado en Clases Pasivas</strong>, tus años de militar y los de funcionario van a una sola pensión.<br><br><strong>Si entraste en 2011 o después</strong>, no tienes que hacer nada: cotizaste en la Seguridad Social y esos años ya están en tu vida laboral.</div>
+                </details>
+
+</div>
+
+            <p class="mt-5 text-base text-slate-600">
+                Explicación completa del cálculo en
+                <a href="/jubilacion-ordinaria/como-funciona.html" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">Cómo funciona</a>
+                y en las
+                <a href="/jubilacion-ordinaria/preguntas-frecuentes.html" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">preguntas frecuentes generales</a>.
+            </p>
+        </section>
+
+        <section class="calc-arriba calc-final border-green-600">
+            <h2>¿Lo calculamos con tus datos?</h2>
+            <a href="/jubilacion-ordinaria/">
+                Ir a la calculadora
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg>
+            </a>
+        </section>
+
+    </main>
+
+    <section class="max-w-5xl mx-auto px-6 mt-6" style="margin-top:0">
+        <div class="bg-white rounded-2xl shadow-sm p-6 md:p-8">
+            <h2 class="text-xl font-bold text-slate-900 mb-2">¿Nos falta algo? Cuéntanoslo</h2>
+            <p class="text-base text-slate-600 mb-5">¿Tienes una duda, conoces un matiz de tu convenio, o simplemente quieres compartir tu experiencia en este oficio? Verás el comentario publicado tras su revisión.</p>
+            <div id="waline"><div class="cj-cargando" role="status"><span class="cj-rueda" aria-hidden="true"></span>Cargando comentarios…<span style="font-weight:400;font-size:16px;color:#b91c1c">En el móvil puede tardar unos segundos.</span></div></div>
+            <script type="module">
+                // Los comentarios se cargan solo cuando el lector se acerca a esta zona; antes se pedían siempre al abrir la página.
+                const cargarComentarios = async () => {
+                    const hoja = document.createElement('link');
+                    hoja.rel = 'stylesheet';
+                    hoja.href = '/vendor/waline-3.17.0/waline.css';
+                    document.head.appendChild(hoja);
+                    const { init } = await import('/vendor/waline-3.17.0/waline.js');
+                    // La lista de comentarios se pide siempre al servidor (sin copia guardada), para ver al momento los recién aprobados.
+                    const WALINE_SERVER = 'https://calculatujubilacion-comentarios.vercel.app';
+                    const fetchOriginal = window.fetch.bind(window);
+                    window.fetch = (entrada, opciones) => {
+                        try {
+                            const url = typeof entrada === 'string' ? entrada : entrada.url;
+                            const metodo = ((opciones && opciones.method) || (entrada && entrada.method) || 'GET').toUpperCase();
+                            if (url && url.indexOf(WALINE_SERVER) === 0 && metodo === 'GET') {
+                                return fetchOriginal(url + (url.indexOf('?') > -1 ? '&' : '?') + '_=' + Date.now(), Object.assign({}, opciones, { cache: 'no-store' }));
+                            }
+                        } catch (e) {}
+                        return fetchOriginal(entrada, opciones);
+                    };
+                    init({
+                        el: '#waline',
+                        serverURL: 'https://calculatujubilacion-comentarios.vercel.app',
+                        lang: 'es',
+                        meta: ['nick', 'mail', 'link'],
+                        requiredMeta: ['nick'],
+                        login: 'disable',
+                        avatar: 'hide',
+                        imageUploader: false,
+                        search: false,
+                        pageSize: 30,
+                        pageview: false,
+                        copyright: false,
+                        locale: {
+                            nick: 'Nombre o nick',
+                            nickError: 'Por favor, introduce tu nombre o apodo.',
+                            mail: 'Email',
+                            link: 'Profesión y/o ciudad',
+                        },
+                    });
+                    // El campo «Profesión y/o ciudad» es el campo de web de Waline, que convierte el nombre en un enlace.
+                    // Aquí el nombre no es nunca un enlace: ese texto se muestra como texto, junto al nombre.
+                    try {
+                        const contenedor = document.getElementById('waline');
+                        const quitarEnlaces = () => {
+                            contenedor.querySelectorAll('a.wl-nick').forEach((enlace) => {
+                                let texto = (enlace.getAttribute('href') || '').replace(/^(https?:)?\/\//i, '').replace(/\/$/, '');
+                                try { texto = decodeURIComponent(texto); } catch (e) {}
+                                const nombre = document.createElement('span');
+                                nombre.className = enlace.className;
+                                nombre.textContent = enlace.textContent;
+                                enlace.replaceWith(nombre);
+                                if (texto) {
+                                    const extra = document.createElement('span');
+                                    extra.className = 'wl-profesion';
+                                    extra.style.cssText = 'color:#6b7280;font-size:.85em;margin:0 .75em 0 .6em;display:inline-block;';
+                                    extra.textContent = '\u00a0\u00a0·\u00a0' + texto + '\u00a0\u00a0';
+                                    nombre.after(extra);
+                                }
+                            });
+                        };
+                        new MutationObserver(quitarEnlaces).observe(contenedor, { childList: true, subtree: true });
+                        quitarEnlaces();
+                    } catch (e) {}
+                };
+                const zonaComentarios = document.getElementById('waline');
+                if ('IntersectionObserver' in window) {
+                    const vigilante = new IntersectionObserver((entradas) => {
+                        if (entradas.some((e) => e.isIntersecting)) { vigilante.disconnect(); cargarComentarios().catch(() => {}); }
+                    }, { rootMargin: '2500px 0px' });
+                    vigilante.observe(zonaComentarios);
+                } else {
+                    cargarComentarios().catch(() => {});
+                }
+            </script>
+        </div>
+    </section>
+
+    <nav class="max-w-5xl mx-auto px-4 mt-8 pt-5 border-t border-slate-200 text-center" aria-label="Información del proyecto">
+        <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-3 text-lg text-slate-600">
+            <a href="/como-funciona.html" class="hover:text-slate-900 transition-colors">Cómo funciona</a>
+            <span class="text-slate-300">|</span>
+            <a href="/como-tramitar-tu-jubilacion.html" class="hover:text-slate-900 transition-colors">Trámites</a>
+            <span class="text-slate-300">|</span>
+            <a href="/edades-de-jubilacion-por-colectivo.html" class="hover:text-slate-900 transition-colors">Edades de jubilación</a>
+            <span class="text-slate-300">|</span>
+            <a href="/preguntas-frecuentes.html" class="hover:text-slate-900 transition-colors">Preguntas generales</a>
+            <span class="text-slate-300">|</span>
+            <a href="/normativa.html" class="hover:text-slate-900 transition-colors">Normativa general</a>
+            <span class="text-slate-300">|</span>
+            <a href="/privacidad.html" class="hover:text-slate-900 transition-colors">Privacidad</a>
+            <span class="text-slate-300">|</span>
+            <a href="/aviso-legal.html" class="hover:text-slate-900 transition-colors">Aviso legal</a>
+            <span class="text-slate-300">|</span>
+            <a href="/sobre-el-proyecto.html" class="hover:text-slate-900 transition-colors">Sobre el proyecto</a>
+            <span class="text-slate-300">|</span>
+        <a href="/contacto.html" class="hover:text-slate-900 transition-colors">Contacto</a>
+        <span class="text-slate-300">|</span>
+            <a href="https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/Vida+laboral+e+informes/Informes+sobre+tu+situacion+laboral/Informe+de+tu+vida+laboral"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="hover:text-slate-900 transition-colors">Consulta tu vida laboral</a>
+            <span class="text-slate-300">|</span>
+            <a href="https://buy.stripe.com/7sYdRa6twaA1aZiaDT8k800" target="_blank" rel="nofollow noopener noreferrer" class="hover:text-slate-900 transition-colors">☕ Apóyanos</a>
+        </div>
+    </nav>
+    <footer class="border-t border-slate-200 bg-white mt-10">
+        <div class="max-w-5xl mx-auto px-6 py-6 text-center text-lg">
+            <a href="/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#f5262e" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em;margin-right:.3em"><path d="M15 4l-8 8 8 8"/></svg>Todas las profesiones</a>
+            <p class="mt-3 text-base text-slate-600">© 2027 calculatujubilacion.es · <a href="/aviso-legal.html" class="hover:text-slate-900 underline underline-offset-2">Aviso legal</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>

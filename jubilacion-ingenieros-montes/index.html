@@ -1,0 +1,960 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+    <link rel="icon" href="/favicon.ico" sizes="32x32">
+    <link rel="icon" href="/favicon-16x16.png" sizes="16x16" type="image/png">
+    <link rel="icon" href="/favicon-32x32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#0f172a">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#0f172a">
+    <title>Jubilación de Ingenieros de Montes - Calculadora Gratuita</title>
+    <meta name="description" content="¿Cuándo te jubilas como ingeniero de montes? Pon cuándo naciste y tus años cotizados y te sale el día. Gratis.">
+    <link rel="canonical" href="https://calculatujubilacion.es/jubilacion-ingenieros-montes/">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:url" content="https://calculatujubilacion.es/jubilacion-ingenieros-montes/">
+    <meta property="og:site_name" content="calculatujubilacion.es">
+    <meta property="og:title" content="Jubilación de Ingenieros de Montes - Calculadora Gratuita">
+    <meta property="og:description" content="¿Cuándo te jubilas como ingeniero de montes? Pon cuándo naciste y tus años cotizados y te sale el día. Gratis.">
+    <meta property="og:image" content="https://calculatujubilacion.es/og-forestal-medio-ambiente.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Jubilación de Ingenieros de Montes">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Jubilación de Ingenieros de Montes - Calculadora Gratuita">
+    <meta name="twitter:description" content="¿Cuándo te jubilas como ingeniero de montes? Pon cuándo naciste y tus años cotizados y te sale el día. Gratis.">
+    <meta name="twitter:image" content="https://calculatujubilacion.es/og-forestal-medio-ambiente.png">
+    <link rel="stylesheet" href="/style.css?v=7ef143a3">
+    <link rel="stylesheet" href="/calc-arriba.css?v=cf9b2968">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    <style> body { font-family: system-ui, -apple-system, sans-serif; background-color: #f8fafc; } </style>
+    <style>
+        details[open] summary .plus { transform: rotate(180deg); }
+        .plus { transition: transform 0.15s ease; }
+    </style>
+    <style>
+        :root {
+            --waline-theme-color: #2563eb !important;
+            --waline-active-color: #1d4ed8 !important;
+            --waline-border-color: #e5e7eb !important;
+            --waline-font-size: 18px !important;
+        }
+        .wl-power,
+        .wl-subscribe,
+        .wl-card-meta .wl-subscribe,
+        .wl-meta-head .wl-subscribe,
+        .wl-card-meta .wl-user-agent,
+        .wl-addr,
+        .wl-browser,
+        .wl-os,
+        .wl-editor-meta,
+        .wl-count,
+        .wl-rss,
+        a.wl-action[href*="markdown"],
+        .wl-action[title="Markdown Guide"],
+        .wl-user,
+        .wl-card-item > .wl-user,
+        img.wl-user-avatar,
+        .wl-action[title*="RSS"],
+        .wl-meta-item a[title*="RSS"],
+        a[href*="/api/comment/rss"] {
+            display: none !important;
+        }
+        /* Comentarios: letra igual que el resto de la página y aviso de carga visible */
+        .wl-panel, .wl-panel input, .wl-panel textarea, .wl-cards, .wl-sort, .wl-meta-head { font-family: inherit !important; }
+        .wl-header label, .wl-header input, .wl-editor, .wl-input, .wl-content, .wl-content p, .wl-nick { font-size: 18px !important; }
+        .wl-content { line-height: 1.6 !important; }
+        .wl-time, .wl-sort li, .wl-meta-head, .wl-text-number { font-size: 16px !important; }
+        .wl-loading svg { width: 56px !important; height: 56px !important; color: #f5262e !important; }
+        .wl-loading::after { content: "Cargando comentarios…"; display: block; margin-top: .5rem; font-size: 18px; font-weight: 600; color: #dc2626; }
+        .cj-cargando { display: flex; flex-direction: column; align-items: center; gap: .75rem; padding: 2rem 1rem; border: 2px dashed #f5262e; border-radius: 12px; background: #fef2f2; color: #b91c1c; font-size: 18px; font-weight: 600; text-align: center; }
+        .cj-cargando .cj-rueda { width: 48px; height: 48px; border: 6px solid #fecaca; border-top-color: #f5262e; border-radius: 50%; animation: cj-gira 0.9s linear infinite; }
+        @keyframes cj-gira { to { transform: rotate(360deg); } }
+        .wl-panel {
+            border-radius: 12px !important;
+            border: 1px solid #e5e7eb !important;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05) !important;
+        }
+        .wl-btn.primary {
+            border-radius: 8px !important;
+            font-weight: 600 !important;
+            padding: 0.5rem 1.5rem !important;
+        }
+    </style>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "image": "https://calculatujubilacion.es/og-forestal-medio-ambiente.png",
+  "headline": "Jubilación de Ingenieros de Montes",
+  "description": "¿Cuándo te jubilas como ingeniero de montes? Pon cuándo naciste y tus años cotizados y te sale el día. Gratis.",
+  "inLanguage": "es-ES",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://calculatujubilacion.es/jubilacion-ingenieros-montes/"
+  },
+  "datePublished": "2026-08-24T00:00:00+02:00",
+  "dateModified": "2026-12-23T00:00:00+01:00",
+  "author": {
+    "@type": "Organization",
+    "name": "calculatujubilacion.es",
+    "url": "https://calculatujubilacion.es/sobre-el-proyecto.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "calculatujubilacion.es",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://calculatujubilacion.es/logo-calculatujubilacion.png"
+    }
+  }
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Inicio",
+      "item": "https://calculatujubilacion.es/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Forestal y Medio Ambiente",
+      "item": "https://calculatujubilacion.es/categoria-forestal-medio-ambiente.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Ingenieros de Montes",
+      "item": "https://calculatujubilacion.es/jubilacion-ingenieros-montes/"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Tienen coeficiente reductor los ingenieros de montes?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Los coeficientes de 0,20 de 2025 son para bomberos forestales (RD 817/2025) y agentes forestales (RD 919/2025), según su categoría, no por la titulación."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Dirijo la extinción de un incendio como técnico. ¿Me alcanza el coeficiente de bomberos forestales?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No consta. El RD 817/2025 exige 15 años como bombero forestal y un certificado de la administración. Pregunta qué categoría figura en tu nombramiento."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cuándo se jubila un ingeniero de montes?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Desde 2027 te jubilas a los 65 años con 38 años y 6 meses cotizados. Si a esa edad te faltan, puedes jubilarte el día que los completes o, como tarde, a los 67 (art. 205.1.a)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Soy funcionario desde antes de 2011. ¿Estoy en Clases Pasivas?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, si entraste en un cuerpo del Estado, aunque después te transfirieran a una comunidad autónoma. Si es un cuerpo propio de la comunidad o de un ayuntamiento, cotizas en el Régimen General. En Clases Pasivas puedes jubilarte desde los 60 años con 30 de servicios (RDLeg 670/1987, arts. 2.1 y 28.2.b); esta calculadora no recoge esas reglas."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cuál es mi grupo de cotización?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Depende de la categoría de tu puesto en el convenio o en la plaza, no solo del título. Lo ves en tu nómina o contrato."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Trabajo en campañas de incendios como fijo discontinuo. ¿Cómo cuentan mis días?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Los días de alta se multiplican por 1,5, sin pasar de los días naturales del año, para la carencia y el porcentaje (arts. 247.2 y 248.3). Con 150 días de alta, computan 225."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Soy autónomo y firmo proyectos. ¿Cómo cotizo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cotizas por tus rendimientos netos reales, restando la deducción por gastos de difícil justificación que fija la ley (art. 308.1 TRLGSS)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo se calcula la pensión?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Se comparan los últimos 25 años con los últimos 308 meses (25 años y 8 meses) sin contar los 4 peores (DT 4ª.7 y 40ª) y se aplica la media más alta: base reguladora."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Mi contrato de campaña terminó. ¿Puedo adelantar cuatro años?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No: acabar una campaña no está entre las causas del art. 207. Hacen falta un cese ajeno (despido colectivo u objetivo, concurso, cierre), 33 años cotizados y seis meses como demandante de empleo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo adelantar por mi cuenta?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hasta dos años, con 35 años cotizados y una pensión que, ya recortada, supere la mínima (art. 208): anticipada."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Soy funcionario y quiero seguir tras los 65. ¿Puedo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "En el Régimen General puedes seguir hasta tu edad ordinaria, que son los 67 si no has cotizado 38 años y 6 meses (art. 67.4 del EBEP). Para ir más allá, o pasar de los 65 si estás en Clases Pasivas, tienes que pedir la prolongación, como mucho hasta los 70, y tu administración puede aceptarla o no (art. 67.3)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cabe la jubilación parcial en una empresa forestal?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, con contrato laboral, 33 años cotizados, seis en la empresa, relevista y su acuerdo (art. 215). Se puede pedir como mucho tres años antes de tu edad ordinaria. Ver parcial."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Y como autónomo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tu vía es la activa. La flexible del RD 416/2026 no te deja seguir por tu cuenta si eras autónomo en los tres años anteriores a jubilarte; sí te deja volver con contrato a una empresa privada, del 33 % al 80 % de la jornada: flexible."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Se pueden recuperar las prácticas de la carrera?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, comprándolas con el convenio especial de la DA 52ª (a tu cargo) hasta el 31-12-2028: convenio especial."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿La enfermedad de Lyme es enfermedad profesional?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Puede serlo: el grupo 3 del cuadro recoge las infecciones que transmiten los animales y cita los trabajos forestales (3B0123) y la conservación de la naturaleza (3B0130). El cuadro nombra además las borrelias, las bacterias del Lyme, para trabajos en zonas endémicas (3C0101). Tienes que acreditar el diagnóstico y que trabajas en el monte."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Me accidenté en una pista forestal durante una inspección. ¿Es accidente de trabajo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, ocurre en tiempo y lugar de trabajo (art. 156). La baja se cobra al 75 % de la base desde el día siguiente."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Reconocen el túnel carpiano por el ordenador?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Figura en el RD 1299/2006, si acreditas que tu trabajo repite los movimientos de muñeca que describe."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Son profesionales las lumbalgias o las hernias del trabajo de campo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No están en el cuadro. Si el dolor salta en un esfuerzo durante la jornada y tienes contrato, se presume accidente de trabajo (art. 156.3). Si aparece con los años, hay que probar que el trabajo es la única causa (art. 156.2.e)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "El humo de un incendio me dejó secuelas respiratorias. ¿Qué vía hay?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Si fue trabajando para una empresa, se presume accidente de trabajo (art. 156.3). Un daño lento fuera del cuadro exige probar que no hubo otra causa (art. 156.2.e)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hace un calor extremo en el monte. ¿Qué debe hacer la empresa?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Según el RDL 4/2023, adoptar medidas ante fenómenos meteorológicos adversos: reajustar turnos, acortar la jornada o limitar tareas cuando la prevención no baste."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo reclamar recargo si no me dieron equipo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, siendo asalariado: entre el 30 % y el 50 %, a cargo de la empresa (art. 164)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Estoy embarazada y trabajo en el monte. ¿Qué prestación tengo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Si no te pueden asignar un puesto sin campo, el riesgo durante el embarazo (art. 186) paga el 100 % de la base."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hice la mili o fui voluntario. ¿Cuenta para mi jubilación?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Si hiciste la mili obligatoria, en general no cuenta como tiempo cotizado. Solo ayuda, hasta un año, a llegar a los 33 o 35 años que piden la jubilación anticipada y la parcial con contrato de relevo (en el que otra persona cubre la jornada que dejas).\n\nSi estuviste más tiempo del obligatorio, porque te reenganchaste o fuiste voluntario, el tiempo que pasa de la mili puede sumarse a tus años cotizados por cómputo recíproco (sumar periodos de regímenes distintos) al pedir la pensión, salvo en la jubilación parcial.\n\nCada caso se pide a Defensa con un certificado distinto (el de la jubilación anticipada o el de cómputo recíproco): cuál pedir y cómo presentarlo, en la guía del cómputo recíproco."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Fui militar profesional y luego cambié de trabajo. ¿Puedo cobrar más pensión?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Puede que sí, y tienes que pedirlo tú. Si entraste en las Fuerzas Armadas antes de 2011, de soldado, suboficial u oficial, esos años están en Clases Pasivas (el régimen de pensiones de los militares y los funcionarios del Estado) y no salen en tu vida laboral. Si después has cotizado en la Seguridad Social, tienes dos formas de aprovecharlos.\n\nCobrar dos pensiones. Con 15 años o más de servicio militar, sin contar los meses de la mili obligatoria si en tu época la había, puedes tener una pensión por esos años, aparte de la de tu trabajo. Para cobrar las dos, también tienes que llegar a los 15 años cotizados que pide la Seguridad Social. Cuánto te queda depende de tu empleo militar y de los años que serviste. Las dos juntas no pueden pasar de la pensión máxima.\n\nSumar los años en una sola pensión (cómputo recíproco). Es tu camino si no llegaste a 15 años de militar, y también sirve si te faltan años en la Seguridad Social: te ayudan a llegar al mínimo para tener pensión o suben el porcentaje que cobras, si aún no llegas al 100 %. No vale para la jubilación parcial. Se hace con un certificado que pides a Defensa y presentas al pedir la pensión.\n\n¿Cuál te conviene? Los mismos años no valen para las dos cosas. Si llegas a 15 en los dos sitios, compara: sumando, cobras una sola pensión con un porcentaje más alto; sin sumar, cobras la de tu trabajo y la militar. Pregunta al INSS por las dos opciones antes de pedir la jubilación.\n\nLa pensión aparte se pide al INSS al llegar a la edad de jubilación y, en general, no se cobra mientras sigues trabajando. Qué papeles necesitas, en la guía del cómputo recíproco.\n\nSi ahora eres funcionario del Estado en Clases Pasivas, tus años de militar y los de funcionario van a una sola pensión.\n\nSi entraste en 2011 o después, no tienes que hacer nada: cotizaste en la Seguridad Social y esos años ya están en tu vida laboral."
+      }
+    }
+  ]
+}
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <header class="bg-slate-900 text-white relative border-b-4 border-green-600">
+<button id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="menuPanel" class="absolute top-2 right-2 z-30 w-11 h-11 flex items-center justify-center rounded-lg hover:bg-slate-800 transition-colors">
+    <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+</button>
+
+<div id="menuOverlay" class="hidden fixed inset-0 bg-black/40 z-40"></div>
+<div id="menuPanel" class="hidden fixed top-0 left-0 w-full sm:w-96 h-screen bg-white text-slate-800 shadow-2xl z-50 overflow-y-auto">
+    <div class="bg-slate-900 py-4 px-4 relative flex justify-center">
+        <button id="menuCloseBtn" aria-label="Cerrar menú" class="absolute top-3 right-3 w-8 h-8 flex items-center justify-center rounded-lg hover:bg-slate-800 text-slate-300">
+            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+        <a href="/" aria-label="Ir a la página de inicio de calculatujubilacion.es">
+            <img loading="lazy" src="/logo-menu.webp" alt="calculatujubilacion.es" width="260" height="195" style="width:260px;height:auto;">
+        </a>
+    </div>
+    <div class="p-6 pt-5">
+        <div class="relative mb-6">
+            <input type="text" id="menuSearch" placeholder="Busca tu profesión (calculadora)…" autocomplete="off" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-base focus:ring-2 focus:ring-blue-500 outline-none">
+            <ul id="menuSearchResults" class="hidden absolute z-10 w-full mt-1 bg-white border border-slate-200 rounded-xl shadow-lg max-h-48 overflow-y-auto text-base"></ul>
+        </div>
+        <div id="menuResultLink" class="hidden mt-[-12px] mb-4"></div>
+
+        <nav class="space-y-1">
+            <a href="/" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-bold text-slate-900 border-b border-slate-100 mb-2 pb-4"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#f5262e" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em;margin-right:.3em"><path d="M15 4l-8 8 8 8"/></svg>Inicio (todas las profesiones)</a>
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Calcular</div>
+            <a href="/jubilacion-ordinaria/" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Calculadora general <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/profesiones-a-z.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Profesiones de la A a la Z <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/Vida+laboral+e+informes/Informes+sobre+tu+situacion+laboral/Informe+de+tu+vida+laboral" target="_blank" rel="noopener noreferrer" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Mira tus días cotizados (vida laboral) <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Entender tu jubilación</div>
+            <a href="/como-funciona.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Cómo funciona <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/preguntas-frecuentes.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Preguntas frecuentes <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/edades-de-jubilacion-por-colectivo.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Edades de jubilación por colectivo <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/normativa.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Normativa <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Lo de tu profesión</div>
+            <a href="/como-funciona-por-profesion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Cómo funciona, por profesión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/preguntas-frecuentes-por-profesion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Preguntas frecuentes, por profesión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/normativa-por-profesion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Normativa, por profesión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Después de calcular</div>
+            <a href="/como-tramitar-tu-jubilacion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Trámites para pedir la pensión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/computo-reciproco-militares-voluntarios.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Certificado de la mili, voluntarios y militares <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/mi-cuenta-atras/" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800"><span>Mi cuenta atrás<span id="menuCuentaAtrasInfo" class="block text-base font-normal text-slate-600"></span></span> <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">La web</div>
+            <a href="/sobre-el-proyecto.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Sobre el proyecto</a>
+            <a href="/contacto.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Contacto</a>
+            <a href="/privacidad.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Privacidad</a>
+            <a href="/aviso-legal.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Aviso legal</a>
+            <a href="https://buy.stripe.com/7sYdRa6twaA1aZiaDT8k800" target="_blank" rel="nofollow noopener noreferrer" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">☕ Apóyanos</a>
+        </nav>
+    </div>
+</div>
+
+<script src="/hub-profesiones.js?v=3b27c714" defer></script>
+<script src="/asistente-ia.js?v=473fc42f" defer></script>
+<script src="/cuenta-atras-menu.js?v=5" defer></script>
+<script>
+    (function () {
+        const menuBtn = document.getElementById('menuBtn');
+        const menuPanel = document.getElementById('menuPanel');
+        const menuOverlay = document.getElementById('menuOverlay');
+        const menuCloseBtn = document.getElementById('menuCloseBtn');
+        const menuSearchInput = document.getElementById('menuSearch');
+        const menuSearchResults = document.getElementById('menuSearchResults');
+        const menuResultLink = document.getElementById('menuResultLink');
+        const MENU_COLOR_HEX = {"green": "#16a34a", "orange": "#ea580c", "sky": "#0284c7", "red": "#dc2626", "pink": "#db2777", "violet": "#7c3aed", "slate": "#475569", "blue": "#2563eb", "cyan": "#0891b2", "zinc": "#52525b", "amber": "#d97706", "yellow": "#ca8a04", "lime": "#65a30d", "rose": "#e11d48", "indigo": "#4f46e5", "fuchsia": "#c026d3", "stone": "#57534e", "teal": "#0d9488", "purple": "#9333ea", "emerald": "#059669"};
+        const MENU_COTIZ_HEX = {"Autónomo": "#0284c7", "Empleado": "#ea580c", "Mixto": "#7c3aed"};
+            const MENU_BADGE_HEX = {"emerald": "#059669", "amber": "#f59e0b", "indigo": "#4338ca"};
+
+        function abrirMenu() {
+            menuPanel.classList.remove('hidden');
+            menuOverlay.classList.remove('hidden');
+            menuBtn.setAttribute('aria-expanded', 'true');
+        }
+        function cerrarMenu() {
+            menuPanel.classList.add('hidden');
+            menuOverlay.classList.add('hidden');
+            menuBtn.setAttribute('aria-expanded', 'false');
+        }
+        menuBtn.addEventListener('click', abrirMenu);
+        menuCloseBtn.addEventListener('click', cerrarMenu);
+        menuOverlay.addEventListener('click', cerrarMenu);
+
+        function normalizarTexto(s) {
+            return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+        }
+
+        function coincideBusquedaPalabras(texto, q) {
+            const palabrasTexto = normalizarTexto(texto).split(/\s+/).filter(Boolean);
+            const palabrasQuery = q.split(/\s+/).filter(Boolean);
+            return palabrasQuery.every(pq => palabrasTexto.some(pt => pt.startsWith(pq) || (pt.length >= 4 && pq.startsWith(pt) && pq.length - pt.length <= 3)));
+        }
+
+        if (menuSearchInput) {
+            menuSearchInput.addEventListener('input', () => {
+                const q = normalizarTexto(menuSearchInput.value.trim());
+                menuResultLink.classList.add('hidden');
+                if (q.length < 2) {
+                    menuSearchResults.classList.add('hidden');
+                    menuSearchResults.innerHTML = '';
+                    return;
+                }
+                const coincidencias = HUB_PROFESIONES.filter(p => coincideBusquedaPalabras(p.nombre + ' ' + (p.alias || ''), q)).slice(0, 8);
+                if (coincidencias.length === 0) {
+                    menuSearchResults.innerHTML = '<li class="px-4 py-3 text-slate-500">Sin resultados</li>';
+                    menuSearchResults.classList.remove('hidden');
+                    return;
+                }
+                menuSearchResults.innerHTML = coincidencias.map(p =>
+                    `<li class="px-4 py-3 hover:bg-slate-50 cursor-pointer border-b border-slate-100 last:border-0" data-slug="${p.slug}" data-propia="${p.propia}" data-nombre="${p.nombre}">${p.nombre}</li>`
+                ).join('');
+                menuSearchResults.classList.remove('hidden');
+            });
+
+            menuSearchResults.addEventListener('click', (e) => {
+                const li = e.target.closest('li[data-slug]');
+                if (!li) return;
+                const slug = li.dataset.slug;
+                const propia = li.dataset.propia === 'true';
+                const nombre = li.dataset.nombre;
+                const base = slug.startsWith('jubilacion-') ? slug : (propia ? slug : `jubilacion-${slug}`);
+
+                const p = HUB_PROFESIONES.find(x => x.slug === slug);
+                const hex = MENU_COLOR_HEX[(p && p.color) || 'slate'] || '#475569';
+                const badge = (p && p.cotizacion)
+                    ? `<span class="absolute top-3 right-3 text-[9px] font-bold uppercase tracking-wide text-white px-1.5 py-0.5 rounded-full" style="background-color:${MENU_COTIZ_HEX[p.cotizacion]}">${p.cotizacion}</span>`
+                    : (p && p.badge)
+                        ? `<span class="absolute top-3 right-3 text-[9px] font-bold uppercase tracking-wide text-white px-1.5 py-0.5 rounded-full" style="background-color:${MENU_BADGE_HEX[p.badgeColor] || '#475569'}">${p.badge}</span>`
+                        : '';
+                menuResultLink.innerHTML = `
+                    <a href="/${base}/" class="profession-card is-live block bg-white rounded-xl p-3 relative overflow-hidden hover:bg-slate-50" style="border:2px solid ${hex}">
+                        ${badge}
+                        <strong class="text-slate-900 text-sm block ${badge ? 'pr-16' : ''}">${nombre}</strong>
+                    </a>`;
+                menuResultLink.classList.remove('hidden');
+
+                menuSearchInput.value = nombre;
+                menuSearchResults.classList.add('hidden');
+            });
+
+            document.addEventListener('click', (e) => {
+                if (!e.target.closest('#menuSearch') && !e.target.closest('#menuSearchResults')) {
+                    menuSearchResults.classList.add('hidden');
+                }
+            });
+        }
+    })();
+</script>
+
+        <div class="max-w-5xl mx-auto px-6 py-7">
+            <a href="/" class="inline-block text-base md:text-lg font-semibold uppercase tracking-widest mb-3 no-underline"><span class="text-white">calculatujubilacion</span><span class="text-slate-400">.es</span></a>
+            <nav aria-label="Miga de pan" class="mb-3">
+                <ol class="flex items-center flex-wrap gap-1.5 text-base md:text-lg text-slate-300">
+                    <li><a href="/" class="hover:text-white transition-colors">Inicio</a></li>
+                    <li aria-hidden="true">›</li>
+                    <li><a href="/categoria-forestal-medio-ambiente.html" class="hover:text-white transition-colors">Forestal y Medio Ambiente</a></li>
+                    <li aria-hidden="true">›</li>
+                    <li class="text-slate-300" aria-current="page">Ingenieros de Montes</li>
+                </ol>
+            </nav>
+            <div class="md:relative md:pr-40">
+                <div class="flex items-center justify-between gap-1 md:block">
+                    <h1 class="text-3xl md:text-4xl font-bold">Jubilación de Ingenieros de Montes</h1>
+                    <div class="shrink-0 md:absolute md:top-1/2 md:-translate-y-1/2 md:right-0 flex items-center justify-center w-[95px] h-[95px] md:w-[140px] md:h-[140px] text-green-400 text-7xl md:text-9xl drop-shadow-md" aria-hidden="true"><i class="fa-solid fa-tree"></i></div>
+                </div>
+                <p class="mt-3 text-slate-300 max-w-3xl">Sin coeficiente propio: funcionario, consultor o autónomo forestal.</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-6 py-10" style="padding-bottom:0">
+        <section class="calc-arriba border-green-600">
+            <div class="calc-arriba__texto">
+                <img src="/calendario-jubilacion.webp" width="180" height="206" alt="">
+                <div>
+                    <h2>Calcula tu jubilación</h2>
+                    <p>Pon tu fecha de nacimiento y tiempo cotizado.</p>
+                </div>
+            </div>
+            <a href="/jubilacion-ordinaria/">
+                Ir a la calculadora
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg>
+            </a>
+        </section>
+
+        <section id="regimen" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Cuerpo del Estado, empresa pública o consultoría</h2>
+            <p class="text-lg leading-7 text-slate-600 mb-4">El ingeniero de montes que ingresó como <strong>funcionario desde 2011</strong>, o antes en un cuerpo propio de una comunidad autónoma o en un ayuntamiento, cotiza en el <strong>Régimen General</strong>, igual que quien trabaja en una empresa pública (Tragsa y filiales), en una papelera, en una planta de biomasa o en una consultoría. Quien entró <strong>antes de 2011</strong> en un cuerpo del Estado está en <strong>Clases Pasivas</strong>, también si después lo transfirieron a una comunidad autónoma; es un sistema distinto que esta calculadora no cubre. Por cuenta propia, la vía es el <strong>RETA</strong>.</p>
+            <div class="mt-5 border-l-4 border-green-400 bg-green-50 p-4 text-lg text-slate-600 leading-7"><strong>No hay coeficiente reductor</strong> por ser ingeniero de montes. Los decretos de 2025 sobre agentes y bomberos forestales se refieren a esas categorías, no a la titulación.</div>
+        </section>
+
+
+        <nav class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6" aria-label="Guía rápida"><div data-nosnippet>
+            <h2 class="text-xl font-bold text-slate-900 mb-1">Guía rápida</h2>
+            <p class="text-lg text-slate-600 mb-4">Pulsa un apartado para ir directo.</p>
+            <ul class="grid sm:grid-cols-2 gap-3">
+                <li><a href="#oficio" class="flex items-center gap-3 h-full rounded-xl border-2 border-green-200 bg-green-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-green-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-base">1</span><span class="flex-1">Planificar, proyectar y dirigir en el monte</span><svg class="w-6 h-6 flex-shrink-0 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#coeficiente" class="flex items-center gap-3 h-full rounded-xl border-2 border-green-200 bg-green-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-green-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-base">2</span><span class="flex-1">Lo que sí ganaron otros forestales y lo que no</span><svg class="w-6 h-6 flex-shrink-0 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#nomina" class="flex items-center gap-3 h-full rounded-xl border-2 border-green-200 bg-green-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-green-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-base">3</span><span class="flex-1">Campañas, guardias y dietas</span><svg class="w-6 h-6 flex-shrink-0 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#parones" class="flex items-center gap-3 h-full rounded-xl border-2 border-green-200 bg-green-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-green-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-base">4</span><span class="flex-1">Oposiciones, proyectos y meses sin contrato</span><svg class="w-6 h-6 flex-shrink-0 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#edad" class="flex items-center gap-3 h-full rounded-xl border-2 border-green-200 bg-green-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-green-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-base">5</span><span class="flex-1">Cuándo te toca jubilarte y qué atajos hay para ingenieros de montes</span><svg class="w-6 h-6 flex-shrink-0 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#salud" class="flex items-center gap-3 h-full rounded-xl border-2 border-green-200 bg-green-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-green-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-base">6</span><span class="flex-1">Monte, garrapatas y pantalla</span><svg class="w-6 h-6 flex-shrink-0 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#final" class="flex items-center gap-3 h-full rounded-xl border-2 border-green-200 bg-green-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-green-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-base">7</span><span class="flex-1">Menos monte, más informes</span><svg class="w-6 h-6 flex-shrink-0 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#preguntas-frecuentes" class="flex items-center gap-3 h-full rounded-xl border-2 border-green-200 bg-green-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-green-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-base">8</span><span class="flex-1">Preguntas frecuentes (23)</span><svg class="w-6 h-6 flex-shrink-0 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#normativa-de-referencia" class="flex items-center gap-3 h-full rounded-xl border-2 border-green-200 bg-green-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-green-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-base">9</span><span class="flex-1">Normativa de referencia</span><svg class="w-6 h-6 flex-shrink-0 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+            </ul>
+        </div></nav>
+
+        <section id="oficio" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Planificar, proyectar y dirigir en el monte</h2>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="inline-block bg-green-50 text-green-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Ordenación</span>
+                <span class="inline-block bg-green-50 text-green-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Incendios</span>
+                <span class="inline-block bg-green-50 text-green-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Repoblación</span>
+                <span class="inline-block bg-green-50 text-green-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Certificación</span>
+                <span class="inline-block bg-green-50 text-green-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Peritajes</span>
+            </div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Es un trabajo partido entre el despacho y el campo. El ingeniero redacta planes de ordenación y proyectos de repoblación, dirige obras y tratamientos selvícolas, planifica la prevención de incendios, audita la gestión sostenible para sellos como FSC o PEFC y firma informes y peritajes. Con el grado se ejerce como ingeniero técnico forestal; con el máster habilitante, como ingeniero de montes.</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">No es lo mismo que el <a href="/jubilacion-agentes-forestales/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">agente forestal</a>, que es un funcionario con funciones de vigilancia y policía, ni que el <a href="/jubilacion-peones-forestales/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">peón forestal</a>, que hace el trabajo manual. Se parece más al <a href="/jubilacion-tecnicos-medioambientales/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">técnico medioambiental</a> en el despacho y al <a href="/jubilacion-ingenieros-agronomos/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">ingeniero agrónomo</a> en la formación.</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Tu convenio depende de dónde trabajes. En una consultora u oficina de ingeniería suele aplicarse el XX Convenio de empresas de ingeniería y oficinas de estudios técnicos (BOE del 10-3-2023, con 1.792 horas anuales); en una empresa pública, el suyo propio; y como funcionario, el Estatuto Básico del Empleado Público y la normativa de tu administración. Tu nómina o tu nombramiento dicen cuál te toca.</p>
+        </section>
+
+        <section id="coeficiente" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Lo que sí ganaron otros forestales y lo que no</h2>
+            <p class="text-lg leading-7 text-slate-600 mb-4">En 2025 se aprobaron dos decretos con un coeficiente de <strong>0,20</strong> por año trabajado. El <strong>RD 817/2025</strong> beneficia a los <strong>bomberos forestales</strong> de las administraciones públicas (Ley 5/2024) y exige 15 años en esa condición. El <strong>RD 919/2025</strong> se dirige a los <strong>agentes forestales y medioambientales</strong> funcionarios, y quedó operativo cuando el RDL 3/2026 fijó la cotización adicional que exigía (<a href="/jubilacion-agentes-forestales/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">más en su ficha</a>).</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">En ambos casos el coeficiente cuelga de la <strong>categoría</strong> que figura en el nombramiento y de un certificado de la administración, no del título. Si tu puesto es de brigada o de cuerpo de agentes, pregunta a tu administración qué categoría consta; si eres técnico de gestión, el régimen es el ordinario.</p>
+        </section>
+
+        <section id="nomina" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Campañas, guardias y dietas</h2>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Cotiza todo lo que es salario (art. 147 de la Ley General de la Seguridad Social, TRLGSS): sueldo, trienios, complementos de destino, específico y de jefatura, y los pluses de guardia o de campaña de incendios. Las dietas y el kilometraje por ir al monte solo cotizan por la parte que supera los límites reglamentarios.</p>
+            <div class="mt-5 border-l-4 border-green-400 bg-green-50 p-4 text-lg text-slate-600 leading-7">En una campaña de incendios, cada día de alta vale más. Si eres fijo discontinuo y estás de alta 150 días al año, el art. 247 los multiplica por 1,5: 225 días computados para la carencia (los 15 años mínimos, 5.475 días) y para el porcentaje de la pensión. Sin ese factor harían falta 36 años y medio de campañas para llegar a esos 15 años; con él, algo más de 24. Los meses de paro entre campañas, con el SEPE cotizando por ti, suman aparte.</div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Los importes de la base máxima, la pensión máxima y el MEI están en la <a href="/normativa.html#cifras-2026" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">guía de cifras</a>; lo que cobres por encima del tope de cotización no mejora tu pensión (<a href="/normativa.html#solidaridad" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">solidaridad</a>).</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">El ingeniero autónomo que firma proyectos y peritajes cotiza por sus rendimientos netos reales, restando la deducción por gastos de difícil justificación que fija la ley (art. 308.1). Sus meses sin alta no cuentan, con la sola excepción de los seis posteriores a un cese de actividad.</p>
+        </section>
+
+        <section id="parones" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Oposiciones, proyectos y meses sin contrato</h2>
+            <p class="text-lg leading-7 text-slate-600 mb-4">El arranque suele combinar contratos de campaña o de proyecto, meses de inactividad y, a veces, años de oposición sin cotizar. Con 360 días cotizados en los últimos seis años tienes derecho a paro (arts. 266 y 269 TRLGSS), y mientras lo cobras el SEPE cotiza por ti. Los meses que queden sin alta dentro del periodo de cálculo se rellenan con la base mínima: 60 meses al 100 %, del 61 al 84 al 80 % y el resto al 50 % (<a href="/normativa.html#lagunas" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">lagunas</a>). En el RETA, con carácter general, esos meses no se rellenan (arts. 318.d y 322 LGSS).</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Si tus prácticas curriculares no cotizaron, el <a href="/normativa.html#convenio-especial" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">convenio especial</a> de la DA 52ª te deja comprarlas hasta el 31-12-2028; lo pagas tú.</p>
+        </section>
+
+        <section id="edad" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Cuándo te toca jubilarte y qué atajos hay para ingenieros de montes</h2>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Desde 2027 te jubilas a los <strong>65 años</strong> con 38 años y 6 meses cotizados. Si a esa edad te faltan, puedes jubilarte el día que los completes o, como tarde, a los <strong>67</strong> (art. 205.1.a). La <a href="/jubilacion-ordinaria/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">calculadora de jubilación ordinaria</a> te da tu día. Si eres funcionario del Régimen General, la jubilación forzosa llega a esa misma edad; en Clases Pasivas, a los 65. Puedes pedir la prolongación hasta los 70, si tu administración la acepta (art. 67.3 y 67.4 del EBEP).</p>
+            <ul class="space-y-3 text-lg leading-7 text-slate-600 mb-4">
+                <li><strong>Involuntaria (art. 207):</strong> hasta cuatro años antes, con <strong>33 años</strong> cotizados y seis meses como demandante de empleo, si el cese no depende de ti: despido colectivo u objetivo, concurso o cierre de la empresa, entre otros. Si el cese es un despido, tienes que haber cobrado la indemnización o haberla reclamado en el juzgado. Acabar una campaña o un contrato por obra no está entre las causas.</li>
+                <li><strong>Voluntaria (art. 208):</strong> hasta dos años antes, con <strong>35 años</strong> cotizados; la pensión se recorta para toda la vida por cada mes y, ya recortada, debe superar la mínima.</li>
+            </ul>
+            <p class="text-lg leading-7 text-slate-600 mb-4">El INSS aplica la mejor de dos medias: los <strong>25 últimos años</strong> o <strong>los últimos 308 meses</strong> (25 años y 8 meses) sin contar los <strong>4 peores</strong> (DT 4ª.7 y 40ª): <a href="/normativa.html#base-reguladora" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">base reguladora</a> y <a href="/normativa.html#anticipada" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">anticipada</a>.</p>
+        </section>
+
+        <section id="salud" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Monte, garrapatas y pantalla</h2>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="inline-block bg-green-50 text-green-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Intemperie</span>
+                <span class="inline-block bg-green-50 text-green-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Garrapatas</span>
+                <span class="inline-block bg-green-50 text-green-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Pistas 4x4</span>
+                <span class="inline-block bg-green-50 text-green-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Humo</span>
+                <span class="inline-block bg-green-50 text-green-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Pantalla</span>
+            </div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Pasas jornadas al sol, al frío y en pendientes, y otras delante del ordenador con planos y mediciones. Los accidentes en una pista forestal durante una inspección son accidentes de trabajo (art. 156), y quien trabaja con maquinaria o vehículos fuera de pista asume riesgos de vuelco y vibraciones.</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">En el cuadro de enfermedades profesionales (RD 1299/2006) se reconocen el túnel carpiano y la epicondilitis por tareas repetitivas con ratón y teclado, y el manguito rotador. Las infecciones transmitidas por animales entran en el grupo de agentes biológicos, que cita los trabajos forestales (3B0123): la borreliosis de Lyme por garrapata puede ser enfermedad profesional, probando el contagio laboral. <strong>No figuran</strong> las lumbalgias, las hernias ni la fatiga visual.</p>
+            <div class="mt-5 border-l-4 border-green-400 bg-green-50 p-4 text-lg text-slate-600 leading-7"><strong>Si falta equipo o protocolo</strong> (EPI, vehículo adecuado, formación contra incendios), el trabajador asalariado puede reclamar un recargo del <strong>30 % al 50 %</strong> sobre sus prestaciones, a cargo exclusivo de la empresa y no asegurable (art. 164).</div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">La incapacidad permanente total concede el <strong>55 %</strong> de la base, o el <strong>75 %</strong> desde los 55 años si cuesta recolocarte. El riesgo durante el embarazo (art. 186) cubre el 100 % de la base cuando no hay un puesto sin trabajo de campo.</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">El calor es el riesgo que más se repite en el monte. El RDL 4/2023 obliga a la empresa a adoptar medidas específicas ante fenómenos meteorológicos adversos: si la prevención no basta, debe reajustar turnos, acortar la jornada o limitar tareas. En la práctica, con aviso naranja o rojo de la AEMET, pide por escrito el cambio de horario para las visitas de campo.</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Las garrapatas son un riesgo biológico aunque no las busques: el RD 664/1997 cubre también la exposición no deliberada, así que la empresa debe evaluar ese riesgo y darte información y formación. Guarda el parte médico y la analítica si te pica una: son las pruebas si después reclamas.</p>
+        </section>
+
+        <section id="final" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Menos monte, más informes</h2>
+            <p class="text-lg leading-7 text-slate-600 mb-4">La jubilación activa (art. 214) exige un año de espera, al menos, desde la edad ordinaria, y paga el 45 % de la pensión; cada año más la acerca al 100 %, que llega con el quinto. Si el autónomo tiene un empleado indefinido con 18 meses de antigüedad, o contrata a otro, cobra el 75 % con un retraso de uno a tres años. Si trabajas por tu cuenta, mientras tus ingresos netos del año no superen el salario mínimo interprofesional, no hace falta alta (art. 213.4). Un puesto del sector público no es compatible con la pensión (art. 213.2).</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">El autónomo que ya firmaba peritajes o proyectos por su cuenta no puede continuarlos con la <a href="/normativa.html#flexible" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">jubilación flexible</a> (RD 416/2026), que mira los tres años previos a jubilarse; debe acudir a la activa. Con una pensión de Clases Pasivas no hay flexible ni vale el límite del salario mínimo: por regla general se suspende si trabajas dado de alta (RD 416/2026, art. 2; RDLeg 670/1987, art. 33.2). El laboral puede acordar la <a href="/normativa.html#parcial" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">parcial con relevo</a> (art. 215) si la empresa acepta.</p>
+        </section>
+
+        <section class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Profesiones relacionadas</h2>
+            <p class="text-lg leading-7 text-slate-600">Mundo forestal: <a href="/jubilacion-agentes-forestales/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">agentes forestales</a>, <a href="/bomberos-forestales/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">bomberos forestales</a>, <a href="/jubilacion-peones-forestales/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">peones forestales</a>, <a href="/jubilacion-tecnicos-medioambientales/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">técnicos medioambientales</a>, <a href="/jubilacion-ingenieros-agronomos/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">ingenieros agrónomos</a> y <a href="/jubilacion-biologos/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">biólogos</a>.</p>
+        </section>
+
+        <section id="preguntas-frecuentes" class="mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4 px-1">Preguntas frecuentes</h2>
+            <div class="space-y-3">
+                <h3 class="text-base font-bold uppercase tracking-wide text-slate-700 px-1">Régimen y cotización</h3>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Tienen coeficiente reductor los ingenieros de montes?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>No</strong>. Los coeficientes de 0,20 de 2025 son para bomberos forestales (RD 817/2025) y agentes forestales (RD 919/2025), según su categoría, <strong>no por la titulación</strong>.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Dirijo la extinción de un incendio como técnico. ¿Me alcanza el coeficiente de bomberos forestales?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>No consta</strong>. El RD 817/2025 exige <strong>15 años como bombero forestal y un certificado de la administración</strong>. Pregunta qué categoría figura en tu nombramiento.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cuándo se jubila un ingeniero de montes?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Desde 2027 te jubilas a los <strong>65 años</strong> con 38 años y 6 meses cotizados. Si a esa edad te faltan, puedes jubilarte el día que los completes o, como tarde, a los <strong>67</strong> (art. 205.1.a).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Soy funcionario desde antes de 2011. ¿Estoy en Clases Pasivas?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Sí, si entraste en un cuerpo del Estado, aunque después te transfirieran a una comunidad autónoma. Si es un cuerpo propio de la comunidad o de un ayuntamiento, cotizas en el Régimen General. En Clases Pasivas puedes jubilarte desde los 60 años con 30 de servicios (RDLeg 670/1987, arts. 2.1 y 28.2.b); esta calculadora no recoge esas reglas.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cuál es mi grupo de cotización?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Depende de <strong>la categoría de tu puesto</strong> en el convenio o en la plaza, no solo del título. Lo ves en tu nómina o contrato.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Trabajo en campañas de incendios como fijo discontinuo. ¿Cómo cuentan mis días?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Los días de alta <strong>se multiplican por 1,5, sin pasar de los días naturales del año</strong>, para la carencia y el porcentaje (arts. 247.2 y 248.3). Con 150 días de alta, computan 225.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Soy autónomo y firmo proyectos. ¿Cómo cotizo?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Cotizas por tus <strong>rendimientos netos reales</strong>, restando la deducción por gastos de difícil justificación que fija la ley (art. 308.1 TRLGSS).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cómo se calcula la pensión?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Se comparan los <strong>últimos 25 años</strong> con los <strong>últimos 308 meses</strong> (25 años y 8 meses) sin contar los 4 peores (DT 4ª.7 y 40ª) y se aplica <strong>la media más alta</strong>: <a href="/normativa.html#base-reguladora" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">base reguladora</a>.</div>
+                </details>
+                <h3 class="text-base font-bold uppercase tracking-wide text-slate-700 px-1">Adelantar y seguir trabajando</h3>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Mi contrato de campaña terminó. ¿Puedo adelantar cuatro años?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>No</strong>: acabar una campaña <strong>no está entre las causas del art. 207</strong>. Hacen falta un cese ajeno (despido colectivo u objetivo, concurso, cierre), 33 años cotizados y seis meses como demandante de empleo.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puedo adelantar por mi cuenta?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Hasta dos años, con 35 años cotizados</strong> y una pensión que, ya recortada, supere la mínima (art. 208): <a href="/normativa.html#anticipada" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">anticipada</a>.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Soy funcionario y quiero seguir tras los 65. ¿Puedo?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">En el Régimen General puedes seguir hasta <strong>tu edad ordinaria</strong>, que son los 67 si no has cotizado 38 años y 6 meses (art. 67.4 del EBEP). Para ir más allá, o pasar de los 65 si estás en Clases Pasivas, tienes que pedir la prolongación, como mucho hasta los 70, y tu administración puede aceptarla o no (art. 67.3).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cabe la jubilación parcial en una empresa forestal?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Sí, con contrato laboral, 33 años cotizados, seis en la empresa, relevista y su acuerdo (art. 215). Se puede pedir como mucho tres años antes de tu edad ordinaria. Ver <a href="/normativa.html#parcial" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">parcial</a>.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Y como autónomo?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Tu vía es <strong>la activa</strong>. La flexible del RD 416/2026 <strong>no te deja seguir por tu cuenta si eras autónomo en los tres años anteriores a jubilarte</strong>; sí te deja volver con contrato a una empresa privada, del 33 % al 80 % de la jornada: <a href="/normativa.html#flexible" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">flexible</a>.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Se pueden recuperar las prácticas de la carrera?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí</strong>, comprándolas con el convenio especial de la DA 52ª (a tu cargo) <strong>hasta el 31-12-2028</strong>: <a href="/normativa.html#convenio-especial" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">convenio especial</a>.</div>
+                </details>
+                <h3 class="text-base font-bold uppercase tracking-wide text-slate-700 px-1">Campo, incendios y salud</h3>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿La enfermedad de Lyme es enfermedad profesional?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Puede serlo: el <strong>grupo 3 del cuadro</strong> recoge las infecciones que transmiten los animales y cita los trabajos forestales (3B0123) y la conservación de la naturaleza (3B0130). El cuadro nombra además las borrelias, las bacterias del Lyme, para trabajos en zonas endémicas (3C0101). Tienes que acreditar el diagnóstico y que trabajas en el monte.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Me accidenté en una pista forestal durante una inspección. ¿Es accidente de trabajo?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí</strong>, ocurre en tiempo y lugar de trabajo (art. 156). La baja se cobra al <strong>75 % de la base desde el día siguiente</strong>.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Reconocen el túnel carpiano por el ordenador?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Figura en el RD 1299/2006, si acreditas que tu trabajo repite los movimientos de muñeca que describe.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Son profesionales las lumbalgias o las hernias del trabajo de campo?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>No están en el cuadro</strong>. Si el dolor salta en un esfuerzo durante la jornada y tienes contrato, se presume accidente de trabajo (art. 156.3). Si aparece con los años, hay que probar que el trabajo es la única causa (art. 156.2.e).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>El humo de un incendio me dejó secuelas respiratorias. ¿Qué vía hay?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Si fue trabajando para una empresa</strong>, se presume accidente de trabajo (art. 156.3). Un daño lento fuera del cuadro exige probar que no hubo otra causa (art. 156.2.e).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Hace un calor extremo en el monte. ¿Qué debe hacer la empresa?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Según el RDL 4/2023, adoptar medidas ante fenómenos meteorológicos adversos: <strong>reajustar turnos, acortar la jornada o limitar tareas</strong> cuando la prevención no baste.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puedo reclamar recargo si no me dieron equipo?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí</strong>, siendo asalariado: <strong>entre el 30 % y el 50 %, a cargo de la empresa</strong> (art. 164).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Estoy embarazada y trabajo en el monte. ¿Qué prestación tengo?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Si no te pueden asignar un puesto sin campo, el riesgo durante el embarazo (art. 186) paga el <strong>100 % de la base</strong>.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Hice la mili o fui voluntario. ¿Cuenta para mi jubilación?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Si hiciste la mili obligatoria</strong>, en general no cuenta como tiempo cotizado. Solo ayuda, <strong>hasta un año</strong>, a llegar a los 33 o 35 años que piden la jubilación anticipada y la parcial con contrato de relevo (en el que otra persona cubre la jornada que dejas).<br><br><strong>Si estuviste más tiempo del obligatorio</strong>, porque te reenganchaste o fuiste voluntario, el tiempo que pasa de la mili puede sumarse a tus años cotizados por cómputo recíproco (sumar periodos de regímenes distintos) al pedir la pensión, salvo en la jubilación parcial.<br><br>Cada caso se pide a Defensa con un certificado distinto (el de la jubilación anticipada o el de cómputo recíproco): cuál pedir y cómo presentarlo, en la <a href="/computo-reciproco-militares-voluntarios.html" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">guía del cómputo recíproco</a>.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Fui militar profesional y luego cambié de trabajo. ¿Puedo cobrar más pensión?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Puede que sí, y tienes que pedirlo tú.</strong> Si entraste en las Fuerzas Armadas antes de 2011, de soldado, suboficial u oficial, esos años están en Clases Pasivas (el régimen de pensiones de los militares y los funcionarios del Estado) y no salen en tu vida laboral. Si después has cotizado en la Seguridad Social, tienes dos formas de aprovecharlos.<br><br><strong>Cobrar dos pensiones.</strong> Con 15 años o más de servicio militar, sin contar los meses de la mili obligatoria si en tu época la había, puedes tener una pensión por esos años, aparte de la de tu trabajo. Para cobrar las dos, también tienes que llegar a los 15 años cotizados que pide la Seguridad Social. Cuánto te queda depende de tu empleo militar y de los años que serviste. Las dos juntas no pueden pasar de la <a href="/normativa.html#pension-maxima" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">pensión máxima</a>.<br><br><strong>Sumar los años en una sola pensión</strong> (cómputo recíproco). Es tu camino si no llegaste a 15 años de militar, y también sirve si te faltan años en la Seguridad Social: te ayudan a llegar al mínimo para tener pensión o suben el porcentaje que cobras, si aún no llegas al 100 %. No vale para la jubilación parcial. Se hace con un certificado que pides a Defensa y presentas al pedir la pensión.<br><br><strong>¿Cuál te conviene?</strong> Los mismos años no valen para las dos cosas. Si llegas a 15 en los dos sitios, compara: sumando, cobras una sola pensión con un porcentaje más alto; sin sumar, cobras la de tu trabajo y la militar. Pregunta al INSS por las dos opciones antes de pedir la jubilación.<br><br>La pensión aparte se pide al INSS al llegar a la edad de jubilación y, en general, no se cobra mientras sigues trabajando. Qué papeles necesitas, en la <a href="/computo-reciproco-militares-voluntarios.html#aprovechar" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">guía del cómputo recíproco</a>.<br><br><strong>Si ahora eres funcionario del Estado en Clases Pasivas</strong>, tus años de militar y los de funcionario van a una sola pensión.<br><br><strong>Si entraste en 2011 o después</strong>, no tienes que hacer nada: cotizaste en la Seguridad Social y esos años ya están en tu vida laboral.</div>
+                </details>
+            </div>
+        </section>
+
+        <section class="calc-arriba calc-final border-green-600">
+            <h2>¿Lo calculamos con tus datos?</h2>
+            <a href="/jubilacion-ordinaria/">
+                Ir a la calculadora
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg>
+            </a>
+        </section>
+
+        <section id="normativa-de-referencia" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-1">Normativa de referencia</h2>
+            <p class="text-base text-slate-600 mb-4">Revisado en diciembre de 2026 · Fuentes: BOE y Seguridad Social</p>
+            <div class="grid md:grid-cols-2 gap-4">
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900"><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724" target="_blank" rel="noopener noreferrer" class="text-blue-700 underline underline-offset-2 hover:text-blue-900">Ley General de la Seguridad Social</a></h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">Real Decreto Legislativo 8/2015: cotización (art. 147), accidente (art. 156), recargo (art. 164), embarazo (art. 186), jubilación (arts. 205 a 208 y 213 a 215) y autónomos (art. 305).</p>
+                </div>
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900">Coeficientes en el sector forestal</h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">Ley 5/2024 de bomberos forestales y RD 817/2025; RD 919/2025 para agentes forestales (operativo con el RDL 3/2026). Trámite general: RD 402/2025.</p>
+                </div>
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900">Enfermedades profesionales y función pública</h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">Cuadro del RD 1299/2006. Estatuto Básico del Empleado Público: art. 67.3 sobre prolongación del servicio activo.</p>
+                </div>
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900">Reformas recientes</h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">Pensiones: RDL 2/2023 y RDL 11/2024. Jubilación flexible: RD 416/2026. Prácticas sin cotizar: DA 52ª y Orden ISM/386/2024.</p>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <section class="max-w-5xl mx-auto px-6 mt-6" style="margin-top:0">
+        <div class="bg-white rounded-2xl shadow-sm p-6 md:p-8">
+            <h2 class="text-xl font-bold text-slate-900 mb-2">¿Nos falta algo? Cuéntanoslo</h2>
+            <p class="text-base text-slate-600 mb-5">¿Tienes una duda, conoces un matiz de tu convenio, o simplemente quieres compartir tu experiencia en este oficio? Verás el comentario publicado tras su revisión.</p>
+            <div id="waline"><div class="cj-cargando" role="status"><span class="cj-rueda" aria-hidden="true"></span>Cargando comentarios…<span style="font-weight:400;font-size:16px;color:#b91c1c">En el móvil puede tardar unos segundos.</span></div></div>
+            <script type="module">
+                // Los comentarios se cargan solo cuando el lector se acerca a esta zona; antes se pedían siempre al abrir la página.
+                const cargarComentarios = async () => {
+                    const hoja = document.createElement('link');
+                    hoja.rel = 'stylesheet';
+                    hoja.href = '/vendor/waline-3.17.0/waline.css';
+                    document.head.appendChild(hoja);
+                    const { init } = await import('/vendor/waline-3.17.0/waline.js');
+                    // La lista de comentarios se pide siempre al servidor (sin copia guardada), para ver al momento los recién aprobados.
+                    const WALINE_SERVER = 'https://calculatujubilacion-comentarios.vercel.app';
+                    const fetchOriginal = window.fetch.bind(window);
+                    window.fetch = (entrada, opciones) => {
+                        try {
+                            const url = typeof entrada === 'string' ? entrada : entrada.url;
+                            const metodo = ((opciones && opciones.method) || (entrada && entrada.method) || 'GET').toUpperCase();
+                            if (url && url.indexOf(WALINE_SERVER) === 0 && metodo === 'GET') {
+                                return fetchOriginal(url + (url.indexOf('?') > -1 ? '&' : '?') + '_=' + Date.now(), Object.assign({}, opciones, { cache: 'no-store' }));
+                            }
+                        } catch (e) {}
+                        return fetchOriginal(entrada, opciones);
+                    };
+                    init({
+                        el: '#waline',
+                        serverURL: 'https://calculatujubilacion-comentarios.vercel.app',
+                        lang: 'es',
+                        meta: ['nick', 'mail', 'link'],
+                        requiredMeta: ['nick'],
+                        login: 'disable',
+                        avatar: 'hide',
+                        imageUploader: false,
+                        search: false,
+                        pageSize: 30,
+                        pageview: false,
+                        copyright: false,
+                        locale: {
+                            nick: 'Nombre o nick',
+                            nickError: 'Por favor, introduce tu nombre o apodo.',
+                            mail: 'Email',
+                            link: 'Profesión y/o ciudad',
+                        },
+                    });
+                    // El campo «Profesión y/o ciudad» es el campo de web de Waline, que convierte el nombre en un enlace.
+                    // Aquí el nombre no es nunca un enlace: ese texto se muestra como texto, junto al nombre.
+                    try {
+                        const contenedor = document.getElementById('waline');
+                        const quitarEnlaces = () => {
+                            contenedor.querySelectorAll('a.wl-nick').forEach((enlace) => {
+                                let texto = (enlace.getAttribute('href') || '').replace(/^(https?:)?\/\//i, '').replace(/\/$/, '');
+                                try { texto = decodeURIComponent(texto); } catch (e) {}
+                                const nombre = document.createElement('span');
+                                nombre.className = enlace.className;
+                                nombre.textContent = enlace.textContent;
+                                enlace.replaceWith(nombre);
+                                if (texto) {
+                                    const extra = document.createElement('span');
+                                    extra.className = 'wl-profesion';
+                                    extra.style.cssText = 'color:#6b7280;font-size:.85em;margin:0 .75em 0 .6em;display:inline-block;';
+                                    extra.textContent = '\u00a0\u00a0·\u00a0' + texto + '\u00a0\u00a0';
+                                    nombre.after(extra);
+                                }
+                            });
+                        };
+                        new MutationObserver(quitarEnlaces).observe(contenedor, { childList: true, subtree: true });
+                        quitarEnlaces();
+                    } catch (e) {}
+                };
+                const zonaComentarios = document.getElementById('waline');
+                if ('IntersectionObserver' in window) {
+                    const vigilante = new IntersectionObserver((entradas) => {
+                        if (entradas.some((e) => e.isIntersecting)) { vigilante.disconnect(); cargarComentarios().catch(() => {}); }
+                    }, { rootMargin: '2500px 0px' });
+                    vigilante.observe(zonaComentarios);
+                } else {
+                    cargarComentarios().catch(() => {});
+                }
+            </script>
+        </div>
+    </section>
+
+    <nav class="max-w-5xl mx-auto px-4 mt-8 pt-5 border-t border-slate-200 text-center" aria-label="Información del proyecto">
+        <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-3 text-lg text-slate-600">
+            <a href="/como-funciona.html" class="hover:text-slate-900 transition-colors">Cómo funciona</a>
+            <span class="text-slate-300">|</span>
+            <a href="/como-tramitar-tu-jubilacion.html" class="hover:text-slate-900 transition-colors">Trámites</a>
+            <span class="text-slate-300">|</span>
+            <a href="/edades-de-jubilacion-por-colectivo.html" class="hover:text-slate-900 transition-colors">Edades de jubilación</a>
+            <span class="text-slate-300">|</span>
+            <a href="/preguntas-frecuentes.html" class="hover:text-slate-900 transition-colors">Preguntas generales</a>
+            <span class="text-slate-300">|</span>
+            <a href="/normativa.html" class="hover:text-slate-900 transition-colors">Normativa general</a>
+            <span class="text-slate-300">|</span>
+            <a href="/privacidad.html" class="hover:text-slate-900 transition-colors">Privacidad</a>
+            <span class="text-slate-300">|</span>
+            <a href="/aviso-legal.html" class="hover:text-slate-900 transition-colors">Aviso legal</a>
+            <span class="text-slate-300">|</span>
+            <a href="/sobre-el-proyecto.html" class="hover:text-slate-900 transition-colors">Sobre el proyecto</a>
+            <span class="text-slate-300">|</span>
+        <a href="/contacto.html" class="hover:text-slate-900 transition-colors">Contacto</a>
+        <span class="text-slate-300">|</span>
+            <a href="https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/Vida+laboral+e+informes/Informes+sobre+tu+situacion+laboral/Informe+de+tu+vida+laboral"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="hover:text-slate-900 transition-colors">Consulta tu vida laboral</a>
+            <span class="text-slate-300">|</span>
+            <a href="https://buy.stripe.com/7sYdRa6twaA1aZiaDT8k800" target="_blank" rel="nofollow noopener noreferrer" class="hover:text-slate-900 transition-colors">☕ Apóyanos</a>
+        </div>
+    </nav>
+    <footer class="border-t border-slate-200 bg-white mt-10">
+        <div class="max-w-5xl mx-auto px-6 py-6 text-center text-lg">
+            <a href="/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#f5262e" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em;margin-right:.3em"><path d="M15 4l-8 8 8 8"/></svg>Todas las profesiones</a>
+            <p class="mt-3 text-base text-slate-600">© 2027 calculatujubilacion.es · <a href="/aviso-legal.html" class="hover:text-slate-900 underline underline-offset-2">Aviso legal</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>

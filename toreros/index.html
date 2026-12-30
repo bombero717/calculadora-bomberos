@@ -1,0 +1,907 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+    <link rel="icon" href="/favicon.ico" sizes="32x32">
+    <link rel="icon" href="/favicon-16x16.png" sizes="16x16" type="image/png">
+    <link rel="icon" href="/favicon-32x32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#0f172a">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#0f172a">
+    <title>Calculadora de Jubilación de Profesionales Taurinos</title>
+    <meta name="description" content="¿Cuándo te jubilas como torero, banderillero o picador? Pon tu categoría y tus festejos y te sale el día. Gratis.">
+    <link rel="canonical" href="https://calculatujubilacion.es/toreros/">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:url" content="https://calculatujubilacion.es/toreros/">
+    <meta property="og:site_name" content="calculatujubilacion.es">
+    <meta property="og:title" content="Calculadora de Jubilación de Profesionales Taurinos">
+    <meta property="og:description" content="¿Cuándo te jubilas como torero, banderillero o picador? Pon tu categoría y tus festejos y te sale el día. Gratis.">
+    <meta property="og:image" content="https://calculatujubilacion.es/og-default.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="calculatujubilacion.es">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Calculadora de Jubilación de Profesionales Taurinos">
+    <meta name="twitter:description" content="¿Cuándo te jubilas como torero, banderillero o picador? Pon tu categoría y tus festejos y te sale el día. Gratis.">
+    <meta name="twitter:image" content="https://calculatujubilacion.es/og-default.png">
+    <link rel="stylesheet" href="/style.css?v=7ef143a3">
+    <style>
+        body { font-family: system-ui, -apple-system, sans-serif; background-color: #f8fafc; }
+        @media print {
+            .no-print { display: none !important; }
+            body { background-color: white !important; }
+        }
+    </style>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Inicio",
+      "item": "https://calculatujubilacion.es/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Profesionales Taurinos",
+      "item": "https://calculatujubilacion.es/toreros/"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Calculadora de Jubilación de Profesionales Taurinos",
+  "url": "https://calculatujubilacion.es/toreros/",
+  "description": "¿Cuándo te jubilas como torero, banderillero o picador? Pon tu categoría y tus festejos y te sale el día. Gratis.",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Web",
+  "inLanguage": "es",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "EUR"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "calculatujubilacion.es",
+    "url": "https://calculatujubilacion.es/"
+  }
+}
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen pb-12">
+<header class="bg-slate-900 text-white relative shadow-xl border-b-4 border-neutral-800 no-print">
+<button id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="menuPanel" class="absolute top-2 right-2 z-30 w-11 h-11 flex items-center justify-center rounded-lg hover:bg-slate-800 transition-colors">
+    <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+</button>
+
+<div id="menuOverlay" class="hidden fixed inset-0 bg-black/40 z-40"></div>
+<div id="menuPanel" class="hidden fixed top-0 left-0 w-full sm:w-96 h-screen bg-white text-slate-800 shadow-2xl z-50 overflow-y-auto">
+    <div class="bg-slate-900 py-4 px-4 relative flex justify-center">
+        <button id="menuCloseBtn" aria-label="Cerrar menú" class="absolute top-3 right-3 w-8 h-8 flex items-center justify-center rounded-lg hover:bg-slate-800 text-slate-300">
+            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+        <a href="/" aria-label="Ir a la página de inicio de calculatujubilacion.es">
+            <img src="/logo-menu.webp" alt="calculatujubilacion.es" width="260" height="195" style="width:260px;height:auto;">
+        </a>
+    </div>
+    <div class="p-6 pt-5">
+        <div class="relative mb-6">
+            <input type="text" id="menuSearch" placeholder="Busca tu profesión (calculadora)…" autocomplete="off" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-base focus:ring-2 focus:ring-blue-500 outline-none">
+            <ul id="menuSearchResults" class="hidden absolute z-10 w-full mt-1 bg-white border border-slate-200 rounded-xl shadow-lg max-h-48 overflow-y-auto text-base"></ul>
+        </div>
+        <div id="menuResultLink" class="hidden mt-[-12px] mb-4"></div>
+
+        <nav class="space-y-1">
+            <a href="/" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-bold text-slate-900 border-b border-slate-100 mb-2 pb-4"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#f5262e" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em;margin-right:.3em"><path d="M15 4l-8 8 8 8"/></svg>Inicio (todas las profesiones)</a>
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Calcular</div>
+            <a href="/jubilacion-ordinaria/" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Calculadora general <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/profesiones-a-z.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Profesiones de la A a la Z <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/Vida+laboral+e+informes/Informes+sobre+tu+situacion+laboral/Informe+de+tu+vida+laboral" target="_blank" rel="noopener noreferrer" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Mira tus días cotizados (vida laboral) <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Entender tu jubilación</div>
+            <a href="/como-funciona.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Cómo funciona <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/preguntas-frecuentes.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Preguntas frecuentes <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/edades-de-jubilacion-por-colectivo.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Edades de jubilación por colectivo <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/normativa.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Normativa <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Lo de tu profesión</div>
+            <a href="/como-funciona-por-profesion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Cómo funciona, por profesión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/preguntas-frecuentes-por-profesion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Preguntas frecuentes, por profesión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/normativa-por-profesion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Normativa, por profesión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Después de calcular</div>
+            <a href="/como-tramitar-tu-jubilacion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Trámites para pedir la pensión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/computo-reciproco-militares-voluntarios.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Certificado de la mili, voluntarios y militares <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/mi-cuenta-atras/" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800"><span>Mi cuenta atrás<span id="menuCuentaAtrasInfo" class="block text-base font-normal text-slate-600"></span></span> <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">La web</div>
+            <a href="/sobre-el-proyecto.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Sobre el proyecto</a>
+            <a href="/contacto.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Contacto</a>
+            <a href="/privacidad.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Privacidad</a>
+            <a href="/aviso-legal.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Aviso legal</a>
+            <a href="https://buy.stripe.com/7sYdRa6twaA1aZiaDT8k800" target="_blank" rel="nofollow noopener noreferrer" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">☕ Apóyanos</a>
+        </nav>
+    </div>
+</div>
+
+<script src="/selector-fecha.js?v=ef06bc1b" defer></script>
+<script src="/hub-profesiones.js?v=3b27c714" defer></script>
+<script src="/asistente-ia.js?v=473fc42f" defer></script>
+<script src="/cuenta-atras-menu.js?v=5" data-fechas="escenario1DateOut,escenario2DateOut" defer></script>
+<script src="/informe-pdf.js?v=8" defer></script>
+<script>
+    (function () {
+        const menuBtn = document.getElementById('menuBtn');
+        const menuPanel = document.getElementById('menuPanel');
+        const menuOverlay = document.getElementById('menuOverlay');
+        const menuCloseBtn = document.getElementById('menuCloseBtn');
+        const menuSearchInput = document.getElementById('menuSearch');
+        const menuSearchResults = document.getElementById('menuSearchResults');
+        const menuResultLink = document.getElementById('menuResultLink');
+        const MENU_COLOR_HEX = {"green": "#16a34a", "orange": "#ea580c", "sky": "#0284c7", "red": "#dc2626", "pink": "#db2777", "violet": "#7c3aed", "slate": "#475569", "blue": "#2563eb", "cyan": "#0891b2", "zinc": "#52525b", "amber": "#d97706", "yellow": "#ca8a04", "lime": "#65a30d", "rose": "#e11d48", "indigo": "#4f46e5", "fuchsia": "#c026d3", "stone": "#57534e", "teal": "#0d9488", "purple": "#9333ea", "emerald": "#059669"};
+        const MENU_COTIZ_HEX = {"Autónomo": "#0284c7", "Empleado": "#ea580c", "Mixto": "#7c3aed"};
+            const MENU_BADGE_HEX = {"emerald": "#059669", "amber": "#f59e0b", "indigo": "#4338ca"};
+
+        function abrirMenu() {
+            menuPanel.classList.remove('hidden');
+            menuOverlay.classList.remove('hidden');
+            menuBtn.setAttribute('aria-expanded', 'true');
+        }
+        function cerrarMenu() {
+            menuPanel.classList.add('hidden');
+            menuOverlay.classList.add('hidden');
+            menuBtn.setAttribute('aria-expanded', 'false');
+        }
+        menuBtn.addEventListener('click', abrirMenu);
+        menuCloseBtn.addEventListener('click', cerrarMenu);
+        menuOverlay.addEventListener('click', cerrarMenu);
+
+        function normalizarTexto(s) {
+            return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+        }
+
+        function coincideBusquedaPalabras(texto, q) {
+            const palabrasTexto = normalizarTexto(texto).split(/\s+/).filter(Boolean);
+            const palabrasQuery = q.split(/\s+/).filter(Boolean);
+            return palabrasQuery.every(pq => palabrasTexto.some(pt => pt.startsWith(pq) || (pt.length >= 4 && pq.startsWith(pt) && pq.length - pt.length <= 3)));
+        }
+
+        if (menuSearchInput) {
+            menuSearchInput.addEventListener('input', () => {
+                const q = normalizarTexto(menuSearchInput.value.trim());
+                menuResultLink.classList.add('hidden');
+                if (q.length < 2) {
+                    menuSearchResults.classList.add('hidden');
+                    menuSearchResults.innerHTML = '';
+                    return;
+                }
+                const coincidencias = HUB_PROFESIONES.filter(p => coincideBusquedaPalabras(p.nombre + ' ' + (p.alias || ''), q)).slice(0, 8);
+                if (coincidencias.length === 0) {
+                    menuSearchResults.innerHTML = '<li class="px-4 py-3 text-slate-500">Sin resultados</li>';
+                    menuSearchResults.classList.remove('hidden');
+                    return;
+                }
+                menuSearchResults.innerHTML = coincidencias.map(p =>
+                    `<li class="px-4 py-3 hover:bg-slate-50 cursor-pointer border-b border-slate-100 last:border-0" data-slug="${p.slug}" data-propia="${p.propia}" data-nombre="${p.nombre}">${p.nombre}</li>`
+                ).join('');
+                menuSearchResults.classList.remove('hidden');
+            });
+
+            menuSearchResults.addEventListener('click', (e) => {
+                const li = e.target.closest('li[data-slug]');
+                if (!li) return;
+                const slug = li.dataset.slug;
+                const propia = li.dataset.propia === 'true';
+                const nombre = li.dataset.nombre;
+                const base = slug.startsWith('jubilacion-') ? slug : (propia ? slug : `jubilacion-${slug}`);
+
+                const p = HUB_PROFESIONES.find(x => x.slug === slug);
+                const hex = MENU_COLOR_HEX[(p && p.color) || 'slate'] || '#475569';
+                const badge = (p && p.cotizacion)
+                    ? `<span class="absolute top-3 right-3 text-[12px] font-bold uppercase tracking-wide text-white px-1.5 py-0.5 rounded-full" style="background-color:${MENU_COTIZ_HEX[p.cotizacion]}">${p.cotizacion}</span>`
+                    : (p && p.badge)
+                        ? `<span class="absolute top-3 right-3 text-[12px] font-bold uppercase tracking-wide text-white px-1.5 py-0.5 rounded-full" style="background-color:${MENU_BADGE_HEX[p.badgeColor] || '#475569'}">${p.badge}</span>`
+                        : '';
+                menuResultLink.innerHTML = `
+                    <a href="/${base}/" class="profession-card is-live block bg-white rounded-xl p-3 relative overflow-hidden hover:bg-slate-50" style="border:2px solid ${hex}">
+                        ${badge}
+                        <strong class="text-slate-900 text-sm block ${badge ? 'pr-16' : ''}">${nombre}</strong>
+                    </a>`;
+                menuResultLink.classList.remove('hidden');
+
+                menuSearchInput.value = nombre;
+                menuSearchResults.classList.add('hidden');
+            });
+
+            document.addEventListener('click', (e) => {
+                if (!e.target.closest('#menuSearch') && !e.target.closest('#menuSearchResults')) {
+                    menuSearchResults.classList.add('hidden');
+                }
+            });
+        }
+    })();
+</script>
+
+    <div class="max-w-5xl mx-auto px-4 py-4 md:py-5 min-h-[100px] md:min-h-[140px] flex items-center justify-between gap-4 md:gap-6 pr-10 md:pr-10 xl:pr-[400px]">
+
+        <!-- ZONA IZQUIERDA: Textos fluidos -->
+        <div class="min-w-0 flex-1">
+            <a href="/" class="inline-block text-lg font-semibold uppercase tracking-wide text-slate-400 hover:text-white transition-colors mb-1">
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#f5262e" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em;margin-right:.3em"><path d="M15 4l-8 8 8 8"/></svg>Todas las profesiones
+            </a>
+            <h1 class="text-xl md:text-3xl font-black tracking-tight text-white leading-tight">Simulador de Jubilación · Profesionales Taurinos</h1>
+            <p class="text-base md:text-lg text-slate-400 font-medium mt-1">RD 2621/1986, art. 18</p>
+        </div>
+
+        <!-- ZONA DERECHA: Botón PDF + Logo Gigante -->
+        <div class="flex items-center gap-4 md:gap-6 shrink-0 xl:absolute xl:top-1/2 xl:-translate-y-1/2 xl:right-[50px] 2xl:right-[60px]">
+
+            <!-- Botón PDF -->
+            <button onclick="openPdfModal()"
+                    class="hidden md:flex items-center gap-2 bg-neutral-800 hover:bg-neutral-900 text-white text-base font-bold px-5 py-3 rounded-xl transition-all shadow-md whitespace-nowrap">
+                <i class="fa-solid fa-file-pdf"></i> Generar Informe PDF
+            </button>
+
+            <div class="flex items-center justify-center w-[95px] h-[95px] md:w-[140px] md:h-[140px] shrink-0 pointer-events-none text-neutral-400 opacity-90" aria-hidden="true">
+                <svg class="w-16 h-16 md:w-24 md:h-24 scale-[1.8] md:scale-[2] origin-center -translate-y-1" viewBox="0 0 744.09 1052.36" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                    <path d="m36.1624,731.753c-6.9775-16.5937 21.7169-28.7174 32.8571-42.8571 7.9623-10.1061 17.2589-19.2224 24.2857-30 10.2358-15.6996 16.7772-33.5265 25.7143-50 9.5559-27.3902 11.9672-49.3606 34.2857-60-14.1025-29.2538 2.566-61.0557 5.7143-91.4286-7.0256-31.6946-6.025-60.2585 12.8572-88.5714-4.457-13.4215-35.412-16.9344-30-30 3.6446-8.7988 22.6498,7.4591 28.5714,0-49.2364-29.3826-57.8598-92.1737-24.2857-104.2857-16.8153,56.3196 12.9463,60.8333 37.1429,74.2857 8.2849-1.7373 17.0329-22.9027 77.1428-7.1429 18.083,1.6474 25.2268-13.846 58.5714,10 22.8283-13.8571 58.4563,14.6469 52.8571-74.2857 53.4778,89.8433-31.4908,64.635-20,95.7143 2.2217,6.0089 15.1894,6.5147 14.2857,12.8572-2.163,15.1812-35.86,5.7123-41.4286,20-11.7206,30.0724-2.9029,66.1325 35.7143,90 35.8971,8.326 49.3258,32.976 80,55.7143 42.6006-.6588 85.3826,23.525 108.5714,32.8571 146.0699-84.8465-56.5656-37.3761-48.5714-94.2857 4.1547-26.6151 41.0264-35.5585 57.1429-57.1429 11.3461-15.1955-25.1355-44.0457 27.1429-50-13.1512,26.7972 24.149,22.5866 14.2437,70.1015-48.8833,24.5331-83.4329,18.0782-71.8049,48.8165 42.6525,7.8687 158.0737,8.9842 42.3372,94.0109 12.5175,17.9569 38.863,19.1402 53.7955,54.2139 12.183,14.7807 22.5251,31.0139 32.8571,47.1429 12.6904,7.2452 29.9876,12.3599 38.5714,65.7143 9.2186,16.0938 35.6296,32.08 27.1429,48.5714-3.9463,7.6683-15.4812,3.5597-25.7143,2.8571-9.5614-6.2965-4.4398-22.8497-10-32.8571-21.5176-7.2137-17.4763-25.6968-30-34.2857-50.0257-14.9105-48.1921-30.9025-74.2857-27.1429 .8055,59.0851-22.5007,30.986-32.8571,24.2857-15.4674,27.4347-32.7313,7.7567-38.5714-5.7143-9.05-.4279-18.7811-2.0595-27.1428,1.4286-6.5334,2.7254-15.0067,7.2421-15.7143,14.2857-1.7706,17.6266 36.1816,25.7914 31.4286,42.8571-4.9827,17.8905-33.0675,18.6412-51.4286,21.4286-15.1316,2.2971-11.8576,4.5404-45.7143-4.2857-3.5262-14.7785 39.9873-9.1585 38.5714-24.2857-1.574-16.8162-33.0184-9.3108-47.1429-18.5714-6.195-4.0617-15.1033-8.3317-15.7143-15.7143-.6757-8.1648 17.5519-12.4865 14.2857-20-47.394,11.704-62.9362.3264-87.1429-11.4286-10.6619,2.5507-18.2096,12.2171-27.1429,18.5714-11.0981,7.8943-21.8988,16.1986-32.8571,24.2857-9.0427,6.6734-18.7271,12.5516-27.1429,20-8.8287,7.8139-12.7783,23.1489-24.2857,25.7143-16.485,3.675-45.1591-1.7987-47.1429-18.5714-2.7309-23.0896 41.9546-22.3958 57.1429-40 13.9114-16.1242 35.8963-37.1463 28.5714-57.1429-44.6272,12.4254-55.9656-4.9993-60-25.7143-7.8923,1.8631-9.8671,12.9527-15.7143,18.5714-21.7727,20.9223-47.5679,26.0304-61.4286,52.8571-4.8138,9.3169-3.4237,27.5108-11.4286,34.2857-12.0827,10.2262-41.0072,8.8775-47.1429-5.7143z" />
+                </svg>
+            </div>
+        </div>
+
+    </div>
+</header>
+
+    <main class="max-w-5xl mx-auto px-4 mt-6 grid grid-cols-1 md:grid-cols-12 gap-6">
+
+        <section class="md:col-span-5 bg-white p-5 rounded-2xl shadow-sm border border-slate-200 h-fit no-print">
+            <div class="flex items-center justify-between border-b pb-3 mb-4">
+                <h2 class="text-sm font-bold text-slate-900 flex items-center gap-2 uppercase tracking-wider">
+                    <i class="fa-solid fa-user-gear text-neutral-900"></i> Datos de Entrada
+                </h2>
+            </div>
+
+            <form id="calcForm" class="space-y-4" onsubmit="return false;">
+
+                <div>
+                    <label class="block text-base font-bold uppercase tracking-wider text-slate-700 mb-1">Fecha Nacimiento <span class="text-red-500">*</span></label>
+                    <input type="date" id="birthDate"
+                        class="w-full px-3 py-2 border border-slate-300 rounded-lg focus:ring-2 focus:ring-neutral-500 outline-none text-slate-900 font-bold text-lg bg-slate-50">
+                </div>
+
+                <div>
+                    <label class="block text-base font-bold uppercase tracking-wider text-slate-700 mb-1">Categoría profesional <span class="text-red-500">*</span></label>
+                    <select id="categoria" class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm bg-white">
+                        <option value="matador">Matador de Toros / Rejoneador / Novillero</option>
+                        <option value="banderillero">Banderillero / Picador / Torero Cómico</option>
+                        <option value="puntillero">Puntillero</option>
+                        <option value="mozo">Mozo de Estoque o de Rejones (y ayudantes)</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label class="block text-base font-bold uppercase tracking-wider text-slate-700 mb-1">Festejos acreditados <span class="text-red-500">*</span></label>
+                    <input type="number" id="festejos" min="0" placeholder="0"
+                        class="w-full px-3 py-2 border border-slate-300 rounded-lg text-lg font-bold text-slate-800">
+                    <p id="festejosHint" class="text-sm text-slate-500 mt-1"></p>
+                </div>
+
+                <div>
+                    <label class="block text-base font-bold uppercase tracking-wider text-slate-700 mb-1">Cotización real total (vida laboral) <span class="text-red-500">*</span></label>
+                    <div class="grid grid-cols-3 gap-2">
+                        <div>
+                            <label class="block text-sm font-semibold text-slate-500 mb-0.5">Años</label>
+                            <input type="number" id="realYears" min="0" max="60" placeholder="0"
+                                class="w-full px-2 py-1.5 border border-slate-300 rounded-lg text-lg text-center font-bold text-slate-800">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-slate-500 mb-0.5">Meses</label>
+                            <input type="number" id="realMonthsInput" min="0" max="11" placeholder="0"
+                                class="w-full px-2 py-1.5 border border-slate-300 rounded-lg text-lg text-center font-bold text-slate-800">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-slate-500 mb-0.5">Días</label>
+                            <input type="number" id="realDays" min="0" max="30" placeholder="0"
+                                class="w-full px-2 py-1.5 border border-slate-300 rounded-lg text-lg text-center font-bold text-slate-800">
+                        </div>
+                    </div>
+                    <p class="text-sm text-slate-500 mt-1">Tu cotización total, tal como figura en tu Informe de Vida Laboral.</p>
+                </div>
+
+                <div class="flex items-center space-x-2 pt-1">
+                    <input type="checkbox" id="continueWorking" checked
+                        class="w-4 h-4 text-neutral-900 border-slate-300 rounded focus:ring-neutral-500">
+                    <label for="continueWorking" class="text-base font-medium text-slate-700 cursor-pointer select-none">
+                        Seguiré cotizando hasta mi jubilación
+                    </label>
+                </div>
+                <div id="calculoStatusBox" class="w-full flex items-center justify-center gap-2 bg-slate-100 text-slate-600 text-base font-bold py-3 rounded-xl border-2 border-dashed border-slate-300 transition-all no-print">
+                    <i class="fa-solid fa-circle-notch"></i>
+                    <span id="calculoStatusText">Rellena todos los datos para ver tu resultado</span>
+                </div>
+
+                <!-- Solo en móvil: allí el resultado queda debajo y no se ve al terminar de rellenar -->
+                <div id="resumenMovil" class="hidden md:hidden w-full rounded-xl border-2 py-3 px-2 text-center" aria-live="polite">
+                    <p id="resumenIntro" class="text-lg font-semibold text-slate-900"></p>
+                    <p id="resumenFecha" class="font-black tracking-tight text-emerald-700 leading-tight" style="font-size:clamp(1.15rem,5.7vw,2rem);white-space:nowrap"></p>
+                    <p id="resumenEdad" class="text-lg text-slate-700"></p>
+                    <button type="button" onclick="verResultado()" class="mt-3 w-full inline-flex items-center justify-center gap-2 bg-emerald-700 text-white text-lg font-bold py-3 px-3 rounded-xl">
+                        Ver el resultado completo
+                        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3.6" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 8l8 8 8-8"/></svg>
+                    </button>
+                </div>
+
+                <button type="button" id="pdfButtonMobile" onclick="openPdfModal()" class="hidden md:hidden w-full items-center justify-center gap-2 bg-neutral-800 hover:bg-neutral-900 text-white text-base font-bold py-3 rounded-xl transition-all shadow-md no-print">
+                    <i class="fa-solid fa-file-pdf"></i> Generar Informe PDF
+                </button>
+            </form>
+        </section>
+
+        <section class="md:col-span-7 space-y-4 print-full">
+
+            <div id="emptyPrompt" class="bg-white p-10 rounded-2xl shadow-sm border border-slate-200 text-center space-y-3">
+                <div class="w-16 h-16 bg-neutral-50 text-neutral-900 rounded-full flex items-center justify-center mx-auto text-2xl">
+                    <i class="fa-solid fa-calculator"></i>
+                </div>
+                <h3 id="emptyPromptTitle" class="text-base font-bold text-slate-800">Simulador Preparado</h3>
+                <p id="emptyPromptText" class="text-base text-slate-500 max-w-sm mx-auto leading-relaxed">
+                    Introduce tu fecha de nacimiento, categoría, festejos acreditados y cotización real.
+                </p>
+            </div>
+
+            <div id="resultsWrapper" class="hidden space-y-4" style="scroll-margin-top:1rem">
+
+                <!-- ENCABEZADO DE INFORME IMPRESO / PDF -->
+                <div class="hidden print:block border-b-2 border-slate-900 pb-3 mb-4">
+                    <h2 class="text-xl font-black uppercase tracking-tight text-slate-900">Informe de Jubilación · Profesionales Taurinos</h2>
+                    <div id="printHeaderMeta" class="text-base mt-3 pt-2 border-t border-slate-200 flex justify-between font-mono text-slate-800 bg-slate-50 p-2 rounded"></div>
+                </div>
+
+                <div id="carenciaNotice" class="hidden bg-violet-50 border border-violet-200 rounded-2xl p-4 text-sm text-violet-900 leading-relaxed">
+                    <strong>Sin derecho a pensión:</strong> con la cotización real
+                    introducida, no llegas al mínimo de <strong>15 años</strong> de
+                    cotización real exigido con carácter general para causar derecho
+                    a cualquier pensión de jubilación.
+                </div>
+
+                <div id="festejosNotice" class="hidden bg-neutral-50 border border-neutral-200 rounded-2xl p-4 text-sm text-neutral-950 leading-relaxed">
+                    <strong>No alcanzas el mínimo de festejos exigido para tu categoría</strong> —
+                    sin acreditarlo, no tienes derecho a la edad reducida de
+                    profesional taurino. Solo se muestra el escenario de
+                    jubilación ordinaria general.
+                </div>
+
+                <!-- ESCENARIO 1: Edad reducida de categoría -->
+                <div id="escenario1Card" class="bg-white p-5 rounded-2xl shadow-sm border-l-4 border-l-neutral-500 border-y border-r border-slate-200 relative overflow-hidden">
+                    <div class="flex flex-col sm:flex-row sm:justify-between sm:items-start gap-1 sm:gap-3 mb-2">
+                        <div>
+                            <span class="bg-neutral-100 text-neutral-950 inline-block text-[13px] font-bold px-2.5 py-0.5 rounded-full uppercase tracking-wide">Escenario 1</span>
+                            <h3 id="escenario1Title" class="text-base font-bold text-slate-900 mt-1">Edad reducida de tu categoría</h3>
+                        </div>
+                        <div class="sm:text-right sm:flex-shrink-0">
+                            <span id="escenario1DateOut" class="text-3xl md:text-4xl font-black text-neutral-800 block">--/--/----</span>
+                        </div>
+                    </div>
+                    <p id="escenario1Description" class="text-base text-slate-600 mb-3 leading-relaxed"></p>
+
+                    <div class="grid grid-cols-2 gap-2 text-base bg-slate-50 p-3 rounded-xl border border-slate-100">
+                        <div><span class="text-slate-500">% antes de penalización:</span> <strong id="escenario1BasePercentOut" class="text-slate-800">--</strong></div>
+                        <div><span class="text-slate-500">% Pensión Final:</span> <strong id="escenario1PercentOut" class="text-emerald-700 font-bold">--</strong></div>
+                    </div>
+                </div>
+
+                <!-- ESCENARIO 2: sin penalización (65 de categoría, o jubilación ordinaria general) -->
+                <div class="bg-white p-5 rounded-2xl shadow-sm border-l-4 border-l-emerald-500 border-y border-r border-slate-200">
+                    <div class="flex flex-col sm:flex-row sm:justify-between sm:items-start gap-1 sm:gap-3 mb-2">
+                        <div>
+                            <span class="bg-emerald-100 text-emerald-900 inline-block text-[13px] font-bold px-2.5 py-0.5 rounded-full uppercase tracking-wide">Escenario 2</span>
+                            <h3 id="escenario2Title" class="text-base font-bold text-slate-900 mt-1">Sin penalización</h3>
+                        </div>
+                        <div class="sm:text-right sm:flex-shrink-0">
+                            <span id="escenario2DateOut" class="text-3xl md:text-4xl font-black text-emerald-600 block">--/--/----</span>
+                        </div>
+                    </div>
+                    <p id="escenario2Description" class="text-base text-slate-600 mb-3 leading-relaxed"></p>
+
+                    <div class="grid grid-cols-2 gap-2 text-base bg-slate-50 p-3 rounded-xl border border-slate-100">
+                        <div><span class="text-slate-500">% Pensión Estimada:</span> <strong id="escenario2PercentOut" class="text-emerald-700 font-bold">--</strong></div>
+                    </div>
+                </div>
+
+
+
+                <div class="no-print text-center text-base">
+                    <a href="/toreros/preguntas-frecuentes.html#cuanto-cobrare" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">¿Cuál será la cuantía de tu jubilación? <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></a>
+                </div>
+
+                <div class="no-print text-center text-base">
+                    <a href="/como-tramitar-tu-jubilacion.html" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">¿Qué trámites tengo que hacer ahora? <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></a>
+                </div>
+
+                <div class="p-3 bg-slate-100 rounded-xl text-base text-slate-500 leading-normal border border-slate-200">
+                    <p><strong>Criterio Legal Aplicado:</strong> esta calculadora aplica el art. 18 del RD 2621/1986. La edad mínima depende de la categoría profesional (55, 60 o 65 años), condicionada, para jubilarse antes de la edad ordinaria, a acreditar un número mínimo de festejos (150 para matadores, rejoneadores y novilleros; 200 para picadores, banderilleros y toreros cómicos; 250 para puntilleros y mozos de estoque). Los Mozos de Estoque y de Rejones se jubilan a la edad ordinaria exigida en cada momento, y pueden anticipar a los 60 con una reducción del 8&nbsp;% del porcentaje de pensión por cada año que falte para esa edad ordinaria; se aplica sobre tu porcentaje y un año empezado cuenta entero (<a href="/toreros/normativa.html#como-se-aplica" class="underline font-semibold">de dónde sale</a>). Se exige, en todo caso, el mínimo genérico de 15 años de cotización real.</p>
+                    <p class="mt-2"><strong>Importante:</strong> esta calculadora no incluye el cómputo especial de días cotizados propio de profesionales taurinos (art. 15 del mismo RD). Los resultados son orientativos y no sustituyen el reconocimiento oficial del INSS.</p>
+                </div>
+
+                <div class="no-print text-center text-base text-slate-600">
+                    Si esta herramienta te ha resultado útil, puedes invitarme a un café para ayudar a mantener el proyecto.
+                    <a href="https://buy.stripe.com/7sYdRa6twaA1aZiaDT8k800" target="_blank" rel="nofollow noopener noreferrer"
+                       class="font-semibold text-slate-700 hover:text-neutral-900 transition-colors">
+                        ☕ Apóyanos
+                    </a>
+                </div>
+
+            </div>
+
+        </section>
+    </main>
+
+<nav class="no-print max-w-5xl mx-auto px-4 mt-8 pt-5 border-t border-slate-200 text-center" aria-label="Información del proyecto">
+    <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-3 text-lg text-slate-600">
+        <a href="/toreros/como-funciona.html" class="hover:text-slate-900 transition-colors">Cómo funciona</a>
+        <span class="text-slate-300">|</span>
+        <a href="/como-tramitar-tu-jubilacion.html" class="hover:text-slate-900 transition-colors">Trámites</a>
+            <span class="text-slate-300">|</span>
+            <a href="/edades-de-jubilacion-por-colectivo.html" class="hover:text-slate-900 transition-colors">Edades de jubilación</a>
+            <span class="text-slate-300">|</span>
+            <a href="/toreros/preguntas-frecuentes.html" class="hover:text-slate-900 transition-colors">Preguntas frecuentes</a>
+        <span class="text-slate-300">|</span>
+        <a href="/toreros/normativa.html" class="hover:text-slate-900 transition-colors">Normativa aplicable</a>
+        <span class="text-slate-300">|</span>
+        <a href="/privacidad.html" class="hover:text-slate-900 transition-colors">Privacidad</a>
+            <span class="text-slate-300">|</span>
+            <a href="/aviso-legal.html" class="hover:text-slate-900 transition-colors">Aviso legal</a>
+        <span class="text-slate-300">|</span>
+        <a href="/sobre-el-proyecto.html" class="hover:text-slate-900 transition-colors">Sobre el proyecto</a>
+    <span class="text-slate-300">|</span>
+        <a href="/contacto.html" class="hover:text-slate-900 transition-colors">Contacto</a>
+        <span class="text-slate-300">|</span>
+    <a href="https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/Vida+laboral+e+informes/Informes+sobre+tu+situacion+laboral/Informe+de+tu+vida+laboral"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="hover:text-slate-900 transition-colors">Consulta tu vida laboral</a>
+    <span class="text-slate-300">|</span>
+    <a href="https://buy.stripe.com/7sYdRa6twaA1aZiaDT8k800" target="_blank" rel="nofollow noopener noreferrer" class="hover:text-slate-900 transition-colors">☕ Apóyanos</a>
+
+    </div>
+</nav>
+
+    <footer class="no-print border-t border-slate-200 bg-white mt-10">
+        <div class="max-w-5xl mx-auto px-6 py-6 text-center text-lg">
+            <a href="/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#f5262e" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em;margin-right:.3em"><path d="M15 4l-8 8 8 8"/></svg>Todas las profesiones</a>
+            <p class="mt-3 text-base text-slate-600">© 2027 calculatujubilacion.es · <a href="/aviso-legal.html" class="hover:text-slate-900 underline underline-offset-2">Aviso legal</a></p>
+        </div>
+    </footer>
+
+    <div id="pdfModal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm hidden items-center justify-center p-4 z-50 no-print">
+        <div class="bg-white rounded-2xl max-w-md w-full p-6 shadow-2xl border border-slate-100 space-y-4">
+            <div class="flex items-center justify-between border-b pb-3">
+                <h3 class="font-bold text-slate-900 text-sm flex items-center gap-2">
+                    <i class="fa-solid fa-file-pdf text-neutral-800"></i> Encabezado del Informe PDF
+                </h3>
+                <button onclick="closePdfModal()" class="text-slate-400 hover:text-slate-600 text-sm"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <p class="text-base text-slate-500">Indica opcionalmente el nombre del titular o servicio para incorporarlo en la cabecera del documento descargado:</p>
+
+            <div class="space-y-3">
+                <div>
+                    <label class="block text-base font-bold uppercase tracking-wider text-slate-600 mb-1">Nombre y Apellidos</label>
+                    <input type="text" id="pdfNameInput" placeholder="Ej: Juan Pérez" class="w-full px-3 py-2 border border-slate-300 rounded-lg text-base font-semibold focus:ring-2 focus:ring-neutral-500 outline-none">
+                </div>
+                <div>
+                    <label class="block text-base font-bold uppercase tracking-wider text-slate-600 mb-1">Apoderado/Empresa (Opcional)</label>
+                    <input type="text" id="pdfServiceInput" placeholder="Ej: Nombre del apoderado" class="w-full px-3 py-2 border border-slate-300 rounded-lg text-base font-semibold focus:ring-2 focus:ring-neutral-500 outline-none">
+                </div>
+            </div>
+
+            <div class="flex gap-2 pt-2">
+                <button onclick="closePdfModal()" class="w-1/2 py-2 text-base font-bold text-slate-600 bg-slate-100 rounded-xl hover:bg-slate-200">Cancelar</button>
+                <button onclick="triggerPdfPrint()" class="w-1/2 py-2 text-base font-bold text-white bg-neutral-800 rounded-xl hover:bg-neutral-900 shadow-md">Imprimir / PDF</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const CATEGORIAS = {
+            matador:      { label: "Matador de Toros / Rejoneador / Novillero", edadMinima: 55, festejosRequeridos: 150, permiteAnticipar: false },
+            banderillero: { label: "Banderillero / Picador / Torero Cómico",     edadMinima: 55, festejosRequeridos: 200, permiteAnticipar: false },
+            puntillero:   { label: "Puntillero",                                 edadMinima: 60, festejosRequeridos: 250, permiteAnticipar: false },
+            mozo:         { label: "Mozo de Estoque o de Rejones (y ayudantes)", edadMinima: 65, festejosRequeridos: 250, permiteAnticipar: true, edadAnticipada: 60 },
+        };
+
+        document.getElementById('categoria').addEventListener('change', function() {
+            updateFestejosHint();
+            calculate();
+        });
+
+        function updateFestejosHint() {
+            const cat = CATEGORIAS[document.getElementById('categoria').value];
+            document.getElementById('festejosHint').innerText = `Mínimo exigido para esta categoría: ${cat.festejosRequeridos} festejos.`;
+        }
+
+        function startOfDay(d) { return new Date(d.getFullYear(), d.getMonth(), d.getDate()); }
+        function daysInMonth(year, monthIndex) { return new Date(year, monthIndex + 1, 0).getDate(); }
+        function addNaturalMonths(startDate, monthsToAdd) {
+            const source = startOfDay(startDate);
+            const originalDay = source.getDate();
+            const result = new Date(source.getFullYear(), source.getMonth(), 1);
+            result.setMonth(result.getMonth() + monthsToAdd);
+            result.setDate(Math.min(originalDay, daysInMonth(result.getFullYear(), result.getMonth())));
+            return result;
+        }
+        function completeMonthsBetween(startDate, endDate) {
+            if (endDate < startDate) return -completeMonthsBetween(endDate, startDate);
+            let months = (endDate.getFullYear() - startDate.getFullYear()) * 12 + (endDate.getMonth() - startDate.getMonth());
+            if (addNaturalMonths(startDate, months) > endDate) months--;
+            return Math.max(0, months);
+        }
+        function addYearsAndMonths(baseDate, years, months = 0) {
+            const result = new Date(baseDate);
+            const originalDay = result.getDate();
+            result.setDate(1);
+            result.setFullYear(result.getFullYear() + years);
+            result.setMonth(result.getMonth() + months);
+            result.setDate(Math.min(originalDay, daysInMonth(result.getFullYear(), result.getMonth())));
+            return result;
+        }
+
+        function computePensionPercent(totalMonths, targetYear) {
+            const req100Months = targetYear >= 2027 ? 444 : 438;
+            if (totalMonths >= req100Months) return 100;
+            if (totalMonths < 180) return 0;
+            let percent = 50;
+            const extraMonths = totalMonths - 180;
+            if (targetYear >= 2027) {
+                percent += Math.min(extraMonths, 248) * 0.19;
+                if (extraMonths > 248) percent += (extraMonths - 248) * 0.18;
+            } else {
+                percent += Math.min(extraMonths, 49) * 0.21;
+                if (extraMonths > 49) percent += (extraMonths - 49) * 0.19;
+            }
+            return Math.min(100, Number(percent.toFixed(4)));
+        }
+
+        function primeraEdadOrdinaria(birthDate, calcDate, initialRealMonths, continueWorking) {
+                // Primer día, desde hoy, en que ya se cumple la edad ordinaria con lo
+                // cotizado hasta ese día (salta de un mes cotizado al siguiente). Sirve
+                // aunque la edad salte de 67 a 65 al llegar a 38 años y 6 meses.
+                const limite = addYearsAndMonths(birthDate, 75, 0);
+                let d = new Date(calcDate);
+                while (d <= limite) {
+                    const rm = (continueWorking ? realMonthsAt(calcDate, d, initialRealMonths) : initialRealMonths);
+                    const o = ordinaryAgeDate(birthDate, d.getFullYear(), rm);
+                    if (d >= o) return +d === +calcDate ? o : d;
+                    let sig = new Date(d); sig.setDate(sig.getDate() + 1); // día a día
+                    const enero = new Date(d.getFullYear() + 1, 0, 1);
+                    if (enero < sig) sig = enero;
+                    if (o < sig) return startOfDay(o);
+                    d = sig;
+                }
+                return ordinaryAgeDate(birthDate, limite.getFullYear(), initialRealMonths);
+            }
+
+        function ordinaryAgeDate(birthDate, evalYear, realMonths) {
+            const req38y6m = evalYear >= 2027 ? 462 : 459; // DT 7ª LGSS: 38a3m (459) en 2025-2026, 38a6m (462) desde 2027
+            if (realMonths >= req38y6m) {
+                return addYearsAndMonths(birthDate, 65, 0);
+            }
+            if (evalYear >= 2027) return addYearsAndMonths(birthDate, 67, 0);
+            const escala = {
+                2026: [66, 10], 2025: [66, 8], 2024: [66, 6], 2023: [66, 4]
+            };
+            const [y, m] = escala[evalYear] || [66, 10];
+            return addYearsAndMonths(birthDate, y, m);
+        }
+
+        function getRealMonths() {
+            const y = parseInt(document.getElementById('realYears').value) || 0;
+            const m = parseInt(document.getElementById('realMonthsInput').value) || 0;
+            return y * 12 + m; // solo meses completos: los días sueltos no se redondean hacia arriba
+        }
+
+        // Meses cotizados en una fecha futura, proyectados al día exacto desde
+        // lo cotizado hoy (años, meses y días).
+        function realMonthsAt(calcDate, evalDate, initialRealMonths) {
+            const y = parseInt(document.getElementById('realYears').value) || 0;
+            const m = parseInt(document.getElementById('realMonthsInput').value) || 0;
+            const d = parseInt(document.getElementById('realDays').value) || 0;
+            const start = addNaturalMonths(startOfDay(calcDate), -(y * 12 + m));
+            start.setDate(start.getDate() - d);
+            return Math.max(initialRealMonths, completeMonthsBetween(start, evalDate));
+        }
+
+        function showEmptyState(title, text) {
+            const tEl = document.getElementById('emptyPromptTitle');
+            const pEl = document.getElementById('emptyPromptText');
+            if (tEl && pEl) {
+                if (tEl.dataset.def === undefined) { tEl.dataset.def = tEl.textContent.trim(); pEl.dataset.def = pEl.textContent.trim(); }
+                tEl.textContent = title || tEl.dataset.def;
+                pEl.textContent = text || pEl.dataset.def;
+            }
+            document.getElementById('emptyPrompt').classList.remove('hidden');
+            document.getElementById('resultsWrapper').classList.add('hidden');
+            document.getElementById('pdfButtonMobile').classList.add('hidden');
+            document.getElementById('pdfButtonMobile').classList.remove('flex');
+            const statusBoxVacio = document.getElementById('calculoStatusBox');
+            statusBoxVacio.className = 'w-full flex items-center justify-center gap-2 bg-slate-100 text-slate-600 text-base font-bold py-3 rounded-xl border-2 border-dashed border-slate-300 transition-all no-print';
+            statusBoxVacio.querySelector('i').className = 'fa-solid fa-circle-notch';
+            document.getElementById('calculoStatusText').innerText = 'Rellena todos los datos para ver tu resultado';
+            document.getElementById('resumenMovil').classList.add('hidden');
+            if (title && title.startsWith('Revisa')) {
+                statusBoxVacio.className = 'w-full flex items-center justify-center gap-2 bg-amber-50 text-amber-900 text-base font-bold py-3 px-3 rounded-xl border-2 border-amber-300 transition-all';
+                statusBoxVacio.querySelector('i').className = 'fa-solid fa-circle-exclamation';
+                document.getElementById('calculoStatusText').innerText = text;
+            }
+        }
+
+        // Resumen que se ve en el móvil bajo las casillas. No calcula nada: repite la
+        // fecha y la edad que ya salen en «Jubilación MÁS TEMPRANA Posible».
+        function pintarResumen(fecha, edad, hoy, llegaA15, sinRebaja, coletilla) {
+            const MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+            const caja = document.getElementById('resumenMovil');
+            const poner = (id, t) => { const e = document.getElementById(id); e.innerText = t; e.classList.toggle('hidden', !t); };
+            const partes = [[edad.years, 'año', 'años'], [edad.months, 'mes', 'meses'], [edad.days, 'día', 'días']]
+                .filter(p => p[0] > 0).map(p => p[0] + ' ' + (p[0] === 1 ? p[1] : p[2]));
+            const conEdad = 'con ' + (partes.length > 1 ? partes.slice(0, -1).join(', ') + ' y ' + partes[partes.length - 1] : partes[0]);
+            if (!llegaA15) {
+                poner('resumenIntro', 'Con estos datos no llegas a los 15 años cotizados que hacen falta para cobrar la pensión.');
+                poner('resumenFecha', '');
+                poner('resumenEdad', '');
+            } else if (sinRebaja) {
+                poner('resumenIntro', sinRebaja + (fecha <= hoy ? ' Por tu edad,' : ' Te jubilas el'));
+                poner('resumenFecha', fecha <= hoy ? 'ya puedes jubilarte' : fecha.getDate() + ' de ' + MESES[fecha.getMonth()] + ' de ' + fecha.getFullYear());
+                poner('resumenEdad', conEdad + (coletilla || ''));
+            } else if (fecha <= hoy) {
+                poner('resumenIntro', 'Como profesional taurino,');
+                poner('resumenFecha', 'ya puedes jubilarte');
+                poner('resumenEdad', conEdad + (coletilla || ''));
+            } else {
+                poner('resumenIntro', 'Como profesional taurino, puedes jubilarte desde el');
+                poner('resumenFecha', fecha.getDate() + ' de ' + MESES[fecha.getMonth()] + ' de ' + fecha.getFullYear());
+                poner('resumenEdad', conEdad + (coletilla || ''));
+            }
+            caja.className = 'md:hidden w-full rounded-xl border-2 py-3 px-2 text-center ' + (llegaA15 && !sinRebaja ? 'bg-emerald-50 border-emerald-300' : 'bg-amber-50 border-amber-300');
+            document.getElementById('resumenFecha').style.color = sinRebaja ? '#78350f' : '';
+            // En el móvil, el resumen ocupa el sitio de «Datos completos».
+            document.getElementById('calculoStatusBox').classList.remove('flex');
+            document.getElementById('calculoStatusBox').classList.add('hidden', 'md:flex');
+        }
+
+        function verResultado() {
+            const suave = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            document.getElementById('resultsWrapper').scrollIntoView({ behavior: suave ? 'smooth' : 'auto', block: 'start' });
+        }
+
+        function formatDate(d) {
+            if (!d || isNaN(d.getTime())) return "--/--/----";
+            const day = String(d.getDate()).padStart(2, '0');
+            const month = String(d.getMonth() + 1).padStart(2, '0');
+            return `${day}/${month}/${d.getFullYear()}`;
+        }
+
+        // Avisos por datos imposibles: se comprueban antes de calcular.
+        function datosImposibles(birthDate, calcDate, mesesReales) {
+            if (isNaN(birthDate.getTime())) return 'La fecha de nacimiento no es válida. Revísala.';
+            const mesesEdad = completeMonthsBetween(birthDate, calcDate);
+            if (mesesEdad < 16 * 12) return 'Con esa fecha de nacimiento tendrías menos de 16 años. Revisa la fecha de nacimiento.';
+            if (mesesReales > mesesEdad - 14 * 12 + 1) return 'Has indicado más tiempo cotizado del que cabe en tu vida con esa fecha de nacimiento. Revisa las dos cosas.';
+            return null;
+        }
+
+        // Formato español: coma decimal y «X años y Y meses».
+        function fmtDec(x, d) { return Number(x).toFixed(d === undefined ? 2 : d).replace('.', ','); }
+        function fmtPct(x) { return fmtDec(x, 2) + '%'; }
+        function fmtAnios(meses) {
+            const t = Math.round(meses);
+            if (t <= 0) return '0 años';
+            const a = Math.floor(t / 12), m = t % 12;
+            const pa = a === 1 ? '1 año' : a + ' años';
+            const pm = m === 1 ? '1 mes' : m + ' meses';
+            return a === 0 ? pm : (m === 0 ? pa : pa + ' y ' + pm);
+        }
+
+        // Años que se anticipa la jubilación: un año empezado cuenta como año entero,
+        // que es como lo contó el INSS en el caso de la STS 145/2023 (5 años y 7 meses = 6 años).
+        function aniosAnticipados(desde, hasta) {
+            if (desde >= hasta) return 0;
+            const n = Math.floor(completeMonthsBetween(desde, hasta) / 12);
+            return addYearsAndMonths(desde, n, 0) < hasta ? n + 1 : n;
+        }
+
+        // El 8 % por año se aplica sobre el porcentaje de la pensión (se multiplica, no se restan
+        // puntos): arts. 11.1 y 18.2 RD 2621/1986 y caso de la STS 145/2023.
+        function aplicarRecorte(porcentaje, anios) {
+            return Math.max(0, Number((porcentaje * (100 - 8 * anios) / 100).toFixed(2)));
+        }
+
+        // Explicación de cuánto falta y cuántos años cuentan.
+        function textoRecorte(desde, hasta, anios) {
+            const meses = completeMonthsBetween(desde, hasta);
+            const pa = anios === 1 ? '1 año' : anios + ' años';
+            const enteros = meses % 12 === 0 && addYearsAndMonths(desde, meses / 12, 0) >= hasta;
+            const falta = (enteros ? anios === 1 : meses === 1 || meses === 12) ? 'Te falta ' : 'Te faltan ';
+            return 'Recorte del 8 % por cada año que falta para tu edad ordinaria. ' + (enteros
+                ? falta + pa + ': un ' + 8 * anios + ' % menos.'
+                : falta + (meses === 0 ? 'unos días' : (addNaturalMonths(desde, meses) < hasta ? 'algo más de ' : '') + fmtAnios(meses)) +
+                  ', y como un año empezado cuenta entero, ' + (anios === 1 ? 'es ' : 'son ') + pa + ': un ' + 8 * anios + ' % menos.');
+        }
+
+        function calculate() {
+            const birthDateVal = document.getElementById('birthDate').value;
+            const initialRealMonths = getRealMonths();
+            const festejos = parseInt(document.getElementById('festejos').value) || 0;
+            const categoriaKey = document.getElementById('categoria').value;
+            const cat = CATEGORIAS[categoriaKey];
+
+            if (!birthDateVal || initialRealMonths <= 0) {
+                showEmptyState();
+                return;
+            }
+
+            const birthDate = new Date(birthDateVal + 'T00:00:00');
+            const calcDate = startOfDay(new Date());
+            const avisoDatos = datosImposibles(birthDate, calcDate, initialRealMonths);
+            if (avisoDatos) {
+                showEmptyState('Revisa los datos introducidos', avisoDatos);
+                return;
+            }
+            const continueWorking = document.getElementById('continueWorking').checked;
+            const meetsFestejos = festejos >= cat.festejosRequeridos;
+
+            document.getElementById('emptyPrompt').classList.add('hidden');
+            document.getElementById('resultsWrapper').classList.remove('hidden');
+            document.getElementById('pdfButtonMobile').classList.remove('hidden');
+            document.getElementById('pdfButtonMobile').classList.add('flex');
+            const statusBoxLleno = document.getElementById('calculoStatusBox');
+            statusBoxLleno.className = 'w-full flex items-center justify-center gap-2 bg-emerald-50 text-emerald-700 text-base font-bold py-3 rounded-xl border-2 border-emerald-300 transition-all no-print';
+            statusBoxLleno.querySelector('i').className = 'fa-solid fa-circle-check';
+            document.getElementById('calculoStatusText').innerText = 'Datos completos';
+            document.getElementById('festejosNotice').classList.toggle('hidden', meetsFestejos);
+            document.getElementById('escenario1Card').classList.toggle('hidden', !meetsFestejos);
+
+            // Si se sigue cotizando y aún no se llega a los 15 años (art. 205.1.b LGSS), la fecha
+            // es el día en que se alcanzan.
+            function conQuince(fecha) {
+                if (!continueWorking) return fecha;
+                const limite = addYearsAndMonths(birthDate, 75, 0);
+                const d = new Date(fecha);
+                while (d <= limite && realMonthsAt(calcDate, d, initialRealMonths) < 180) d.setDate(d.getDate() + 1);
+                return d <= limite ? d : fecha;
+            }
+
+            // ESCENARIO 2: edad ordinaria, sin penalización, también para los mozos: 65 años o la
+            // edad ordinaria exigida en cada momento.
+            const ordDate = primeraEdadOrdinaria(birthDate, calcDate, initialRealMonths, continueWorking);
+            const escenario2Date = conQuince(ordDate < calcDate ? calcDate : ordDate);
+            document.getElementById('escenario2Title').innerText = categoriaKey === 'mozo' ? 'Tu edad ordinaria (sin penalización)' : 'Jubilación ordinaria general';
+            document.getElementById('escenario2Description').innerText = 'Edad ordinaria general (65-67 según tu cotización) — sin penalización, aplicable aunque no cumplas el mínimo de festejos.';
+            const realMonthsAt2 = (continueWorking ? realMonthsAt(calcDate, escenario2Date, initialRealMonths) : initialRealMonths);
+            const meetsCarencia2 = realMonthsAt2 >= 180;
+            const percent2 = meetsCarencia2 ? computePensionPercent(realMonthsAt2, escenario2Date.getFullYear()) : 0;
+            document.getElementById('escenario2DateOut').innerText = formatDate(escenario2Date);
+            document.getElementById('escenario2PercentOut').innerText = fmtPct(percent2);
+
+            if (!meetsFestejos) {
+                document.getElementById('carenciaNotice').classList.toggle('hidden', meetsCarencia2);
+                pintarResumen(escenario2Date, (f => { const m = completeMonthsBetween(birthDate, f); return { years: Math.floor(m / 12), months: m % 12, days: 0 }; })(escenario2Date), calcDate, meetsCarencia2, 'Sin los festejos que pide tu categoría no hay rebaja de edad.');
+                return;
+            }
+
+            // ESCENARIO 1: edad reducida de la categoría (con penalización solo si es mozo anticipando).
+            const edadEscenario1 = categoriaKey === 'mozo' ? cat.edadAnticipada : cat.edadMinima;
+            let escenario1Date = addYearsAndMonths(birthDate, edadEscenario1, 0);
+            if (escenario1Date < calcDate) escenario1Date = calcDate;
+            escenario1Date = conQuince(escenario1Date);
+            const realMonthsAt1 = (continueWorking ? realMonthsAt(calcDate, escenario1Date, initialRealMonths) : initialRealMonths);
+            const meetsCarencia1 = realMonthsAt1 >= 180;
+
+            document.getElementById('carenciaNotice').classList.toggle('hidden', meetsCarencia1);
+
+            const basePercent1 = meetsCarencia1 ? computePensionPercent(realMonthsAt1, escenario1Date.getFullYear()) : 0;
+            let aniosPenalizados = 0, ordinariaAlRetirarte = null;
+            if (categoriaKey === 'mozo') {
+                // Años que faltan para la edad ordinaria el día en que se jubila, igual que en
+                // artistas (misma norma): el año empezado cuenta entero. 0 si ya la ha cumplido.
+                ordinariaAlRetirarte = ordinaryAgeDate(birthDate, escenario1Date.getFullYear(), realMonthsAt1);
+                aniosPenalizados = aniosAnticipados(escenario1Date, ordinariaAlRetirarte);
+            }
+            const finalPercent1 = meetsCarencia1 ? aplicarRecorte(basePercent1, aniosPenalizados) : 0;
+
+            document.getElementById('escenario1Title').innerText = categoriaKey === 'mozo'
+                ? '60 años (máxima anticipación)'
+                : `${edadEscenario1} años (tu categoría)`;
+            document.getElementById('escenario1DateOut').innerText = formatDate(escenario1Date);
+            document.getElementById('escenario1BasePercentOut').innerText = fmtPct(basePercent1);
+            document.getElementById('escenario1PercentOut').innerText = fmtPct(finalPercent1);
+            document.getElementById('escenario1Description').innerText = categoriaKey === 'mozo'
+                ? (aniosPenalizados === 0 ? 'Ya tienes tu edad ordinaria: no hay recorte.' : textoRecorte(escenario1Date, ordinariaAlRetirarte, aniosPenalizados))
+                : 'Edad fija de tu categoría, sin ninguna penalización.';
+            pintarResumen(escenario1Date, (f => { const m = completeMonthsBetween(birthDate, f); return { years: Math.floor(m / 12), months: m % 12, days: 0 }; })(escenario1Date), calcDate, meetsCarencia1, '',
+                aniosPenalizados > 0 ? ', con recorte en la pensión. Sin recorte, desde el ' + formatDate(escenario2Date) + '.' : '');
+        }
+
+        function debounce(fn, wait) {
+            let timeoutId;
+            return function debounced(...args) {
+                clearTimeout(timeoutId);
+                timeoutId = setTimeout(() => fn.apply(this, args), wait);
+            };
+        }
+        const debouncedCalculate = debounce(calculate, 250);
+        document.querySelectorAll('#calcForm input, #calcForm select').forEach(input => {
+            input.addEventListener('input', debouncedCalculate);
+            input.addEventListener('change', calculate);
+        });
+
+        updateFestejosHint();
+
+        function openPdfModal() {
+            const birthDateVal = document.getElementById('birthDate').value;
+            const resultadosVisibles = !document.getElementById('resultsWrapper').classList.contains('hidden');
+            if (!birthDateVal || !resultadosVisibles) {
+                alert("Completa primero todos los datos y espera a que aparezca el resultado antes de generar el informe.");
+                return;
+            }
+            const modal = document.getElementById('pdfModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closePdfModal() {
+            const modal = document.getElementById('pdfModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        // Datos de la primera hoja del informe PDF (lo monta /informe-pdf.js con lo que ya se ve en pantalla).
+        window.INFORME = {
+            titulo: 'Informe de jubilación de profesionales taurinos',
+            subtitulo: 'Art. 18 del RD 2621/1986',
+            de: 'de profesionales taurinos',
+            datos: function () {
+                const v = id => document.getElementById(id).value;
+                const mesesTexto = m => fmtAnios(m);
+                return [
+                    ['Titular', v('pdfNameInput').trim(), v('pdfNameInput').trim().length > 24],
+                    ['Apoderado o empresa', v('pdfServiceInput').trim(), v('pdfServiceInput').trim().length > 24],
+                    ['Fecha de nacimiento', formatDate(new Date(v('birthDate') + 'T00:00:00')), true],
+                    ['Cotizado hasta hoy', fmtAnios(getRealMonths()), true],
+                    ['Categoría', document.getElementById('categoria').selectedOptions[0].text, true],
+                    ['Festejos acreditados', String(parseInt(v('festejos')) || 0), true],
+                    ['Hasta jubilarte', document.getElementById('continueWorking').checked ? 'sigues cotizando' : 'no se cuenta cotización futura', true]
+                ];
+            }
+        };
+
+        function triggerPdfPrint() {
+            montarInforme();
+            closePdfModal();
+            setTimeout(() => window.print(), 200);
+        }
+
+        function escapeHtml(value) {
+            return String(value).replace(/[&<>'"]/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[ch]));
+        }
+
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('/sw.js').catch(() => {});
+            });
+        }
+    </script>
+</body>
+</html>

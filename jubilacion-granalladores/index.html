@@ -1,0 +1,959 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+    <link rel="icon" href="/favicon.ico" sizes="32x32">
+    <link rel="icon" href="/favicon-16x16.png" sizes="16x16" type="image/png">
+    <link rel="icon" href="/favicon-32x32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#0f172a">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#0f172a">
+    <title>Jubilación de Granalladores - Calculadora Gratuita</title>
+    <meta name="description" content="¿Cuándo te jubilas como granallador? Pon cuándo naciste y tus años cotizados y te sale el día. Gratis.">
+    <link rel="canonical" href="https://calculatujubilacion.es/jubilacion-granalladores/">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:url" content="https://calculatujubilacion.es/jubilacion-granalladores/">
+    <meta property="og:site_name" content="calculatujubilacion.es">
+    <meta property="og:title" content="Jubilación de Granalladores - Calculadora Gratuita">
+    <meta property="og:description" content="¿Cuándo te jubilas como granallador? Pon cuándo naciste y tus años cotizados y te sale el día. Gratis.">
+    <meta property="og:image" content="https://calculatujubilacion.es/og-industria-metal-mantenimiento.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Jubilación de los Granalladores: edad y pensión">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Jubilación de Granalladores - Calculadora Gratuita">
+    <meta name="twitter:description" content="¿Cuándo te jubilas como granallador? Pon cuándo naciste y tus años cotizados y te sale el día. Gratis.">
+    <meta name="twitter:image" content="https://calculatujubilacion.es/og-industria-metal-mantenimiento.png">
+    <link rel="stylesheet" href="/style.css?v=7ef143a3">
+    <link rel="stylesheet" href="/calc-arriba.css?v=cf9b2968">
+    <style> body { font-family: system-ui, -apple-system, sans-serif; background-color: #f8fafc; } </style>
+    <style>
+        details[open] summary .plus { transform: rotate(180deg); }
+        .plus { transition: transform 0.15s ease; }
+    </style>
+    <style>
+        :root {
+            --waline-theme-color: #2563eb !important;
+            --waline-active-color: #1d4ed8 !important;
+            --waline-border-color: #e5e7eb !important;
+            --waline-font-size: 18px !important;
+        }
+        .wl-power,
+        .wl-subscribe,
+        .wl-card-meta .wl-subscribe,
+        .wl-meta-head .wl-subscribe,
+        .wl-card-meta .wl-user-agent,
+        .wl-addr,
+        .wl-browser,
+        .wl-os,
+        .wl-editor-meta,
+        .wl-count,
+        .wl-rss,
+        a.wl-action[href*="markdown"],
+        .wl-action[title="Markdown Guide"],
+        .wl-user,
+        .wl-card-item > .wl-user,
+        img.wl-user-avatar,
+        .wl-action[title*="RSS"],
+        .wl-meta-item a[title*="RSS"],
+        a[href*="/api/comment/rss"] {
+            display: none !important;
+        }
+        /* Comentarios: letra igual que el resto de la página y aviso de carga visible */
+        .wl-panel, .wl-panel input, .wl-panel textarea, .wl-cards, .wl-sort, .wl-meta-head { font-family: inherit !important; }
+        .wl-header label, .wl-header input, .wl-editor, .wl-input, .wl-content, .wl-content p, .wl-nick { font-size: 18px !important; }
+        .wl-content { line-height: 1.6 !important; }
+        .wl-time, .wl-sort li, .wl-meta-head, .wl-text-number { font-size: 16px !important; }
+        .wl-loading svg { width: 56px !important; height: 56px !important; color: #f5262e !important; }
+        .wl-loading::after { content: "Cargando comentarios…"; display: block; margin-top: .5rem; font-size: 18px; font-weight: 600; color: #dc2626; }
+        .cj-cargando { display: flex; flex-direction: column; align-items: center; gap: .75rem; padding: 2rem 1rem; border: 2px dashed #f5262e; border-radius: 12px; background: #fef2f2; color: #b91c1c; font-size: 18px; font-weight: 600; text-align: center; }
+        .cj-cargando .cj-rueda { width: 48px; height: 48px; border: 6px solid #fecaca; border-top-color: #f5262e; border-radius: 50%; animation: cj-gira 0.9s linear infinite; }
+        @keyframes cj-gira { to { transform: rotate(360deg); } }
+        .wl-panel {
+            border-radius: 12px !important;
+            border: 1px solid #e5e7eb !important;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05) !important;
+        }
+        .wl-btn.primary {
+            border-radius: 8px !important;
+            font-weight: 600 !important;
+            padding: 0.5rem 1.5rem !important;
+        }
+    </style>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "image": "https://calculatujubilacion.es/og-industria-metal-mantenimiento.png",
+  "headline": "Jubilación de los Granalladores",
+  "description": "¿Cuándo te jubilas como granallador? Pon cuándo naciste y tus años cotizados y te sale el día. Gratis.",
+  "inLanguage": "es-ES",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://calculatujubilacion.es/jubilacion-granalladores/"
+  },
+  "datePublished": "2026-12-06T00:00:00+01:00",
+  "dateModified": "2026-12-23T00:00:00+01:00",
+  "author": {
+    "@type": "Organization",
+    "name": "calculatujubilacion.es",
+    "url": "https://calculatujubilacion.es/sobre-el-proyecto.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "calculatujubilacion.es",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://calculatujubilacion.es/logo-calculatujubilacion.png"
+    }
+  }
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Inicio",
+      "item": "https://calculatujubilacion.es/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Industria, Metal y Mantenimiento",
+      "item": "https://calculatujubilacion.es/categoria-industria-metal-mantenimiento.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Granalladores",
+      "item": "https://calculatujubilacion.es/jubilacion-granalladores/"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Cómo cotizan los pluses de penosidad y toxicidad del granallado para la pensión?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Como salario: entran en tu base y suben tu pensión (art. 147.1). Lo que no cuenta para la jubilación son las horas extra (art. 147.2.e)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo afectan a mi jubilación los parones entre contratos de astillero?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Si cobras el paro contributivo, siguen cotizando (art. 273.1). Sin alta ni prestación no suman años, y para la base reguladora se rellenan con la base mínima los 60 primeros meses, del 61 al 84 con el 80 % y con la mitad el resto (art. 209.1.b)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué pasa con mis cotizaciones si soy fijo-discontinuo en chorreado y pintura industrial?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cada día de alta con ese contrato cuenta como día y medio para completar los años y para el porcentaje de la pensión, sin pasar de los días del año (arts. 247.2 y 248.3)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cotiza igual chorrear con manguera que manejar una granalladora automática?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. No cuenta la máquina, sino tu sueldo y tu grupo de cotización, que va con la categoría profesional de tu contrato (Real Decreto 2064/1995, art. 26)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo se rellenan las lagunas cuando acaba una parada de refinería?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Solo para la base reguladora, no para sumar años. Los 60 primeros meses sin cotizar van con la base mínima, los 24 siguientes con el 80 % de ella y los demás con la mitad (art. 209.1.b y disposición transitoria 41.ª). Como autónomo no se rellenan (art. 318.d)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Si paso de una empresa de chorreado a una de calderería, ¿mantengo mi grupo de cotización?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No necesariamente. El grupo lo marca la categoría que te reconozca la nueva empresa (Real Decreto 2064/1995, art. 26). Si es más bajo, tu base mínima baja; los años de las dos empresas se suman."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cuenta para la jubilación el tiempo de baja por un accidente con la manguera?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. Durante la baja sigue la obligación de cotizar (art. 144.4), así que esos meses cuentan como cotizados."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Tienen los granalladores coeficiente reductor por el polvo y el ruido?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. No hay ninguno aprobado. Tendrían que pedirlo juntas las organizaciones sindicales y empresariales más representativas, y para los autónomos también sus asociaciones (art. 206.2), por el procedimiento del Real Decreto 402/2025 (cómo es)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo me jubilo antes si ya no aguanto el empuje de la boquilla?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Con la anticipada voluntaria (35 años cotizados, hasta 2 años antes, con recorte; art. 208). Si lo que tienes es una lesión que te impide las tareas fundamentales del oficio, la vía es la incapacidad permanente total (art. 194 y disposición transitoria 26.ª)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo pedir la anticipada involuntaria si la empresa pierde la contrata de pintura?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Solo si te despide por una vía de la lista legal, como el despido objetivo o el colectivo, con 33 años cotizados, 6 meses como demandante de empleo y la indemnización cobrada o reclamada con una demanda (art. 207.1). Que se acabe un contrato temporal no vale."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cuánto penaliza retirarse antes de la edad ordinaria?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Depende de los meses que adelantes y de lo cotizado. En la voluntaria, adelantando 24 meses, el recorte va del 21 % con menos de 38 años y 6 meses cotizados al 13 % con 44 años y 6 meses o más (art. 208.2)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué requisitos tiene la anticipada voluntaria de un chorreador?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "35 años cotizados, como mucho 2 años antes de tu edad, y que la pensión que te quede supere la mínima que tendrías a los 65 (art. 208.1). La mili cuenta hasta un año para llegar a los 35 (art. 208.1.b)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Chorrear en espacios confinados cuenta como actividad penosa para adelantar el retiro?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hoy no. La penosidad solo adelanta la edad si se aprueba un coeficiente para el oficio, y ese coeficiente nunca podría dejar la edad por debajo de 52 años (art. 206.6)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Si me detectan problemas pulmonares por el polvo de granalla, ¿puedo pasar a la incapacidad?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Si te impiden trabajar, sí. La silicosis por chorro de arena y esmeril está en el cuadro (4A0108), y como enfermedad profesional no se piden años cotizados (art. 195.1). La granalla de acero no lleva sílice: la silicosis exige haber respirado sílice libre, por ejemplo al chorrear con arena o sobre hormigón."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué diferencia hay entre la incapacidad permanente total y la jubilación?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La total te paga por no poder hacer tu oficio y te deja trabajar en otro (arts. 194 y 198.1). Si viene de enfermedad común, no se reconoce si ya tienes tu edad de jubilación y reúnes sus requisitos (art. 195.1). La jubilación llega con la edad y los años cotizados. Al cumplir 67 años, la pensión de incapacidad pasa a llamarse de jubilación sin cambiar su importe (art. 200.4)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué pasa si el reconocimiento médico me declara no apto para la escafandra?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No apto no es incapacitado. La empresa puede cambiarte de puesto o despedirte por ineptitud sobrevenida (art. 52.a del Estatuto de los Trabajadores), que es un despido objetivo y abre la anticipada involuntaria si cumples los demás requisitos (art. 207.1.d). La incapacidad la decide el INSS (art. 200.1)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Me pueden dar la incapacidad con el manguito rotador destrozado?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, si te impide las tareas fundamentales del oficio (art. 194 y disposición transitoria 26.ª). La tendinitis del manguito por trabajar con el brazo levantado está en el cuadro (2D0101), así que puede reconocerse como enfermedad profesional."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo afecta a mi pensión una baja larga por sordera profesional?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cotizas durante la baja (art. 144.4), pero no en la prórroga que puede seguir a los 545 días (art. 174.2). La sordera por ruido es irreversible (Real Decreto 1299/2006, grupo 2, agente A): lo que se valora es si te impide trabajar, y como enfermedad profesional la incapacidad no pide años cotizados (art. 195.1)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Tengo artrosis de columna por las posturas, ¿me dan la incapacidad o es enfermedad común?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Normalmente, enfermedad común: la artrosis no está en el cuadro. Solo cuenta como accidente de trabajo si pruebas que el trabajo fue su única causa (art. 156.2.e). Si es común, la incapacidad pide años cotizados según tu edad (art. 195)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo cobrar la jubilación y trabajar a tiempo parcial en el metal?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, con la jubilación flexible: contrato a tiempo parcial en una empresa privada y pensión reducida según tu jornada (art. 213.1). En el sector público no se puede (art. 213.2). Con la flexible, la jornada va del 33 % al 80 % y, si esperas al menos seis meses desde que te jubilas para volver con contrato, cobras más: te añaden un 25 % de la pensión con jornadas del 55 % al 80 %, o un 15 % si son más cortas."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Es compatible la jubilación activa con trabajar de inspector de calidad del granallado?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, si retrasaste la jubilación al menos un año desde tu edad ordinaria (art. 214.1). Cobras del 45 % al 100 % de la pensión según los años de retraso (art. 214.2)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo acceder a la jubilación parcial en una empresa de tratamiento de superficies?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, si trabajas a jornada completa y la empresa acepta contratar a un relevista, fijo y a jornada completa, para cubrirte: hasta 3 años antes, con 33 años cotizados y 6 de antigüedad en la empresa (art. 215.2; requisitos)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Con la incapacidad total para chorrear, ¿puedo trabajar pintando a pistola?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Solo si sus funciones no coinciden con las que te impidieron chorrear (art. 198.1). Si la pintura a pistola te exige el mismo esfuerzo con los brazos o la misma exposición, no es compatible."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo funciona la jubilación flexible si, ya jubilado, sale una reparación puntual de un barco?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Te contratan a tiempo parcial y dejas de cobrar la parte de pensión que corresponde a tu jornada mientras dura el contrato (art. 213.1). Al acabar, vuelves a cobrar la pensión entera."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo cobrar la pensión completa dando formación en seguridad a chorreadores?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, por tu cuenta y sin pasar del salario mínimo en el año (art. 213.4). Contratado por una academia privada a tiempo parcial, con la jubilación flexible (art. 213.1)."
+      }
+    }
+  ]
+}
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <header class="bg-slate-900 text-white relative border-b-4 border-zinc-600">
+<button id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="menuPanel" class="absolute top-2 right-2 z-30 w-11 h-11 flex items-center justify-center rounded-lg hover:bg-slate-800 transition-colors">
+    <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+</button>
+
+<div id="menuOverlay" class="hidden fixed inset-0 bg-black/40 z-40"></div>
+<div id="menuPanel" class="hidden fixed top-0 left-0 w-full sm:w-96 h-screen bg-white text-slate-800 shadow-2xl z-50 overflow-y-auto">
+    <div class="bg-slate-900 py-4 px-4 relative flex justify-center">
+        <button id="menuCloseBtn" aria-label="Cerrar menú" class="absolute top-3 right-3 w-8 h-8 flex items-center justify-center rounded-lg hover:bg-slate-800 text-slate-300">
+            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+        <a href="/" aria-label="Ir a la página de inicio de calculatujubilacion.es">
+            <img loading="lazy" src="/logo-menu.webp" alt="calculatujubilacion.es" width="260" height="195" style="width:260px;height:auto;">
+        </a>
+    </div>
+    <div class="p-6 pt-5">
+        <div class="relative mb-6">
+            <input type="text" id="menuSearch" placeholder="Busca tu profesión (calculadora)…" autocomplete="off" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-base focus:ring-2 focus:ring-blue-500 outline-none">
+            <ul id="menuSearchResults" class="hidden absolute z-10 w-full mt-1 bg-white border border-slate-200 rounded-xl shadow-lg max-h-48 overflow-y-auto text-base"></ul>
+        </div>
+        <div id="menuResultLink" class="hidden mt-[-12px] mb-4"></div>
+
+        <nav class="space-y-1">
+            <a href="/" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-bold text-slate-900 border-b border-slate-100 mb-2 pb-4"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#f5262e" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em;margin-right:.3em"><path d="M15 4l-8 8 8 8"/></svg>Inicio (todas las profesiones)</a>
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Calcular</div>
+            <a href="/jubilacion-ordinaria/" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Calculadora general <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/profesiones-a-z.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Profesiones de la A a la Z <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/Vida+laboral+e+informes/Informes+sobre+tu+situacion+laboral/Informe+de+tu+vida+laboral" target="_blank" rel="noopener noreferrer" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Mira tus días cotizados (vida laboral) <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Entender tu jubilación</div>
+            <a href="/como-funciona.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Cómo funciona <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/preguntas-frecuentes.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Preguntas frecuentes <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/edades-de-jubilacion-por-colectivo.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Edades de jubilación por colectivo <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/normativa.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Normativa <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Lo de tu profesión</div>
+            <a href="/como-funciona-por-profesion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Cómo funciona, por profesión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/preguntas-frecuentes-por-profesion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Preguntas frecuentes, por profesión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/normativa-por-profesion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Normativa, por profesión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Después de calcular</div>
+            <a href="/como-tramitar-tu-jubilacion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Trámites para pedir la pensión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/computo-reciproco-militares-voluntarios.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Certificado de la mili, voluntarios y militares <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/mi-cuenta-atras/" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800"><span>Mi cuenta atrás<span id="menuCuentaAtrasInfo" class="block text-base font-normal text-slate-600"></span></span> <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">La web</div>
+            <a href="/sobre-el-proyecto.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Sobre el proyecto</a>
+            <a href="/contacto.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Contacto</a>
+            <a href="/privacidad.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Privacidad</a>
+            <a href="/aviso-legal.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Aviso legal</a>
+            <a href="https://buy.stripe.com/7sYdRa6twaA1aZiaDT8k800" target="_blank" rel="nofollow noopener noreferrer" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">☕ Apóyanos</a>
+        </nav>
+    </div>
+</div>
+
+<script src="/hub-profesiones.js?v=3b27c714" defer></script>
+<script src="/asistente-ia.js?v=473fc42f" defer></script>
+<script src="/cuenta-atras-menu.js?v=5" defer></script>
+<script>
+    (function () {
+        const menuBtn = document.getElementById('menuBtn');
+        const menuPanel = document.getElementById('menuPanel');
+        const menuOverlay = document.getElementById('menuOverlay');
+        const menuCloseBtn = document.getElementById('menuCloseBtn');
+        const menuSearchInput = document.getElementById('menuSearch');
+        const menuSearchResults = document.getElementById('menuSearchResults');
+        const menuResultLink = document.getElementById('menuResultLink');
+        const MENU_COLOR_HEX = {"green": "#16a34a", "orange": "#ea580c", "sky": "#0284c7", "red": "#dc2626", "pink": "#db2777", "violet": "#7c3aed", "slate": "#475569", "blue": "#2563eb", "cyan": "#0891b2", "zinc": "#52525b", "amber": "#d97706", "yellow": "#ca8a04", "lime": "#65a30d", "rose": "#e11d48", "indigo": "#4f46e5", "fuchsia": "#c026d3", "stone": "#57534e", "teal": "#0d9488", "purple": "#9333ea", "emerald": "#059669"};
+        const MENU_COTIZ_HEX = {"Autónomo": "#0284c7", "Empleado": "#ea580c", "Mixto": "#7c3aed"};
+            const MENU_BADGE_HEX = {"emerald": "#059669", "amber": "#f59e0b", "indigo": "#4338ca"};
+
+        function abrirMenu() {
+            menuPanel.classList.remove('hidden');
+            menuOverlay.classList.remove('hidden');
+            menuBtn.setAttribute('aria-expanded', 'true');
+        }
+        function cerrarMenu() {
+            menuPanel.classList.add('hidden');
+            menuOverlay.classList.add('hidden');
+            menuBtn.setAttribute('aria-expanded', 'false');
+        }
+        menuBtn.addEventListener('click', abrirMenu);
+        menuCloseBtn.addEventListener('click', cerrarMenu);
+        menuOverlay.addEventListener('click', cerrarMenu);
+
+        function normalizarTexto(s) {
+            return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+        }
+
+        function coincideBusquedaPalabras(texto, q) {
+            const palabrasTexto = normalizarTexto(texto).split(/\s+/).filter(Boolean);
+            const palabrasQuery = q.split(/\s+/).filter(Boolean);
+            return palabrasQuery.every(pq => palabrasTexto.some(pt => pt.startsWith(pq) || (pt.length >= 4 && pq.startsWith(pt) && pq.length - pt.length <= 3)));
+        }
+
+        if (menuSearchInput) {
+            menuSearchInput.addEventListener('input', () => {
+                const q = normalizarTexto(menuSearchInput.value.trim());
+                menuResultLink.classList.add('hidden');
+                if (q.length < 2) {
+                    menuSearchResults.classList.add('hidden');
+                    menuSearchResults.innerHTML = '';
+                    return;
+                }
+                const coincidencias = HUB_PROFESIONES.filter(p => coincideBusquedaPalabras(p.nombre + ' ' + (p.alias || ''), q)).slice(0, 8);
+                if (coincidencias.length === 0) {
+                    menuSearchResults.innerHTML = '<li class="px-4 py-3 text-slate-500">Sin resultados</li>';
+                    menuSearchResults.classList.remove('hidden');
+                    return;
+                }
+                menuSearchResults.innerHTML = coincidencias.map(p =>
+                    `<li class="px-4 py-3 hover:bg-slate-50 cursor-pointer border-b border-slate-100 last:border-0" data-slug="${p.slug}" data-propia="${p.propia}" data-nombre="${p.nombre}">${p.nombre}</li>`
+                ).join('');
+                menuSearchResults.classList.remove('hidden');
+            });
+
+            menuSearchResults.addEventListener('click', (e) => {
+                const li = e.target.closest('li[data-slug]');
+                if (!li) return;
+                const slug = li.dataset.slug;
+                const propia = li.dataset.propia === 'true';
+                const nombre = li.dataset.nombre;
+                const base = slug.startsWith('jubilacion-') ? slug : (propia ? slug : `jubilacion-${slug}`);
+
+                const p = HUB_PROFESIONES.find(x => x.slug === slug);
+                const hex = MENU_COLOR_HEX[(p && p.color) || 'slate'] || '#475569';
+                const badge = (p && p.cotizacion)
+                    ? `<span class="absolute top-3 right-3 text-[9px] font-bold uppercase tracking-wide text-white px-1.5 py-0.5 rounded-full" style="background-color:${MENU_COTIZ_HEX[p.cotizacion]}">${p.cotizacion}</span>`
+                    : (p && p.badge)
+                        ? `<span class="absolute top-3 right-3 text-[9px] font-bold uppercase tracking-wide text-white px-1.5 py-0.5 rounded-full" style="background-color:${MENU_BADGE_HEX[p.badgeColor] || '#475569'}">${p.badge}</span>`
+                        : '';
+                menuResultLink.innerHTML = `
+                    <a href="/${base}/" class="profession-card is-live block bg-white rounded-xl p-3 relative overflow-hidden hover:bg-slate-50" style="border:2px solid ${hex}">
+                        ${badge}
+                        <strong class="text-slate-900 text-sm block ${badge ? 'pr-16' : ''}">${nombre}</strong>
+                    </a>`;
+                menuResultLink.classList.remove('hidden');
+
+                menuSearchInput.value = nombre;
+                menuSearchResults.classList.add('hidden');
+            });
+
+            document.addEventListener('click', (e) => {
+                if (!e.target.closest('#menuSearch') && !e.target.closest('#menuSearchResults')) {
+                    menuSearchResults.classList.add('hidden');
+                }
+            });
+        }
+    })();
+</script>
+
+        <div class="max-w-5xl mx-auto px-6 py-7">
+            <a href="/" class="inline-block text-base md:text-lg font-semibold uppercase tracking-widest mb-3 no-underline"><span class="text-white">calculatujubilacion</span><span class="text-slate-400">.es</span></a>
+            <nav aria-label="Miga de pan" class="mb-3">
+                <ol class="flex items-center flex-wrap gap-1.5 text-base md:text-lg text-slate-300">
+                    <li><a href="/" class="hover:text-white transition-colors">Inicio</a></li>
+                    <li aria-hidden="true">›</li>
+                    <li><a href="/categoria-industria-metal-mantenimiento.html" class="hover:text-white transition-colors">Industria, Metal y Mantenimiento</a></li>
+                    <li aria-hidden="true">›</li>
+                    <li class="text-slate-300" aria-current="page">Granalladores</li>
+                </ol>
+            </nav>
+            <style>.logo-caja{width:130px!important}@media (min-width:768px){.logo-ancho{padding-right:240px!important}.logo-caja{width:220px!important;height:140px!important;top:auto!important;bottom:-8px!important;transform:none!important}}@media (min-width:768px){.logo-caja{right:14px!important}}</style>
+            <div class="md:relative md:pr-40 logo-ancho">
+                <div class="flex items-center justify-between gap-1 md:block">
+                    <h1 class="text-2xl md:text-4xl font-bold">Jubilación de los Granalladores</h1>
+                    <div class="logo-caja shrink-0 md:absolute md:top-1/2 md:-translate-y-1/2 md:right-0 flex items-center justify-center w-[95px] h-[95px] md:w-[140px] md:h-[140px] drop-shadow-md" aria-hidden="true"><img src="/jubilacion-granalladores/logo.svg" alt="" width="200" height="187" decoding="async" class="w-full h-full" style="object-fit:contain"></div>
+                </div>
+                <p class="mt-3 text-slate-300 max-w-3xl">Boquilla, escafandra y polvo: qué cotiza, qué pasa entre parada y parada y qué enfermedades del chorro reconoce la ley.</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-6 py-10" style="padding-bottom:0">
+        <section class="calc-arriba border-zinc-600">
+            <div class="calc-arriba__texto">
+                <img src="/calendario-jubilacion.webp" width="180" height="206" alt="">
+                <div>
+                    <h2>Calcula tu jubilación</h2>
+                    <p>Pon tu fecha de nacimiento y tiempo cotizado.</p>
+                </div>
+            </div>
+            <a href="/jubilacion-ordinaria/">
+                Ir a la calculadora
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg>
+            </a>
+        </section>
+
+
+        <section id="oficio" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Granallador: sin coeficiente reductor, tampoco en el astillero</h2>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Los <strong>granalladores</strong>, también llamados chorreadores, limpian y decapan acero, cascos de buque, tanques, depósitos u hormigón lanzando abrasivo a presión: <strong>granalla</strong> (bolitas o fragmentos de acero), corindón, microesfera de vidrio o escoria. Lo hacen con la boquilla en la mano, dentro de una cabina o a la intemperie, o vigilando granalladoras automáticas de turbina o de túnel, y dejan la superficie lista para pintar. Trabajan con traje grueso y <strong>escafandra</strong> (casco cerrado al que llega aire respirable por una manguera), en astilleros, calderería, fundiciones, refinerías u obras de puentes y depósitos.</p>
+            <div class="mt-5 mb-4 border-l-4 border-zinc-400 bg-zinc-50 p-4 text-lg text-slate-600 leading-7"><strong>El chorreado no tiene coeficiente reductor.</strong> Ninguna norma rebaja la edad del granallador. Tampoco cambia de régimen por trabajar en un astillero o en un varadero: el Régimen del Mar solo cubre a bordo a quien figura en el rol del buque (la lista oficial de su dotación) como técnico o tripulante (Ley 47/2015, art. 3.a).</div>
+        </section>
+
+        <nav class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6" aria-label="Guía rápida"><div data-nosnippet>
+            <h2 class="text-xl font-bold text-slate-900 mb-1">Guía rápida</h2>
+            <p class="text-lg text-slate-600 mb-4">Pulsa un apartado para ir directo.</p>
+            <ul class="grid sm:grid-cols-2 gap-3">
+                <li><a href="#cotizacion" class="flex items-center gap-3 h-full rounded-xl border-2 border-zinc-200 bg-zinc-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-zinc-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-zinc-600 text-white flex items-center justify-center font-bold text-base">1</span><span class="flex-1">Tu nómina, tu grupo y tu base</span><svg class="w-6 h-6 flex-shrink-0 text-zinc-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#paradas" class="flex items-center gap-3 h-full rounded-xl border-2 border-zinc-200 bg-zinc-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-zinc-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-zinc-600 text-white flex items-center justify-center font-bold text-base">2</span><span class="flex-1">Paradas de refinería, varadas y contratas</span><svg class="w-6 h-6 flex-shrink-0 text-zinc-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#anticipar" class="flex items-center gap-3 h-full rounded-xl border-2 border-zinc-200 bg-zinc-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-zinc-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-zinc-600 text-white flex items-center justify-center font-bold text-base">3</span><span class="flex-1">Edad, anticipada y no apto</span><svg class="w-6 h-6 flex-shrink-0 text-zinc-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#salud" class="flex items-center gap-3 h-full rounded-xl border-2 border-zinc-200 bg-zinc-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-zinc-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-zinc-600 text-white flex items-center justify-center font-bold text-base">4</span><span class="flex-1">Silicosis, sordera y otras enfermedades</span><svg class="w-6 h-6 flex-shrink-0 text-zinc-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#jubilado" class="flex items-center gap-3 h-full rounded-xl border-2 border-zinc-200 bg-zinc-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-zinc-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-zinc-600 text-white flex items-center justify-center font-bold text-base">5</span><span class="flex-1">Jubilado: inspección, formación y alguna reparación</span><svg class="w-6 h-6 flex-shrink-0 text-zinc-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#preguntas-frecuentes" class="flex items-center gap-3 h-full rounded-xl border-2 border-zinc-200 bg-zinc-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-zinc-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-zinc-600 text-white flex items-center justify-center font-bold text-base">6</span><span class="flex-1">Preguntas frecuentes (25)</span><svg class="w-6 h-6 flex-shrink-0 text-zinc-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#normativa-de-referencia" class="flex items-center gap-3 h-full rounded-xl border-2 border-zinc-200 bg-zinc-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-zinc-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-zinc-600 text-white flex items-center justify-center font-bold text-base">7</span><span class="flex-1">Normativa de referencia</span><svg class="w-6 h-6 flex-shrink-0 text-zinc-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+            </ul>
+        </div></nav>
+
+        <section id="cotizacion" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Tu nómina, tu grupo y tu base</h2>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="inline-block bg-zinc-50 text-zinc-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Pluses</span>
+                <span class="inline-block bg-zinc-50 text-zinc-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Grupo</span>
+                <span class="inline-block bg-zinc-50 text-zinc-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Baja</span>
+            </div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Contratado por una empresa de tratamiento de superficies, pintura industrial o calderería, cotizas en el Régimen General (art. 136.1); si chorreas por tu cuenta, en el de autónomos (art. 305.1). Los <strong>pluses de penosidad, toxicidad y peligrosidad</strong>, la nocturnidad y la turnicidad entran en tu base como cualquier otra parte del salario (art. 147.1), y con esas bases sale tu pensión. Las horas extra no cotizan para la jubilación (art. 147.2.e).</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Da igual que lleves la manguera o la granalladora automática: cotizas por tu sueldo y por tu <strong>grupo de cotización</strong>, que depende de la categoría profesional que te reconozca cada empresa (Real Decreto 2064/1995, art. 26). Si pasas de una empresa de chorreado a una de calderería, el grupo no viaja contigo: lo fija la categoría del nuevo contrato, y con él cambia tu base mínima. Los años cotizados en las dos se suman.</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">La baja por un accidente con la manguera no deja hueco: mientras estás de baja sigue la obligación de cotizar (art. 144.4), así que esos meses cuentan para tu jubilación.</p>
+            <div class="mt-5 mb-4 border-l-4 border-zinc-400 bg-zinc-50 p-4 text-lg text-slate-600 leading-7"><strong>Mira la categoría de tu contrato.</strong> Si te dan de alta como peón cuando haces el trabajo de oficial granallador, tu base mínima es más baja; revisa tu grupo en la nómina.</div>
+        </section>
+
+        <section id="paradas" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Paradas de refinería, varadas y contratas</h2>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="inline-block bg-zinc-50 text-zinc-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Fijo-discontinuo</span>
+                <span class="inline-block bg-zinc-50 text-zinc-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Paro</span>
+                <span class="inline-block bg-zinc-50 text-zinc-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Lagunas</span>
+            </div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Si eres <strong>fijo-discontinuo</strong> y te llaman para cada parada o cada varada, cada día de alta con ese contrato cuenta como día y medio para completar los años y para el porcentaje de la pensión, sin pasar de los días que tiene el año (arts. 247.2 y 248.3). Un contrato a tiempo parcial cuenta los días de alta enteros, sea cual sea la jornada (art. 247.1).</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Entre parada y parada, el paro contributivo cotiza por ti (art. 273.1). Los meses sin alta ni prestación no suman años; para calcular la base reguladora (la media de bases de la que sale tu pensión) se rellenan con la base mínima los 60 primeros, con el 80 % de ella los 24 siguientes y con la mitad los demás (art. 209.1.b y disposición transitoria 41.ª; <a href="/normativa.html#lagunas" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">lagunas</a>). Como autónomo no se rellenan (art. 318.d).</p>
+        </section>
+
+        <section id="anticipar" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Edad de jubilación del granallador, anticipada y despido por no apto</h2>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="inline-block bg-zinc-50 text-zinc-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Edad</span>
+                <span class="inline-block bg-zinc-50 text-zinc-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Anticipada</span>
+                <span class="inline-block bg-zinc-50 text-zinc-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">No apto</span>
+            </div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Desde 2027 te jubilas a los 65 años con 38 años y 6 meses cotizados. Si a esa edad te faltan, puedes jubilarte el día que los completes o, como tarde, a los 67 (art. 205.1.a y disposición transitoria 7.ª). Hacen falta 15 años cotizados, dos de ellos en los últimos quince (art. 205.1.b).</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Para irte antes por tu cuenta hacen falta 35 años cotizados, y adelantas como mucho 2 años con un recorte que dura siempre (art. 208; <a href="/normativa.html#anticipada" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">los recortes</a>). Si pierdes el empleo, hasta 4 años con 33 cotizados y 6 meses apuntado como demandante (art. 207.1), pero solo tras un despido de la lista legal: colectivo, objetivo o concurso, entre otros (art. 207.1.d). Que tu empresa pierda la contrata solo cuenta si te despide por una de esas vías; que se acabe un contrato temporal, no. La mili cuenta hasta un año para llegar a esos 35 o 33 (arts. 207.1.c y 208.1.b, y 215.2 para los 33 de la parcial).</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Si el reconocimiento médico te declara <strong>no apto</strong> para la escafandra o para esfuerzos intensos y la empresa te despide por ineptitud sobrevenida (art. 52.a del Estatuto de los Trabajadores), es un despido objetivo: abre la anticipada involuntaria si cobras o reclamas la indemnización (art. 207.1.d). Ser no apto lo decide el servicio médico; la incapacidad permanente, el INSS (art. 200.1).</p>
+            <div class="mt-5 mb-4 border-l-4 border-zinc-400 bg-zinc-50 p-4 text-lg text-slate-600 leading-7"><strong>Trabajar en tanques no adelanta la edad.</strong> Para que el oficio tuviera coeficiente, las organizaciones sindicales y empresariales más representativas, y para los autónomos también sus asociaciones, tendrían que pedirlo juntas (art. 206.2) ante la <a href="/normativa.html#comision-evaluacion" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">comisión de evaluación</a> (Real Decreto 402/2025). La edad nunca bajaría de 52 años (art. 206.6).</div>
+        </section>
+
+        <section id="salud" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Silicosis, sordera y hombros: enfermedades profesionales del chorreado</h2>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="inline-block bg-zinc-50 text-zinc-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Silicosis</span>
+                <span class="inline-block bg-zinc-50 text-zinc-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Sordera</span>
+                <span class="inline-block bg-zinc-50 text-zinc-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Hombro</span>
+            </div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">El cuadro de enfermedades profesionales (Real Decreto 1299/2006) nombra el chorro de arena y esmeril en dos sitios: la <strong>silicosis</strong> (4A0108) y el <strong>cáncer de pulmón por sílice</strong> (6R0108). También recoge la sordera por ruido diario de 80 decibelios A o más (grupo 2, agente A), las lesiones por vibraciones transmitidas a mano y brazo (2B0101 y 2B0201), la tendinitis del manguito de los rotadores por trabajar con el brazo levantado (2D0101), la epicondilitis (2D0201) y el túnel carpiano (2F0201). Las actividades de cada código son ejemplos: lo que hay que demostrar es la exposición.</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">La artrosis de columna, las hernias y las lumbalgias no están en el cuadro. Si saltan trabajando se presumen accidente de trabajo (art. 156.3); si son desgaste, son enfermedad común, salvo que pruebes que el trabajo fue su única causa (art. 156.2.e). Si te tramitan como común algo que sí está en el cuadro, puedes pedir al INSS que determine su origen (Real Decreto 1430/2009, art. 6). Por accidente o enfermedad profesional, la incapacidad no pide años cotizados (art. 195.1).</p>
+            <div class="mt-5 mb-4 border-l-4 border-zinc-400 bg-zinc-50 p-4 text-lg text-slate-600 leading-7"><strong>Sin aire filtrado, recargo.</strong> Si enfermas o te lesionas porque faltaba la extracción de polvo, el aire de la escafandra o el traje de chorreo, tus prestaciones suben entre un 30 % y un 50 % a cargo de la empresa, que no puede asegurarlo (art. 164.1 y 2).</div>
+        </section>
+
+        <section id="jubilado" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Jubilado: inspección, formación y alguna reparación</h2>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Por tu cuenta, dando formación en seguridad o haciendo algún trabajo suelto, si lo que ingresas en el año no pasa del salario mínimo interprofesional la pensión es compatible y no cotizas; si pasa, ya no lo es (art. 213.4). Contratado a tiempo parcial por una empresa privada, como inspector de calidad o para una reparación puntual en un barco, la jubilación flexible te descuenta pensión según tu jornada (art. 213.1; <a href="/normativa.html#flexible" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">cómo funciona</a>). Para seguir con más ingresos o con tu propia empresa está la jubilación activa, que pide haber retrasado al menos un año la jubilación (art. 214.1).</p>
+        </section>
+
+        <section class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Profesiones relacionadas</h2>
+            <p class="text-lg leading-7 text-slate-600">Después del chorro entran los <a href="/jubilacion-pintores-navales/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">pintores navales</a> y los <a href="/jubilacion-pintores/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">pintores</a>. En el taller y en el astillero coincides con los <a href="/jubilacion-caldereros-navales/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">caldereros navales</a>, los <a href="/jubilacion-soldadores/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">soldadores</a> y los <a href="/jubilacion-calafates/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">calafates</a>; en las refinerías, con los <a href="/jubilacion-operadores-refineria/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">operadores de refinería</a>.</p>
+        </section>
+
+        <section id="preguntas-frecuentes" class="mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4 px-1">Preguntas frecuentes</h2>
+            <div class="space-y-3">
+                <h3 class="text-base font-bold uppercase tracking-wide text-slate-700 px-1">Encuadre y cotización</h3>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cómo cotizan los pluses de penosidad y toxicidad del granallado para la pensión?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Como salario: entran en tu base y suben tu pensión</strong> (art. 147.1). Lo que no cuenta para la jubilación son las horas extra (art. 147.2.e).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cómo afectan a mi jubilación los parones entre contratos de astillero?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Si cobras el paro contributivo, siguen cotizando</strong> (art. 273.1). Sin alta ni prestación no suman años, y para la base reguladora se rellenan con la base mínima los 60 primeros meses, del 61 al 84 con el 80 % y con la mitad el resto (art. 209.1.b).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Qué pasa con mis cotizaciones si soy fijo-discontinuo en chorreado y pintura industrial?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Cada día de alta con ese contrato cuenta como día y medio</strong> para completar los años y para el porcentaje de la pensión, sin pasar de los días del año (arts. 247.2 y 248.3).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cotiza igual chorrear con manguera que manejar una granalladora automática?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí.</strong> No cuenta la máquina, sino tu sueldo y tu grupo de cotización, que va con la categoría profesional de tu contrato (Real Decreto 2064/1995, art. 26).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cómo se rellenan las lagunas cuando acaba una parada de refinería?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Solo para la base reguladora, no para sumar años.</strong> Los 60 primeros meses sin cotizar van con la base mínima, los 24 siguientes con el 80 % de ella y los demás con la mitad (art. 209.1.b y disposición transitoria 41.ª). Como autónomo no se rellenan (art. 318.d).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Si paso de una empresa de chorreado a una de calderería, ¿mantengo mi grupo de cotización?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>No necesariamente.</strong> El grupo lo marca la categoría que te reconozca la nueva empresa (Real Decreto 2064/1995, art. 26). Si es más bajo, tu base mínima baja; los años de las dos empresas se suman.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cuenta para la jubilación el tiempo de baja por un accidente con la manguera?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí.</strong> Durante la baja sigue la obligación de cotizar (art. 144.4), así que esos meses cuentan como cotizados.</div>
+                </details>
+                <h3 class="text-base font-bold uppercase tracking-wide text-slate-700 px-1">Anticipar la jubilación</h3>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Tienen los granalladores coeficiente reductor por el polvo y el ruido?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>No.</strong> No hay ninguno aprobado. Tendrían que pedirlo juntas las organizaciones sindicales y empresariales más representativas, y para los autónomos también sus asociaciones (art. 206.2), por el procedimiento del Real Decreto 402/2025 (<a href="/normativa.html#comision-evaluacion" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">cómo es</a>).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cómo me jubilo antes si ya no aguanto el empuje de la boquilla?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Con la anticipada voluntaria</strong> (35 años cotizados, hasta 2 años antes, con recorte; art. 208). Si lo que tienes es una lesión que te impide las tareas fundamentales del oficio, la vía es la incapacidad permanente total (art. 194 y disposición transitoria 26.ª).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puedo pedir la anticipada involuntaria si la empresa pierde la contrata de pintura?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Solo si te despide por una vía de la lista legal</strong>, como el despido objetivo o el colectivo, con 33 años cotizados, 6 meses como demandante de empleo y la indemnización cobrada o reclamada con una demanda (art. 207.1). Que se acabe un contrato temporal no vale.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cuánto penaliza retirarse antes de la edad ordinaria?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Depende de los meses que adelantes y de lo cotizado.</strong> En la voluntaria, adelantando 24 meses, el recorte va del 21 % con menos de 38 años y 6 meses cotizados al 13 % con 44 años y 6 meses o más (art. 208.2).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Qué requisitos tiene la anticipada voluntaria de un chorreador?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>35 años cotizados</strong>, como mucho 2 años antes de tu edad, y que la pensión que te quede supere la mínima que tendrías a los 65 (art. 208.1). La mili cuenta hasta un año para llegar a los 35 (art. 208.1.b).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Chorrear en espacios confinados cuenta como actividad penosa para adelantar el retiro?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Hoy no.</strong> La penosidad solo adelanta la edad si se aprueba un coeficiente para el oficio, y ese coeficiente nunca podría dejar la edad por debajo de 52 años (art. 206.6).</div>
+                </details>
+                <h3 class="text-base font-bold uppercase tracking-wide text-slate-700 px-1">Salud e incapacidad</h3>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Si me detectan problemas pulmonares por el polvo de granalla, ¿puedo pasar a la incapacidad?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Si te impiden trabajar, sí.</strong> La silicosis por chorro de arena y esmeril está en el cuadro (4A0108), y como enfermedad profesional no se piden años cotizados (art. 195.1). La granalla de acero no lleva sílice: la silicosis exige haber respirado sílice libre, por ejemplo al chorrear con arena o sobre hormigón.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Qué diferencia hay entre la incapacidad permanente total y la jubilación?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>La total te paga por no poder hacer tu oficio</strong> y te deja trabajar en otro (arts. 194 y 198.1). Si viene de enfermedad común, no se reconoce si ya tienes tu edad de jubilación y reúnes sus requisitos (art. 195.1). La jubilación llega con la edad y los años cotizados. Al cumplir 67 años, la pensión de incapacidad pasa a llamarse de jubilación sin cambiar su importe (art. 200.4).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Qué pasa si el reconocimiento médico me declara no apto para la escafandra?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>No apto no es incapacitado.</strong> La empresa puede cambiarte de puesto o despedirte por ineptitud sobrevenida (art. 52.a del Estatuto de los Trabajadores), que es un despido objetivo y abre la anticipada involuntaria si cumples los demás requisitos (art. 207.1.d). La incapacidad la decide el INSS (art. 200.1).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Me pueden dar la incapacidad con el manguito rotador destrozado?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí, si te impide las tareas fundamentales del oficio</strong> (art. 194 y disposición transitoria 26.ª). La tendinitis del manguito por trabajar con el brazo levantado está en el cuadro (2D0101), así que puede reconocerse como enfermedad profesional.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cómo afecta a mi pensión una baja larga por sordera profesional?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Cotizas durante la baja</strong> (art. 144.4), pero no en la prórroga que puede seguir a los 545 días (art. 174.2). La sordera por ruido es irreversible (Real Decreto 1299/2006, grupo 2, agente A): lo que se valora es si te impide trabajar, y como enfermedad profesional la incapacidad no pide años cotizados (art. 195.1).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Tengo artrosis de columna por las posturas, ¿me dan la incapacidad o es enfermedad común?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Normalmente, enfermedad común:</strong> la artrosis no está en el cuadro. Solo cuenta como accidente de trabajo si pruebas que el trabajo fue su única causa (art. 156.2.e). Si es común, la incapacidad pide años cotizados según tu edad (art. 195).</div>
+                </details>
+                <h3 class="text-base font-bold uppercase tracking-wide text-slate-700 px-1">Compatibilidades</h3>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puedo cobrar la jubilación y trabajar a tiempo parcial en el metal?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí, con la jubilación flexible</strong>: contrato a tiempo parcial en una empresa privada y pensión reducida según tu jornada (art. 213.1). En el sector público no se puede (art. 213.2). Con la flexible, la jornada va del 33 % al 80 % y, si esperas al menos seis meses desde que te jubilas para volver con contrato, cobras más: te añaden un 25 % de la pensión con jornadas del 55 % al 80 %, o un 15 % si son más cortas.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Es compatible la jubilación activa con trabajar de inspector de calidad del granallado?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí, si retrasaste la jubilación al menos un año</strong> desde tu edad ordinaria (art. 214.1). Cobras del 45 % al 100 % de la pensión según los años de retraso (art. 214.2).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puedo acceder a la jubilación parcial en una empresa de tratamiento de superficies?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí, si trabajas a jornada completa y la empresa acepta</strong> contratar a un relevista, fijo y a jornada completa, para cubrirte: hasta 3 años antes, con 33 años cotizados y 6 de antigüedad en la empresa (art. 215.2; <a href="/normativa.html#parcial" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">requisitos</a>).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Con la incapacidad total para chorrear, ¿puedo trabajar pintando a pistola?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Solo si sus funciones no coinciden</strong> con las que te impidieron chorrear (art. 198.1). Si la pintura a pistola te exige el mismo esfuerzo con los brazos o la misma exposición, no es compatible.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cómo funciona la jubilación flexible si, ya jubilado, sale una reparación puntual de un barco?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Te contratan a tiempo parcial y dejas de cobrar la parte de pensión que corresponde a tu jornada</strong> mientras dura el contrato (art. 213.1). Al acabar, vuelves a cobrar la pensión entera.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puedo cobrar la pensión completa dando formación en seguridad a chorreadores?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí, por tu cuenta y sin pasar del salario mínimo en el año</strong> (art. 213.4). Contratado por una academia privada a tiempo parcial, con la jubilación flexible (art. 213.1).</div>
+                </details>
+            </div>
+        </section>
+
+        <section class="calc-arriba calc-final border-zinc-600">
+            <h2>¿Lo calculamos con tus datos?</h2>
+            <a href="/jubilacion-ordinaria/">
+                Ir a la calculadora
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg>
+            </a>
+        </section>
+
+        <section id="normativa-de-referencia" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-1">Normativa de referencia</h2>
+            <p class="text-base text-slate-600 mb-4">Revisado en diciembre de 2026 · Fuentes: BOE y Seguridad Social</p>
+            <div class="grid md:grid-cols-2 gap-4">
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900">Cotización por grupos y despido</h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">Real Decreto 2064/1995, art. 26: grupos de cotización por categoría profesional. Despido por ineptitud: Estatuto de los Trabajadores, art. 52.a. Coeficientes nuevos: art. 206.2 y Real Decreto 402/2025.</p>
+                </div>
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900"><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724" target="_blank" rel="noopener noreferrer" class="text-blue-700 underline underline-offset-2 hover:text-blue-900">Ley General de la Seguridad Social</a></h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">Arts. 136, 144, 147, 156, 164, 174, 194, 195, 198, 200, 205, 207, 208, 209, 213, 214, 215, 247, 248, 273, 305 y 318; disposiciones transitorias 7.ª, 26.ª y 41.ª.</p>
+                </div>
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900"><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2006-22169" target="_blank" rel="noopener noreferrer" class="text-blue-700 underline underline-offset-2 hover:text-blue-900">Enfermedades profesionales</a></h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">Real Decreto 1299/2006: silicosis (4A0108) y cáncer de pulmón por sílice (6R0108) en chorro de arena y esmeril, ruido (grupo 2, agente A), vibraciones (2B0101, 2B0201), hombro (2D0101), codo (2D0201) y túnel carpiano (2F0201). Origen de la contingencia: Real Decreto 1430/2009, art. 6.</p>
+                </div>
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900"><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-11346" target="_blank" rel="noopener noreferrer" class="text-blue-700 underline underline-offset-2 hover:text-blue-900">Régimen del Mar</a></h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">Ley 47/2015, art. 3.a: a bordo, quien figura en el rol del buque como técnico o tripulante; no incluye al granallador de astillero o varadero.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <section class="max-w-5xl mx-auto px-6 mt-6" style="margin-top:0">
+        <div class="bg-white rounded-2xl shadow-sm p-6 md:p-8">
+            <h2 class="text-xl font-bold text-slate-900 mb-2">¿Nos falta algo? Cuéntanoslo</h2>
+            <p class="text-base text-slate-600 mb-5">¿Tienes una duda, conoces un matiz de tu convenio, o simplemente quieres compartir tu experiencia en este oficio? Verás el comentario publicado tras su revisión.</p>
+            <div id="waline"><div class="cj-cargando" role="status"><span class="cj-rueda" aria-hidden="true"></span>Cargando comentarios…<span style="font-weight:400;font-size:16px;color:#b91c1c">En el móvil puede tardar unos segundos.</span></div></div>
+            <script type="module">
+                // Los comentarios se cargan solo cuando el lector se acerca a esta zona; antes se pedían siempre al abrir la página.
+                const cargarComentarios = async () => {
+                    const hoja = document.createElement('link');
+                    hoja.rel = 'stylesheet';
+                    hoja.href = '/vendor/waline-3.17.0/waline.css';
+                    document.head.appendChild(hoja);
+                    const { init } = await import('/vendor/waline-3.17.0/waline.js');
+                    // La lista de comentarios se pide siempre al servidor (sin copia guardada), para ver al momento los recién aprobados.
+                    const WALINE_SERVER = 'https://calculatujubilacion-comentarios.vercel.app';
+                    const fetchOriginal = window.fetch.bind(window);
+                    window.fetch = (entrada, opciones) => {
+                        try {
+                            const url = typeof entrada === 'string' ? entrada : entrada.url;
+                            const metodo = ((opciones && opciones.method) || (entrada && entrada.method) || 'GET').toUpperCase();
+                            if (url && url.indexOf(WALINE_SERVER) === 0 && metodo === 'GET') {
+                                return fetchOriginal(url + (url.indexOf('?') > -1 ? '&' : '?') + '_=' + Date.now(), Object.assign({}, opciones, { cache: 'no-store' }));
+                            }
+                        } catch (e) {}
+                        return fetchOriginal(entrada, opciones);
+                    };
+                    init({
+                        el: '#waline',
+                        serverURL: 'https://calculatujubilacion-comentarios.vercel.app',
+                        lang: 'es',
+                        meta: ['nick', 'mail', 'link'],
+                        requiredMeta: ['nick'],
+                        login: 'disable',
+                        avatar: 'hide',
+                        imageUploader: false,
+                        search: false,
+                        pageSize: 30,
+                        pageview: false,
+                        copyright: false,
+                        locale: {
+                            nick: 'Nombre o nick',
+                            nickError: 'Por favor, introduce tu nombre o apodo.',
+                            mail: 'Email',
+                            link: 'Profesión y/o ciudad',
+                        },
+                    });
+                    // El campo «Profesión y/o ciudad» es el campo de web de Waline, que convierte el nombre en un enlace.
+                    // Aquí el nombre no es nunca un enlace: ese texto se muestra como texto, junto al nombre.
+                    try {
+                        const contenedor = document.getElementById('waline');
+                        const quitarEnlaces = () => {
+                            contenedor.querySelectorAll('a.wl-nick').forEach((enlace) => {
+                                let texto = (enlace.getAttribute('href') || '').replace(/^(https?:)?\/\//i, '').replace(/\/$/, '');
+                                try { texto = decodeURIComponent(texto); } catch (e) {}
+                                const nombre = document.createElement('span');
+                                nombre.className = enlace.className;
+                                nombre.textContent = enlace.textContent;
+                                enlace.replaceWith(nombre);
+                                if (texto) {
+                                    const extra = document.createElement('span');
+                                    extra.className = 'wl-profesion';
+                                    extra.style.cssText = 'color:#6b7280;font-size:.85em;margin:0 .75em 0 .6em;display:inline-block;';
+                                    extra.textContent = '\u00a0\u00a0·\u00a0' + texto + '\u00a0\u00a0';
+                                    nombre.after(extra);
+                                }
+                            });
+                        };
+                        new MutationObserver(quitarEnlaces).observe(contenedor, { childList: true, subtree: true });
+                        quitarEnlaces();
+                    } catch (e) {}
+                };
+                const zonaComentarios = document.getElementById('waline');
+                if ('IntersectionObserver' in window) {
+                    const vigilante = new IntersectionObserver((entradas) => {
+                        if (entradas.some((e) => e.isIntersecting)) { vigilante.disconnect(); cargarComentarios().catch(() => {}); }
+                    }, { rootMargin: '2500px 0px' });
+                    vigilante.observe(zonaComentarios);
+                } else {
+                    cargarComentarios().catch(() => {});
+                }
+            </script>
+        </div>
+    </section>
+
+    <nav class="max-w-5xl mx-auto px-4 mt-8 pt-5 border-t border-slate-200 text-center" aria-label="Información del proyecto">
+        <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-3 text-lg text-slate-600">
+            <a href="/como-funciona.html" class="hover:text-slate-900 transition-colors">Cómo funciona</a>
+            <span class="text-slate-300">|</span>
+            <a href="/como-tramitar-tu-jubilacion.html" class="hover:text-slate-900 transition-colors">Trámites</a>
+            <span class="text-slate-300">|</span>
+            <a href="/edades-de-jubilacion-por-colectivo.html" class="hover:text-slate-900 transition-colors">Edades de jubilación</a>
+            <span class="text-slate-300">|</span>
+            <a href="/preguntas-frecuentes.html" class="hover:text-slate-900 transition-colors">Preguntas generales</a>
+            <span class="text-slate-300">|</span>
+            <a href="/normativa.html" class="hover:text-slate-900 transition-colors">Normativa general</a>
+            <span class="text-slate-300">|</span>
+            <a href="/privacidad.html" class="hover:text-slate-900 transition-colors">Privacidad</a>
+            <span class="text-slate-300">|</span>
+            <a href="/aviso-legal.html" class="hover:text-slate-900 transition-colors">Aviso legal</a>
+            <span class="text-slate-300">|</span>
+            <a href="/sobre-el-proyecto.html" class="hover:text-slate-900 transition-colors">Sobre el proyecto</a>
+            <span class="text-slate-300">|</span>
+        <a href="/contacto.html" class="hover:text-slate-900 transition-colors">Contacto</a>
+        <span class="text-slate-300">|</span>
+            <a href="https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/Vida+laboral+e+informes/Informes+sobre+tu+situacion+laboral/Informe+de+tu+vida+laboral"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="hover:text-slate-900 transition-colors">Consulta tu vida laboral</a>
+            <span class="text-slate-300">|</span>
+            <a href="https://buy.stripe.com/7sYdRa6twaA1aZiaDT8k800" target="_blank" rel="nofollow noopener noreferrer" class="hover:text-slate-900 transition-colors">☕ Apóyanos</a>
+        </div>
+    </nav>
+    <footer class="border-t border-slate-200 bg-white mt-10">
+        <div class="max-w-5xl mx-auto px-6 py-6 text-center text-lg">
+            <a href="/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#f5262e" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em;margin-right:.3em"><path d="M15 4l-8 8 8 8"/></svg>Todas las profesiones</a>
+            <p class="mt-3 text-base text-slate-600">© 2027 calculatujubilacion.es · <a href="/aviso-legal.html" class="hover:text-slate-900 underline underline-offset-2">Aviso legal</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>

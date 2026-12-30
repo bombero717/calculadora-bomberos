@@ -1,0 +1,1296 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+    <link rel="icon" href="/favicon.ico" sizes="32x32">
+    <link rel="icon" href="/favicon-16x16.png" sizes="16x16" type="image/png">
+    <link rel="icon" href="/favicon-32x32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#0f172a">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#0f172a">
+    <title>Jubilación de Camareros - Calculadora Gratuita</title>
+    <meta name="description" content="¿Cuándo te jubilas como camarero o camarera? Pon cuándo naciste y tus años cotizados y te sale el día. Gratis.">
+    <link rel="canonical" href="https://calculatujubilacion.es/jubilacion-camareros/">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:url" content="https://calculatujubilacion.es/jubilacion-camareros/">
+    <meta property="og:site_name" content="calculatujubilacion.es">
+    <meta property="og:title" content="Jubilación de Camareros - Calculadora Gratuita">
+    <meta property="og:description" content="¿Cuándo te jubilas como camarero o camarera? Pon cuándo naciste y tus años cotizados y te sale el día. Gratis.">
+    <meta property="og:image" content="https://calculatujubilacion.es/og-hosteleria-turismo.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Jubilación de Camareros">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Jubilación de Camareros - Calculadora Gratuita">
+    <meta name="twitter:description" content="¿Cuándo te jubilas como camarero o camarera? Pon cuándo naciste y tus años cotizados y te sale el día. Gratis.">
+    <meta name="twitter:image" content="https://calculatujubilacion.es/og-hosteleria-turismo.png">
+    <link rel="stylesheet" href="/style.css?v=7ef143a3">
+    <link rel="stylesheet" href="/calc-arriba.css?v=cf9b2968">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    <style> body { font-family: system-ui, -apple-system, sans-serif; background-color: #f8fafc; } </style>
+    <style>
+        details[open] summary .plus { transform: rotate(180deg); }
+        .plus { transition: transform 0.15s ease; }
+    </style>
+    <style>
+        :root {
+            --waline-theme-color: #2563eb !important;
+            --waline-active-color: #1d4ed8 !important;
+            --waline-border-color: #e5e7eb !important;
+            --waline-font-size: 18px !important;
+        }
+        .wl-power,
+        .wl-subscribe,
+        .wl-card-meta .wl-subscribe,
+        .wl-meta-head .wl-subscribe,
+        .wl-card-meta .wl-user-agent,
+        .wl-addr,
+        .wl-browser,
+        .wl-os,
+        .wl-editor-meta,
+        .wl-count,
+        .wl-rss,
+        a.wl-action[href*="markdown"],
+        .wl-action[title="Markdown Guide"],
+        .wl-user,
+        .wl-card-item > .wl-user,
+        img.wl-user-avatar,
+        .wl-action[title*="RSS"],
+        .wl-meta-item a[title*="RSS"],
+        a[href*="/api/comment/rss"] {
+            display: none !important;
+        }
+        /* Comentarios: letra igual que el resto de la página y aviso de carga visible */
+        .wl-panel, .wl-panel input, .wl-panel textarea, .wl-cards, .wl-sort, .wl-meta-head { font-family: inherit !important; }
+        .wl-header label, .wl-header input, .wl-editor, .wl-input, .wl-content, .wl-content p, .wl-nick { font-size: 18px !important; }
+        .wl-content { line-height: 1.6 !important; }
+        .wl-time, .wl-sort li, .wl-meta-head, .wl-text-number { font-size: 16px !important; }
+        .wl-loading svg { width: 56px !important; height: 56px !important; color: #f5262e !important; }
+        .wl-loading::after { content: "Cargando comentarios…"; display: block; margin-top: .5rem; font-size: 18px; font-weight: 600; color: #dc2626; }
+        .cj-cargando { display: flex; flex-direction: column; align-items: center; gap: .75rem; padding: 2rem 1rem; border: 2px dashed #f5262e; border-radius: 12px; background: #fef2f2; color: #b91c1c; font-size: 18px; font-weight: 600; text-align: center; }
+        .cj-cargando .cj-rueda { width: 48px; height: 48px; border: 6px solid #fecaca; border-top-color: #f5262e; border-radius: 50%; animation: cj-gira 0.9s linear infinite; }
+        @keyframes cj-gira { to { transform: rotate(360deg); } }
+        .wl-panel {
+            border-radius: 12px !important;
+            border: 1px solid #e5e7eb !important;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05) !important;
+        }
+        .wl-btn.primary {
+            border-radius: 8px !important;
+            font-weight: 600 !important;
+            padding: 0.5rem 1.5rem !important;
+        }
+    </style>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "image": "https://calculatujubilacion.es/og-hosteleria-turismo.png",
+  "headline": "Jubilación de Camareros",
+  "description": "¿Cuándo te jubilas como camarero o camarera? Pon cuándo naciste y tus años cotizados y te sale el día. Gratis.",
+  "inLanguage": "es-ES",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://calculatujubilacion.es/jubilacion-camareros/"
+  },
+  "datePublished": "2026-08-24T00:00:00+02:00",
+  "dateModified": "2026-12-26T00:00:00+01:00",
+  "author": {
+    "@type": "Organization",
+    "name": "calculatujubilacion.es",
+    "url": "https://calculatujubilacion.es/sobre-el-proyecto.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "calculatujubilacion.es",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://calculatujubilacion.es/logo-calculatujubilacion.png"
+    }
+  }
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Inicio",
+      "item": "https://calculatujubilacion.es/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Hostelería y Turismo",
+      "item": "https://calculatujubilacion.es/categoria-hosteleria-turismo.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Camareros",
+      "item": "https://calculatujubilacion.es/jubilacion-camareros/"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Los camareros y camareras tienen coeficiente reductor de jubilación?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. A efectos de edad, estar de pie, la bandeja o los turnos partidos no cuentan: la profesión no figura entre las que tienen coeficiente reductor y tampoco hay expediente abierto. Para lograrlo, tendrían que solicitarlo de forma conjunta las organizaciones empresariales y sindicales más representativas y analizarlo la Comisión de Evaluación (RD 402/2025 y Orden PJC/1146/2025), y la edad no bajaría de 52 años."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Llevo 39 años cotizados, ¿puedo jubilarme al cumplir los 65 con el 100 %?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. Con 39 años cotizados cumples el requisito de la edad ordinaria a los 65, así que te corresponde el 100 % de la base reguladora. Lo que cobres dependerá de tus bases de cotización, no del tiempo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Si me voy antes por mi cuenta, ¿cuánto me recortan?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "El adelanto voluntario (art. 208) llega a 24 meses con 35 años cotizados. Por cada mes se descuenta un porcentaje de la pensión, menor para carreras largas y para siempre. Si lo que queda no supera la mínima, no te la conceden. Pide una simulación al INSS."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿En qué régimen cotizo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Casi siempre en el Régimen General, como asalariado de un bar, un restaurante, un hotel, un catering o una sala de eventos. Quien es titular de su local o controla la sociedad cotiza en el RETA. Si has estado en los dos, los años se suman."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo cobrar la pensión y seguir trabajando?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Puedes, con límites. Si retrasas la jubilación al menos un año, la activa te paga el 45 % de la pensión, y más cuanto más esperes, hasta el 100 % con cinco; la flexible es para el camarero ya jubilado que acepta un contrato de entre el 33 % y el 80 % de la jornada, a cambio de que la pensión baje lo mismo. Con la flexible, si esperas al menos seis meses desde que te jubilas para volver con contrato, cobras más: te añaden un 25 % de la pensión con jornadas del 55 % al 80 %, o un 15 % si son más cortas. La parcial con relevo requiere pacto con la empresa."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué pasa con los meses en que no coticé entre un contrato y otro?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No computan como cotizados. Para calcular la base reguladora, el hueco se cubre con la base mínima: entera los 60 primeros meses, los 24 siguientes con el 80 % de ella y a la mitad en adelante, con hijos o sin ellos (art. 209 y disposición transitoria 41.ª; lagunas). En el RETA la integración es mucho más limitada."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Me suben la pensión hasta la mínima si no llego?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tienes derecho al complemento a mínimos con residencia en España e ingresos anuales por debajo de un límite que varía según tengas o no cónyuge a cargo (importes en las cifras del año). El requisito previo son 15 años cotizados, y sin ellos solo existe la pensión no contributiva."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Con más de 60 años y un ERE de por medio, ¿me puedo jubilar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "El art. 207 te deja adelantar hasta 4 años con 33 años de cotización y 6 meses de inscripción como demandante, siempre que el cese sea por ERE, por cualquier despido objetivo del art. 52 del Estatuto (también ineptitud sobrevenida o falta de adaptación), cierre o quiebra, y que en los despidos hayas cobrado la indemnización o demandado. Si te despiden en un ERE con 55 años o más y la empresa no está en concurso, tiene que pagarte un convenio especial (art. 51.9 del Estatuto)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué años cuentan para mi base reguladora?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La base reguladora sale del mejor de dos cálculos que hace el INSS por su cuenta (DT 4ª.7 y 40ª): promedio de los últimos 25 años o de los últimos 308 meses (25 años y 8 meses) sin contar los 4 peores. Detalle en la guía de base reguladora."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Se prepara alguna reforma que cambie mi jubilación?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No consta ninguna dirigida al oficio ni ningún expediente resuelto para camareros. Lo que sí cambia tu fecha es el endurecimiento general del calendario (desde 2027 se piden 38 años y 6 meses para retirarse a los 65) y, si eres fijo discontinuo, el factor 1,5 en vigor desde el 1 de abril de 2025."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿En qué grupo de cotización encaja un camarero?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Depende de la categoría profesional que asigna tu convenio y no de cómo te llamen en el local. Camarero, jefe de rango y ayudante pueden figurar en grupos diferentes según la tabla de tu territorio. Compara el grupo de tu nómina con las tareas que haces de verdad."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Si sigo trabajando tras la edad ordinaria, ¿qué incentivo recibo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Aplazar el retiro con los requisitos cumplidos te da, por cada año entero, un 4 % más de pensión, un pago único o, si son dos años completos o más, una mezcla (art. 210.2). Seguir trabajando tras la edad ordinaria también tiene efecto en las cuotas por contingencias comunes (art. 152); confirma con la TGSS si te alcanza."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puede un camarero de un comedor público jubilarse a los 60?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La salida a los 60 existe solo en Clases Pasivas: funcionario del Estado, plaza anterior a 2011 y 30 años de servicios. Quienes trabajan como laborales en el sector público siguen las edades ordinarias."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "He trabajado a tiempo parcial, ¿cuenta igual para mi jubilación?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Para acceder a la pensión, sí. Desde el 1 de octubre de 2023 (RDL 2/2023, art. 247) un día de alta a tiempo parcial vale lo mismo que uno a jornada completa en la carencia y en el porcentaje. Vale también para los años de antes. El importe sí se resiente, porque la base de cotización guarda proporción con tu sueldo y de ella depende la cuantía."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hago extras en banquetes y bodas, ¿cuentan?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, siempre que estés dado de alta ese día. Cada día de alta computa entero para la carencia, aunque el servicio dure unas horas. Las horas pagadas son las que forman tu base, así que si te pagan menos de lo que trabajas, tu pensión también será menor."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Mi contrato es de 20 horas pero trabajo más, ¿qué puedo hacer?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La empresa debe registrar tu jornada diaria (art. 34.9 del Estatuto de los Trabajadores) y cotizar por las horas que realmente trabajas: a tiempo parcial son horas complementarias y suman a tu base (art. 12.5 del Estatuto); las horas extra están prohibidas, salvo para reparar siniestros (art. 12.4.c). Guarda tus cuadrantes y mensajes de turnos, pide el registro y reclama por escrito. Puedes acudir a tu sindicato o a la Inspección de Trabajo. Lo que no cotiza hoy no cuenta para tu pensión."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Las propinas cuentan para mi cotización?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Depende de cómo se cobren. Las que el cliente entrega directamente al trabajador no son retribución de la empresa y, según el criterio de la Seguridad Social, no cotizan. Las que la empresa recoge y reparte (el bote) forman parte del salario y sí cotizan. Lo que no cotiza no cuenta para tu pensión, aunque suponga mucho dinero en mano."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cotizan los pluses de noche, transporte y manutención?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. La nocturnidad, los festivos, el plus de transporte fijo y los pagos en especie, como la manutención, entran en la base. Las dietas y el kilometraje se rigen por la regla de los gastos reales dentro de los límites del IRPF. Contrasta tu informe de bases con las nóminas."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Trabajo para una ETT o para una empresa de catering externa, ¿qué convenio me aplican?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Si te cede una ETT, tienes derecho a las condiciones esenciales de trabajo de la empresa usuaria, entre ellas la retribución (art. 11 de la Ley 14/1994). Si trabajas para una contrata de catering o eventos, rige por regla general el convenio de la actividad que presta (art. 42.6 del Estatuto de los Trabajadores), salvo convenio propio válido; cuál corresponde se discute caso a caso."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Trabajo con contrato fijo-discontinuo (solo temporada), ¿cambia algo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Se cuentan los días en que figuras de alta y, desde el 1 de abril de 2025, se multiplican por 1,5 para la carencia y para el porcentaje de la pensión (RDL 11/2024, arts. 247 y 248), también los de las campañas de antes, con el límite de los días naturales del año."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Mi bar cierra en invierno, ¿cuentan esos meses?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Entre campañas no se cotiza salvo que cobres desempleo: la prestación contributiva lleva cotización por jubilación (media de bases de los últimos 180 días) y el subsidio de mayores de 52 años la lleva sobre una base que fija la ley (confirma la vigente con el SEPE). Un mes sin ninguna de las dos cosas es laguna."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Una temporada completa equivale a un año cotizado?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Depende del contrato. Con un contrato temporal cuentan solo los días en alta. Si eres fijo discontinuo, desde abril de 2025 cada día de alta vale día y medio (arts. 247 y 248), también en las campañas de antes, sin pasar de los días del año, así que una temporada de unos ocho meses ya cuenta como un año completo. Tu informe de vida laboral lo detalla."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Tiene derecho un camarero a la jubilación parcial con relevo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, por el cauce general del art. 215. Reduces la jornada entre un 25 y un 75 %, necesitas jornada completa, 6 años en la empresa y 33 cotizados, y puedes empezar hasta 3 años antes de tu edad (jubilación parcial). El régimen especial manufacturero no vale para la hostelería. Hace falta que la empresa acepte, algo complicado en un local pequeño; los convenios y pactos de los grupos grandes la contemplan con más frecuencia."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo conservar mi bar o restaurante si me jubilo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Con la jubilación activa, sí, si te jubilas al menos un año después de la edad ordinaria. No hace falta tener plantilla, aunque un empleado indefinido te sube al 75 % de la pensión con un retraso de uno a tres años. La flexible no te deja seguir con el local si eras autónomo en los tres años anteriores a jubilarte. Fuera de la activa, conservar el negocio y cobrar la pensión completa es un terreno incierto: consúltalo antes con el INSS."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Existe un plan de pensiones de empresa en este sector?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No hay constancia de un plan sectorial para esta actividad. Los convenios de empresa pueden contemplar mejoras o planes propios, y la Ley 12/2022 favorece los sectoriales. Revisa tu convenio con el sindicato."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Paso a tener más del 50 % de la sociedad, ¿en qué cambia mi jubilación?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tener el control de la sociedad te lleva al RETA (art. 305.2.b). Tus años en uno y otro régimen se acumulan, con la salvedad de que un mes en los dos solo se computa una vez."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Trabajo con contrato y también por mi cuenta, ¿cobraré dos pensiones?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, siempre que cumplas los requisitos en los dos regímenes; la suma está limitada por la pensión máxima, y si las cuotas de los dos pasan de un límite anual, la Tesorería te devuelve de oficio la mitad del exceso (art. 313)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Ya podría jubilarme y sigo trabajando, ¿bajan las cotizaciones?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Una vez cumplida la edad ordinaria, el art. 152 prevé una exención de las cuotas por contingencias comunes, para ti y para la empresa. Se mantienen las de accidente de trabajo, enfermedad profesional e incapacidad temporal; confirma con la TGSS los requisitos que te aplican."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Computa la mili para la anticipada de un camarero?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Computa hasta 1 año de servicio militar o prestación social sustitutoria para alcanzar los 35 años de la voluntaria o los 33 de la involuntaria."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "En mis años de escuela de hostelería hice prácticas sin alta, ¿puedo cotizarlas?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí: el convenio especial de la DA 52ª las recupera hasta un máximo de 1.825 días, solicitándolo antes del 31-12-2028. Pagas tú las cuotas, así que compara coste y beneficio."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "He perdido un 35 % de rendimiento por una lesión crónica, ¿qué incapacidad es?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Una incapacidad permanente parcial, con indemnización a tanto alzado de 24 mensualidades de la base reguladora (arts. 194.1.a y 196.1). Tu puesto y tu contrato siguen igual. Si eres autónomo, tienes que perder al menos la mitad del rendimiento, y por accidente de trabajo o enfermedad profesional."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Es compatible la incapacidad total con un trabajo distinto?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. Son compatibles la pensión del 55 % de la base y un trabajo en otra actividad que no sea la que originó la incapacidad (art. 198). El 75 % desde los 55 no: se queda en el 55 % mientras trabajes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿En qué se convierte la pensión de incapacidad absoluta a los 67 años?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Al cumplir 67 años pasa a llamarse pensión de jubilación, con la misma cuantía (art. 200.4)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo acogerme a la anticipada voluntaria si cobré una incapacidad parcial?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. No hay incompatibilidad: la indemnización por incapacidad parcial no quita tiempo cotizado, y con 35 años y menos de dos hasta la edad ordinaria puedes pedir la anticipada voluntaria (art. 208)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo reclamar un recargo si la empresa no evitó el desgaste de mi puesto?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Es posible si trabajas por cuenta ajena y el local falló en prevención: ritmos abusivos, falta de personal que te obliga a sobrecargas, suelo resbaladizo o calzado inadecuado. Se suma entre un 30 y un 50 % a las prestaciones y lo paga la empresa (art. 164), pero debes demostrar el fallo y que causó tu daño. Un autónomo no genera este recargo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué enfermedades profesionales puede reconocer el cuadro a un camarero?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "El RD 1299/2006 recoge, si repites los gestos que describe, el túnel carpiano, la tenosinovitis de De Quervain, la epicondilitis o epitrocleítis, la patología del manguito rotador y la bursitis de rodilla, por bandejas, grifos, copas y posturas mantenidas."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Se reconocen las varices, la fascitis plantar o el burnout?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "El cuadro no las recoge. Si se prueba que vienen solo de tu puesto, se tramitan como enfermedad del trabajo (art. 156.2.e), y un episodio sufrido en tu horario y centro de trabajo se presume accidente (art. 156.3). Apunta las horas de pie y los recorridos que haces en cada servicio."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quiero pedir la incapacidad por las rodillas o la espalda, ¿cómo lo planteo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "El INSS compara tus limitaciones con las tareas reales de tu profesión. Aporta informes de especialistas, un certificado de funciones que recoja la deambulación constante y la carga de bandejas, y tus cuadrantes. La total paga el 55 % de la base (75 % desde los 55 si cuesta recolocarte). Si la deniegan, cabe reclamación previa y juzgado de lo social."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cuándo corresponde la baja por riesgo en el embarazo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cuando el puesto expone a un riesgo para el embarazo o la lactancia (horas de pie sin pausa, cajas de bebida, suelos mojados) y la empresa no puede adaptarlo ni recolocarte, la mutua puede reconocer la prestación por riesgo durante el embarazo, el 100 % de la base reguladora (art. 186). Lo decide la mutua tras evaluar tu puesto; no depende de una semana de gestación concreta."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Tengo derecho al complemento de brecha de género?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Es un complemento por cada hijo, con un máximo de cuatro, que se suma a las pensiones que lo permiten. Si lo piden los dos progenitores, lo percibe quien tenga la pensión más baja, sea la madre o el padre. Cambia de importe cada año; la cifra vigente está en la normativa."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Ya no aguanto el servicio, ¿pueden despedirme?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cumplir años no justifica un despido. La empresa solo puede alegar ineptitud sobrevenida (art. 52.a del Estatuto) si es auténtica y no existe otro destino, y primero tiene que valorar adaptar tu puesto o moverte de funciones (art. 25 de la Ley de Prevención). Un despido así es objetivo y, con la indemnización cobrada o la demanda presentada, sí cuenta para la anticipada involuntaria. Habla con un laboralista y mira si cabe una incapacidad permanente."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo pasar a barra, caja, desayunos o comedor colectivo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No es un derecho: depende de que exista el puesto, del turno y de tu categoría. Los puestos con menos recorrido (barra, caja, desayunos) o con horario continuo, como los comedores de colegios u hospitales, pueden aliviar la carga, pero pregunta por convenio, jornada y cotización antes de cambiar. Pídelo por escrito y guarda la respuesta."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "El local usa comanderos digitales y robots de sala, ¿afecta a mis derechos?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cuando un algoritmo o sistema automático influye en cómo trabajas, la empresa tiene que dar información a los representantes de la plantilla (art. 64.4.d del Estatuto). Solicita formación sobre las herramientas nuevas y anota por escrito los cambios en tus funciones."
+      }
+    }
+  ]
+}
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <header class="bg-slate-900 text-white relative border-b-4 border-rose-600">
+<button id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="menuPanel" class="absolute top-2 right-2 z-30 w-11 h-11 flex items-center justify-center rounded-lg hover:bg-slate-800 transition-colors">
+    <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+</button>
+
+<div id="menuOverlay" class="hidden fixed inset-0 bg-black/40 z-40"></div>
+<div id="menuPanel" class="hidden fixed top-0 left-0 w-full sm:w-96 h-screen bg-white text-slate-800 shadow-2xl z-50 overflow-y-auto">
+    <div class="bg-slate-900 py-4 px-4 relative flex justify-center">
+        <button id="menuCloseBtn" aria-label="Cerrar menú" class="absolute top-3 right-3 w-8 h-8 flex items-center justify-center rounded-lg hover:bg-slate-800 text-slate-300">
+            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+        <a href="/" aria-label="Ir a la página de inicio de calculatujubilacion.es">
+            <img loading="lazy" src="/logo-menu.webp" alt="calculatujubilacion.es" width="260" height="195" style="width:260px;height:auto;">
+        </a>
+    </div>
+    <div class="p-6 pt-5">
+        <div class="relative mb-6">
+            <input type="text" id="menuSearch" placeholder="Busca tu profesión (calculadora)…" autocomplete="off" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-base focus:ring-2 focus:ring-blue-500 outline-none">
+            <ul id="menuSearchResults" class="hidden absolute z-10 w-full mt-1 bg-white border border-slate-200 rounded-xl shadow-lg max-h-48 overflow-y-auto text-base"></ul>
+        </div>
+        <div id="menuResultLink" class="hidden mt-[-12px] mb-4"></div>
+
+        <nav class="space-y-1">
+            <a href="/" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-bold text-slate-900 border-b border-slate-100 mb-2 pb-4"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#f5262e" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em;margin-right:.3em"><path d="M15 4l-8 8 8 8"/></svg>Inicio (todas las profesiones)</a>
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Calcular</div>
+            <a href="/jubilacion-ordinaria/" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Calculadora general <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/profesiones-a-z.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Profesiones de la A a la Z <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/Vida+laboral+e+informes/Informes+sobre+tu+situacion+laboral/Informe+de+tu+vida+laboral" target="_blank" rel="noopener noreferrer" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Mira tus días cotizados (vida laboral) <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Entender tu jubilación</div>
+            <a href="/como-funciona.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Cómo funciona <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/preguntas-frecuentes.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Preguntas frecuentes <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/edades-de-jubilacion-por-colectivo.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Edades de jubilación por colectivo <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/normativa.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Normativa <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Lo de tu profesión</div>
+            <a href="/como-funciona-por-profesion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Cómo funciona, por profesión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/preguntas-frecuentes-por-profesion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Preguntas frecuentes, por profesión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/normativa-por-profesion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Normativa, por profesión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Después de calcular</div>
+            <a href="/como-tramitar-tu-jubilacion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Trámites para pedir la pensión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/computo-reciproco-militares-voluntarios.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Certificado de la mili, voluntarios y militares <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/mi-cuenta-atras/" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800"><span>Mi cuenta atrás<span id="menuCuentaAtrasInfo" class="block text-base font-normal text-slate-600"></span></span> <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">La web</div>
+            <a href="/sobre-el-proyecto.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Sobre el proyecto</a>
+            <a href="/contacto.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Contacto</a>
+            <a href="/privacidad.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Privacidad</a>
+            <a href="/aviso-legal.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Aviso legal</a>
+            <a href="https://buy.stripe.com/7sYdRa6twaA1aZiaDT8k800" target="_blank" rel="nofollow noopener noreferrer" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">☕ Apóyanos</a>
+        </nav>
+    </div>
+</div>
+
+<script src="/hub-profesiones.js?v=3b27c714" defer></script>
+<script src="/asistente-ia.js?v=473fc42f" defer></script>
+<script src="/cuenta-atras-menu.js?v=5" defer></script>
+<script>
+    (function () {
+        const menuBtn = document.getElementById('menuBtn');
+        const menuPanel = document.getElementById('menuPanel');
+        const menuOverlay = document.getElementById('menuOverlay');
+        const menuCloseBtn = document.getElementById('menuCloseBtn');
+        const menuSearchInput = document.getElementById('menuSearch');
+        const menuSearchResults = document.getElementById('menuSearchResults');
+        const menuResultLink = document.getElementById('menuResultLink');
+        const MENU_COLOR_HEX = {"green": "#16a34a", "orange": "#ea580c", "sky": "#0284c7", "red": "#dc2626", "pink": "#db2777", "violet": "#7c3aed", "slate": "#475569", "blue": "#2563eb", "cyan": "#0891b2", "zinc": "#52525b", "amber": "#d97706", "yellow": "#ca8a04", "lime": "#65a30d", "rose": "#e11d48", "indigo": "#4f46e5", "fuchsia": "#c026d3", "stone": "#57534e", "teal": "#0d9488", "purple": "#9333ea", "emerald": "#059669"};
+        const MENU_COTIZ_HEX = {"Autónomo": "#0284c7", "Empleado": "#ea580c", "Mixto": "#7c3aed"};
+            const MENU_BADGE_HEX = {"emerald": "#059669", "amber": "#f59e0b", "indigo": "#4338ca"};
+
+        function abrirMenu() {
+            menuPanel.classList.remove('hidden');
+            menuOverlay.classList.remove('hidden');
+            menuBtn.setAttribute('aria-expanded', 'true');
+        }
+        function cerrarMenu() {
+            menuPanel.classList.add('hidden');
+            menuOverlay.classList.add('hidden');
+            menuBtn.setAttribute('aria-expanded', 'false');
+        }
+        menuBtn.addEventListener('click', abrirMenu);
+        menuCloseBtn.addEventListener('click', cerrarMenu);
+        menuOverlay.addEventListener('click', cerrarMenu);
+
+        function normalizarTexto(s) {
+            return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+        }
+
+        function coincideBusquedaPalabras(texto, q) {
+            const palabrasTexto = normalizarTexto(texto).split(/\s+/).filter(Boolean);
+            const palabrasQuery = q.split(/\s+/).filter(Boolean);
+            return palabrasQuery.every(pq => palabrasTexto.some(pt => pt.startsWith(pq) || (pt.length >= 4 && pq.startsWith(pt) && pq.length - pt.length <= 3)));
+        }
+
+        if (menuSearchInput) {
+            menuSearchInput.addEventListener('input', () => {
+                const q = normalizarTexto(menuSearchInput.value.trim());
+                menuResultLink.classList.add('hidden');
+                if (q.length < 2) {
+                    menuSearchResults.classList.add('hidden');
+                    menuSearchResults.innerHTML = '';
+                    return;
+                }
+                const coincidencias = HUB_PROFESIONES.filter(p => coincideBusquedaPalabras(p.nombre + ' ' + (p.alias || ''), q)).slice(0, 8);
+                if (coincidencias.length === 0) {
+                    menuSearchResults.innerHTML = '<li class="px-4 py-3 text-slate-500">Sin resultados</li>';
+                    menuSearchResults.classList.remove('hidden');
+                    return;
+                }
+                menuSearchResults.innerHTML = coincidencias.map(p =>
+                    `<li class="px-4 py-3 hover:bg-slate-50 cursor-pointer border-b border-slate-100 last:border-0" data-slug="${p.slug}" data-propia="${p.propia}" data-nombre="${p.nombre}">${p.nombre}</li>`
+                ).join('');
+                menuSearchResults.classList.remove('hidden');
+            });
+
+            menuSearchResults.addEventListener('click', (e) => {
+                const li = e.target.closest('li[data-slug]');
+                if (!li) return;
+                const slug = li.dataset.slug;
+                const propia = li.dataset.propia === 'true';
+                const nombre = li.dataset.nombre;
+                const base = slug.startsWith('jubilacion-') ? slug : (propia ? slug : `jubilacion-${slug}`);
+
+                const p = HUB_PROFESIONES.find(x => x.slug === slug);
+                const hex = MENU_COLOR_HEX[(p && p.color) || 'slate'] || '#475569';
+                const badge = (p && p.cotizacion)
+                    ? `<span class="absolute top-3 right-3 text-[9px] font-bold uppercase tracking-wide text-white px-1.5 py-0.5 rounded-full" style="background-color:${MENU_COTIZ_HEX[p.cotizacion]}">${p.cotizacion}</span>`
+                    : (p && p.badge)
+                        ? `<span class="absolute top-3 right-3 text-[9px] font-bold uppercase tracking-wide text-white px-1.5 py-0.5 rounded-full" style="background-color:${MENU_BADGE_HEX[p.badgeColor] || '#475569'}">${p.badge}</span>`
+                        : '';
+                menuResultLink.innerHTML = `
+                    <a href="/${base}/" class="profession-card is-live block bg-white rounded-xl p-3 relative overflow-hidden hover:bg-slate-50" style="border:2px solid ${hex}">
+                        ${badge}
+                        <strong class="text-slate-900 text-sm block ${badge ? 'pr-16' : ''}">${nombre}</strong>
+                    </a>`;
+                menuResultLink.classList.remove('hidden');
+
+                menuSearchInput.value = nombre;
+                menuSearchResults.classList.add('hidden');
+            });
+
+            document.addEventListener('click', (e) => {
+                if (!e.target.closest('#menuSearch') && !e.target.closest('#menuSearchResults')) {
+                    menuSearchResults.classList.add('hidden');
+                }
+            });
+        }
+    })();
+</script>
+
+        <div class="max-w-5xl mx-auto px-6 py-7">
+            <a href="/" class="inline-block text-base md:text-lg font-semibold uppercase tracking-widest mb-3 no-underline"><span class="text-white">calculatujubilacion</span><span class="text-slate-400">.es</span></a>
+            <nav aria-label="Miga de pan" class="mb-3">
+                <ol class="flex items-center flex-wrap gap-1.5 text-base md:text-lg text-slate-300">
+                    <li><a href="/" class="hover:text-white transition-colors">Inicio</a></li>
+                    <li aria-hidden="true">›</li>
+                    <li><a href="/categoria-hosteleria-turismo.html" class="hover:text-white transition-colors">Hostelería y Turismo</a></li>
+                    <li aria-hidden="true">›</li>
+                    <li class="text-slate-300" aria-current="page">Camareros</li>
+                </ol>
+            </nav>
+            <style>@media (min-width:768px){.logo-ancho{padding-right:190px!important}.logo-caja{width:170px!important;height:172px!important;top:auto!important;bottom:-8px!important;transform:none!important}}@media (min-width:768px){.logo-caja{right:14px!important}}</style>
+            <div class="md:relative md:pr-40 logo-ancho">
+                <div class="flex items-center justify-between gap-1 md:block">
+                    <h1 class="text-2xl md:text-4xl font-bold">Jubilación de Camareros y Camareras</h1>
+                    <div class="logo-caja shrink-0 md:absolute md:top-1/2 md:-translate-y-1/2 md:right-0 flex items-center justify-center w-[95px] h-[95px] md:w-[140px] md:h-[140px] drop-shadow-md" aria-hidden="true"><img src="/jubilacion-camareros/logo.webp" alt="" width="880" height="829" decoding="async" class="w-full h-full" style="object-fit:contain"></div>
+                </div>
+                <p class="mt-3 text-slate-300 max-w-3xl">Sin coeficiente reductor: la bandeja y el turno partido no adelantan la edad.</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-6 py-10" style="padding-bottom:0">
+        <section class="calc-arriba border-rose-600">
+            <div class="calc-arriba__texto">
+                <img src="/calendario-jubilacion.webp" width="180" height="206" alt="">
+                <div>
+                    <h2>Calcula tu jubilación</h2>
+                    <p>Pon tu fecha de nacimiento y tiempo cotizado.</p>
+                </div>
+            </div>
+            <a href="/jubilacion-ordinaria/">
+                Ir a la calculadora
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg>
+            </a>
+        </section>
+
+
+        <section class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Jubilación de un camarero: con nómina o con bar propio</h2>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Un camarero cotiza casi siempre en el <strong>Régimen General</strong>, como asalariado de un bar, un restaurante, un hotel, un catering o una sala de eventos. Si eres titular de tu local o controlas la sociedad, cotizas en el <strong>RETA</strong>. Los años de ambos regímenes se suman para la carencia.</p>
+            <div class="mt-5 border-l-4 border-rose-400 bg-rose-50 p-4 text-lg text-slate-600 leading-7"><strong>La bandeja y el turno partido no adelantan la edad.</strong> La regla: <strong>65 años</strong> para quien suma 38 años y 6 meses cotizados. Si a esa edad te faltan, puedes jubilarte el día que los completes o, como tarde, a los <strong>67 años</strong>. Cuenta también la carencia: <strong>15 años</strong>, 2 de ellos recientes (en los últimos 15). Detalle: <a href="/jubilacion-ordinaria/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">jubilación ordinaria</a>.</div>
+        </section>
+
+        <nav class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6" aria-label="Guía rápida"><div data-nosnippet>
+            <h2 class="text-xl font-bold text-slate-900 mb-1">Guía rápida</h2>
+            <p class="text-lg text-slate-600 mb-4">Pulsa un apartado para ir directo.</p>
+            <ul class="grid sm:grid-cols-2 gap-3">
+                <li><a href="#como-leer-tu-vida-laboral-siendo-camarer" class="flex items-center gap-3 h-full rounded-xl border-2 border-rose-200 bg-rose-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-rose-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-rose-600 text-white flex items-center justify-center font-bold text-base">1</span><span class="flex-1">Cómo leer tu vida laboral siendo camarero</span><svg class="w-6 h-6 flex-shrink-0 text-rose-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#contrato-parcial-extras-y-horas-reales" class="flex items-center gap-3 h-full rounded-xl border-2 border-rose-200 bg-rose-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-rose-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-rose-600 text-white flex items-center justify-center font-bold text-base">2</span><span class="flex-1">Contrato parcial, extras y horas reales</span><svg class="w-6 h-6 flex-shrink-0 text-rose-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#propinas-pluses-y-base-de-cotizacion" class="flex items-center gap-3 h-full rounded-xl border-2 border-rose-200 bg-rose-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-rose-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-rose-600 text-white flex items-center justify-center font-bold text-base">3</span><span class="flex-1">Propinas, pluses y base de cotización</span><svg class="w-6 h-6 flex-shrink-0 text-rose-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#temporada-cierres-de-invierno-y-fijos-di" class="flex items-center gap-3 h-full rounded-xl border-2 border-rose-200 bg-rose-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-rose-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-rose-600 text-white flex items-center justify-center font-bold text-base">4</span><span class="flex-1">Temporada, cierres de invierno y fijos discontinuos</span><svg class="w-6 h-6 flex-shrink-0 text-rose-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#si-el-bar-es-tuyo" class="flex items-center gap-3 h-full rounded-xl border-2 border-rose-200 bg-rose-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-rose-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-rose-600 text-white flex items-center justify-center font-bold text-base">5</span><span class="flex-1">Si el bar es tuyo</span><svg class="w-6 h-6 flex-shrink-0 text-rose-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#de-pie-y-con-la-bandeja-lo-que-reconoce" class="flex items-center gap-3 h-full rounded-xl border-2 border-rose-200 bg-rose-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-rose-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-rose-600 text-white flex items-center justify-center font-bold text-base">6</span><span class="flex-1">De pie y con la bandeja: lo que reconoce el cuadro</span><svg class="w-6 h-6 flex-shrink-0 text-rose-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#jubilacion-activa-anticipada-y-parcial-d" class="flex items-center gap-3 h-full rounded-xl border-2 border-rose-200 bg-rose-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-rose-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-rose-600 text-white flex items-center justify-center font-bold text-base">7</span><span class="flex-1">Jubilación activa, anticipada y parcial de camareros y camareras</span><svg class="w-6 h-6 flex-shrink-0 text-rose-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#cuando-el-servicio-pesa-demasiado" class="flex items-center gap-3 h-full rounded-xl border-2 border-rose-200 bg-rose-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-rose-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-rose-600 text-white flex items-center justify-center font-bold text-base">8</span><span class="flex-1">Cuando el servicio pesa demasiado</span><svg class="w-6 h-6 flex-shrink-0 text-rose-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#preguntas-frecuentes" class="flex items-center gap-3 h-full rounded-xl border-2 border-rose-200 bg-rose-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-rose-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-rose-600 text-white flex items-center justify-center font-bold text-base">9</span><span class="flex-1">Preguntas frecuentes (43)</span><svg class="w-6 h-6 flex-shrink-0 text-rose-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#normativa-de-referencia" class="flex items-center gap-3 h-full rounded-xl border-2 border-rose-200 bg-rose-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-rose-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-rose-600 text-white flex items-center justify-center font-bold text-base">10</span><span class="flex-1">Normativa de referencia</span><svg class="w-6 h-6 flex-shrink-0 text-rose-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+            </ul>
+        </div></nav>
+
+        <section id="como-leer-tu-vida-laboral-siendo-camarer" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Cómo leer tu vida laboral siendo camarero</h2>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="inline-block bg-rose-50 text-rose-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Vida laboral</span>
+                <span class="inline-block bg-rose-50 text-rose-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Altas y bajas</span>
+                <span class="inline-block bg-rose-50 text-rose-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Coeficiente de parcialidad</span>
+                <span class="inline-block bg-rose-50 text-rose-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Grupo</span>
+            </div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">La carrera de un camarero suele ser un rosario de contratos: temporadas, sustituciones, ETT, extras de fin de semana. Por eso conviene pedir de vez en cuando el <strong>informe de vida laboral</strong> (en la sede de la Seguridad Social) y comprobar cuatro cosas:</p>
+            <ul class="space-y-3 text-lg leading-7 text-slate-600 mb-4">
+                <li><strong>Que cada contrato figura</strong>, con alta el primer día y baja el último, incluidos los extras de un día.</li>
+                <li><strong>El coeficiente de tiempo parcial</strong> de cada tramo: si trabajabas más horas de las que indica, esas horas no han cotizado.</li>
+                <li><strong>El grupo de cotización</strong>, que debe corresponder a tu categoría en el convenio.</li>
+                <li><strong>Los huecos</strong> entre contratos: los de más de un mes sin prestación son lagunas (<a href="/normativa.html#lagunas" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">lagunas</a>).</li>
+            </ul>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Compáralo después con el <strong>informe de bases de cotización</strong>, que es el que de verdad dice cuánto ha entrado en tu pensión.</p>
+        </section>
+
+        <section id="contrato-parcial-extras-y-horas-reales" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Contrato parcial, extras y horas reales</h2>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="inline-block bg-rose-50 text-rose-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Tiempo parcial</span>
+                <span class="inline-block bg-rose-50 text-rose-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Extras</span>
+                <span class="inline-block bg-rose-50 text-rose-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Horas reales</span>
+                <span class="inline-block bg-rose-50 text-rose-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">ETT</span>
+            </div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Con un contrato de 20 horas, o con extras sueltas en bodas y banquetes, <strong>cada día de alta cuenta entero</strong> para la carencia desde el 1 de octubre de 2023 (art. 247). Vale también para los años de antes. Lo que no sube es el importe: la pensión sale de tus bases de cotización, y la base sale de lo que te pagan en nómina.</p>
+            <div class="mt-5 border-l-4 border-rose-400 bg-rose-50 p-4 text-lg text-slate-600 leading-7"><strong>Lo que cobras en mano no está en tu pensión.</strong> Tu pensión se calcula sobre las bases que constan, no sobre lo cobrado sin nómina. La empresa debe registrar tu jornada día a día (art. 34.9 del Estatuto de los Trabajadores) y cotizar las horas que excedan el contrato. Guarda cuadrantes y mensajes de turnos.</div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Si te cede una ETT, tienes derecho a las condiciones esenciales de la empresa usuaria, retribución incluida (art. 11 de la Ley 14/1994). Si trabajas para una contrata de catering o eventos, rige por regla general el convenio de la actividad que presta (art. 42.6 del Estatuto), salvo convenio propio válido; cuál toca se discute caso a caso.</p>
+        </section>
+
+        <section id="propinas-pluses-y-base-de-cotizacion" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Propinas, pluses y base de cotización</h2>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="inline-block bg-rose-50 text-rose-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Propinas</span>
+                <span class="inline-block bg-rose-50 text-rose-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Pluses</span>
+                <span class="inline-block bg-rose-50 text-rose-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Manutención</span>
+                <span class="inline-block bg-rose-50 text-rose-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Grupo</span>
+            </div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Las propinas que te da el cliente directamente no son retribución de la empresa y, según el criterio de la Seguridad Social, <strong>no cotizan</strong>. Si la empresa las recoge y reparte (el bote), forman parte del salario y sí cotizan. Lo que no cotiza queda fuera de tu pensión, aunque en mano suponga mucho dinero.</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">La nocturnidad, los festivos, los pluses de idiomas o de transporte fijo y la manutención en especie entran en la base. El <strong>grupo de cotización</strong> lo marca la categoría del convenio, no el nombre del puesto: revisa que el de tu nómina encaje con lo que haces.</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">No cotizan las dietas y el kilometraje que compensen gastos verdaderos, dentro de los límites fiscales del IRPF, y las horas extra no suman a la base de la pensión (art. 147.2); el plus fijo de transporte cotiza en su totalidad. Lo decisivo es la naturaleza real del pago y que toda tu retribución conste y cotice.</p>
+        </section>
+
+        <section id="temporada-cierres-de-invierno-y-fijos-di" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Temporada, cierres de invierno y fijos discontinuos</h2>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="inline-block bg-rose-50 text-rose-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Fijo discontinuo</span>
+                <span class="inline-block bg-rose-50 text-rose-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Campaña</span>
+                <span class="inline-block bg-rose-50 text-rose-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Factor 1,5</span>
+                <span class="inline-block bg-rose-50 text-rose-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Lagunas</span>
+            </div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Un camarero de costa o de montaña trabaja por campañas, y para la jubilación solo cuentan los <strong>días en alta</strong>. Si tu contrato es fijo discontinuo, desde el <strong>1 de abril de 2025</strong> (RDL 11/2024, arts. 247 y 248) cada día de alta vale <strong>día y medio</strong> para reunir los 15 años de carencia y para el porcentaje de la pensión, también en las campañas de antes, sin pasar de los días que tiene el año: una temporada de unos <strong>ocho meses</strong> ya cuenta como un año completo.</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">En los meses de cierre solo suman la prestación contributiva (el SEPE cotiza sobre la media de los últimos 180 días) o el subsidio de mayores de 52 años; en otro caso son una laguna. Encadenar una temporada de invierno con la de verano evita los huecos.</p>
+        </section>
+
+        <section id="si-el-bar-es-tuyo" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Si el bar es tuyo</h2>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="inline-block bg-rose-50 text-rose-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">RETA</span>
+                <span class="inline-block bg-rose-50 text-rose-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Ingresos reales</span>
+                <span class="inline-block bg-rose-50 text-rose-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Activa</span>
+            </div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">El hostelero autónomo cotiza en el <strong>RETA por ingresos reales</strong>: eliges una base dentro del tramo que corresponde a tus rendimientos netos previstos y la Tesorería regulariza al cierre del ejercicio. Cotizar por tramos bajos mientras facturas más reduce tu pensión. En el RETA no hay red de lagunas, y la anticipada involuntaria (art. 207) parte de la extinción de un contrato de trabajo: cerrar tu propio local no figura entre sus causas. A cambio, la jubilación activa te deja seguir al frente si te jubilas al menos un año después de la edad ordinaria, y tener un empleado indefinido (con 18 meses de antigüedad o recién contratado) sube el cobro al 75 % de la pensión cuando ese retraso es de uno a tres años.</p>
+        </section>
+
+        <section id="de-pie-y-con-la-bandeja-lo-que-reconoce" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">De pie y con la bandeja: lo que reconoce el cuadro</h2>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="inline-block bg-rose-50 text-rose-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Túnel carpiano</span>
+                <span class="inline-block bg-rose-50 text-rose-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Epicondilitis</span>
+                <span class="inline-block bg-rose-50 text-rose-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Hombro</span>
+                <span class="inline-block bg-rose-50 text-rose-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Rodilla</span>
+            </div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Horas de pie, bandejas cargadas, grifos, copas y escaleras al almacén desgastan manos, codos, hombros y rodillas. El cuadro de enfermedades profesionales (RD 1299/2006) recoge, si repites los gestos que describe:</p>
+            <ul class="space-y-3 text-lg leading-7 text-slate-600 mb-4">
+                <li><strong>Muñeca y mano:</strong> el síndrome del túnel carpiano y la tenosinovitis de De Quervain.</li>
+                <li><strong>Codo y hombro:</strong> la epicondilitis o epitrocleítis y la patología del manguito rotador.</li>
+                <li><strong>Rodilla:</strong> la bursitis, si trabajas mucho rato arrodillado. Las varices, la fascitis plantar y el burnout no figuran en el cuadro; van como enfermedad del trabajo (art. 156.2.e) solo cuando se prueba que el puesto fue su causa exclusiva.</li>
+            </ul>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Cuando trabajas por cuenta ajena y el local descuidó la prevención (poca plantilla, suelos resbaladizos, calzado inadecuado), el art. 164 añade a tus prestaciones un recargo de <strong>30 a 50 %</strong> que paga la empresa. Al autónomo no se le aplica.</p>
+            <div class="mt-5 border-l-4 border-rose-400 bg-rose-50 p-4 text-lg text-slate-600 leading-7"><strong>Si la espalda o las rodillas ya no te dejan servir,</strong> la vía es la incapacidad permanente total para tu profesión: el <strong>55 %</strong> de la base, compatible con otro trabajo (art. 198), o el <strong>75 %</strong> desde los 55 mientras no tengas ninguno. Por enfermedad profesional o accidente no se exigen años previos. El INSS compara tus limitaciones con tus tareas reales: aporta informes de especialistas, un certificado de funciones y tus cuadrantes.</div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">En el embarazo, si tu puesto implica horas de pie sin pausa o manejo de cajas y no es posible adaptarlo, existe la prestación por riesgo durante el embarazo, con el 100 % de la base reguladora (art. 186); la reconoce la mutua tras valorar el puesto.</p>
+        </section>
+
+        <section id="jubilacion-activa-anticipada-y-parcial-d" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Jubilación activa, anticipada y parcial de camareros y camareras</h2>
+            <ul class="space-y-3 text-lg leading-7 text-slate-600 mb-4">
+                <li><strong>Voluntaria (art. 208):</strong> adelanto de hasta dos años si llevas <strong>35 años</strong> cotizados y tu pensión recortada queda por encima de la mínima; la mili y la prestación social sustitutoria cuentan hasta <strong>1 año</strong>. Cómo pedir el certificado a Defensa, en la <a href="/computo-reciproco-militares-voluntarios.html" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">guía del cómputo recíproco</a>.</li>
+                <li><strong>Involuntaria (art. 207):</strong> cuatro años de adelanto como máximo; exige <strong>33 años</strong> cotizados, <strong>6 meses</strong> inscrito como demandante y un cese por ERE, por cualquier despido objetivo del art. 52 (la ineptitud incluida), cierre o quiebra. Que acabe la contrata, por sí solo, no cuenta. Solo para el asalariado: el cese del autónomo no abre esta vía.</li>
+                <li><strong>Activa (art. 214) y flexible (RD 416/2026):</strong> con las dos trabajas y cobras, pero no son lo mismo. La activa, para quien se jubila al menos un año después de la edad ordinaria, abona del <strong>45 %</strong> al 100 % de la pensión según la demora (el 75 % con uno a tres años si el autónomo tiene un empleado indefinido); la flexible (<a href="/normativa.html#flexible" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">jubilación flexible</a>) es para volver a la barra o a la sala como empleado, entre el 33 % y el 80 % de la jornada, con la pensión rebajada en esa parte.</li>
+            </ul>
+            <p class="text-lg leading-7 text-slate-600 mb-4">La jubilación parcial con relevo (art. 215) existe para el camarero asalariado, con las condiciones generales y siempre con acuerdo de la empresa; en un local pequeño es difícil, y la regulan más a menudo los convenios o pactos de grandes grupos. El régimen especial para la industria manufacturera no alcanza a la hostelería. Quien pasa de los 52 en el paro y cobra el subsidio para mayores cotiza para la jubilación sobre una base que fija la ley (confirma la vigente con el SEPE). Las prácticas sin alta se pueden rescatar (DA 52ª) hasta un máximo de <strong>1.825 días</strong>; la petición debe hacerse antes del 31-12-2028.</p>
+        </section>
+
+        <section id="cuando-el-servicio-pesa-demasiado" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Cuando el servicio pesa demasiado</h2>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="inline-block bg-rose-50 text-rose-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Barra</span>
+                <span class="inline-block bg-rose-50 text-rose-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Caja</span>
+                <span class="inline-block bg-rose-50 text-rose-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Desayunos</span>
+                <span class="inline-block bg-rose-50 text-rose-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Comedor colectivo</span>
+            </div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Pasar a barra, caja, desayunos o un comedor de horario continuo puede aliviar la carga, pero no es un derecho: depende de que exista el puesto, del turno y de tu categoría. Pídelo por escrito, pregunta cómo cambian el convenio y la cotización, y guarda la respuesta. Si el local introduce un algoritmo o un sistema automático que influye en cómo trabajas, la empresa debe informar a la representación de los trabajadores (art. 64.4.d del Estatuto).</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">La empresa tiene el deber de buscar una adaptación o un puesto alternativo cuando una limitación de salud te afecta (art. 25 de la Ley de Prevención de Riesgos Laborales). De no encontrarlo, puede recurrir a la <strong>ineptitud sobrevenida</strong> (art. 52.a del Estatuto), que, al ser un despido objetivo, sí puede habilitarte para la anticipada involuntaria si cobras la indemnización o demandas. Antes de aceptar el despido, examina si te corresponde una incapacidad permanente.</p>
+        </section>
+
+        <section class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Profesiones relacionadas</h2>
+            <p class="text-lg leading-7 text-slate-600">Para otras profesiones del sector, consulta <a href="/jubilacion-baristas/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">baristas</a>, <a href="/jubilacion-empleados-comida-rapida/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">empleados de comida rápida</a>, <a href="/jubilacion-barmans-cocteleros/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">barmans y cocteleros</a>, <a href="/jubilacion-camareras-piso/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">camareras de piso</a>, <a href="/jubilacion-jefes-sala-juegos/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">jefes de sala de juegos</a>, <a href="/jubilacion-maitres/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">maîtres</a>, <a href="/jubilacion-personal-crucero/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">personal de crucero</a> y <a href="/jubilacion-cocineros/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">cocineros</a>. Si buscas la regla general, tienes la <a href="/jubilacion-ordinaria/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">jubilación ordinaria</a>. Si cocinas en un food truck o en un puesto ambulante, mira <a href="/jubilacion-food-truck/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">food truck y venta ambulante de comida</a>.</p>
+        </section>
+
+        <section id="preguntas-frecuentes" class="mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4 px-1">Preguntas frecuentes</h2>
+            <div class="space-y-3">
+                <h3 class="text-base font-bold uppercase tracking-wide text-slate-700 px-1">Coeficientes, edad y régimen</h3>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Los camareros y camareras tienen coeficiente reductor de jubilación?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>No</strong>. A efectos de edad, estar de pie, la bandeja o los turnos partidos no cuentan: la profesión <strong>no figura entre las que tienen coeficiente reductor</strong> y tampoco hay expediente abierto. Para lograrlo, tendrían que solicitarlo de forma conjunta las organizaciones empresariales y sindicales más representativas y analizarlo la Comisión de Evaluación (RD 402/2025 y Orden PJC/1146/2025), y la edad <strong>no bajaría de 52 años</strong>.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Llevo 39 años cotizados, ¿puedo jubilarme al cumplir los 65 con el 100 %?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí</strong>. Con 39 años cotizados cumples el requisito de la edad ordinaria a los 65, así que te corresponde <strong>el 100 % de la base reguladora</strong>. Lo que cobres dependerá de tus bases de cotización, no del tiempo.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Si me voy antes por mi cuenta, ¿cuánto me recortan?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">El adelanto voluntario (art. 208) llega a <strong>24 meses con 35 años cotizados</strong>. Por cada mes se descuenta un porcentaje de la pensión, menor para carreras largas y para siempre. Si lo que queda no supera la mínima, no te la conceden. Pide una simulación al INSS.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿En qué régimen cotizo?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Casi siempre en el Régimen General</strong>, como asalariado de un bar, un restaurante, un hotel, un catering o una sala de eventos. Quien es titular de su local o controla la sociedad <strong>cotiza en el RETA</strong>. Si has estado en los dos, los años se suman.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puedo cobrar la pensión y seguir trabajando?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Puedes, con límites</strong>. Si retrasas la jubilación al menos un año, la activa te paga el 45 % de la pensión, y más cuanto más esperes, hasta el 100 % con cinco; <strong>la flexible</strong> es para el camarero ya jubilado que acepta un contrato de entre el 33 % y el 80 % de la jornada, a cambio de que la pensión baje lo mismo. Con la flexible, si esperas al menos seis meses desde que te jubilas para volver con contrato, cobras más: te añaden un 25 % de la pensión con jornadas del 55 % al 80 %, o un 15 % si son más cortas. La parcial con relevo <strong>requiere pacto con la empresa</strong>.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Qué pasa con los meses en que no coticé entre un contrato y otro?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>No computan como cotizados</strong>. Para calcular la base reguladora, el hueco se cubre con la base mínima: entera los <strong>60 primeros</strong> meses, los 24 siguientes con el 80 % de ella y a la mitad en adelante, con hijos o sin ellos (art. 209 y disposición transitoria 41.ª; <a href="/normativa.html#lagunas" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">lagunas</a>). En el RETA la integración es mucho más limitada.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Me suben la pensión hasta la mínima si no llego?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Tienes derecho al <strong>complemento a mínimos</strong> con residencia en España e ingresos anuales por debajo de un límite que varía según tengas o no cónyuge a cargo (importes en las <a href="/normativa.html#cifras-2026" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">cifras del año</a>). El requisito previo son <strong>15 años cotizados</strong>, y sin ellos solo existe la pensión no contributiva.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Con más de 60 años y un ERE de por medio, ¿me puedo jubilar?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">El art. 207 te deja <strong>adelantar hasta 4 años con 33 años de cotización y 6 meses de inscripción como demandante</strong>, siempre que el cese sea por ERE, por cualquier despido objetivo del art. 52 del Estatuto (también ineptitud sobrevenida o falta de adaptación), cierre o quiebra, y que en los despidos hayas cobrado la indemnización o demandado. Si te despiden en un ERE con 55 años o más y la empresa no está en concurso, tiene que pagarte un <strong>convenio especial</strong> (art. 51.9 del Estatuto).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Qué años cuentan para mi base reguladora?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">La base reguladora sale del mejor de dos cálculos que hace el INSS por su cuenta (DT 4ª.7 y 40ª): promedio de los <strong>últimos 25 años</strong> o de los últimos <strong>308 meses (25 años y 8 meses) sin contar los 4 peores</strong>. Detalle en la <a href="/normativa.html#base-reguladora" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">guía de base reguladora</a>.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Se prepara alguna reforma que cambie mi jubilación?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>No consta ninguna dirigida al oficio</strong> ni ningún expediente resuelto para camareros. Lo que sí cambia tu fecha es el endurecimiento general del calendario (desde 2027 se piden <strong>38 años y 6 meses</strong> para retirarse a los 65) y, si eres fijo discontinuo, el <strong>factor 1,5</strong> en vigor desde el 1 de abril de 2025.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿En qué grupo de cotización encaja un camarero?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Depende de la categoría profesional que asigna tu convenio</strong> y no de cómo te llamen en el local. Camarero, jefe de rango y ayudante pueden figurar en grupos diferentes según la tabla de tu territorio. Compara el grupo de tu nómina con las tareas que haces de verdad.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Si sigo trabajando tras la edad ordinaria, ¿qué incentivo recibo?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Aplazar el retiro con los requisitos cumplidos te da, por cada año entero, <strong>un 4 % más de pensión, un pago único o, si son dos años completos o más, una mezcla</strong> (art. 210.2). Seguir trabajando tras la edad ordinaria también tiene efecto en las cuotas por contingencias comunes (art. 152); confirma con la TGSS si te alcanza.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puede un camarero de un comedor público jubilarse a los 60?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">La salida a los 60 existe <strong>solo en Clases Pasivas</strong>: funcionario del Estado, plaza anterior a 2011 y 30 años de servicios. Quienes trabajan como laborales en el sector público <strong>siguen las edades ordinarias</strong>.</div>
+                </details>
+                <h3 class="text-base font-bold uppercase tracking-wide text-slate-700 px-1">Tiempo parcial, extras y horas reales</h3>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>He trabajado a tiempo parcial, ¿cuenta igual para mi jubilación?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Para acceder a la pensión, sí</strong>. Desde el 1 de octubre de 2023 (RDL 2/2023, art. 247) un día de alta a tiempo parcial vale lo mismo que uno a jornada completa en la carencia y en el porcentaje. Vale también para los años de antes. <strong>El importe sí se resiente</strong>, porque la base de cotización guarda proporción con tu sueldo y de ella depende la cuantía.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Hago extras en banquetes y bodas, ¿cuentan?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí, siempre que estés dado de alta ese día</strong>. Cada día de alta <strong>computa entero para la carencia</strong>, aunque el servicio dure unas horas. Las horas pagadas son las que forman tu base, así que si te pagan menos de lo que trabajas, tu pensión también será menor.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Mi contrato es de 20 horas pero trabajo más, ¿qué puedo hacer?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">La empresa debe registrar tu jornada diaria (art. 34.9 del Estatuto de los Trabajadores) y cotizar por las horas que realmente trabajas: a tiempo parcial son horas complementarias y suman a tu base (art. 12.5 del Estatuto); las horas extra están prohibidas, salvo para reparar siniestros (art. 12.4.c). Guarda tus cuadrantes y mensajes de turnos, pide el registro y <strong>reclama por escrito</strong>. Puedes acudir a tu sindicato o a la Inspección de Trabajo. Lo que no cotiza hoy no cuenta para tu pensión.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Las propinas cuentan para mi cotización?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Depende de cómo se cobren</strong>. Las que el cliente <strong>entrega directamente al trabajador</strong> no son retribución de la empresa y, según el criterio de la Seguridad Social, <strong>no cotizan</strong>. Las que la empresa recoge y reparte (<strong>el bote</strong>) forman parte del salario y <strong>sí cotizan</strong>. Lo que no cotiza no cuenta para tu pensión, aunque suponga mucho dinero en mano.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cotizan los pluses de noche, transporte y manutención?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí</strong>. La nocturnidad, los festivos, el plus de transporte fijo y los pagos en especie, como la manutención, <strong>entran en la base</strong>. Las dietas y el kilometraje se rigen por la regla de los <strong>gastos reales</strong> dentro de los límites del IRPF. Contrasta tu informe de bases con las nóminas.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Trabajo para una ETT o para una empresa de catering externa, ¿qué convenio me aplican?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Si te cede una ETT, tienes derecho a las <strong>condiciones esenciales de trabajo de la empresa usuaria</strong>, entre ellas la retribución (art. 11 de la Ley 14/1994). Si trabajas para una contrata de catering o eventos, rige por regla general <strong>el convenio de la actividad que presta</strong> (art. 42.6 del Estatuto de los Trabajadores), salvo convenio propio válido; cuál corresponde se discute caso a caso.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Trabajo con contrato fijo-discontinuo (solo temporada), ¿cambia algo?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Se cuentan los días en que figuras de alta y, <strong>desde el 1 de abril de 2025</strong>, <strong>se multiplican por 1,5</strong> para la carencia y para el porcentaje de la pensión (RDL 11/2024, arts. 247 y 248), también los de las campañas de antes, con el límite de los días naturales del año.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Mi bar cierra en invierno, ¿cuentan esos meses?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Entre campañas <strong>no se cotiza salvo que cobres desempleo</strong>: la prestación contributiva lleva cotización por jubilación (media de bases de los últimos 180 días) y el subsidio de mayores de 52 años la lleva sobre una base que fija la ley (confirma la vigente con el SEPE). Un mes sin ninguna de las dos cosas <strong>es laguna</strong>.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Una temporada completa equivale a un año cotizado?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Depende del contrato</strong>. Con un contrato temporal cuentan <strong>solo los días en alta</strong>. Si eres fijo discontinuo, desde abril de 2025 cada día de alta vale <strong>día y medio</strong> (arts. 247 y 248), también en las campañas de antes, sin pasar de los días del año, así que una temporada de unos ocho meses ya cuenta como un año completo. Tu informe de vida laboral lo detalla.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Tiene derecho un camarero a la jubilación parcial con relevo?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí</strong>, por el cauce general del art. 215. Reduces la jornada <strong>entre un 25 y un 75 %</strong>, necesitas jornada completa, 6 años en la empresa y 33 cotizados, y puedes empezar hasta 3 años antes de tu edad (<a href="/normativa.html#parcial" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">jubilación parcial</a>). El régimen especial manufacturero no vale para la hostelería. <strong>Hace falta que la empresa acepte</strong>, algo complicado en un local pequeño; los convenios y pactos de los grupos grandes la contemplan con más frecuencia.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puedo conservar mi bar o restaurante si me jubilo?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Con la <strong>jubilación activa</strong>, sí, si te jubilas al menos un año después de la edad ordinaria. No hace falta tener plantilla, aunque un empleado indefinido te sube al 75 % de la pensión con un retraso de uno a tres años. La flexible no te deja seguir con el local si eras autónomo en los tres años anteriores a jubilarte. Fuera de la activa, conservar el negocio y cobrar la pensión completa es un <strong>terreno incierto</strong>: consúltalo antes con el INSS.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Existe un plan de pensiones de empresa en este sector?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>No hay constancia de un plan sectorial</strong> para esta actividad. Los convenios de empresa pueden contemplar mejoras o planes propios, y la Ley 12/2022 favorece los sectoriales. Revisa tu convenio con el sindicato.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Paso a tener más del 50 % de la sociedad, ¿en qué cambia mi jubilación?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Tener el control de la sociedad <strong>te lleva al RETA</strong> (art. 305.2.b). Tus años en uno y otro régimen <strong>se acumulan</strong>, con la salvedad de que un mes en los dos solo se computa una vez.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Trabajo con contrato y también por mi cuenta, ¿cobraré dos pensiones?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí</strong>, siempre que cumplas los requisitos en los dos regímenes; la suma está <strong>limitada por la pensión máxima</strong>, y si las cuotas de los dos pasan de un límite anual, la Tesorería te devuelve de oficio la mitad del exceso (art. 313).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Ya podría jubilarme y sigo trabajando, ¿bajan las cotizaciones?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Una vez cumplida la edad ordinaria, el art. 152 prevé una <strong>exención de las cuotas por contingencias comunes</strong>, para ti y para la empresa. <strong>Se mantienen las de accidente de trabajo, enfermedad profesional e incapacidad temporal</strong>; confirma con la TGSS los requisitos que te aplican.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Computa la mili para la anticipada de un camarero?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Computa hasta 1 año</strong> de servicio militar o prestación social sustitutoria para alcanzar los 35 años de la voluntaria o los 33 de la involuntaria.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>En mis años de escuela de hostelería hice prácticas sin alta, ¿puedo cotizarlas?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí</strong>: el convenio especial de la DA 52ª las recupera hasta un máximo de <strong>1.825 días</strong>, solicitándolo antes del <strong>31-12-2028</strong>. Pagas tú las cuotas, así que compara coste y beneficio.</div>
+                </details>
+                <h3 class="text-base font-bold uppercase tracking-wide text-slate-700 px-1">Salud, bandeja y accidentes</h3>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>He perdido un 35 % de rendimiento por una lesión crónica, ¿qué incapacidad es?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Una <strong>incapacidad permanente parcial</strong>, con indemnización a tanto alzado de <strong>24 mensualidades</strong> de la base reguladora (arts. 194.1.a y 196.1). Tu puesto y tu contrato siguen igual. Si eres autónomo, tienes que perder al menos la mitad del rendimiento, y por accidente de trabajo o enfermedad profesional.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Es compatible la incapacidad total con un trabajo distinto?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí</strong>. Son compatibles la pensión del 55 % de la base y un trabajo en <strong>otra actividad</strong> que no sea la que originó la incapacidad (art. 198). El 75 % desde los 55 no: se queda en el 55 % mientras trabajes.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿En qué se convierte la pensión de incapacidad absoluta a los 67 años?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Al cumplir 67 años pasa a llamarse pensión de jubilación, con la misma cuantía (art. 200.4).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puedo acogerme a la anticipada voluntaria si cobré una incapacidad parcial?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí</strong>. No hay incompatibilidad: la indemnización por incapacidad parcial <strong>no quita tiempo cotizado</strong>, y con 35 años y menos de dos hasta la edad ordinaria puedes pedir la anticipada voluntaria (art. 208).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puedo reclamar un recargo si la empresa no evitó el desgaste de mi puesto?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Es posible</strong> si trabajas por cuenta ajena y el local falló en prevención: ritmos abusivos, falta de personal que te obliga a sobrecargas, suelo resbaladizo o calzado inadecuado. Se suma <strong>entre un 30 y un 50 %</strong> a las prestaciones y <strong>lo paga la empresa</strong> (art. 164), pero debes demostrar el fallo y que causó tu daño. <strong>Un autónomo no genera este recargo</strong>.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Qué enfermedades profesionales puede reconocer el cuadro a un camarero?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">El RD 1299/2006 recoge, si repites los gestos que describe, el túnel<strong> carpiano</strong>, la <strong>tenosinovitis de De Quervain</strong>, la <strong>epicondilitis</strong> o epitrocleítis, la patología del <strong>manguito rotador</strong> y la <strong>bursitis de rodilla</strong>, por bandejas, grifos, copas y posturas mantenidas.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Se reconocen las varices, la fascitis plantar o el burnout?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>El cuadro no las recoge</strong>. Si se prueba que vienen solo de tu puesto, se tramitan como <strong>enfermedad del trabajo</strong> (art. 156.2.e), y un episodio sufrido en tu horario y centro de trabajo se presume accidente (art. 156.3). Apunta las horas de pie y los recorridos que haces en cada servicio.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Quiero pedir la incapacidad por las rodillas o la espalda, ¿cómo lo planteo?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">El INSS <strong>compara tus limitaciones con las tareas reales</strong> de tu profesión. Aporta informes de especialistas, un certificado de funciones que recoja la deambulación constante y la carga de bandejas, y tus cuadrantes. La total paga el <strong>55 % de la base</strong> (<strong>75 % desde los 55</strong> si cuesta recolocarte). Si la deniegan, cabe reclamación previa y juzgado de lo social.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cuándo corresponde la baja por riesgo en el embarazo?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Cuando el puesto expone a un riesgo para el embarazo o la lactancia (horas de pie sin pausa, cajas de bebida, suelos mojados) y la empresa <strong>no puede adaptarlo ni recolocarte</strong>, la mutua puede reconocer la prestación por riesgo durante el embarazo, <strong>el 100 % de la base reguladora</strong> (art. 186). Lo decide la mutua tras evaluar tu puesto; no depende de una semana de gestación concreta.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Tengo derecho al complemento de brecha de género?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Es un complemento <strong>por cada hijo, con un máximo de cuatro</strong>, que se suma a las pensiones que lo permiten. Si lo piden los dos progenitores, lo percibe quien tenga la pensión más baja, sea la madre o el padre. Cambia de importe cada año; la cifra vigente está en <a href="/normativa.html#brecha-genero" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">la normativa</a>.</div>
+                </details>
+                <h3 class="text-base font-bold uppercase tracking-wide text-slate-700 px-1">Reubicación y despido</h3>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Ya no aguanto el servicio, ¿pueden despedirme?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Cumplir años no justifica un despido</strong>. La empresa solo puede alegar <strong>ineptitud sobrevenida</strong> (art. 52.a del Estatuto) si es auténtica y no existe otro destino, y primero tiene que valorar adaptar tu puesto o moverte de funciones (art. 25 de la Ley de Prevención). Un despido así es objetivo y, con la indemnización cobrada o la demanda presentada, <strong>sí cuenta para la anticipada involuntaria</strong>. Habla con un laboralista y mira si cabe una incapacidad permanente.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puedo pasar a barra, caja, desayunos o comedor colectivo?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>No es un derecho</strong>: depende de que exista el puesto, del turno y de tu categoría. Los puestos con menos recorrido (barra, caja, desayunos) o con horario continuo, como los comedores de colegios u hospitales, pueden aliviar la carga, pero pregunta por convenio, jornada y cotización antes de cambiar. Pídelo por escrito y guarda la respuesta.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>El local usa comanderos digitales y robots de sala, ¿afecta a mis derechos?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Cuando un algoritmo o sistema automático influye en cómo trabajas, la empresa tiene que <strong>dar información a los representantes de la plantilla</strong> (art. 64.4.d del Estatuto). Solicita formación sobre las herramientas nuevas y anota por escrito los cambios en tus funciones.</div>
+                </details>
+            </div>
+        </section>
+
+        <section class="calc-arriba calc-final border-rose-600">
+            <h2>¿Lo calculamos con tus datos?</h2>
+            <a href="/jubilacion-ordinaria/">
+                Ir a la calculadora
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg>
+            </a>
+        </section>
+
+        <section id="normativa-de-referencia" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-1">Normativa de referencia</h2>
+            <p class="text-base text-slate-600 mb-4">Revisado en diciembre de 2026 · Fuentes: BOE y Seguridad Social</p>
+            <div class="grid md:grid-cols-2 gap-4">
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900"><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724" target="_blank" rel="noopener noreferrer" class="text-blue-700 underline underline-offset-2 hover:text-blue-900">Ley General de la Seguridad Social</a></h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">Artículos citados en esta ficha, entre el 152 y el 305, junto a las DT 40ª y 41ª.</p>
+                </div>
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900">Tiempo parcial y fijos discontinuos</h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">Arts. 247 y 248, con el coeficiente 1,5 que introdujo el RDL 11/2024 desde el 1-4-2025.</p>
+                </div>
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900">Estatuto de los Trabajadores</h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">Arts. 34.9, 42.6, 52.a y 64.4.d, más el art. 11 de la Ley 14/1994 (ETT).</p>
+                </div>
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900">Salud y prevención</h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">Cuadro de enfermedades profesionales (RD 1299/2006) y Ley 31/1995 de Prevención de Riesgos Laborales.</p>
+                </div>
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900">Jubilación activa y flexible</h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">Art. 214 de la Ley General de la Seguridad Social y RD 416/2026.</p>
+                </div>
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900">Coeficientes reductores</h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">RD 402/2025 y Orden PJC/1146/2025: lo promueven de forma conjunta las organizaciones empresariales y sindicales más representativas y el adelanto no puede situarse por debajo de los 52 años.</p>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <section class="max-w-5xl mx-auto px-6 mt-6" style="margin-top:0">
+        <div class="bg-white rounded-2xl shadow-sm p-6 md:p-8">
+            <h2 class="text-xl font-bold text-slate-900 mb-2">¿Nos falta algo? Cuéntanoslo</h2>
+            <p class="text-base text-slate-600 mb-5">¿Tienes una duda, conoces un matiz de tu convenio, o simplemente quieres compartir tu experiencia en este oficio? Verás el comentario publicado tras su revisión.</p>
+            <div id="waline"><div class="cj-cargando" role="status"><span class="cj-rueda" aria-hidden="true"></span>Cargando comentarios…<span style="font-weight:400;font-size:16px;color:#b91c1c">En el móvil puede tardar unos segundos.</span></div></div>
+            <script type="module">
+                // Los comentarios se cargan solo cuando el lector se acerca a esta zona; antes se pedían siempre al abrir la página.
+                const cargarComentarios = async () => {
+                    const hoja = document.createElement('link');
+                    hoja.rel = 'stylesheet';
+                    hoja.href = '/vendor/waline-3.17.0/waline.css';
+                    document.head.appendChild(hoja);
+                    const { init } = await import('/vendor/waline-3.17.0/waline.js');
+                    // La lista de comentarios se pide siempre al servidor (sin copia guardada), para ver al momento los recién aprobados.
+                    const WALINE_SERVER = 'https://calculatujubilacion-comentarios.vercel.app';
+                    const fetchOriginal = window.fetch.bind(window);
+                    window.fetch = (entrada, opciones) => {
+                        try {
+                            const url = typeof entrada === 'string' ? entrada : entrada.url;
+                            const metodo = ((opciones && opciones.method) || (entrada && entrada.method) || 'GET').toUpperCase();
+                            if (url && url.indexOf(WALINE_SERVER) === 0 && metodo === 'GET') {
+                                return fetchOriginal(url + (url.indexOf('?') > -1 ? '&' : '?') + '_=' + Date.now(), Object.assign({}, opciones, { cache: 'no-store' }));
+                            }
+                        } catch (e) {}
+                        return fetchOriginal(entrada, opciones);
+                    };
+                    init({
+                        el: '#waline',
+                        serverURL: 'https://calculatujubilacion-comentarios.vercel.app',
+                        lang: 'es',
+                        meta: ['nick', 'mail', 'link'],
+                        requiredMeta: ['nick'],
+                        login: 'disable',
+                        avatar: 'hide',
+                        imageUploader: false,
+                        search: false,
+                        pageSize: 30,
+                        pageview: false,
+                        copyright: false,
+                        locale: {
+                            nick: 'Nombre o nick',
+                            nickError: 'Por favor, introduce tu nombre o apodo.',
+                            mail: 'Email',
+                            link: 'Profesión y/o ciudad',
+                        },
+                    });
+                    // El campo «Profesión y/o ciudad» es el campo de web de Waline, que convierte el nombre en un enlace.
+                    // Aquí el nombre no es nunca un enlace: ese texto se muestra como texto, junto al nombre.
+                    try {
+                        const contenedor = document.getElementById('waline');
+                        const quitarEnlaces = () => {
+                            contenedor.querySelectorAll('a.wl-nick').forEach((enlace) => {
+                                let texto = (enlace.getAttribute('href') || '').replace(/^(https?:)?\/\//i, '').replace(/\/$/, '');
+                                try { texto = decodeURIComponent(texto); } catch (e) {}
+                                const nombre = document.createElement('span');
+                                nombre.className = enlace.className;
+                                nombre.textContent = enlace.textContent;
+                                enlace.replaceWith(nombre);
+                                if (texto) {
+                                    const extra = document.createElement('span');
+                                    extra.className = 'wl-profesion';
+                                    extra.style.cssText = 'color:#6b7280;font-size:.85em;margin:0 .75em 0 .6em;display:inline-block;';
+                                    extra.textContent = '\u00a0\u00a0·\u00a0' + texto + '\u00a0\u00a0';
+                                    nombre.after(extra);
+                                }
+                            });
+                        };
+                        new MutationObserver(quitarEnlaces).observe(contenedor, { childList: true, subtree: true });
+                        quitarEnlaces();
+                    } catch (e) {}
+                };
+                const zonaComentarios = document.getElementById('waline');
+                if ('IntersectionObserver' in window) {
+                    const vigilante = new IntersectionObserver((entradas) => {
+                        if (entradas.some((e) => e.isIntersecting)) { vigilante.disconnect(); cargarComentarios().catch(() => {}); }
+                    }, { rootMargin: '2500px 0px' });
+                    vigilante.observe(zonaComentarios);
+                } else {
+                    cargarComentarios().catch(() => {});
+                }
+            </script>
+        </div>
+    </section>
+
+    <nav class="max-w-5xl mx-auto px-4 mt-8 pt-5 border-t border-slate-200 text-center" aria-label="Información del proyecto">
+        <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-3 text-lg text-slate-600">
+            <a href="/como-funciona.html" class="hover:text-slate-900 transition-colors">Cómo funciona</a>
+            <span class="text-slate-300">|</span>
+            <a href="/como-tramitar-tu-jubilacion.html" class="hover:text-slate-900 transition-colors">Trámites</a>
+            <span class="text-slate-300">|</span>
+            <a href="/edades-de-jubilacion-por-colectivo.html" class="hover:text-slate-900 transition-colors">Edades de jubilación</a>
+            <span class="text-slate-300">|</span>
+            <a href="/preguntas-frecuentes.html" class="hover:text-slate-900 transition-colors">Preguntas generales</a>
+            <span class="text-slate-300">|</span>
+            <a href="/normativa.html" class="hover:text-slate-900 transition-colors">Normativa general</a>
+            <span class="text-slate-300">|</span>
+            <a href="/privacidad.html" class="hover:text-slate-900 transition-colors">Privacidad</a>
+            <span class="text-slate-300">|</span>
+            <a href="/aviso-legal.html" class="hover:text-slate-900 transition-colors">Aviso legal</a>
+            <span class="text-slate-300">|</span>
+            <a href="/sobre-el-proyecto.html" class="hover:text-slate-900 transition-colors">Sobre el proyecto</a>
+            <span class="text-slate-300">|</span>
+        <a href="/contacto.html" class="hover:text-slate-900 transition-colors">Contacto</a>
+        <span class="text-slate-300">|</span>
+            <a href="https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/Vida+laboral+e+informes/Informes+sobre+tu+situacion+laboral/Informe+de+tu+vida+laboral"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="hover:text-slate-900 transition-colors">Consulta tu vida laboral</a>
+            <span class="text-slate-300">|</span>
+            <a href="https://buy.stripe.com/7sYdRa6twaA1aZiaDT8k800" target="_blank" rel="nofollow noopener noreferrer" class="hover:text-slate-900 transition-colors">☕ Apóyanos</a>
+        </div>
+    </nav>
+    <footer class="border-t border-slate-200 bg-white mt-10">
+        <div class="max-w-5xl mx-auto px-6 py-6 text-center text-lg">
+            <a href="/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#f5262e" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em;margin-right:.3em"><path d="M15 4l-8 8 8 8"/></svg>Todas las profesiones</a>
+            <p class="mt-3 text-base text-slate-600">© 2027 calculatujubilacion.es · <a href="/aviso-legal.html" class="hover:text-slate-900 underline underline-offset-2">Aviso legal</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>

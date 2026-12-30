@@ -1,0 +1,943 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+    <link rel="icon" href="/favicon.ico" sizes="32x32">
+    <link rel="icon" href="/favicon-16x16.png" sizes="16x16" type="image/png">
+    <link rel="icon" href="/favicon-32x32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#0f172a">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#0f172a">
+    <title>Jubilación de Trabajadores Agrícolas y Temporeros | Calculadora</title>
+    <meta name="description" content="¿Cuándo te jubilas como peón agrícola o temporero? Pon cuándo naciste y tus años cotizados y te sale el día. Gratis.">
+    <link rel="canonical" href="https://calculatujubilacion.es/jubilacion-peones-agricolas/">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:url" content="https://calculatujubilacion.es/jubilacion-peones-agricolas/">
+    <meta property="og:site_name" content="calculatujubilacion.es">
+    <meta property="og:title" content="Jubilación de Trabajadores Agrícolas y Temporeros | Calculadora">
+    <meta property="og:description" content="¿Cuándo te jubilas como peón agrícola o temporero? Pon cuándo naciste y tus años cotizados y te sale el día. Gratis.">
+    <meta property="og:image" content="https://calculatujubilacion.es/og-agrario-ganadero.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Jubilación de Trabajadores Agrícolas y Temporeros">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Jubilación de Trabajadores Agrícolas y Temporeros | Calculadora">
+    <meta name="twitter:description" content="¿Cuándo te jubilas como peón agrícola o temporero? Pon cuándo naciste y tus años cotizados y te sale el día. Gratis.">
+    <meta name="twitter:image" content="https://calculatujubilacion.es/og-agrario-ganadero.png">
+    <link rel="stylesheet" href="/style.css?v=7ef143a3">
+    <link rel="stylesheet" href="/calc-arriba.css?v=cf9b2968">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    <style> body { font-family: system-ui, -apple-system, sans-serif; background-color: #f8fafc; } </style>
+    <style>
+        details[open] summary .plus { transform: rotate(180deg); }
+        .plus { transition: transform 0.15s ease; }
+    </style>
+    <style>
+        :root {
+            --waline-theme-color: #2563eb !important;
+            --waline-active-color: #1d4ed8 !important;
+            --waline-border-color: #e5e7eb !important;
+            --waline-font-size: 18px !important;
+        }
+        .wl-power,
+        .wl-subscribe,
+        .wl-card-meta .wl-subscribe,
+        .wl-meta-head .wl-subscribe,
+        .wl-card-meta .wl-user-agent,
+        .wl-addr,
+        .wl-browser,
+        .wl-os,
+        .wl-editor-meta,
+        .wl-count,
+        .wl-rss,
+        a.wl-action[href*="markdown"],
+        .wl-action[title="Markdown Guide"],
+        .wl-user,
+        .wl-card-item > .wl-user,
+        img.wl-user-avatar,
+        .wl-action[title*="RSS"],
+        .wl-meta-item a[title*="RSS"],
+        a[href*="/api/comment/rss"] {
+            display: none !important;
+        }
+        /* Comentarios: letra igual que el resto de la página y aviso de carga visible */
+        .wl-panel, .wl-panel input, .wl-panel textarea, .wl-cards, .wl-sort, .wl-meta-head { font-family: inherit !important; }
+        .wl-header label, .wl-header input, .wl-editor, .wl-input, .wl-content, .wl-content p, .wl-nick { font-size: 18px !important; }
+        .wl-content { line-height: 1.6 !important; }
+        .wl-time, .wl-sort li, .wl-meta-head, .wl-text-number { font-size: 16px !important; }
+        .wl-loading svg { width: 56px !important; height: 56px !important; color: #f5262e !important; }
+        .wl-loading::after { content: "Cargando comentarios…"; display: block; margin-top: .5rem; font-size: 18px; font-weight: 600; color: #dc2626; }
+        .cj-cargando { display: flex; flex-direction: column; align-items: center; gap: .75rem; padding: 2rem 1rem; border: 2px dashed #f5262e; border-radius: 12px; background: #fef2f2; color: #b91c1c; font-size: 18px; font-weight: 600; text-align: center; }
+        .cj-cargando .cj-rueda { width: 48px; height: 48px; border: 6px solid #fecaca; border-top-color: #f5262e; border-radius: 50%; animation: cj-gira 0.9s linear infinite; }
+        @keyframes cj-gira { to { transform: rotate(360deg); } }
+        .wl-panel {
+            border-radius: 12px !important;
+            border: 1px solid #e5e7eb !important;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05) !important;
+        }
+        .wl-btn.primary {
+            border-radius: 8px !important;
+            font-weight: 600 !important;
+            padding: 0.5rem 1.5rem !important;
+        }
+    </style>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "image": "https://calculatujubilacion.es/og-agrario-ganadero.png",
+  "headline": "Jubilación de Trabajadores Agrícolas y Temporeros",
+  "description": "¿Cuándo te jubilas como peón agrícola o temporero? Pon cuándo naciste y tus años cotizados y te sale el día. Gratis.",
+  "inLanguage": "es-ES",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://calculatujubilacion.es/jubilacion-peones-agricolas/"
+  },
+  "datePublished": "2026-08-24T00:00:00+02:00",
+  "dateModified": "2026-12-23T00:00:00+01:00",
+  "author": {
+    "@type": "Organization",
+    "name": "calculatujubilacion.es",
+    "url": "https://calculatujubilacion.es/sobre-el-proyecto.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "calculatujubilacion.es",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://calculatujubilacion.es/logo-calculatujubilacion.png"
+    }
+  }
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Inicio",
+      "item": "https://calculatujubilacion.es/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Agrario y Ganadero",
+      "item": "https://calculatujubilacion.es/categoria-agrario-ganadero.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Peones Agrícolas",
+      "item": "https://calculatujubilacion.es/jubilacion-peones-agricolas/"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿A qué edad se jubila un peón agrícola?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Desde 2027 te jubilas a los 65 años con 38 años y 6 meses cotizados. Si a esa edad te faltan, puedes jubilarte el día que los completes o, como tarde, a los 67 (art. 205.1.a)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Tienen coeficientes reductores los peones agrícolas?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No hay ninguno aprobado para esta profesión. El RD 402/2025 solo regula el trámite y el suelo serían los 52 años."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué es el SETA?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "El Sistema Especial para Trabajadores por Cuenta Ajena Agrarios, dentro del Régimen General desde 2012 (Ley 28/2011). El propietario que trabaja su tierra cotiza aparte, en el RETA."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cotizo por jornadas reales o por meses?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Lo elige la empresa: por jornadas reales o por meses. Con contrato indefinido que no sea fijo discontinuo, siempre por meses (art. 255.2). La cuota de los periodos sin trabajo la pagas tú, si has pedido seguir de alta en el sistema (arts. 253.2 y 255.3)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cuentan todos mis días de campaña?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cada día de alta cuenta entero para la carencia y el porcentaje (art. 247), y el fijo discontinuo ve multiplicados por 1,5 sus días de alta. Los 15 años de carencia son 5.475 días, así que con campañas cortas hacen falta más años para alcanzarlos. Comprueba tu vida laboral."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Trabajé sin contrato en alguna campaña. ¿Cuenta?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sin alta no suma. Puedes reclamarla con pruebas (mensajes, pagos, testigos) ante la Inspección de Trabajo o el juzgado de lo social."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cotizan el destajo y los pluses de fitosanitarios?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, si van en nómina (art. 147): el destajo, las primas y los pluses de fitosanitarios son salario."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo se calcula mi pensión?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "El INSS promedia 25 años o los últimos 308 meses (25 años y 8 meses) sin contar los 4 peores (DT 4ª.7 y 40ª) y aplica la mayor: base reguladora."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Hay un tope de pensión y qué es el MEI?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La pensión tiene un techo y el MEI es una cotización finalista que reparten empresa y trabajador. Importes vigentes: pensión máxima y MEI."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué pasa con los meses sin campaña?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "En el sistema agrario no se rellenan: para la base reguladora solo cuentan los periodos realmente cotizados (art. 256.7), así que cada mes sin alta pesa. Si cobras paro, cotiza el SEPE."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Acabó la campaña y no me llaman. ¿Puedo jubilarme hasta cuatro años antes?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No por eso. El art. 207 pide un cese ajeno (ERE, despido objetivo, concurso), 33 años cotizados y seis meses como demandante de empleo; además, 6 de los 10 últimos años deben ser de actividad en el sistema agrario. Si no te llaman como fijo discontinuo, puedes reclamar como despido (20 días hábiles)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo adelantar dos años por mi cuenta?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, con la voluntaria del art. 208: 35 años cotizados, pensión recortada por encima de la mínima, y 6 de los 10 últimos años en el sistema agrario."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Soy pensionista. ¿Puedo ayudar en la vendimia?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Si trabajas por cuenta propia y tus ingresos netos del año no superan el salario mínimo interprofesional, sí (art. 213.4). Con contrato, por la jubilación flexible, del 33 % al 80 % de la jornada y con la pensión rebajada en esa parte, o por la activa (art. 214), si te jubilaste al menos un año después de tu edad ordinaria. Con la flexible, si esperas al menos seis meses desde que te jubilas para volver con contrato, cobras más: te añaden un 25 % de la pensión con jornadas del 55 % al 80 %, o un 15 % si son más cortas. La compatibilidad especial de la DA 7ª de la Ley 28/2011 no ha tenido desarrollo reglamentario."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo reducir jornada con un relevista?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Solo como asalariado a jornada completa, si sumas 33 años cotizados y seis en la empresa y esta acepta (art. 215): parcial. Se puede pedir como mucho tres años antes de tu edad ordinaria."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo recuperar prácticas de una escuela agraria?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Con el convenio especial de la DA 52ª, a tu cargo, hasta el 31-12-2028: convenio especial."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Es profesional la hernia discal del jornalero?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No figura en el cuadro del RD 1299/2006. Si salta en un esfuerzo concreto, se presume accidente (art. 156.3); si es desgaste lento, es enfermedad común, salvo que pruebes que su única causa fue el trabajo (art. 156.2.e)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué dolencias de hombro o muñeca figuran?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Manguito rotador, epicondilitis y túnel carpiano, si acreditas el diagnóstico y que haces los trabajos que describe el cuadro."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Sufrí un golpe de calor en la recogida. ¿Qué es?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Accidente de trabajo (art. 156). Da asistencia sanitaria y una incapacidad temporal del 75 % de la base desde el día siguiente."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Hay recargo si no había agua ni sombra?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Si esa carencia causó tu lesión, la empresa paga un recargo del 30 % al 50 % sobre tus prestaciones (art. 164)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Se reconocen las intoxicaciones por plaguicidas?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Las intoxicaciones están entre los agentes químicos del grupo 1, las dermatosis en el grupo 5 y el asma por inhalación en el grupo 4, si demuestras la exposición."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Estoy embarazada y trabajo en el campo. ¿Qué prestación tengo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Si el puesto no se puede adaptar a cargas, calor y plaguicidas, el riesgo durante el embarazo (art. 186) paga el 100 % de la base."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hice la mili o fui voluntario. ¿Cuenta para mi jubilación?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Si hiciste la mili obligatoria, en general no cuenta como tiempo cotizado. Solo ayuda, hasta un año, a llegar a los 33 o 35 años que piden la jubilación anticipada y la parcial con contrato de relevo (en el que otra persona cubre la jornada que dejas).\n\nSi estuviste más tiempo del obligatorio, porque te reenganchaste o fuiste voluntario, el tiempo que pasa de la mili puede sumarse a tus años cotizados por cómputo recíproco (sumar periodos de regímenes distintos) al pedir la pensión, salvo en la jubilación parcial.\n\nCada caso se pide a Defensa con un certificado distinto (el de la jubilación anticipada o el de cómputo recíproco): cuál pedir y cómo presentarlo, en la guía del cómputo recíproco."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Fui militar profesional y luego cambié de trabajo. ¿Puedo cobrar más pensión?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Puede que sí, y tienes que pedirlo tú. Si entraste en las Fuerzas Armadas antes de 2011, de soldado, suboficial u oficial, esos años están en Clases Pasivas (el régimen de pensiones de los militares y los funcionarios del Estado) y no salen en tu vida laboral. Si después has cotizado en la Seguridad Social, tienes dos formas de aprovecharlos.\n\nCobrar dos pensiones. Con 15 años o más de servicio militar, sin contar los meses de la mili obligatoria si en tu época la había, puedes tener una pensión por esos años, aparte de la de tu trabajo. Para cobrar las dos, también tienes que llegar a los 15 años cotizados que pide la Seguridad Social. Cuánto te queda depende de tu empleo militar y de los años que serviste. Las dos juntas no pueden pasar de la pensión máxima.\n\nSumar los años en una sola pensión (cómputo recíproco). Es tu camino si no llegaste a 15 años de militar, y también sirve si te faltan años en la Seguridad Social: te ayudan a llegar al mínimo para tener pensión o suben el porcentaje que cobras, si aún no llegas al 100 %. No vale para la jubilación parcial. Se hace con un certificado que pides a Defensa y presentas al pedir la pensión.\n\n¿Cuál te conviene? Los mismos años no valen para las dos cosas. Si llegas a 15 en los dos sitios, compara: sumando, cobras una sola pensión con un porcentaje más alto; sin sumar, cobras la de tu trabajo y la militar. Pregunta al INSS por las dos opciones antes de pedir la jubilación.\n\nLa pensión aparte se pide al INSS al llegar a la edad de jubilación y, en general, no se cobra mientras sigues trabajando. Qué papeles necesitas, en la guía del cómputo recíproco.\n\nSi ahora eres funcionario del Estado en Clases Pasivas, tus años de militar y los de funcionario van a una sola pensión.\n\nSi entraste en 2011 o después, no tienes que hacer nada: cotizaste en la Seguridad Social y esos años ya están en tu vida laboral."
+      }
+    }
+  ]
+}
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <header class="bg-slate-900 text-white relative border-b-4 border-green-600">
+<button id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="menuPanel" class="absolute top-2 right-2 z-30 w-11 h-11 flex items-center justify-center rounded-lg hover:bg-slate-800 transition-colors">
+    <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+</button>
+
+<div id="menuOverlay" class="hidden fixed inset-0 bg-black/40 z-40"></div>
+<div id="menuPanel" class="hidden fixed top-0 left-0 w-full sm:w-96 h-screen bg-white text-slate-800 shadow-2xl z-50 overflow-y-auto">
+    <div class="bg-slate-900 py-4 px-4 relative flex justify-center">
+        <button id="menuCloseBtn" aria-label="Cerrar menú" class="absolute top-3 right-3 w-8 h-8 flex items-center justify-center rounded-lg hover:bg-slate-800 text-slate-300">
+            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+        <a href="/" aria-label="Ir a la página de inicio de calculatujubilacion.es">
+            <img loading="lazy" src="/logo-menu.webp" alt="calculatujubilacion.es" width="260" height="195" style="width:260px;height:auto;">
+        </a>
+    </div>
+    <div class="p-6 pt-5">
+        <div class="relative mb-6">
+            <input type="text" id="menuSearch" placeholder="Busca tu profesión (calculadora)…" autocomplete="off" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-base focus:ring-2 focus:ring-blue-500 outline-none">
+            <ul id="menuSearchResults" class="hidden absolute z-10 w-full mt-1 bg-white border border-slate-200 rounded-xl shadow-lg max-h-48 overflow-y-auto text-base"></ul>
+        </div>
+        <div id="menuResultLink" class="hidden mt-[-12px] mb-4"></div>
+
+        <nav class="space-y-1">
+            <a href="/" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-bold text-slate-900 border-b border-slate-100 mb-2 pb-4"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#f5262e" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em;margin-right:.3em"><path d="M15 4l-8 8 8 8"/></svg>Inicio (todas las profesiones)</a>
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Calcular</div>
+            <a href="/jubilacion-ordinaria/" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Calculadora general <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/profesiones-a-z.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Profesiones de la A a la Z <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/Vida+laboral+e+informes/Informes+sobre+tu+situacion+laboral/Informe+de+tu+vida+laboral" target="_blank" rel="noopener noreferrer" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Mira tus días cotizados (vida laboral) <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Entender tu jubilación</div>
+            <a href="/como-funciona.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Cómo funciona <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/preguntas-frecuentes.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Preguntas frecuentes <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/edades-de-jubilacion-por-colectivo.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Edades de jubilación por colectivo <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/normativa.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Normativa <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Lo de tu profesión</div>
+            <a href="/como-funciona-por-profesion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Cómo funciona, por profesión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/preguntas-frecuentes-por-profesion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Preguntas frecuentes, por profesión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/normativa-por-profesion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Normativa, por profesión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Después de calcular</div>
+            <a href="/como-tramitar-tu-jubilacion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Trámites para pedir la pensión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/computo-reciproco-militares-voluntarios.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Certificado de la mili, voluntarios y militares <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/mi-cuenta-atras/" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800"><span>Mi cuenta atrás<span id="menuCuentaAtrasInfo" class="block text-base font-normal text-slate-600"></span></span> <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">La web</div>
+            <a href="/sobre-el-proyecto.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Sobre el proyecto</a>
+            <a href="/contacto.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Contacto</a>
+            <a href="/privacidad.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Privacidad</a>
+            <a href="/aviso-legal.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Aviso legal</a>
+            <a href="https://buy.stripe.com/7sYdRa6twaA1aZiaDT8k800" target="_blank" rel="nofollow noopener noreferrer" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">☕ Apóyanos</a>
+        </nav>
+    </div>
+</div>
+
+<script src="/hub-profesiones.js?v=3b27c714" defer></script>
+<script src="/asistente-ia.js?v=473fc42f" defer></script>
+<script src="/cuenta-atras-menu.js?v=5" defer></script>
+<script>
+    (function () {
+        const menuBtn = document.getElementById('menuBtn');
+        const menuPanel = document.getElementById('menuPanel');
+        const menuOverlay = document.getElementById('menuOverlay');
+        const menuCloseBtn = document.getElementById('menuCloseBtn');
+        const menuSearchInput = document.getElementById('menuSearch');
+        const menuSearchResults = document.getElementById('menuSearchResults');
+        const menuResultLink = document.getElementById('menuResultLink');
+        const MENU_COLOR_HEX = {"green": "#16a34a", "orange": "#ea580c", "sky": "#0284c7", "red": "#dc2626", "pink": "#db2777", "violet": "#7c3aed", "slate": "#475569", "blue": "#2563eb", "cyan": "#0891b2", "zinc": "#52525b", "amber": "#d97706", "yellow": "#ca8a04", "lime": "#65a30d", "rose": "#e11d48", "indigo": "#4f46e5", "fuchsia": "#c026d3", "stone": "#57534e", "teal": "#0d9488", "purple": "#9333ea", "emerald": "#059669"};
+        const MENU_COTIZ_HEX = {"Autónomo": "#0284c7", "Empleado": "#ea580c", "Mixto": "#7c3aed"};
+            const MENU_BADGE_HEX = {"emerald": "#059669", "amber": "#f59e0b", "indigo": "#4338ca"};
+
+        function abrirMenu() {
+            menuPanel.classList.remove('hidden');
+            menuOverlay.classList.remove('hidden');
+            menuBtn.setAttribute('aria-expanded', 'true');
+        }
+        function cerrarMenu() {
+            menuPanel.classList.add('hidden');
+            menuOverlay.classList.add('hidden');
+            menuBtn.setAttribute('aria-expanded', 'false');
+        }
+        menuBtn.addEventListener('click', abrirMenu);
+        menuCloseBtn.addEventListener('click', cerrarMenu);
+        menuOverlay.addEventListener('click', cerrarMenu);
+
+        function normalizarTexto(s) {
+            return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+        }
+
+        function coincideBusquedaPalabras(texto, q) {
+            const palabrasTexto = normalizarTexto(texto).split(/\s+/).filter(Boolean);
+            const palabrasQuery = q.split(/\s+/).filter(Boolean);
+            return palabrasQuery.every(pq => palabrasTexto.some(pt => pt.startsWith(pq) || (pt.length >= 4 && pq.startsWith(pt) && pq.length - pt.length <= 3)));
+        }
+
+        if (menuSearchInput) {
+            menuSearchInput.addEventListener('input', () => {
+                const q = normalizarTexto(menuSearchInput.value.trim());
+                menuResultLink.classList.add('hidden');
+                if (q.length < 2) {
+                    menuSearchResults.classList.add('hidden');
+                    menuSearchResults.innerHTML = '';
+                    return;
+                }
+                const coincidencias = HUB_PROFESIONES.filter(p => coincideBusquedaPalabras(p.nombre + ' ' + (p.alias || ''), q)).slice(0, 8);
+                if (coincidencias.length === 0) {
+                    menuSearchResults.innerHTML = '<li class="px-4 py-3 text-slate-500">Sin resultados</li>';
+                    menuSearchResults.classList.remove('hidden');
+                    return;
+                }
+                menuSearchResults.innerHTML = coincidencias.map(p =>
+                    `<li class="px-4 py-3 hover:bg-slate-50 cursor-pointer border-b border-slate-100 last:border-0" data-slug="${p.slug}" data-propia="${p.propia}" data-nombre="${p.nombre}">${p.nombre}</li>`
+                ).join('');
+                menuSearchResults.classList.remove('hidden');
+            });
+
+            menuSearchResults.addEventListener('click', (e) => {
+                const li = e.target.closest('li[data-slug]');
+                if (!li) return;
+                const slug = li.dataset.slug;
+                const propia = li.dataset.propia === 'true';
+                const nombre = li.dataset.nombre;
+                const base = slug.startsWith('jubilacion-') ? slug : (propia ? slug : `jubilacion-${slug}`);
+
+                const p = HUB_PROFESIONES.find(x => x.slug === slug);
+                const hex = MENU_COLOR_HEX[(p && p.color) || 'slate'] || '#475569';
+                const badge = (p && p.cotizacion)
+                    ? `<span class="absolute top-3 right-3 text-[9px] font-bold uppercase tracking-wide text-white px-1.5 py-0.5 rounded-full" style="background-color:${MENU_COTIZ_HEX[p.cotizacion]}">${p.cotizacion}</span>`
+                    : (p && p.badge)
+                        ? `<span class="absolute top-3 right-3 text-[9px] font-bold uppercase tracking-wide text-white px-1.5 py-0.5 rounded-full" style="background-color:${MENU_BADGE_HEX[p.badgeColor] || '#475569'}">${p.badge}</span>`
+                        : '';
+                menuResultLink.innerHTML = `
+                    <a href="/${base}/" class="profession-card is-live block bg-white rounded-xl p-3 relative overflow-hidden hover:bg-slate-50" style="border:2px solid ${hex}">
+                        ${badge}
+                        <strong class="text-slate-900 text-sm block ${badge ? 'pr-16' : ''}">${nombre}</strong>
+                    </a>`;
+                menuResultLink.classList.remove('hidden');
+
+                menuSearchInput.value = nombre;
+                menuSearchResults.classList.add('hidden');
+            });
+
+            document.addEventListener('click', (e) => {
+                if (!e.target.closest('#menuSearch') && !e.target.closest('#menuSearchResults')) {
+                    menuSearchResults.classList.add('hidden');
+                }
+            });
+        }
+    })();
+</script>
+
+        <div class="max-w-5xl mx-auto px-6 py-7">
+            <a href="/" class="inline-block text-base md:text-lg font-semibold uppercase tracking-widest mb-3 no-underline"><span class="text-white">calculatujubilacion</span><span class="text-slate-400">.es</span></a>
+            <nav aria-label="Miga de pan" class="mb-3">
+                <ol class="flex items-center flex-wrap gap-1.5 text-base md:text-lg text-slate-300">
+                    <li><a href="/" class="hover:text-white transition-colors">Inicio</a></li>
+                    <li aria-hidden="true">›</li>
+                    <li><a href="/categoria-agrario-ganadero.html" class="hover:text-white transition-colors">Agrario y Ganadero</a></li>
+                    <li aria-hidden="true">›</li>
+                    <li class="text-slate-300" aria-current="page">Peones Agrícolas</li>
+                </ol>
+            </nav>
+            <div class="md:relative md:pr-40">
+                <div class="flex items-center justify-between gap-1 md:block">
+                    <h1 class="text-3xl md:text-4xl font-bold">Jubilación de Trabajadores Agrícolas y Temporeros</h1>
+                    <div class="shrink-0 md:absolute md:top-1/2 md:-translate-y-1/2 md:right-0 flex items-center justify-center w-[95px] h-[95px] md:w-[140px] md:h-[140px] text-green-400 text-7xl md:text-9xl drop-shadow-md" aria-hidden="true"><i class="fa-solid fa-wheat-awn"></i></div>
+                </div>
+                <p class="mt-3 text-slate-300 max-w-3xl">Sin coeficiente reductor: jornadas, campañas y mucho calor.</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-6 py-10" style="padding-bottom:0">
+        <section class="calc-arriba border-green-600">
+            <div class="calc-arriba__texto">
+                <img src="/calendario-jubilacion.webp" width="180" height="206" alt="">
+                <div>
+                    <h2>Calcula tu jubilación</h2>
+                    <p>Pon tu fecha de nacimiento y tiempo cotizado.</p>
+                </div>
+            </div>
+            <a href="/jubilacion-ordinaria/">
+                Ir a la calculadora
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg>
+            </a>
+        </section>
+
+        <section id="regimen" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Sistema especial agrario dentro del Régimen General</h2>
+            <p class="text-lg leading-7 text-slate-600 mb-4">El peón agrícola que trabaja por cuenta ajena está en el <strong>Sistema Especial para Trabajadores por Cuenta Ajena Agrarios (SETA)</strong>, integrado en el Régimen General desde el 1 de enero de 2012 (Ley 28/2011). Quien explota su propia tierra va al RETA, como los <a href="/jubilacion-agricultores/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">agricultores</a>.</p>
+            <div class="mt-5 border-l-4 border-green-400 bg-green-50 p-4 text-lg text-slate-600 leading-7"><strong>Sin coeficiente reductor.</strong> Ni el calor ni las posturas forzadas del campo adelantan la edad hoy. No hay coeficiente aprobado para este oficio, y el RD 402/2025 fijaría un suelo de <strong>52 años</strong>.</div>
+        </section>
+
+
+        <nav class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6" aria-label="Guía rápida"><div data-nosnippet>
+            <h2 class="text-xl font-bold text-slate-900 mb-1">Guía rápida</h2>
+            <p class="text-lg text-slate-600 mb-4">Pulsa un apartado para ir directo.</p>
+            <ul class="grid sm:grid-cols-2 gap-3">
+                <li><a href="#oficio" class="flex items-center gap-3 h-full rounded-xl border-2 border-green-200 bg-green-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-green-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-base">1</span><span class="flex-1">Peón, jornalero y temporero</span><svg class="w-6 h-6 flex-shrink-0 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#nomina" class="flex items-center gap-3 h-full rounded-xl border-2 border-green-200 bg-green-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-green-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-base">2</span><span class="flex-1">Jornadas reales, destajo y días de alta</span><svg class="w-6 h-6 flex-shrink-0 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#parones" class="flex items-center gap-3 h-full rounded-xl border-2 border-green-200 bg-green-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-green-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-base">3</span><span class="flex-1">Entre campañas</span><svg class="w-6 h-6 flex-shrink-0 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#edad" class="flex items-center gap-3 h-full rounded-xl border-2 border-green-200 bg-green-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-green-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-base">4</span><span class="flex-1">Edad, fin de campaña y pensión</span><svg class="w-6 h-6 flex-shrink-0 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#salud" class="flex items-center gap-3 h-full rounded-xl border-2 border-green-200 bg-green-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-green-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-base">5</span><span class="flex-1">Calor, espalda, rodillas y plaguicidas</span><svg class="w-6 h-6 flex-shrink-0 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#final" class="flex items-center gap-3 h-full rounded-xl border-2 border-green-200 bg-green-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-green-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-base">6</span><span class="flex-1">Echar una mano en campaña con la pensión</span><svg class="w-6 h-6 flex-shrink-0 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#preguntas-frecuentes" class="flex items-center gap-3 h-full rounded-xl border-2 border-green-200 bg-green-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-green-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-base">7</span><span class="flex-1">Preguntas frecuentes (22)</span><svg class="w-6 h-6 flex-shrink-0 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#normativa-de-referencia" class="flex items-center gap-3 h-full rounded-xl border-2 border-green-200 bg-green-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-green-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-base">8</span><span class="flex-1">Normativa de referencia</span><svg class="w-6 h-6 flex-shrink-0 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+            </ul>
+        </div></nav>
+
+        <section id="oficio" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Peón, jornalero y temporero</h2>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="inline-block bg-green-50 text-green-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Recolección</span>
+                <span class="inline-block bg-green-50 text-green-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Poda</span>
+                <span class="inline-block bg-green-50 text-green-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Invernadero</span>
+                <span class="inline-block bg-green-50 text-green-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Campaña</span>
+                <span class="inline-block bg-green-50 text-green-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Cuadrilla</span>
+            </div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">El <strong>peón</strong> o <strong>jornalero</strong> hace las labores del campo: recoger, podar, plantar, escardar, cargar cajas. El <strong>temporero</strong> trabaja por campañas, y el <strong>fijo-discontinuo</strong> vuelve cada temporada a la misma explotación. Una parte de la mano de obra estacional llega por contratación en origen desde terceros países. El salto habitual es a <a href="/jubilacion-tractoristas/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">tractorista</a>, a encargado de cuadrilla o a almacenes de manipulado hortofrutícola.</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">No hace falta título. Para aplicar productos fitosanitarios sí se exige el <strong>carné de manipulador</strong> (nivel básico o cualificado, RD 1311/2012), que expiden las comunidades autónomas.</p>
+        </section>
+
+        <section id="nomina" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Jornadas reales, destajo y días de alta</h2>
+            <p class="text-lg leading-7 text-slate-600 mb-4">En el sistema agrario por cuenta ajena la empresa cotiza por ti cuando trabajas: por jornadas reales, si lo elige así, o por meses, que es lo obligatorio con contrato indefinido (salvo si eres fijo discontinuo). Los días sin trabajo son periodo de inactividad, y esa cuota la pagas tú (art. 255.3). Para seguir de alta esos días necesitas 30 jornadas en 365 días y pedirlo en los tres meses siguientes a la última; si dejas dos meses seguidos sin pagar, te dan de baja (art. 253). Y para cobrar la pensión hay que estar al día de esas cuotas (art. 256.2). Sobre cómo se computan tus jornadas para acreditar años, el documento que manda es tu informe de vida laboral.</p>
+            <div class="mt-5 border-l-4 border-green-400 bg-green-50 p-4 text-lg text-slate-600 leading-7"><strong>La carencia de 15 años cuesta más con campañas cortas.</strong> Un fijo discontinuo suma, con el factor de 1,5 del art. 247, un día y medio cotizado por cada día de alta, pero los 15 años de carencia son 5.475 días: con campañas cortas hacen falta más años para alcanzarlos. Cada campaña sin alta, por tanto, se paga en años de espera.</div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Cotiza todo lo salarial (art. 147 de la Ley General de la Seguridad Social, TRLGSS): el salario por jornada, el destajo, las primas de recolección y los pluses de penosidad o de aplicación de fitosanitarios. Trabajar sin que la empresa te dé de alta no suma a tu carrera: guarda mensajes, contratos y pagos como prueba y reclama ante la Inspección de Trabajo.</p>
+        </section>
+
+        <section id="parones" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Entre campañas</h2>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Entre campañas hay meses vacíos. Con 360 días cotizados en los seis últimos años tienes paro (arts. 266 y 269 TRLGSS), y mientras lo cobras cotiza el SEPE; en cuanto cobras, el mes deja de ser un hueco. Si el mes queda sin alta ni prestación, en el sistema agrario no se rellena para la base reguladora: solo cuentan los periodos realmente cotizados (art. 256.7). El relleno con la base mínima (<a href="/normativa.html#lagunas" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">lagunas</a>) vale para los meses del Régimen General común.</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Si llegaste por contratación en origen, comprueba si tu país tiene convenio de Seguridad Social con España, como Marruecos: permite sumar periodos cotizados allí. Y las prácticas de una escuela agraria sin cotizar se compran con el <a href="/normativa.html#convenio-especial" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">convenio especial</a> de la DA 52ª, a tu cargo, hasta el 31-12-2028.</p>
+        </section>
+
+        <section id="edad" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Edad, fin de campaña y pensión</h2>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Desde 2027 te jubilas a los <strong>65 años</strong> con 38 años y 6 meses cotizados. Si a esa edad te faltan, puedes jubilarte el día que los completes o, como tarde, a los <strong>67</strong> (art. 205.1.a). Tu fecha sale en la <a href="/jubilacion-ordinaria/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">calculadora de jubilación ordinaria</a>.</p>
+            <ul class="space-y-3 text-lg leading-7 text-slate-600 mb-4">
+                <li><strong>Involuntaria (art. 207):</strong> hasta cuatro años antes, con <strong>33 años</strong> cotizados y seis meses como demandante de empleo, si el cese es ajeno a ti: despido colectivo, despido objetivo, concurso o la jubilación o muerte del empresario individual. Si el cese es un despido, tienes que haber cobrado la indemnización o haberla reclamado en el juzgado. Que acabe una campaña o un contrato no basta.</li>
+                <li><strong>Voluntaria (art. 208):</strong> hasta dos años antes, con <strong>35 años</strong> cotizados; si la pensión recortada no supera la mínima, no se concede.</li>
+            </ul>
+            <p class="text-lg leading-7 text-slate-600 mb-4">En el sistema agrario, la jubilación anticipada (voluntaria o involuntaria) añade un requisito propio: que de los diez últimos años cotizados antes del cese al menos seis hayan sido de actividad efectiva en el sistema agrario; los periodos con paro cuentan. </p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Si eres fijo discontinuo y la empresa no te llama al empezar la campaña, puedes reclamar como despido (art. 16.3 del Estatuto de los Trabajadores); el plazo es corto, 20 días hábiles.</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">La pensión parte de la mejor entre dos medias: los <strong>25 últimos años</strong> o <strong>los últimos 308 meses</strong> (25 años y 8 meses) sin contar los <strong>4 peores</strong> (DT 4ª.7 y 40ª): <a href="/normativa.html#base-reguladora" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">base reguladora</a> y <a href="/normativa.html#brecha-genero" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">brecha de género</a>.</p>
+        </section>
+
+        <section id="salud" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Calor, espalda, rodillas y plaguicidas</h2>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="inline-block bg-green-50 text-green-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Calor</span>
+                <span class="inline-block bg-green-50 text-green-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Espalda</span>
+                <span class="inline-block bg-green-50 text-green-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Rodillas</span>
+                <span class="inline-block bg-green-50 text-green-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Plaguicidas</span>
+                <span class="inline-block bg-green-50 text-green-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Intemperie</span>
+            </div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">El cuadro del RD 1299/2006 reconoce, siempre que tus tareas encajen en las que describe:</p>
+            <ul class="space-y-3 text-lg leading-7 text-slate-600 mb-4">
+                <li><strong>Hombro, codo y muñeca:</strong> manguito rotador, epicondilitis y túnel carpiano, por podar, varear y recoger.</li>
+                <li><strong>Plaguicidas:</strong> las intoxicaciones están entre los agentes químicos del <strong>grupo 1</strong>, las dermatosis en el <strong>grupo 5</strong> y el asma por inhalación en el <strong>grupo 4</strong>.</li>
+            </ul>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Las <strong>hernias discales y las lumbalgias no figuran</strong> en el cuadro, pese a la postura encorvada y las cajas. Si el dolor salta al hacer un esfuerzo concreto, la ley lo presume accidente (art. 156.3); si va apareciendo, hay que reclamarlo como enfermedad del trabajo (art. 156.2.e), probando que el puesto fue su única causa.</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Un <strong>golpe de calor</strong> o una insolación durante la jornada son <strong>accidente de trabajo</strong> (art. 156), igual que la caída de una escalera o el accidente de camino al trabajo.</p>
+            <div class="mt-5 border-l-4 border-green-400 bg-green-50 p-4 text-lg text-slate-600 leading-7"><strong>Recargo (art. 164):</strong> si no había agua potable, sombra, mecanización de cargas ni equipos contra los fitosanitarios y por eso te lesionaste o intoxicaste, la empresa paga entre un <strong>30 % y un 50 %</strong> más sobre tus prestaciones. No es asegurable.</div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Cuando ya no puedes ejercer, la <strong>incapacidad permanente total</strong> te deja el <strong>55 %</strong> de la base reguladora, que sube al <strong>75 %</strong> desde los 55 años si recolocarte es difícil. Con origen laboral, no se exige periodo previo. La trabajadora gestante cuyo puesto no se pueda adaptar a las cargas, el calor o los plaguicidas cobra el <strong>riesgo durante el embarazo</strong> al 100 % (art. 186).</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">El calor es el riesgo más repetido en el campo. Por el RDL 4/2023, ante un episodio de calor extremo la empresa debe evaluar el riesgo y, si no basta con prevenir, cambiar los turnos, reducir la jornada o suspender tareas. Con aviso naranja o rojo de la AEMET, pide por escrito que la recolección se adelante a primera hora, y comprueba que hay agua y sombra a mano.</p>
+        </section>
+
+        <section id="final" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Echar una mano en campaña con la pensión</h2>
+            <p class="text-lg leading-7 text-slate-600 mb-4">La Ley 28/2011 (disposición adicional séptima) previó que el pensionista del sistema agrario pudiera compatibilizar labores agrarias esporádicas y ocasionales, pero ese desarrollo reglamentario no se ha aprobado. Lo que sí rige es el art. 213.4: si trabajas por cuenta propia y tus ingresos netos del año no superan el salario mínimo interprofesional, la pensión es compatible entera, sin cotizar ni generar nuevos derechos.</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Para trabajar por cuenta ajena en la vendimia o la aceituna hay dos vías. La flexible: un contrato de entre el 33 % y el 80 % de la jornada, con la pensión rebajada en esa parte (Real Decreto 416/2026, arts. 3.1 y 4.1). Y la jubilación activa (art. 214), solo si te jubilaste al menos un año después de tu edad ordinaria: cobras del 45 % al 100 % de la pensión, según los años que esperaste. La <a href="/normativa.html#parcial" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">parcial con relevo</a> (art. 215) no es un derecho automático: exige jornada completa previa y que tu empresa acepte; si eres fijo discontinuo, confirma cómo se aplica en tu contrato. La parcial se puede pedir como mucho tres años antes de tu edad ordinaria.</p>
+        </section>
+
+        <section class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Profesiones relacionadas</h2>
+            <p class="text-lg leading-7 text-slate-600">Campo: <a href="/jubilacion-podadores/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">podadores</a>, <a href="/jubilacion-agricultores/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">agricultores</a>, <a href="/jubilacion-ganaderos/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">ganaderos</a>, <a href="/jubilacion-mozos-cuadra/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">mozos de cuadra</a>, <a href="/jubilacion-viticultores/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">viticultores</a>, <a href="/jubilacion-tractoristas/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">tractoristas</a>, <a href="/jubilacion-jardineros/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">jardineros</a>, <a href="/jubilacion-apicultores/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">apicultores</a>, <a href="/jubilacion-acuicultores/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">acuicultores</a> y <a href="/jubilacion-pastores/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">pastores</a>.</p>
+        </section>
+
+        <section id="preguntas-frecuentes" class="mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4 px-1">Preguntas frecuentes</h2>
+            <div class="space-y-3">
+                <h3 class="text-base font-bold uppercase tracking-wide text-slate-700 px-1">Régimen y cotización</h3>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿A qué edad se jubila un peón agrícola?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Desde 2027 te jubilas a los <strong>65 años</strong> con 38 años y 6 meses cotizados. Si a esa edad te faltan, puedes jubilarte el día que los completes o, como tarde, a los <strong>67</strong> (art. 205.1.a).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Tienen coeficientes reductores los peones agrícolas?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">No hay ninguno aprobado para esta profesión. El RD 402/2025 solo regula el trámite y el suelo serían <strong>los 52 años</strong>.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Qué es el SETA?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">El <strong>Sistema Especial para Trabajadores por Cuenta Ajena Agrarios, dentro del Régimen General</strong> desde 2012 (Ley 28/2011). El propietario que trabaja su tierra cotiza aparte, en el RETA.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cotizo por jornadas reales o por meses?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Lo elige la empresa: por jornadas reales o por meses. Con contrato indefinido que no sea fijo discontinuo, siempre por meses (art. 255.2). La cuota de los periodos sin trabajo la pagas tú, si has pedido seguir de alta en el sistema (arts. 253.2 y 255.3).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cuentan todos mis días de campaña?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Cada día de alta cuenta entero para la carencia y el porcentaje (art. 247), y el fijo discontinuo ve multiplicados por 1,5 sus días de alta. <strong>Los 15 años de carencia son 5.475 días</strong>, así que con campañas cortas hacen falta más años para alcanzarlos. Comprueba tu vida laboral.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Trabajé sin contrato en alguna campaña. ¿Cuenta?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sin alta no suma</strong>. Puedes <strong>reclamarla con pruebas</strong> (mensajes, pagos, testigos) ante la Inspección de Trabajo o el juzgado de lo social.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cotizan el destajo y los pluses de fitosanitarios?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí</strong>, <strong>si van en nómina (art. 147)</strong>: el destajo, las primas y los pluses de fitosanitarios son salario.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cómo se calcula mi pensión?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">El INSS promedia 25 años o los últimos 308 meses (25 años y 8 meses) sin contar los 4 peores (DT 4ª.7 y 40ª) y <strong>aplica la mayor</strong>: <a href="/normativa.html#base-reguladora" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">base reguladora</a>.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Hay un tope de pensión y qué es el MEI?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">La pensión tiene un techo y el MEI es <strong>una cotización finalista</strong> que reparten empresa y trabajador. Importes vigentes: <a href="/normativa.html#pension-maxima" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">pensión máxima</a> y <a href="/normativa.html#mei" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">MEI</a>.</div>
+                </details>
+                <h3 class="text-base font-bold uppercase tracking-wide text-slate-700 px-1">Campañas, anticipada y seguir trabajando</h3>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Qué pasa con los meses sin campaña?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>En el sistema agrario no se rellenan</strong>: para la base reguladora solo cuentan los periodos realmente cotizados (art. 256.7), así que cada mes sin alta pesa. Si cobras paro, cotiza el SEPE.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Acabó la campaña y no me llaman. ¿Puedo jubilarme hasta cuatro años antes?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>No por eso</strong>. El art. 207 pide un cese ajeno (ERE, despido objetivo, concurso), 33 años cotizados y seis meses como demandante de empleo; además, <strong>6 de los 10 últimos años deben ser de actividad en el sistema agrario</strong>. Si no te llaman como fijo discontinuo, puedes reclamar como despido (20 días hábiles).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puedo adelantar dos años por mi cuenta?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí</strong>, con <strong>la voluntaria del art. 208: 35 años cotizados</strong>, pensión recortada por encima de la mínima, y 6 de los 10 últimos años en el sistema agrario.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Soy pensionista. ¿Puedo ayudar en la vendimia?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Si trabajas por cuenta propia y tus <strong>ingresos netos del año no superan el salario mínimo interprofesional, sí</strong> (art. 213.4). Con contrato, por la jubilación flexible, del 33 % al 80 % de la jornada y con la pensión rebajada en esa parte, o por la activa (art. 214), si te jubilaste al menos un año después de tu edad ordinaria. Con la flexible, si esperas al menos seis meses desde que te jubilas para volver con contrato, cobras más: te añaden un 25 % de la pensión con jornadas del 55 % al 80 %, o un 15 % si son más cortas. La compatibilidad especial de la DA 7ª de la Ley 28/2011 no ha tenido desarrollo reglamentario.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puedo reducir jornada con un relevista?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Solo como asalariado a jornada completa, si sumas 33 años cotizados y seis en la empresa y esta acepta (art. 215): <a href="/normativa.html#parcial" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">parcial</a>. Se puede pedir como mucho tres años antes de tu edad ordinaria.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puedo recuperar prácticas de una escuela agraria?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Con el convenio especial de la DA 52ª, a tu cargo, <strong>hasta el 31-12-2028</strong>: <a href="/normativa.html#convenio-especial" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">convenio especial</a>.</div>
+                </details>
+                <h3 class="text-base font-bold uppercase tracking-wide text-slate-700 px-1">Salud, calor y fitosanitarios</h3>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Es profesional la hernia discal del jornalero?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>No figura en el cuadro del RD 1299/2006</strong>. Si salta en un esfuerzo concreto, <strong>se presume accidente (art. 156.3)</strong>; si es desgaste lento, es enfermedad común, salvo que pruebes que su única causa fue el trabajo (art. 156.2.e).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Qué dolencias de hombro o muñeca figuran?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Manguito rotador, <strong>epicondilitis y túnel carpiano</strong>, si acreditas el diagnóstico y que haces los trabajos que describe el cuadro.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Sufrí un golpe de calor en la recogida. ¿Qué es?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Accidente de trabajo (art. 156)</strong>. Da asistencia sanitaria y una incapacidad temporal del 75 % de la base desde el día siguiente.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Hay recargo si no había agua ni sombra?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Si esa carencia causó tu lesión, <strong>la empresa paga un recargo del 30 % al 50 %</strong> sobre tus prestaciones (art. 164).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Se reconocen las intoxicaciones por plaguicidas?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Las intoxicaciones están entre los agentes químicos del grupo 1</strong>, <strong>las dermatosis en el grupo 5</strong> y el asma por inhalación en el grupo 4, si demuestras la exposición.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Estoy embarazada y trabajo en el campo. ¿Qué prestación tengo?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Si el puesto no se puede adaptar a cargas, calor y plaguicidas, el riesgo durante el embarazo (art. 186) <strong>paga el 100 % de la base</strong>.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Hice la mili o fui voluntario. ¿Cuenta para mi jubilación?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Si hiciste la mili obligatoria</strong>, en general no cuenta como tiempo cotizado. Solo ayuda, <strong>hasta un año</strong>, a llegar a los 33 o 35 años que piden la jubilación anticipada y la parcial con contrato de relevo (en el que otra persona cubre la jornada que dejas).<br><br><strong>Si estuviste más tiempo del obligatorio</strong>, porque te reenganchaste o fuiste voluntario, el tiempo que pasa de la mili puede sumarse a tus años cotizados por cómputo recíproco (sumar periodos de regímenes distintos) al pedir la pensión, salvo en la jubilación parcial.<br><br>Cada caso se pide a Defensa con un certificado distinto (el de la jubilación anticipada o el de cómputo recíproco): cuál pedir y cómo presentarlo, en la <a href="/computo-reciproco-militares-voluntarios.html" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">guía del cómputo recíproco</a>.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Fui militar profesional y luego cambié de trabajo. ¿Puedo cobrar más pensión?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Puede que sí, y tienes que pedirlo tú.</strong> Si entraste en las Fuerzas Armadas antes de 2011, de soldado, suboficial u oficial, esos años están en Clases Pasivas (el régimen de pensiones de los militares y los funcionarios del Estado) y no salen en tu vida laboral. Si después has cotizado en la Seguridad Social, tienes dos formas de aprovecharlos.<br><br><strong>Cobrar dos pensiones.</strong> Con 15 años o más de servicio militar, sin contar los meses de la mili obligatoria si en tu época la había, puedes tener una pensión por esos años, aparte de la de tu trabajo. Para cobrar las dos, también tienes que llegar a los 15 años cotizados que pide la Seguridad Social. Cuánto te queda depende de tu empleo militar y de los años que serviste. Las dos juntas no pueden pasar de la <a href="/normativa.html#pension-maxima" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">pensión máxima</a>.<br><br><strong>Sumar los años en una sola pensión</strong> (cómputo recíproco). Es tu camino si no llegaste a 15 años de militar, y también sirve si te faltan años en la Seguridad Social: te ayudan a llegar al mínimo para tener pensión o suben el porcentaje que cobras, si aún no llegas al 100 %. No vale para la jubilación parcial. Se hace con un certificado que pides a Defensa y presentas al pedir la pensión.<br><br><strong>¿Cuál te conviene?</strong> Los mismos años no valen para las dos cosas. Si llegas a 15 en los dos sitios, compara: sumando, cobras una sola pensión con un porcentaje más alto; sin sumar, cobras la de tu trabajo y la militar. Pregunta al INSS por las dos opciones antes de pedir la jubilación.<br><br>La pensión aparte se pide al INSS al llegar a la edad de jubilación y, en general, no se cobra mientras sigues trabajando. Qué papeles necesitas, en la <a href="/computo-reciproco-militares-voluntarios.html#aprovechar" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">guía del cómputo recíproco</a>.<br><br><strong>Si ahora eres funcionario del Estado en Clases Pasivas</strong>, tus años de militar y los de funcionario van a una sola pensión.<br><br><strong>Si entraste en 2011 o después</strong>, no tienes que hacer nada: cotizaste en la Seguridad Social y esos años ya están en tu vida laboral.</div>
+                </details>
+            </div>
+        </section>
+
+        <section class="calc-arriba calc-final border-green-600">
+            <h2>¿Lo calculamos con tus datos?</h2>
+            <a href="/jubilacion-ordinaria/">
+                Ir a la calculadora
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg>
+            </a>
+        </section>
+
+        <section id="normativa-de-referencia" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-1">Normativa de referencia</h2>
+            <p class="text-base text-slate-600 mb-4">Revisado en diciembre de 2026 · Fuentes: BOE y Seguridad Social</p>
+            <div class="grid md:grid-cols-2 gap-4">
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900"><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724" target="_blank" rel="noopener noreferrer" class="text-blue-700 underline underline-offset-2 hover:text-blue-900">Ley General de la Seguridad Social</a></h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">Real Decreto Legislativo 8/2015: cotización (art. 147), accidente (art. 156), recargo (art. 164), embarazo (art. 186), jubilación (arts. 205 a 208 y 213 a 215), cómputo parcial (art. 247) y sistema especial agrario.</p>
+                </div>
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900">Campo y seguridad</h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">Ley 28/2011 (integración de los trabajadores agrarios en el Régimen General), Ley 18/2007 (cuenta propia, en el RETA), RD 1311/2012 de uso sostenible de fitosanitarios, RD 665/1997 de agentes cancerígenos y RDL 4/2023 (calor).</p>
+                </div>
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900">Enfermedades profesionales y coeficientes</h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">Cuadro del RD 1299/2006 (grupos 1, 2, 4 y 5) y trámite de coeficientes reductores: RD 402/2025 y Orden PJC/1146/2025.</p>
+                </div>
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900">Reformas recientes</h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">Pensiones: RDL 2/2023 y RDL 11/2024. Prácticas sin cotizar: DA 52ª TRLGSS y Orden ISM/386/2024.</p>
+                </div>
+            </div>
+
+
+        </section>
+
+    </main>
+
+    <section class="max-w-5xl mx-auto px-6 mt-6" style="margin-top:0">
+        <div class="bg-white rounded-2xl shadow-sm p-6 md:p-8">
+            <h2 class="text-xl font-bold text-slate-900 mb-2">¿Nos falta algo? Cuéntanoslo</h2>
+            <p class="text-base text-slate-600 mb-5">¿Tienes una duda, conoces un matiz de tu convenio, o simplemente quieres compartir tu experiencia en este oficio? Verás el comentario publicado tras su revisión.</p>
+            <div id="waline"><div class="cj-cargando" role="status"><span class="cj-rueda" aria-hidden="true"></span>Cargando comentarios…<span style="font-weight:400;font-size:16px;color:#b91c1c">En el móvil puede tardar unos segundos.</span></div></div>
+            <script type="module">
+                // Los comentarios se cargan solo cuando el lector se acerca a esta zona; antes se pedían siempre al abrir la página.
+                const cargarComentarios = async () => {
+                    const hoja = document.createElement('link');
+                    hoja.rel = 'stylesheet';
+                    hoja.href = '/vendor/waline-3.17.0/waline.css';
+                    document.head.appendChild(hoja);
+                    const { init } = await import('/vendor/waline-3.17.0/waline.js');
+                    // La lista de comentarios se pide siempre al servidor (sin copia guardada), para ver al momento los recién aprobados.
+                    const WALINE_SERVER = 'https://calculatujubilacion-comentarios.vercel.app';
+                    const fetchOriginal = window.fetch.bind(window);
+                    window.fetch = (entrada, opciones) => {
+                        try {
+                            const url = typeof entrada === 'string' ? entrada : entrada.url;
+                            const metodo = ((opciones && opciones.method) || (entrada && entrada.method) || 'GET').toUpperCase();
+                            if (url && url.indexOf(WALINE_SERVER) === 0 && metodo === 'GET') {
+                                return fetchOriginal(url + (url.indexOf('?') > -1 ? '&' : '?') + '_=' + Date.now(), Object.assign({}, opciones, { cache: 'no-store' }));
+                            }
+                        } catch (e) {}
+                        return fetchOriginal(entrada, opciones);
+                    };
+                    init({
+                        el: '#waline',
+                        serverURL: 'https://calculatujubilacion-comentarios.vercel.app',
+                        lang: 'es',
+                        meta: ['nick', 'mail', 'link'],
+                        requiredMeta: ['nick'],
+                        login: 'disable',
+                        avatar: 'hide',
+                        imageUploader: false,
+                        search: false,
+                        pageSize: 30,
+                        pageview: false,
+                        copyright: false,
+                        locale: {
+                            nick: 'Nombre o nick',
+                            nickError: 'Por favor, introduce tu nombre o apodo.',
+                            mail: 'Email',
+                            link: 'Profesión y/o ciudad',
+                        },
+                    });
+                    // El campo «Profesión y/o ciudad» es el campo de web de Waline, que convierte el nombre en un enlace.
+                    // Aquí el nombre no es nunca un enlace: ese texto se muestra como texto, junto al nombre.
+                    try {
+                        const contenedor = document.getElementById('waline');
+                        const quitarEnlaces = () => {
+                            contenedor.querySelectorAll('a.wl-nick').forEach((enlace) => {
+                                let texto = (enlace.getAttribute('href') || '').replace(/^(https?:)?\/\//i, '').replace(/\/$/, '');
+                                try { texto = decodeURIComponent(texto); } catch (e) {}
+                                const nombre = document.createElement('span');
+                                nombre.className = enlace.className;
+                                nombre.textContent = enlace.textContent;
+                                enlace.replaceWith(nombre);
+                                if (texto) {
+                                    const extra = document.createElement('span');
+                                    extra.className = 'wl-profesion';
+                                    extra.style.cssText = 'color:#6b7280;font-size:.85em;margin:0 .75em 0 .6em;display:inline-block;';
+                                    extra.textContent = '\u00a0\u00a0·\u00a0' + texto + '\u00a0\u00a0';
+                                    nombre.after(extra);
+                                }
+                            });
+                        };
+                        new MutationObserver(quitarEnlaces).observe(contenedor, { childList: true, subtree: true });
+                        quitarEnlaces();
+                    } catch (e) {}
+                };
+                const zonaComentarios = document.getElementById('waline');
+                if ('IntersectionObserver' in window) {
+                    const vigilante = new IntersectionObserver((entradas) => {
+                        if (entradas.some((e) => e.isIntersecting)) { vigilante.disconnect(); cargarComentarios().catch(() => {}); }
+                    }, { rootMargin: '2500px 0px' });
+                    vigilante.observe(zonaComentarios);
+                } else {
+                    cargarComentarios().catch(() => {});
+                }
+            </script>
+        </div>
+    </section>
+
+    <nav class="max-w-5xl mx-auto px-4 mt-8 pt-5 border-t border-slate-200 text-center" aria-label="Información del proyecto">
+        <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-3 text-lg text-slate-600">
+            <a href="/como-funciona.html" class="hover:text-slate-900 transition-colors">Cómo funciona</a>
+            <span class="text-slate-300">|</span>
+            <a href="/como-tramitar-tu-jubilacion.html" class="hover:text-slate-900 transition-colors">Trámites</a>
+            <span class="text-slate-300">|</span>
+            <a href="/edades-de-jubilacion-por-colectivo.html" class="hover:text-slate-900 transition-colors">Edades de jubilación</a>
+            <span class="text-slate-300">|</span>
+            <a href="/preguntas-frecuentes.html" class="hover:text-slate-900 transition-colors">Preguntas generales</a>
+            <span class="text-slate-300">|</span>
+            <a href="/normativa.html" class="hover:text-slate-900 transition-colors">Normativa general</a>
+            <span class="text-slate-300">|</span>
+            <a href="/privacidad.html" class="hover:text-slate-900 transition-colors">Privacidad</a>
+            <span class="text-slate-300">|</span>
+            <a href="/aviso-legal.html" class="hover:text-slate-900 transition-colors">Aviso legal</a>
+            <span class="text-slate-300">|</span>
+            <a href="/sobre-el-proyecto.html" class="hover:text-slate-900 transition-colors">Sobre el proyecto</a>
+            <span class="text-slate-300">|</span>
+        <a href="/contacto.html" class="hover:text-slate-900 transition-colors">Contacto</a>
+        <span class="text-slate-300">|</span>
+            <a href="https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/Vida+laboral+e+informes/Informes+sobre+tu+situacion+laboral/Informe+de+tu+vida+laboral"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="hover:text-slate-900 transition-colors">Consulta tu vida laboral</a>
+            <span class="text-slate-300">|</span>
+            <a href="https://buy.stripe.com/7sYdRa6twaA1aZiaDT8k800" target="_blank" rel="nofollow noopener noreferrer" class="hover:text-slate-900 transition-colors">☕ Apóyanos</a>
+        </div>
+    </nav>
+    <footer class="border-t border-slate-200 bg-white mt-10">
+        <div class="max-w-5xl mx-auto px-6 py-6 text-center text-lg">
+            <a href="/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#f5262e" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em;margin-right:.3em"><path d="M15 4l-8 8 8 8"/></svg>Todas las profesiones</a>
+            <p class="mt-3 text-base text-slate-600">© 2027 calculatujubilacion.es · <a href="/aviso-legal.html" class="hover:text-slate-900 underline underline-offset-2">Aviso legal</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>

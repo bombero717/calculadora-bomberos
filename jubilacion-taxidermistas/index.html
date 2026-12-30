@@ -1,0 +1,927 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+    <link rel="icon" href="/favicon.ico" sizes="32x32">
+    <link rel="icon" href="/favicon-16x16.png" sizes="16x16" type="image/png">
+    <link rel="icon" href="/favicon-32x32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#0f172a">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#0f172a">
+    <title>Jubilación de Taxidermistas - Calculadora Gratuita</title>
+    <meta name="description" content="¿Cuándo te jubilas como taxidermista? Pon cuándo naciste y tus años cotizados y te sale el día. Gratis.">
+    <link rel="canonical" href="https://calculatujubilacion.es/jubilacion-taxidermistas/">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:url" content="https://calculatujubilacion.es/jubilacion-taxidermistas/">
+    <meta property="og:site_name" content="calculatujubilacion.es">
+    <meta property="og:title" content="Jubilación de Taxidermistas - Calculadora Gratuita">
+    <meta property="og:description" content="¿Cuándo te jubilas como taxidermista? Pon cuándo naciste y tus años cotizados y te sale el día. Gratis.">
+    <meta property="og:image" content="https://calculatujubilacion.es/og-artesania-oficios.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Jubilación de Taxidermistas">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Jubilación de Taxidermistas - Calculadora Gratuita">
+    <meta name="twitter:description" content="¿Cuándo te jubilas como taxidermista? Pon cuándo naciste y tus años cotizados y te sale el día. Gratis.">
+    <meta name="twitter:image" content="https://calculatujubilacion.es/og-artesania-oficios.png">
+    <link rel="stylesheet" href="/style.css?v=7ef143a3">
+    <link rel="stylesheet" href="/calc-arriba.css?v=cf9b2968">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    <style> body { font-family: system-ui, -apple-system, sans-serif; background-color: #f8fafc; } </style>
+    <style>
+        details[open] summary .plus { transform: rotate(180deg); }
+        .plus { transition: transform 0.15s ease; }
+    </style>
+    <style>
+        :root {
+            --waline-theme-color: #2563eb !important;
+            --waline-active-color: #1d4ed8 !important;
+            --waline-border-color: #e5e7eb !important;
+            --waline-font-size: 18px !important;
+        }
+        .wl-power,
+        .wl-subscribe,
+        .wl-card-meta .wl-subscribe,
+        .wl-meta-head .wl-subscribe,
+        .wl-card-meta .wl-user-agent,
+        .wl-addr,
+        .wl-browser,
+        .wl-os,
+        .wl-editor-meta,
+        .wl-count,
+        .wl-rss,
+        a.wl-action[href*="markdown"],
+        .wl-action[title="Markdown Guide"],
+        .wl-user,
+        .wl-card-item > .wl-user,
+        img.wl-user-avatar,
+        .wl-action[title*="RSS"],
+        .wl-meta-item a[title*="RSS"],
+        a[href*="/api/comment/rss"] {
+            display: none !important;
+        }
+        /* Comentarios: letra igual que el resto de la página y aviso de carga visible */
+        .wl-panel, .wl-panel input, .wl-panel textarea, .wl-cards, .wl-sort, .wl-meta-head { font-family: inherit !important; }
+        .wl-header label, .wl-header input, .wl-editor, .wl-input, .wl-content, .wl-content p, .wl-nick { font-size: 18px !important; }
+        .wl-content { line-height: 1.6 !important; }
+        .wl-time, .wl-sort li, .wl-meta-head, .wl-text-number { font-size: 16px !important; }
+        .wl-loading svg { width: 56px !important; height: 56px !important; color: #f5262e !important; }
+        .wl-loading::after { content: "Cargando comentarios…"; display: block; margin-top: .5rem; font-size: 18px; font-weight: 600; color: #dc2626; }
+        .cj-cargando { display: flex; flex-direction: column; align-items: center; gap: .75rem; padding: 2rem 1rem; border: 2px dashed #f5262e; border-radius: 12px; background: #fef2f2; color: #b91c1c; font-size: 18px; font-weight: 600; text-align: center; }
+        .cj-cargando .cj-rueda { width: 48px; height: 48px; border: 6px solid #fecaca; border-top-color: #f5262e; border-radius: 50%; animation: cj-gira 0.9s linear infinite; }
+        @keyframes cj-gira { to { transform: rotate(360deg); } }
+        .wl-panel {
+            border-radius: 12px !important;
+            border: 1px solid #e5e7eb !important;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05) !important;
+        }
+        .wl-btn.primary {
+            border-radius: 8px !important;
+            font-weight: 600 !important;
+            padding: 0.5rem 1.5rem !important;
+        }
+    </style>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "image": "https://calculatujubilacion.es/og-artesania-oficios.png",
+  "headline": "Jubilación de Taxidermistas",
+  "description": "¿Cuándo te jubilas como taxidermista? Pon cuándo naciste y tus años cotizados y te sale el día. Gratis.",
+  "inLanguage": "es-ES",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://calculatujubilacion.es/jubilacion-taxidermistas/"
+  },
+  "datePublished": "2026-08-24T00:00:00+02:00",
+  "dateModified": "2026-12-23T00:00:00+01:00",
+  "author": {
+    "@type": "Organization",
+    "name": "calculatujubilacion.es",
+    "url": "https://calculatujubilacion.es/sobre-el-proyecto.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "calculatujubilacion.es",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://calculatujubilacion.es/logo-calculatujubilacion.png"
+    }
+  }
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Inicio",
+      "item": "https://calculatujubilacion.es/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Artesanía y Oficios Tradicionales",
+      "item": "https://calculatujubilacion.es/categoria-artesania-oficios.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Taxidermistas",
+      "item": "https://calculatujubilacion.es/jubilacion-taxidermistas/"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿A qué edad se jubila un taxidermista?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Desde 2027 te jubilas a los 65 años con 38 años y 6 meses cotizados. Si a esa edad te faltan, puedes jubilarte el día que los completes o, como tarde, a los 67 (art. 205.1.a TRLGSS)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Tiene coeficiente reductor por el formol y los disolventes?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Solo podría llegar por la vía del RD 402/2025, que exige una petición colectiva y un estudio previo, y que no baja de los 52 años. Para este oficio no hay nada aprobado."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Soy autónomo con taller propio. ¿Cómo cotizo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pagas en el RETA según lo que rinde el taller, con la deducción por gastos de difícil justificación que fija la ley. Si diriges una sociedad con el 25 % o más del capital, eres societario y el descuento es distinto (art. 308.1 TRLGSS)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Mi trabajo depende de la temporada de caza. ¿Puedo cambiar la base?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí: eliges una base provisional según lo que prevés ganar y puedes cambiarla varias veces al año. La Seguridad Social regulariza al cerrar el ejercicio con tus datos de Hacienda, y cuenta el rendimiento de todo el año dividido entre 12, no el de la temporada alta."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Gano casi todo en la temporada y poco el resto. ¿Con qué cotizo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Con el rendimiento neto del año dividido entre doce, no el de los meses buenos."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo se calcula la pensión?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Se comparan dos periodos, los últimos 25 años y los últimos 308 meses (25 años y 8 meses) sin contar los 4 peores (DT 4ª.7 y 40ª TRLGSS), y vale el que da más: base reguladora."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Se rellenan los meses sin alta en el RETA?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No se rellenan; la excepción son los seis meses siguientes al fin de la prestación por cese de actividad reconocido: lagunas."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Soy preparador en un museo público. ¿Cambia algo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cotizas en el Régimen General, con convenio o régimen de tu centro. La parcial con relevo (art. 215) solo existe si tu centro acepta contratar a un relevista."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo traspasar mi taller al jubilarme?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Es difícil: hace falta formación y cumplir los registros de subproductos animales y de especies CITES. Muchos talleres cierran con el maestro."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué debo hacer con los restos y los reactivos al cerrar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Los restos animales son subproductos (Reglamento (CE) 1069/2009) y los reactivos, residuos peligrosos: gestor autorizado y registro. Pregunta a tu comunidad autónoma antes de cerrar."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo jubilarme hasta dos años antes si lo decido yo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Por la voluntaria (art. 208): 35 años cotizados, y que la pensión recortada supere la mínima de los 65. Con bases bajas puede no cumplirse."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo seguir con el taller cobrando la pensión?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, con la activa (art. 214): al menos el 45 % de la pensión si te jubilas un año después de la edad ordinaria. Con la flexible (RD 416/2026) no, porque venías cotizando en el RETA (flexible y activa)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo recuperar prácticas de Bellas Artes, Biología o Veterinaria?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Es posible con el convenio especial de la DA 52ª, pagándolo tú, si las prácticas encajan y lo solicitas antes del 31-12-2028: convenio especial."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Me infecto con una zoonosis al desollar una pieza. ¿Qué cubre?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Se estudia como enfermedad profesional (grupo 3) o como accidente de trabajo si hubo un corte o pinchazo. Cobras el 75 % de la base desde el día siguiente."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué enfermedades profesionales se reconocen en taxidermia?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "El RD 1299/2006 recoge el túnel carpiano, la epicondilitis, el asma (grupo 4), las dermatosis (grupo 5) y las zoonosis (grupo 3), si acreditas que tu trabajo encaja en lo que describe."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué exige la ley si uso formol en el taller?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Es un cancerígeno de categoría 1B (RD 665/1997): sustituirlo si es posible, usarlo en sistema cerrado si no, vigilar la salud de los expuestos y conservar sus historiales al menos 40 años tras la exposición. Obliga a quien tiene trabajadores; si trabajas solo, sirve de guía."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Hay recargo de prestaciones si no tengo extracción de vapores?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Solo si hay una empresa que incumple, como un taller con empleados o un centro: recargo del 30 % al 50 % (art. 164). El autónomo sin empleados no lo tiene."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Tengo asma por el formol y las manos fallan. ¿Puedo pedir una incapacidad?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cabe pedir la total para tu profesión: 55 % de la base, o 75 % desde los 55 años si cuesta recolocarte y no trabajas. El autónomo debe estar al corriente de pago. El INSS puede alegar que los EPI bastan; si la deniega, cabe reclamación."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Estoy embarazada y trabajo en el taller. ¿Qué prestación tengo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Si no puedes evitar químicos ni zoonosis, riesgo durante el embarazo al 100 % de la base (art. 186 TRLGSS)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Es ilegal la taxidermia?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Es una actividad regulada: exige registros de especies protegidas (CITES) y de subproductos animales."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hice la mili o fui voluntario. ¿Cuenta para mi jubilación?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Si hiciste la mili obligatoria, en general no cuenta como tiempo cotizado. Solo ayuda, hasta un año, a llegar a los 33 o 35 años que piden la jubilación anticipada y la parcial con contrato de relevo (en el que otra persona cubre la jornada que dejas).\n\nSi estuviste más tiempo del obligatorio, porque te reenganchaste o fuiste voluntario, el tiempo que pasa de la mili puede sumarse a tus años cotizados por cómputo recíproco (sumar periodos de regímenes distintos) al pedir la pensión, salvo en la jubilación parcial.\n\nCada caso se pide a Defensa con un certificado distinto (el de la jubilación anticipada o el de cómputo recíproco): cuál pedir y cómo presentarlo, en la guía del cómputo recíproco."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Fui militar profesional y luego cambié de trabajo. ¿Puedo cobrar más pensión?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Puede que sí, y tienes que pedirlo tú. Si entraste en las Fuerzas Armadas antes de 2011, de soldado, suboficial u oficial, esos años están en Clases Pasivas (el régimen de pensiones de los militares y los funcionarios del Estado) y no salen en tu vida laboral. Si después has cotizado en la Seguridad Social, tienes dos formas de aprovecharlos.\n\nCobrar dos pensiones. Con 15 años o más de servicio militar, sin contar los meses de la mili obligatoria si en tu época la había, puedes tener una pensión por esos años, aparte de la de tu trabajo. Para cobrar las dos, también tienes que llegar a los 15 años cotizados que pide la Seguridad Social. Cuánto te queda depende de tu empleo militar y de los años que serviste. Las dos juntas no pueden pasar de la pensión máxima.\n\nSumar los años en una sola pensión (cómputo recíproco). Es tu camino si no llegaste a 15 años de militar, y también sirve si te faltan años en la Seguridad Social: te ayudan a llegar al mínimo para tener pensión o suben el porcentaje que cobras, si aún no llegas al 100 %. No vale para la jubilación parcial. Se hace con un certificado que pides a Defensa y presentas al pedir la pensión.\n\n¿Cuál te conviene? Los mismos años no valen para las dos cosas. Si llegas a 15 en los dos sitios, compara: sumando, cobras una sola pensión con un porcentaje más alto; sin sumar, cobras la de tu trabajo y la militar. Pregunta al INSS por las dos opciones antes de pedir la jubilación.\n\nLa pensión aparte se pide al INSS al llegar a la edad de jubilación y, en general, no se cobra mientras sigues trabajando. Qué papeles necesitas, en la guía del cómputo recíproco.\n\nSi ahora eres funcionario del Estado en Clases Pasivas, tus años de militar y los de funcionario van a una sola pensión.\n\nSi entraste en 2011 o después, no tienes que hacer nada: cotizaste en la Seguridad Social y esos años ya están en tu vida laboral."
+      }
+    }
+  ]
+}
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <header class="bg-slate-900 text-white relative border-b-4 border-amber-600">
+<button id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="menuPanel" class="absolute top-2 right-2 z-30 w-11 h-11 flex items-center justify-center rounded-lg hover:bg-slate-800 transition-colors">
+    <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+</button>
+
+<div id="menuOverlay" class="hidden fixed inset-0 bg-black/40 z-40"></div>
+<div id="menuPanel" class="hidden fixed top-0 left-0 w-full sm:w-96 h-screen bg-white text-slate-800 shadow-2xl z-50 overflow-y-auto">
+    <div class="bg-slate-900 py-4 px-4 relative flex justify-center">
+        <button id="menuCloseBtn" aria-label="Cerrar menú" class="absolute top-3 right-3 w-8 h-8 flex items-center justify-center rounded-lg hover:bg-slate-800 text-slate-300">
+            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+        <a href="/" aria-label="Ir a la página de inicio de calculatujubilacion.es">
+            <img loading="lazy" src="/logo-menu.webp" alt="calculatujubilacion.es" width="260" height="195" style="width:260px;height:auto;">
+        </a>
+    </div>
+    <div class="p-6 pt-5">
+        <div class="relative mb-6">
+            <input type="text" id="menuSearch" placeholder="Busca tu profesión (calculadora)…" autocomplete="off" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-base focus:ring-2 focus:ring-blue-500 outline-none">
+            <ul id="menuSearchResults" class="hidden absolute z-10 w-full mt-1 bg-white border border-slate-200 rounded-xl shadow-lg max-h-48 overflow-y-auto text-base"></ul>
+        </div>
+        <div id="menuResultLink" class="hidden mt-[-12px] mb-4"></div>
+
+        <nav class="space-y-1">
+            <a href="/" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-bold text-slate-900 border-b border-slate-100 mb-2 pb-4"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#f5262e" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em;margin-right:.3em"><path d="M15 4l-8 8 8 8"/></svg>Inicio (todas las profesiones)</a>
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Calcular</div>
+            <a href="/jubilacion-ordinaria/" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Calculadora general <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/profesiones-a-z.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Profesiones de la A a la Z <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/Vida+laboral+e+informes/Informes+sobre+tu+situacion+laboral/Informe+de+tu+vida+laboral" target="_blank" rel="noopener noreferrer" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Mira tus días cotizados (vida laboral) <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Entender tu jubilación</div>
+            <a href="/como-funciona.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Cómo funciona <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/preguntas-frecuentes.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Preguntas frecuentes <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/edades-de-jubilacion-por-colectivo.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Edades de jubilación por colectivo <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/normativa.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Normativa <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Lo de tu profesión</div>
+            <a href="/como-funciona-por-profesion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Cómo funciona, por profesión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/preguntas-frecuentes-por-profesion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Preguntas frecuentes, por profesión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/normativa-por-profesion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Normativa, por profesión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Después de calcular</div>
+            <a href="/como-tramitar-tu-jubilacion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Trámites para pedir la pensión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/computo-reciproco-militares-voluntarios.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Certificado de la mili, voluntarios y militares <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/mi-cuenta-atras/" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800"><span>Mi cuenta atrás<span id="menuCuentaAtrasInfo" class="block text-base font-normal text-slate-600"></span></span> <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">La web</div>
+            <a href="/sobre-el-proyecto.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Sobre el proyecto</a>
+            <a href="/contacto.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Contacto</a>
+            <a href="/privacidad.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Privacidad</a>
+            <a href="/aviso-legal.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Aviso legal</a>
+            <a href="https://buy.stripe.com/7sYdRa6twaA1aZiaDT8k800" target="_blank" rel="nofollow noopener noreferrer" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">☕ Apóyanos</a>
+        </nav>
+    </div>
+</div>
+
+<script src="/hub-profesiones.js?v=3b27c714" defer></script>
+<script src="/asistente-ia.js?v=473fc42f" defer></script>
+<script src="/cuenta-atras-menu.js?v=5" defer></script>
+<script>
+    (function () {
+        const menuBtn = document.getElementById('menuBtn');
+        const menuPanel = document.getElementById('menuPanel');
+        const menuOverlay = document.getElementById('menuOverlay');
+        const menuCloseBtn = document.getElementById('menuCloseBtn');
+        const menuSearchInput = document.getElementById('menuSearch');
+        const menuSearchResults = document.getElementById('menuSearchResults');
+        const menuResultLink = document.getElementById('menuResultLink');
+        const MENU_COLOR_HEX = {"green": "#16a34a", "orange": "#ea580c", "sky": "#0284c7", "red": "#dc2626", "pink": "#db2777", "violet": "#7c3aed", "slate": "#475569", "blue": "#2563eb", "cyan": "#0891b2", "zinc": "#52525b", "amber": "#d97706", "yellow": "#ca8a04", "lime": "#65a30d", "rose": "#e11d48", "indigo": "#4f46e5", "fuchsia": "#c026d3", "stone": "#57534e", "teal": "#0d9488", "purple": "#9333ea", "emerald": "#059669"};
+        const MENU_COTIZ_HEX = {"Autónomo": "#0284c7", "Empleado": "#ea580c", "Mixto": "#7c3aed"};
+            const MENU_BADGE_HEX = {"emerald": "#059669", "amber": "#f59e0b", "indigo": "#4338ca"};
+
+        function abrirMenu() {
+            menuPanel.classList.remove('hidden');
+            menuOverlay.classList.remove('hidden');
+            menuBtn.setAttribute('aria-expanded', 'true');
+        }
+        function cerrarMenu() {
+            menuPanel.classList.add('hidden');
+            menuOverlay.classList.add('hidden');
+            menuBtn.setAttribute('aria-expanded', 'false');
+        }
+        menuBtn.addEventListener('click', abrirMenu);
+        menuCloseBtn.addEventListener('click', cerrarMenu);
+        menuOverlay.addEventListener('click', cerrarMenu);
+
+        function normalizarTexto(s) {
+            return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+        }
+
+        function coincideBusquedaPalabras(texto, q) {
+            const palabrasTexto = normalizarTexto(texto).split(/\s+/).filter(Boolean);
+            const palabrasQuery = q.split(/\s+/).filter(Boolean);
+            return palabrasQuery.every(pq => palabrasTexto.some(pt => pt.startsWith(pq) || (pt.length >= 4 && pq.startsWith(pt) && pq.length - pt.length <= 3)));
+        }
+
+        if (menuSearchInput) {
+            menuSearchInput.addEventListener('input', () => {
+                const q = normalizarTexto(menuSearchInput.value.trim());
+                menuResultLink.classList.add('hidden');
+                if (q.length < 2) {
+                    menuSearchResults.classList.add('hidden');
+                    menuSearchResults.innerHTML = '';
+                    return;
+                }
+                const coincidencias = HUB_PROFESIONES.filter(p => coincideBusquedaPalabras(p.nombre + ' ' + (p.alias || ''), q)).slice(0, 8);
+                if (coincidencias.length === 0) {
+                    menuSearchResults.innerHTML = '<li class="px-4 py-3 text-slate-500">Sin resultados</li>';
+                    menuSearchResults.classList.remove('hidden');
+                    return;
+                }
+                menuSearchResults.innerHTML = coincidencias.map(p =>
+                    `<li class="px-4 py-3 hover:bg-slate-50 cursor-pointer border-b border-slate-100 last:border-0" data-slug="${p.slug}" data-propia="${p.propia}" data-nombre="${p.nombre}">${p.nombre}</li>`
+                ).join('');
+                menuSearchResults.classList.remove('hidden');
+            });
+
+            menuSearchResults.addEventListener('click', (e) => {
+                const li = e.target.closest('li[data-slug]');
+                if (!li) return;
+                const slug = li.dataset.slug;
+                const propia = li.dataset.propia === 'true';
+                const nombre = li.dataset.nombre;
+                const base = slug.startsWith('jubilacion-') ? slug : (propia ? slug : `jubilacion-${slug}`);
+
+                const p = HUB_PROFESIONES.find(x => x.slug === slug);
+                const hex = MENU_COLOR_HEX[(p && p.color) || 'slate'] || '#475569';
+                const badge = (p && p.cotizacion)
+                    ? `<span class="absolute top-3 right-3 text-[9px] font-bold uppercase tracking-wide text-white px-1.5 py-0.5 rounded-full" style="background-color:${MENU_COTIZ_HEX[p.cotizacion]}">${p.cotizacion}</span>`
+                    : (p && p.badge)
+                        ? `<span class="absolute top-3 right-3 text-[9px] font-bold uppercase tracking-wide text-white px-1.5 py-0.5 rounded-full" style="background-color:${MENU_BADGE_HEX[p.badgeColor] || '#475569'}">${p.badge}</span>`
+                        : '';
+                menuResultLink.innerHTML = `
+                    <a href="/${base}/" class="profession-card is-live block bg-white rounded-xl p-3 relative overflow-hidden hover:bg-slate-50" style="border:2px solid ${hex}">
+                        ${badge}
+                        <strong class="text-slate-900 text-sm block ${badge ? 'pr-16' : ''}">${nombre}</strong>
+                    </a>`;
+                menuResultLink.classList.remove('hidden');
+
+                menuSearchInput.value = nombre;
+                menuSearchResults.classList.add('hidden');
+            });
+
+            document.addEventListener('click', (e) => {
+                if (!e.target.closest('#menuSearch') && !e.target.closest('#menuSearchResults')) {
+                    menuSearchResults.classList.add('hidden');
+                }
+            });
+        }
+    })();
+</script>
+
+        <div class="max-w-5xl mx-auto px-6 py-7">
+            <a href="/" class="inline-block text-base md:text-lg font-semibold uppercase tracking-widest mb-3 no-underline"><span class="text-white">calculatujubilacion</span><span class="text-slate-400">.es</span></a>
+            <nav aria-label="Miga de pan" class="mb-3">
+                <ol class="flex items-center flex-wrap gap-1.5 text-base md:text-lg text-slate-300">
+                    <li><a href="/" class="hover:text-white transition-colors">Inicio</a></li>
+                    <li aria-hidden="true">›</li>
+                    <li><a href="/categoria-artesania-oficios.html" class="hover:text-white transition-colors">Artesanía y Oficios Tradicionales</a></li>
+                    <li aria-hidden="true">›</li>
+                    <li class="text-slate-300" aria-current="page">Taxidermistas</li>
+                </ol>
+            </nav>
+            <div class="md:relative md:pr-40">
+                <div class="flex items-center justify-between gap-1 md:block">
+                    <h1 class="text-3xl md:text-4xl font-bold">Jubilación de Taxidermistas</h1>
+                    <div class="shrink-0 md:absolute md:top-1/2 md:-translate-y-1/2 md:right-0 flex items-center justify-center w-[95px] h-[95px] md:w-[140px] md:h-[140px] text-amber-400 text-7xl md:text-9xl drop-shadow-md" aria-hidden="true"><i class="fa-solid fa-feather"></i></div>
+                </div>
+                <p class="mt-3 text-slate-300 max-w-3xl">Sin coeficiente reductor: formol, zoonosis y taller sin relevo.</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-6 py-10" style="padding-bottom:0">
+        <section class="calc-arriba border-amber-600">
+            <div class="calc-arriba__texto">
+                <img src="/calendario-jubilacion.webp" width="180" height="206" alt="">
+                <div>
+                    <h2>Calcula tu jubilación</h2>
+                    <p>Pon tu fecha de nacimiento y tiempo cotizado.</p>
+                </div>
+            </div>
+            <a href="/jubilacion-ordinaria/">
+                Ir a la calculadora
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg>
+            </a>
+        </section>
+
+        <section id="regimen" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Taller propio, museo o laboratorio</h2>
+            <p class="text-lg leading-7 text-slate-600 mb-4">La mayoría de los taxidermistas trabajan como <strong>autónomos</strong> en su propio taller, en el <strong>RETA</strong>. Si llevan una sociedad en la que tienen el <strong>25 %</strong> del capital o más y la dirigen, son <strong>societarios</strong>. Los preparadores de museos, universidades o centros de investigación suelen ser personal del <strong>Régimen General</strong>.</p>
+            <div class="mt-5 border-l-4 border-amber-400 bg-amber-50 p-4 text-lg text-slate-600 leading-7"><strong>Sin coeficiente reductor.</strong> El formol, los disolventes y las zoonosis no adelantan la edad de jubilación: no consta ningún coeficiente aprobado para el oficio.</div>
+        </section>
+
+
+        <nav class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6" aria-label="Guía rápida"><div data-nosnippet>
+            <h2 class="text-xl font-bold text-slate-900 mb-1">Guía rápida</h2>
+            <p class="text-lg text-slate-600 mb-4">Pulsa un apartado para ir directo.</p>
+            <ul class="grid sm:grid-cols-2 gap-3">
+                <li><a href="#oficio" class="flex items-center gap-3 h-full rounded-xl border-2 border-amber-200 bg-amber-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-amber-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-amber-600 text-white flex items-center justify-center font-bold text-base">1</span><span class="flex-1">Del desollado al acabado</span><svg class="w-6 h-6 flex-shrink-0 text-amber-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#nomina" class="flex items-center gap-3 h-full rounded-xl border-2 border-amber-200 bg-amber-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-amber-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-amber-600 text-white flex items-center justify-center font-bold text-base">2</span><span class="flex-1">Temporada de caza y bases mínimas</span><svg class="w-6 h-6 flex-shrink-0 text-amber-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#cierre" class="flex items-center gap-3 h-full rounded-xl border-2 border-amber-200 bg-amber-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-amber-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-amber-600 text-white flex items-center justify-center font-bold text-base">3</span><span class="flex-1">Cerrar el taller no es un trámite</span><svg class="w-6 h-6 flex-shrink-0 text-amber-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#edad" class="flex items-center gap-3 h-full rounded-xl border-2 border-amber-200 bg-amber-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-amber-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-amber-600 text-white flex items-center justify-center font-bold text-base">4</span><span class="flex-1">Edad ordinaria y por qué cuesta adelantar</span><svg class="w-6 h-6 flex-shrink-0 text-amber-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#salud" class="flex items-center gap-3 h-full rounded-xl border-2 border-amber-200 bg-amber-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-amber-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-amber-600 text-white flex items-center justify-center font-bold text-base">5</span><span class="flex-1">Vapores, cortes y zoonosis</span><svg class="w-6 h-6 flex-shrink-0 text-amber-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#final" class="flex items-center gap-3 h-full rounded-xl border-2 border-amber-200 bg-amber-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-amber-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-amber-600 text-white flex items-center justify-center font-bold text-base">6</span><span class="flex-1">Seguir con el taller y pasar el oficio</span><svg class="w-6 h-6 flex-shrink-0 text-amber-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#preguntas-frecuentes" class="flex items-center gap-3 h-full rounded-xl border-2 border-amber-200 bg-amber-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-amber-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-amber-600 text-white flex items-center justify-center font-bold text-base">7</span><span class="flex-1">Preguntas frecuentes (21)</span><svg class="w-6 h-6 flex-shrink-0 text-amber-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#normativa-de-referencia" class="flex items-center gap-3 h-full rounded-xl border-2 border-amber-200 bg-amber-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-amber-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-amber-600 text-white flex items-center justify-center font-bold text-base">8</span><span class="flex-1">Normativa de referencia</span><svg class="w-6 h-6 flex-shrink-0 text-amber-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+            </ul>
+        </div></nav>
+
+        <section id="oficio" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Del desollado al acabado</h2>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="inline-block bg-amber-50 text-amber-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Formaldehído</span>
+                <span class="inline-block bg-amber-50 text-amber-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Bisturí y cuchillo</span>
+                <span class="inline-block bg-amber-50 text-amber-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Zoonosis</span>
+                <span class="inline-block bg-amber-50 text-amber-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Polvo de hueso</span>
+                <span class="inline-block bg-amber-50 text-amber-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Temporada de caza</span>
+            </div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">El taxidermista desuella la pieza, la cura (<strong>curtido</strong>), la monta sobre un maniquí y remata los detalles: ojos de cristal, pelo y aerografía (la pintura a pistola fina). Pasa horas con cuchillos y bisturís, inclinado sobre la mesa, con las manos como herramienta principal.</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Los riesgos son sobre todo <strong>químicos</strong> (el formaldehído está clasificado como cancerígeno en la UE; además hay disolventes, resinas epoxi y curtientes) y <strong>biológicos</strong>, por las zoonosis (enfermedades que pasan de animal a persona), como la brucelosis, la leptospirosis o la fiebre Q. Se suma el polvo de hueso al serrar cuernas.</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">No hay un título oficial de FP ni de grado en taxidermia: se aprende de maestro a aprendiz. No es lo mismo que el curtidor o peletero (que trabaja la piel de forma industrial) ni que el preparador osteológico (que solo limpia y articula esqueletos). Si te interesa un oficio cercano, mira <a href="/jubilacion-tapiceros/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">tapiceros</a> o <a href="/jubilacion-restauradores-arte/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">restauradores de arte</a>.</p>
+        </section>
+
+        <section id="nomina" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Temporada de caza y bases mínimas</h2>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Los ingresos se concentran en la temporada de caza, de otoño a invierno, con las monterías (las grandes cacerías de caza mayor) como punta de trabajo. El autónomo cotiza por sus rendimientos netos reales, con la deducción por gastos de difícil justificación que fija la ley (distinta si es societario, art. 308.1 de la Ley General de la Seguridad Social, TRLGSS). Eliges una base provisional según lo que prevés ganar y puedes ajustarla varias veces al año; al cerrar el ejercicio, la Seguridad Social la regulariza con tus datos de Hacienda.</p>
+            <div class="mt-5 border-l-4 border-amber-400 bg-amber-50 p-4 text-lg text-slate-600 leading-7"><strong>Cuenta el año entero, no la temporada alta.</strong> Tu rendimiento mensual de referencia es el rendimiento neto del año dividido entre doce, no el de los meses buenos. Tu base y tu cuota se fijan con esa media anual, y por eso conviene ajustar la base provisional a lo que prevés ganar en el año completo, para que la regularización final no te sorprenda.</div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Antes de 2023, cuando la base se elegía libremente, muchos autónomos cotizaron años por la mínima aunque facturaban bien, y lo pagan ahora con una pensión baja: pesan los últimos 25 años. Si dejas de estar de alta, los meses vacíos no se tapan, salvo los seis meses siguientes al fin de la prestación por cese de actividad (<a href="/normativa.html#lagunas" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">lagunas</a>). Los topes de cotización están en la <a href="/normativa.html#cifras-2026" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">guía de cifras</a>; lo que se cotice por encima de la base máxima no suma pensión (<a href="/normativa.html#solidaridad" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">solidaridad</a>). El preparador de museo o laboratorio cotiza en el Régimen General sin esa estacionalidad.</p>
+        </section>
+
+        <section id="cierre" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Cerrar el taller no es un trámite</h2>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Un taller de taxidermia no se traspasa como un bar: hay una barrera técnica, y quien lo recibe necesita conocimientos y registros. Por eso, con frecuencia el negocio se extingue con el maestro y no ayuda a completar la pensión.</p>
+            <ul class="space-y-3 text-lg leading-7 text-slate-600 mb-4">
+                <li>Los restos (pieles, huesos, carne) son <strong>subproductos animales</strong> (Reglamento (CE) 1069/2009) y deben gestionarse con registro y gestor autorizado.</li>
+                <li>Los reactivos químicos exigen su retirada como residuo peligroso.</li>
+                <li>Si trabajas con especies protegidas, el <strong>libro de registro CITES</strong> (comercio de especies amenazadas) debe estar al día; el Seprona (la Guardia Civil de naturaleza) puede inspeccionarlo.</li>
+            </ul>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Conviene tener claros estos costes antes de fijar la fecha de cierre: una gestión mal hecha puede acabar en sanciones que se llevan buena parte de lo ahorrado.</p>
+        </section>
+
+        <section id="edad" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Edad ordinaria y por qué cuesta adelantar</h2>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Desde 2027 te jubilas a los <strong>65 años</strong> con 38 años y 6 meses cotizados. Si a esa edad te faltan, puedes jubilarte el día que los completes o, como tarde, a los <strong>67</strong> (art. 205.1.a TRLGSS). Tu fecha exacta sale en la <a href="/jubilacion-ordinaria/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">calculadora de jubilación ordinaria</a>.</p>
+            <ul class="space-y-3 text-lg leading-7 text-slate-600 mb-4">
+                <li><strong>Voluntaria (art. 208):</strong> hasta dos años antes con <strong>35 años</strong> cotizados y un recorte para siempre, pero la pensión ya recortada debe superar la mínima de los 65. Con bases bajas de autónomo, esa condición puede bloquearla.</li>
+                <li><strong>Involuntaria (art. 207):</strong> pide 33 años cotizados, seis meses como demandante de empleo y perder el contrato por despido colectivo u objetivo, cierre o concurso. Guarda el justificante de la indemnización del despido, o la demanda si no te la pagaron: te lo pedirán. El autónomo no la tiene.</li>
+            </ul>
+            <p class="text-lg leading-7 text-slate-600 mb-4">El INSS elige el mejor de dos cálculos: los últimos <strong>25 años</strong>, o <strong>los últimos 308 meses</strong> (25 años y 8 meses) sin contar los <strong>4 peores</strong> (DT 4ª.7 y 40ª). Con hijos, consulta la <a href="/normativa.html#brecha-genero" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">brecha de género</a>; y las prácticas de Bellas Artes, Biología o Veterinaria sin cotizar se estudian con el <a href="/normativa.html#convenio-especial" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">convenio especial</a> (DA 52ª), hasta el 31-12-2028.</p>
+        </section>
+
+        <section id="salud" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Vapores, cortes y zoonosis</h2>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="inline-block bg-amber-50 text-amber-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Asma</span>
+                <span class="inline-block bg-amber-50 text-amber-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Dermatitis</span>
+                <span class="inline-block bg-amber-50 text-amber-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Túnel carpiano</span>
+                <span class="inline-block bg-amber-50 text-amber-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Zoonosis</span>
+                <span class="inline-block bg-amber-50 text-amber-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Cervicales</span>
+            </div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Un corte, un pinchazo con infección o una intoxicación por vapores en el taller es <strong>accidente de trabajo</strong> (art. 156 TRLGSS): el <strong>75 %</strong> de la base desde el día siguiente. El autónomo tiene cubierta la contingencia profesional.</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">El cuadro de enfermedades profesionales (RD 1299/2006) recoge el <strong>túnel carpiano</strong>, la <strong>epicondilitis</strong>, el <strong>asma</strong> por inhalación (grupo 4), las <strong>dermatosis de contacto</strong> (grupo 5) y las <strong>zoonosis</strong> (grupo 3), siempre que tus tareas encajen en las que describe. Las cervicalgias y la EPOC no figuran como tales: solo caben como <strong>enfermedad del trabajo</strong> si demuestras que este es su única causa (art. 156.2.e; con taller propio, RD 1273/2003, art. 3.2.c).</p>
+            <div class="mt-5 border-l-4 border-amber-400 bg-amber-50 p-4 text-lg text-slate-600 leading-7"><strong>Recargo de prestaciones (art. 164 TRLGSS):</strong> si faltaba extracción o equipos de protección en un taller con trabajadores, o en un museo o laboratorio, las prestaciones suben entre un <strong>30 % y un 50 %</strong> a cargo de la empresa. No se aplica al autónomo sin empleados.</div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Con asma ocupacional o manos que ya no pueden con el trabajo fino, cabe pedir la <strong>incapacidad permanente total</strong> para tu profesión: <strong>55 %</strong> de la base, o <strong>75 %</strong> desde los 55 años si cuesta recolocarte. El autónomo ha de estar al corriente de pago. El INSS puede alegar que los EPI reducen el riesgo; si la deniega, cabe reclamación. La taxidermista embarazada, con químicos y zoonosis, pasa a <strong>riesgo durante el embarazo</strong>, al 100 % (art. 186).</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">El formol (formaldehído) es un cancerígeno de categoría 1B y entra en el RD 665/1997. Si tienes trabajadores, su empresa debe sustituirlo cuando sea técnicamente posible (art. 4) y, si no, usarlo en sistema cerrado (art. 5), conservar durante al menos cuarenta años tras acabar la exposición la lista de expuestos y los historiales médicos (art. 9.3) y ofrecerles vigilancia de la salud. Si trabajas solo, nada de esto te obliga por ley, pero te sirve de guía: extracción en la mesa de trabajo, guantes adecuados y el menor tiempo posible expuesto.</p>
+        </section>
+
+        <section id="final" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Seguir con el taller y pasar el oficio</h2>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Con la edad, muchos taxidermistas dejan el cuerpo entero (el animal grande, que pesa y hay que mover) y se quedan con trabajos más ligeros: <strong>taxidermia de pecho</strong>, montaje de <strong>cráneos</strong> o piezas sobre <strong>tablilla</strong> y restauración de colecciones. Los maniquíes prefabricados de poliuretano y el escáner 3D quitan peso al trabajo.</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">La <strong>activa</strong> (art. 214) permite cobrar el 45 % de la pensión con un año de demora, y hasta el 100 % con cinco, mientras el taller sigue abierto y se enseña a un sucesor (<a href="/normativa.html#flexible" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">flexible y activa</a>). La <strong>flexible</strong> (RD 416/2026) no deja mantener el taller a quien era autónomo; solo aceptar un contrato a tiempo parcial en una empresa. El asalariado de museo, con 33 años cotizados y 6 en el centro, puede pactar la <a href="/normativa.html#parcial" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">parcial con relevo</a> (art. 215). La parcial se puede pedir como mucho tres años antes de tu edad ordinaria.</p>
+        </section>
+
+        <section class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Profesiones relacionadas</h2>
+            <p class="text-lg leading-7 text-slate-600">Oficios cercanos: <a href="/jubilacion-tapiceros/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">tapiceros</a>, <a href="/jubilacion-guarnicioneros/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">guarnicioneros</a>, <a href="/jubilacion-sastres/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">sastres</a>, <a href="/jubilacion-cesteros/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">cesteros</a>, <a href="/jubilacion-restauradores-arte/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">restauradores de arte</a> y <a href="/jubilacion-biologos/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">biólogos</a>.</p>
+        </section>
+
+        <section id="preguntas-frecuentes" class="mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4 px-1">Preguntas frecuentes</h2>
+            <div class="space-y-3">
+                <h3 class="text-base font-bold uppercase tracking-wide text-slate-700 px-1">Taller propio y cotización</h3>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿A qué edad se jubila un taxidermista?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Desde 2027 te jubilas a los <strong>65 años</strong> con 38 años y 6 meses cotizados. Si a esa edad te faltan, puedes jubilarte el día que los completes o, como tarde, a los <strong>67</strong> (art. 205.1.a TRLGSS).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Tiene coeficiente reductor por el formol y los disolventes?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>No</strong>. Solo podría llegar por la vía del RD 402/2025, que exige una petición colectiva y un estudio previo, y que <strong>no baja de los 52 años</strong>. <strong>Para este oficio no hay nada aprobado</strong>.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Soy autónomo con taller propio. ¿Cómo cotizo?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Pagas <strong>en el RETA según lo que rinde el taller</strong>, con la deducción por gastos de difícil justificación que fija la ley. Si diriges una sociedad con el <strong>25 % o más del capital</strong>, eres societario y el descuento es distinto (<strong>art. 308.1 TRLGSS</strong>).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Mi trabajo depende de la temporada de caza. ¿Puedo cambiar la base?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí</strong>: <strong>eliges una base provisional</strong> según lo que prevés ganar y puedes cambiarla varias veces al año. La Seguridad Social regulariza al cerrar el ejercicio con tus datos de Hacienda, y cuenta el <strong>rendimiento de todo el año dividido entre 12</strong>, no el de la temporada alta.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Gano casi todo en la temporada y poco el resto. ¿Con qué cotizo?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Con el rendimiento <strong>neto del año dividido entre doce</strong>, no el de los meses buenos.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cómo se calcula la pensión?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Se comparan dos periodos, <strong>los últimos 25 años</strong> y <strong>los últimos 308 meses</strong> (25 años y 8 meses) <strong>sin contar los 4 peores</strong> (DT 4ª.7 y 40ª TRLGSS), y <strong>vale el que da más</strong>: <a href="/normativa.html#base-reguladora" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">base reguladora</a>.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Se rellenan los meses sin alta en el RETA?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>No se rellenan</strong>; la excepción son los seis meses siguientes al fin de la prestación por cese de actividad reconocido: <a href="/normativa.html#lagunas" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">lagunas</a>.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Soy preparador en un museo público. ¿Cambia algo?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Cotizas en el <strong>Régimen General</strong>, con convenio o régimen de tu centro. La parcial con relevo (art. 215) <strong>solo existe si tu centro acepta</strong> contratar a un relevista.</div>
+                </details>
+                <h3 class="text-base font-bold uppercase tracking-wide text-slate-700 px-1">Cierre, anticipada y compatibilidad</h3>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puedo traspasar mi taller al jubilarme?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Es difícil</strong>: hace falta formación y cumplir los registros de subproductos animales y de especies CITES. Muchos talleres cierran con el maestro.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Qué debo hacer con los restos y los reactivos al cerrar?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Los restos animales son subproductos (<strong>Reglamento (CE) 1069/2009</strong>) y los reactivos, residuos peligrosos: <strong>gestor autorizado y registro</strong>. Pregunta a tu comunidad autónoma antes de cerrar.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puedo jubilarme hasta dos años antes si lo decido yo?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Por la <strong>voluntaria (art. 208)</strong>: <strong>35 años cotizados</strong>, y que la pensión recortada supere la mínima de los 65. Con bases bajas puede no cumplirse.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puedo seguir con el taller cobrando la pensión?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Sí, con la <strong>activa (art. 214)</strong>: <strong>al menos el 45 % de la pensión si te jubilas un año después de la edad ordinaria</strong>. Con la <strong>flexible (RD 416/2026)</strong> no, porque venías cotizando en el RETA (<a href="/normativa.html#flexible" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">flexible y activa</a>).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puedo recuperar prácticas de Bellas Artes, Biología o Veterinaria?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Es posible con el <strong>convenio especial de la DA 52ª</strong>, pagándolo tú, si las prácticas encajan y lo solicitas <strong>antes del 31-12-2028</strong>: <a href="/normativa.html#convenio-especial" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">convenio especial</a>.</div>
+                </details>
+                <h3 class="text-base font-bold uppercase tracking-wide text-slate-700 px-1">Salud e incapacidad</h3>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Me infecto con una zoonosis al desollar una pieza. ¿Qué cubre?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Se estudia como <strong>enfermedad profesional (grupo 3)</strong> o como accidente de trabajo si hubo un corte o pinchazo. Cobras el <strong>75 % de la base desde el día siguiente</strong>.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Qué enfermedades profesionales se reconocen en taxidermia?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">El RD 1299/2006 recoge el <strong>túnel carpiano</strong>, la <strong>epicondilitis</strong>, el <strong>asma (grupo 4)</strong>, las <strong>dermatosis (grupo 5)</strong> y las <strong>zoonosis (grupo 3)</strong>, si acreditas que tu trabajo encaja en lo que describe.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Qué exige la ley si uso formol en el taller?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Es un <strong>cancerígeno de categoría 1B (RD 665/1997)</strong>: sustituirlo si es posible, usarlo en sistema cerrado si no, vigilar la salud de los expuestos y conservar sus historiales <strong>al menos 40 años tras la exposición</strong>. Obliga a quien tiene trabajadores; si trabajas solo, sirve de guía.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Hay recargo de prestaciones si no tengo extracción de vapores?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Solo si hay una empresa que incumple, como un taller con empleados o un centro: <strong>recargo del 30 % al 50 % (art. 164)</strong>. El autónomo sin empleados no lo tiene.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Tengo asma por el formol y las manos fallan. ¿Puedo pedir una incapacidad?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Cabe pedir <strong>la total para tu profesión</strong>: <strong>55 % de la base</strong>, o <strong>75 % desde los 55 años</strong> si cuesta recolocarte y no trabajas. El autónomo debe estar <strong>al corriente de pago</strong>. El INSS puede alegar que los EPI bastan; si la deniega, cabe reclamación.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Estoy embarazada y trabajo en el taller. ¿Qué prestación tengo?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Si no puedes evitar químicos ni zoonosis, riesgo durante el embarazo <strong>al 100 % de la base (art. 186 TRLGSS)</strong>.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Es ilegal la taxidermia?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>No</strong>. Es una actividad regulada: exige registros de especies protegidas (CITES) y de subproductos animales.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Hice la mili o fui voluntario. ¿Cuenta para mi jubilación?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Si hiciste la mili obligatoria</strong>, en general no cuenta como tiempo cotizado. Solo ayuda, <strong>hasta un año</strong>, a llegar a los 33 o 35 años que piden la jubilación anticipada y la parcial con contrato de relevo (en el que otra persona cubre la jornada que dejas).<br><br><strong>Si estuviste más tiempo del obligatorio</strong>, porque te reenganchaste o fuiste voluntario, el tiempo que pasa de la mili puede sumarse a tus años cotizados por cómputo recíproco (sumar periodos de regímenes distintos) al pedir la pensión, salvo en la jubilación parcial.<br><br>Cada caso se pide a Defensa con un certificado distinto (el de la jubilación anticipada o el de cómputo recíproco): cuál pedir y cómo presentarlo, en la <a href="/computo-reciproco-militares-voluntarios.html" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">guía del cómputo recíproco</a>.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>Fui militar profesional y luego cambié de trabajo. ¿Puedo cobrar más pensión?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Puede que sí, y tienes que pedirlo tú.</strong> Si entraste en las Fuerzas Armadas antes de 2011, de soldado, suboficial u oficial, esos años están en Clases Pasivas (el régimen de pensiones de los militares y los funcionarios del Estado) y no salen en tu vida laboral. Si después has cotizado en la Seguridad Social, tienes dos formas de aprovecharlos.<br><br><strong>Cobrar dos pensiones.</strong> Con 15 años o más de servicio militar, sin contar los meses de la mili obligatoria si en tu época la había, puedes tener una pensión por esos años, aparte de la de tu trabajo. Para cobrar las dos, también tienes que llegar a los 15 años cotizados que pide la Seguridad Social. Cuánto te queda depende de tu empleo militar y de los años que serviste. Las dos juntas no pueden pasar de la <a href="/normativa.html#pension-maxima" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">pensión máxima</a>.<br><br><strong>Sumar los años en una sola pensión</strong> (cómputo recíproco). Es tu camino si no llegaste a 15 años de militar, y también sirve si te faltan años en la Seguridad Social: te ayudan a llegar al mínimo para tener pensión o suben el porcentaje que cobras, si aún no llegas al 100 %. No vale para la jubilación parcial. Se hace con un certificado que pides a Defensa y presentas al pedir la pensión.<br><br><strong>¿Cuál te conviene?</strong> Los mismos años no valen para las dos cosas. Si llegas a 15 en los dos sitios, compara: sumando, cobras una sola pensión con un porcentaje más alto; sin sumar, cobras la de tu trabajo y la militar. Pregunta al INSS por las dos opciones antes de pedir la jubilación.<br><br>La pensión aparte se pide al INSS al llegar a la edad de jubilación y, en general, no se cobra mientras sigues trabajando. Qué papeles necesitas, en la <a href="/computo-reciproco-militares-voluntarios.html#aprovechar" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">guía del cómputo recíproco</a>.<br><br><strong>Si ahora eres funcionario del Estado en Clases Pasivas</strong>, tus años de militar y los de funcionario van a una sola pensión.<br><br><strong>Si entraste en 2011 o después</strong>, no tienes que hacer nada: cotizaste en la Seguridad Social y esos años ya están en tu vida laboral.</div>
+                </details>
+            </div>
+        </section>
+
+        <section class="calc-arriba calc-final border-amber-600">
+            <h2>¿Lo calculamos con tus datos?</h2>
+            <a href="/jubilacion-ordinaria/">
+                Ir a la calculadora
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg>
+            </a>
+        </section>
+
+        <section id="normativa-de-referencia" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-1">Normativa de referencia</h2>
+            <p class="text-base text-slate-600 mb-4">Revisado en diciembre de 2026 · Fuentes: BOE y Seguridad Social</p>
+            <div class="grid md:grid-cols-2 gap-4">
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900"><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724" target="_blank" rel="noopener noreferrer" class="text-blue-700 underline underline-offset-2 hover:text-blue-900">Ley General de la Seguridad Social</a></h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">Real Decreto Legislativo 8/2015: cotización (art. 147), accidente (arts. 156 y 164), jubilación (arts. 205 a 208 y 213 a 215), autónomos (art. 305) y DT 40ª.</p>
+                </div>
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900">Enfermedades profesionales y prevención</h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">Cuadro del RD 1299/2006. RD 665/1997 sobre agentes cancerígenos (arts. 4, 5 y 9). Coeficientes: RD 402/2025 y Orden PJC/1146/2025.</p>
+                </div>
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900">Subproductos animales y CITES</h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">Reglamento (CE) 1069/2009 sobre subproductos animales y Convenio CITES sobre especies amenazadas.</p>
+                </div>
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900">Reformas recientes</h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">Pensiones: RDL 2/2023 y RDL 11/2024. Jubilación flexible: RD 416/2026. Prácticas sin cotizar: DA 52ª TRLGSS y Orden ISM/386/2024.</p>
+                </div>
+            </div>
+
+
+        </section>
+
+    </main>
+
+    <section class="max-w-5xl mx-auto px-6 mt-6" style="margin-top:0">
+        <div class="bg-white rounded-2xl shadow-sm p-6 md:p-8">
+            <h2 class="text-xl font-bold text-slate-900 mb-2">¿Nos falta algo? Cuéntanoslo</h2>
+            <p class="text-base text-slate-600 mb-5">¿Tienes una duda, conoces un matiz de tu convenio, o simplemente quieres compartir tu experiencia en este oficio? Verás el comentario publicado tras su revisión.</p>
+            <div id="waline"><div class="cj-cargando" role="status"><span class="cj-rueda" aria-hidden="true"></span>Cargando comentarios…<span style="font-weight:400;font-size:16px;color:#b91c1c">En el móvil puede tardar unos segundos.</span></div></div>
+            <script type="module">
+                // Los comentarios se cargan solo cuando el lector se acerca a esta zona; antes se pedían siempre al abrir la página.
+                const cargarComentarios = async () => {
+                    const hoja = document.createElement('link');
+                    hoja.rel = 'stylesheet';
+                    hoja.href = '/vendor/waline-3.17.0/waline.css';
+                    document.head.appendChild(hoja);
+                    const { init } = await import('/vendor/waline-3.17.0/waline.js');
+                    // La lista de comentarios se pide siempre al servidor (sin copia guardada), para ver al momento los recién aprobados.
+                    const WALINE_SERVER = 'https://calculatujubilacion-comentarios.vercel.app';
+                    const fetchOriginal = window.fetch.bind(window);
+                    window.fetch = (entrada, opciones) => {
+                        try {
+                            const url = typeof entrada === 'string' ? entrada : entrada.url;
+                            const metodo = ((opciones && opciones.method) || (entrada && entrada.method) || 'GET').toUpperCase();
+                            if (url && url.indexOf(WALINE_SERVER) === 0 && metodo === 'GET') {
+                                return fetchOriginal(url + (url.indexOf('?') > -1 ? '&' : '?') + '_=' + Date.now(), Object.assign({}, opciones, { cache: 'no-store' }));
+                            }
+                        } catch (e) {}
+                        return fetchOriginal(entrada, opciones);
+                    };
+                    init({
+                        el: '#waline',
+                        serverURL: 'https://calculatujubilacion-comentarios.vercel.app',
+                        lang: 'es',
+                        meta: ['nick', 'mail', 'link'],
+                        requiredMeta: ['nick'],
+                        login: 'disable',
+                        avatar: 'hide',
+                        imageUploader: false,
+                        search: false,
+                        pageSize: 30,
+                        pageview: false,
+                        copyright: false,
+                        locale: {
+                            nick: 'Nombre o nick',
+                            nickError: 'Por favor, introduce tu nombre o apodo.',
+                            mail: 'Email',
+                            link: 'Profesión y/o ciudad',
+                        },
+                    });
+                    // El campo «Profesión y/o ciudad» es el campo de web de Waline, que convierte el nombre en un enlace.
+                    // Aquí el nombre no es nunca un enlace: ese texto se muestra como texto, junto al nombre.
+                    try {
+                        const contenedor = document.getElementById('waline');
+                        const quitarEnlaces = () => {
+                            contenedor.querySelectorAll('a.wl-nick').forEach((enlace) => {
+                                let texto = (enlace.getAttribute('href') || '').replace(/^(https?:)?\/\//i, '').replace(/\/$/, '');
+                                try { texto = decodeURIComponent(texto); } catch (e) {}
+                                const nombre = document.createElement('span');
+                                nombre.className = enlace.className;
+                                nombre.textContent = enlace.textContent;
+                                enlace.replaceWith(nombre);
+                                if (texto) {
+                                    const extra = document.createElement('span');
+                                    extra.className = 'wl-profesion';
+                                    extra.style.cssText = 'color:#6b7280;font-size:.85em;margin:0 .75em 0 .6em;display:inline-block;';
+                                    extra.textContent = '\u00a0\u00a0·\u00a0' + texto + '\u00a0\u00a0';
+                                    nombre.after(extra);
+                                }
+                            });
+                        };
+                        new MutationObserver(quitarEnlaces).observe(contenedor, { childList: true, subtree: true });
+                        quitarEnlaces();
+                    } catch (e) {}
+                };
+                const zonaComentarios = document.getElementById('waline');
+                if ('IntersectionObserver' in window) {
+                    const vigilante = new IntersectionObserver((entradas) => {
+                        if (entradas.some((e) => e.isIntersecting)) { vigilante.disconnect(); cargarComentarios().catch(() => {}); }
+                    }, { rootMargin: '2500px 0px' });
+                    vigilante.observe(zonaComentarios);
+                } else {
+                    cargarComentarios().catch(() => {});
+                }
+            </script>
+        </div>
+    </section>
+
+    <nav class="max-w-5xl mx-auto px-4 mt-8 pt-5 border-t border-slate-200 text-center" aria-label="Información del proyecto">
+        <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-3 text-lg text-slate-600">
+            <a href="/como-funciona.html" class="hover:text-slate-900 transition-colors">Cómo funciona</a>
+            <span class="text-slate-300">|</span>
+            <a href="/como-tramitar-tu-jubilacion.html" class="hover:text-slate-900 transition-colors">Trámites</a>
+            <span class="text-slate-300">|</span>
+            <a href="/edades-de-jubilacion-por-colectivo.html" class="hover:text-slate-900 transition-colors">Edades de jubilación</a>
+            <span class="text-slate-300">|</span>
+            <a href="/preguntas-frecuentes.html" class="hover:text-slate-900 transition-colors">Preguntas generales</a>
+            <span class="text-slate-300">|</span>
+            <a href="/normativa.html" class="hover:text-slate-900 transition-colors">Normativa general</a>
+            <span class="text-slate-300">|</span>
+            <a href="/privacidad.html" class="hover:text-slate-900 transition-colors">Privacidad</a>
+            <span class="text-slate-300">|</span>
+            <a href="/aviso-legal.html" class="hover:text-slate-900 transition-colors">Aviso legal</a>
+            <span class="text-slate-300">|</span>
+            <a href="/sobre-el-proyecto.html" class="hover:text-slate-900 transition-colors">Sobre el proyecto</a>
+            <span class="text-slate-300">|</span>
+        <a href="/contacto.html" class="hover:text-slate-900 transition-colors">Contacto</a>
+        <span class="text-slate-300">|</span>
+            <a href="https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/Vida+laboral+e+informes/Informes+sobre+tu+situacion+laboral/Informe+de+tu+vida+laboral"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="hover:text-slate-900 transition-colors">Consulta tu vida laboral</a>
+            <span class="text-slate-300">|</span>
+            <a href="https://buy.stripe.com/7sYdRa6twaA1aZiaDT8k800" target="_blank" rel="nofollow noopener noreferrer" class="hover:text-slate-900 transition-colors">☕ Apóyanos</a>
+        </div>
+    </nav>
+    <footer class="border-t border-slate-200 bg-white mt-10">
+        <div class="max-w-5xl mx-auto px-6 py-6 text-center text-lg">
+            <a href="/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#f5262e" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em;margin-right:.3em"><path d="M15 4l-8 8 8 8"/></svg>Todas las profesiones</a>
+            <p class="mt-3 text-base text-slate-600">© 2027 calculatujubilacion.es · <a href="/aviso-legal.html" class="hover:text-slate-900 underline underline-offset-2">Aviso legal</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>

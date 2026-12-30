@@ -1,0 +1,963 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+    <link rel="icon" href="/favicon.ico" sizes="32x32">
+    <link rel="icon" href="/favicon-16x16.png" sizes="16x16" type="image/png">
+    <link rel="icon" href="/favicon-32x32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#0f172a">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#0f172a">
+    <title>Jubilación de Mecánicos Navales - Calculadora Gratuita</title>
+    <meta name="description" content="¿Cuándo te jubilas como mecánico naval? Pon tus años y te sale el día, con el coeficiente si vas embarcado. Gratis.">
+    <link rel="canonical" href="https://calculatujubilacion.es/jubilacion-mecanicos-navales/">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:url" content="https://calculatujubilacion.es/jubilacion-mecanicos-navales/">
+    <meta property="og:site_name" content="calculatujubilacion.es">
+    <meta property="og:title" content="Jubilación de Mecánicos Navales - Calculadora Gratuita">
+    <meta property="og:description" content="¿Cuándo te jubilas como mecánico naval? Pon tus años y te sale el día, con el coeficiente si vas embarcado. Gratis.">
+    <meta property="og:image" content="https://calculatujubilacion.es/og-transporte-automocion.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Jubilación de los Mecánicos Navales: edad y pensión">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Jubilación de Mecánicos Navales - Calculadora Gratuita">
+    <meta name="twitter:description" content="¿Cuándo te jubilas como mecánico naval? Pon tus años y te sale el día, con el coeficiente si vas embarcado. Gratis.">
+    <meta name="twitter:image" content="https://calculatujubilacion.es/og-transporte-automocion.png">
+    <link rel="stylesheet" href="/style.css?v=7ef143a3">
+    <link rel="stylesheet" href="/calc-arriba.css?v=cf9b2968">
+    <style> body { font-family: system-ui, -apple-system, sans-serif; background-color: #f8fafc; } </style>
+    <style>
+        details[open] summary .plus { transform: rotate(180deg); }
+        .plus { transition: transform 0.15s ease; }
+    </style>
+    <style>
+        :root {
+            --waline-theme-color: #2563eb !important;
+            --waline-active-color: #1d4ed8 !important;
+            --waline-border-color: #e5e7eb !important;
+            --waline-font-size: 18px !important;
+        }
+        .wl-power,
+        .wl-subscribe,
+        .wl-card-meta .wl-subscribe,
+        .wl-meta-head .wl-subscribe,
+        .wl-card-meta .wl-user-agent,
+        .wl-addr,
+        .wl-browser,
+        .wl-os,
+        .wl-editor-meta,
+        .wl-count,
+        .wl-rss,
+        a.wl-action[href*="markdown"],
+        .wl-action[title="Markdown Guide"],
+        .wl-user,
+        .wl-card-item > .wl-user,
+        img.wl-user-avatar,
+        .wl-action[title*="RSS"],
+        .wl-meta-item a[title*="RSS"],
+        a[href*="/api/comment/rss"] {
+            display: none !important;
+        }
+        /* Comentarios: letra igual que el resto de la página y aviso de carga visible */
+        .wl-panel, .wl-panel input, .wl-panel textarea, .wl-cards, .wl-sort, .wl-meta-head { font-family: inherit !important; }
+        .wl-header label, .wl-header input, .wl-editor, .wl-input, .wl-content, .wl-content p, .wl-nick { font-size: 18px !important; }
+        .wl-content { line-height: 1.6 !important; }
+        .wl-time, .wl-sort li, .wl-meta-head, .wl-text-number { font-size: 16px !important; }
+        .wl-loading svg { width: 56px !important; height: 56px !important; color: #f5262e !important; }
+        .wl-loading::after { content: "Cargando comentarios…"; display: block; margin-top: .5rem; font-size: 18px; font-weight: 600; color: #dc2626; }
+        .cj-cargando { display: flex; flex-direction: column; align-items: center; gap: .75rem; padding: 2rem 1rem; border: 2px dashed #f5262e; border-radius: 12px; background: #fef2f2; color: #b91c1c; font-size: 18px; font-weight: 600; text-align: center; }
+        .cj-cargando .cj-rueda { width: 48px; height: 48px; border: 6px solid #fecaca; border-top-color: #f5262e; border-radius: 50%; animation: cj-gira 0.9s linear infinite; }
+        @keyframes cj-gira { to { transform: rotate(360deg); } }
+        .wl-panel {
+            border-radius: 12px !important;
+            border: 1px solid #e5e7eb !important;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05) !important;
+        }
+        .wl-btn.primary {
+            border-radius: 8px !important;
+            font-weight: 600 !important;
+            padding: 0.5rem 1.5rem !important;
+        }
+    </style>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "image": "https://calculatujubilacion.es/og-transporte-automocion.png",
+  "headline": "Jubilación de los Mecánicos Navales",
+  "description": "¿Cuándo te jubilas como mecánico naval? Pon tus años y te sale el día, con el coeficiente si vas embarcado. Gratis.",
+  "inLanguage": "es-ES",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://calculatujubilacion.es/jubilacion-mecanicos-navales/"
+  },
+  "datePublished": "2026-12-06T00:00:00+01:00",
+  "dateModified": "2026-12-06T00:00:00+01:00",
+  "author": {
+    "@type": "Organization",
+    "name": "calculatujubilacion.es",
+    "url": "https://calculatujubilacion.es/sobre-el-proyecto.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "calculatujubilacion.es",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://calculatujubilacion.es/logo-calculatujubilacion.png"
+    }
+  }
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Inicio",
+      "item": "https://calculatujubilacion.es/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Transporte y Automoción",
+      "item": "https://calculatujubilacion.es/categoria-transporte-automocion.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Mecánicos Navales",
+      "item": "https://calculatujubilacion.es/jubilacion-mecanicos-navales/"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Cómo computan los días de embarque para la jubilación de un mecánico naval?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "De dos formas. Como días cotizados, igual que en cualquier régimen; y además rebajan tu edad de jubilación con el coeficiente de tu buque: los días de cada coeficiente se dividen entre 365 (más de 100 días sobrantes cuentan como un año) y se multiplican por él, con un máximo de 10 años de rebaja (Real Decreto 1311/2007, arts. 1 y 3)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿A qué régimen pertenece un mecánico de barco que pasa a trabajar en un varadero?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Normalmente, al Régimen General (art. 136.1), o al de autónomos si trabaja por su cuenta (art. 305.1). El Régimen del Mar es para quien va enrolado como técnico o tripulante (Ley 47/2015, art. 3.a). Sus años de mar siguen rebajando su edad (Real Decreto 1311/2007, art. 4)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo influyen los días de descanso compensatorio de marea en la cotización?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Si te los pagan, cotizan como cualquier salario y suman días de alta (Ley 47/2015, art. 9.1). Para el coeficiente, la ley cuenta como tiempo a bordo las vacaciones, permisos y licencias retribuidas (art. 30.2; Real Decreto 1311/2007, art. 2.1). Comprueba en tu vida laboral que esos días figuran de alta."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo se calcula la base reguladora de la jubilación en el Régimen del Mar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Igual que en el Régimen General (Ley 47/2015, art. 30.1; cómo se calcula). En la pesca a la parte de los grupos segundo y tercero se usa la base entera, sin el coeficiente corrector con el que se cotiza (art. 11.3)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué ocurre con mi cotización si navego en buques con bandera extranjera?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Depende del país. Con convenio de Seguridad Social, ese tiempo cuenta para el coeficiente si tu pensión se calcula sumando lo cotizado allí, o si mantuviste un convenio especial con la Seguridad Social española; sin convenio entre países, solo con convenio especial con el Instituto Social de la Marina (Real Decreto 1311/2007, art. 5)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo se integran las lagunas de cotización entre campañas de pesca?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Como en el Régimen General, porque la pensión del mar sigue sus reglas (Ley 47/2015, art. 30.1): los 60 primeros meses vacíos se rellenan con la base mínima, del 61 al 84 con el 80 % y los demás con la mitad (art. 209.1.b). Si eres autónomo, no se rellenan (art. 318.d). Ningún mes vacío suma días de coeficiente."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué diferencias hay en la cotización entre buques mercantes y pesqueros?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A sueldo, en mercante o en pesca, cotizas por lo que cobras (grupo primero, Ley 47/2015, arts. 9.1 y 10.1.a), igual que a la parte en pesqueros de más de 150 TRB. En la pesca a la parte, en barcos de hasta 150 TRB, la base la fija cada año una orden y se aplica un coeficiente corrector a la cotización, pero no a tu pensión (arts. 9.1.a, 10.1.b y c, y 11.3)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo pido el cálculo de mis coeficientes reductores al Instituto Social de la Marina?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Al pedir la jubilación, con la documentación que prueba tus días a bordo: vida laboral, historial de navegación, libreta marítima y roles, o certificados de la autoridad marítima (Real Decreto 1311/2007, art. 2.2). El Instituto Social de la Marina gestiona el Régimen del Mar (Ley 47/2015, art. 43)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Se puede adelantar la jubilación por el tiempo trabajado en cámara de máquinas?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, si ibas enrolado: el coeficiente depende del buque, no de que estés en máquinas o en cubierta (Real Decreto 1311/2007, art. 1). En un taller en tierra no hay coeficiente."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué requisitos tiene la jubilación anticipada en el Régimen del Mar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Los mismos que en el Régimen General (Ley 47/2015, art. 30.1): la voluntaria, hasta 2 años antes con 35 cotizados y una pensión que supere la mínima (art. 208); la involuntaria, hasta 4 con 33 y 6 meses inscrito como demandante de empleo, tras un despido de la lista legal (art. 207). Las dos recortan la pensión por cada mes de adelanto (arts. 207.2 y 208.2). Ojo: se cuentan desde la edad ordinaria sin aplicar los coeficientes (arts. 207.1.a y 208.1.a), así que no se suman a la rebaja del mar."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Se pierden las bonificaciones de embarque si los últimos años cotizo en tierra?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No: la reducción por tus años de mar se aplica aunque te jubiles desde otro régimen (Real Decreto 1311/2007, art. 4). Lo que sí te la quita es jubilarte desde la «no alta», sin estar de alta ni en una situación asimilada (Ley 47/2015, art. 30.4)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo pedir la anticipada involuntaria si el buque se desguaza o queda amarrado?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Si te despiden por ello, sí: un despido colectivo, uno objetivo o el concurso de la empresa están en la lista del art. 207.1.d, con 33 años cotizados, 6 meses inscrito como demandante de empleo y la indemnización cobrada o reclamada con una demanda. Un amarre temporal sin despido no la abre."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Se aplican coeficientes a los mecánicos de remolcadores o de buques de pasaje?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. Remolcadores de altura, 0,35; buques de pasaje de más de 1.500 GT, 0,25; de hasta 1.500 GT, 0,20; mixtos de carga y pasaje, 0,30 (Real Decreto 1311/2007, art. 1.a)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Hay penalización en la pensión si me jubilo antes aplicando los coeficientes del mar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. El coeficiente no adelanta la jubilación: rebaja tu edad, y a esa edad te jubilas sin recorte. Además, el tiempo rebajado cuenta como cotizado para el porcentaje de la pensión (Ley 47/2015, art. 30.3; Real Decreto 1311/2007, art. 6)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué pasa con mi jubilación si me declaran no apto para embarcar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dejas de sumar coeficiente, pero conservas el ganado (Real Decreto 1311/2007, art. 4). No ser apto no es una incapacidad permanente: esa se pide aparte, y la declara el INSS o, en el Régimen del Mar, el Instituto Social de la Marina (art. 200.1; Ley 47/2015, art. 43). Si la empresa te despide por ineptitud sobrevenida (Estatuto de los Trabajadores, art. 52.a), es un despido objetivo que abre la anticipada involuntaria (art. 207.1.d)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo pedir la incapacidad permanente por pérdida de audición en la cámara de máquinas?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, si te impide las tareas fundamentales del oficio (art. 194 y disposición transitoria 26.ª). La sordera por motores diésel marítimos está en el cuadro (Real Decreto 1299/2006, 2A0111), así que como enfermedad profesional no se piden años cotizados (art. 195.1)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo paso de una baja larga por un accidente en alta mar a la jubilación?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Si ya tienes la edad, puedes pedir la jubilación estando de baja, y la baja termina cuando te la reconocen (art. 174.1). Los desembarcos por accidente cuentan como tiempo a bordo para el coeficiente (Real Decreto 1311/2007, art. 2.1)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Me darán la incapacidad total de mecánico naval por lesiones de espalda y hombros?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Si te impiden las tareas fundamentales del oficio (art. 194 y disposición transitoria 26.ª). Si saltaron trabajando, se presumen accidente de trabajo (art. 156.3); si son desgaste, son enfermedad común y piden años cotizados según tu edad (art. 195), salvo que pruebes que su causa exclusiva fue el trabajo: entonces cuentan como accidente y no se piden (arts. 156.2.e y 195.1)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué pensión me queda si paso de incapacidad total a jubilación al cumplir la edad?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La misma. La pensión de incapacidad pasa a llamarse jubilación al llegar a la edad de la disposición transitoria 7.ª, sin cambiar su importe (art. 200.4)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Se reconoce enfermedad profesional por hidrocarburos y gases de los motores marinos?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, en varios códigos: monóxido de carbono por motores de explosión y calderas navales (1T0105 y 1T0106) e hidrocarburos usados como combustibles y desengrasantes (1H0103), en el Real Decreto 1299/2006. Hay que acreditar la exposición."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puede un mecánico naval jubilado trabajar reparando barcos en tierra?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Por su cuenta y sin pasar del salario mínimo en el año, sí (art. 213.4). Contratado por una empresa privada a tiempo parcial, con la jubilación flexible (art. 213.1); a jornada completa, solo con la activa, que no admite a quien se jubiló con coeficiente (art. 214.1). Con la flexible, la jornada va del 33 % al 80 % y, si esperas al menos seis meses desde que te jubilas para volver con contrato, cobras más: te añaden un 25 % de la pensión con jornadas del 55 % al 80 %, o un 15 % si son más cortas."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Es compatible la pensión del Régimen del Mar con hacer peritajes navales?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, por tu cuenta y con ingresos del año por debajo del salario mínimo: no cotizas ni generas derechos nuevos (art. 213.4). Por encima, la jubilación activa, que no vale si te jubilaste antes con el coeficiente del mar (art. 214.1)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo funciona la jubilación activa para un mecánico naval con actividad por cuenta propia?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tienes que haber retrasado la jubilación al menos un año desde la edad ordinaria, sin contar coeficientes: si te jubilaste antes gracias a tus años de mar, no puedes usarla (art. 214.1). Cobras del 45 % al 100 % según los años de demora (art. 214.2), y el 75 % si la demora fue de uno a tres años y tienes un trabajador indefinido con 18 meses de antigüedad o contratas a uno nuevo (art. 214.3)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puede un mecánico de barco jubilado dar clases en escuelas náutico-pesqueras?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. Por tu cuenta y sin pasar del salario mínimo en el año (art. 213.4), o contratado a tiempo parcial por un centro privado con la jubilación flexible (art. 213.1). En un centro público, el trabajo suspende la pensión entera (art. 213.2)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Es compatible la pensión del mar con patronear embarcaciones de recreo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Si cobras por ello, es trabajar enrolado (Ley 47/2015, art. 3.a.4.º), y la pensión se suspende salvo con la jubilación flexible (art. 213.1) o la activa, que no admite a quien se jubiló con coeficiente (art. 214.1). Patronear tu propio barco sin cobrar no es un trabajo."
+      }
+    }
+  ]
+}
+    </script>
+    <link rel="stylesheet" href="/calc-sino.css?v=8c7ce618">
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <header class="bg-slate-900 text-white relative border-b-4 border-sky-600">
+<button id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="menuPanel" class="absolute top-2 right-2 z-30 w-11 h-11 flex items-center justify-center rounded-lg hover:bg-slate-800 transition-colors">
+    <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+</button>
+
+<div id="menuOverlay" class="hidden fixed inset-0 bg-black/40 z-40"></div>
+<div id="menuPanel" class="hidden fixed top-0 left-0 w-full sm:w-96 h-screen bg-white text-slate-800 shadow-2xl z-50 overflow-y-auto">
+    <div class="bg-slate-900 py-4 px-4 relative flex justify-center">
+        <button id="menuCloseBtn" aria-label="Cerrar menú" class="absolute top-3 right-3 w-8 h-8 flex items-center justify-center rounded-lg hover:bg-slate-800 text-slate-300">
+            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+        <a href="/" aria-label="Ir a la página de inicio de calculatujubilacion.es">
+            <img loading="lazy" src="/logo-menu.webp" alt="calculatujubilacion.es" width="260" height="195" style="width:260px;height:auto;">
+        </a>
+    </div>
+    <div class="p-6 pt-5">
+        <div class="relative mb-6">
+            <input type="text" id="menuSearch" placeholder="Busca tu profesión (calculadora)…" autocomplete="off" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-base focus:ring-2 focus:ring-blue-500 outline-none">
+            <ul id="menuSearchResults" class="hidden absolute z-10 w-full mt-1 bg-white border border-slate-200 rounded-xl shadow-lg max-h-48 overflow-y-auto text-base"></ul>
+        </div>
+        <div id="menuResultLink" class="hidden mt-[-12px] mb-4"></div>
+
+        <nav class="space-y-1">
+            <a href="/" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-bold text-slate-900 border-b border-slate-100 mb-2 pb-4"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#f5262e" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em;margin-right:.3em"><path d="M15 4l-8 8 8 8"/></svg>Inicio (todas las profesiones)</a>
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Calcular</div>
+            <a href="/jubilacion-ordinaria/" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Calculadora general <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/profesiones-a-z.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Profesiones de la A a la Z <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/Vida+laboral+e+informes/Informes+sobre+tu+situacion+laboral/Informe+de+tu+vida+laboral" target="_blank" rel="noopener noreferrer" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Mira tus días cotizados (vida laboral) <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Entender tu jubilación</div>
+            <a href="/como-funciona.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Cómo funciona <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/preguntas-frecuentes.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Preguntas frecuentes <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/edades-de-jubilacion-por-colectivo.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Edades de jubilación por colectivo <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/normativa.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Normativa <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Lo de tu profesión</div>
+            <a href="/como-funciona-por-profesion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Cómo funciona, por profesión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/preguntas-frecuentes-por-profesion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Preguntas frecuentes, por profesión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/normativa-por-profesion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Normativa, por profesión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Después de calcular</div>
+            <a href="/como-tramitar-tu-jubilacion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Trámites para pedir la pensión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/computo-reciproco-militares-voluntarios.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Certificado de la mili, voluntarios y militares <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/mi-cuenta-atras/" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800"><span>Mi cuenta atrás<span id="menuCuentaAtrasInfo" class="block text-base font-normal text-slate-600"></span></span> <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">La web</div>
+            <a href="/sobre-el-proyecto.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Sobre el proyecto</a>
+            <a href="/contacto.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Contacto</a>
+            <a href="/privacidad.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Privacidad</a>
+            <a href="/aviso-legal.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Aviso legal</a>
+            <a href="https://buy.stripe.com/7sYdRa6twaA1aZiaDT8k800" target="_blank" rel="nofollow noopener noreferrer" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">☕ Apóyanos</a>
+        </nav>
+    </div>
+</div>
+
+<script src="/hub-profesiones.js?v=3b27c714" defer></script>
+<script src="/asistente-ia.js?v=473fc42f" defer></script>
+<script src="/cuenta-atras-menu.js?v=5" defer></script>
+<script>
+    (function () {
+        const menuBtn = document.getElementById('menuBtn');
+        const menuPanel = document.getElementById('menuPanel');
+        const menuOverlay = document.getElementById('menuOverlay');
+        const menuCloseBtn = document.getElementById('menuCloseBtn');
+        const menuSearchInput = document.getElementById('menuSearch');
+        const menuSearchResults = document.getElementById('menuSearchResults');
+        const menuResultLink = document.getElementById('menuResultLink');
+        const MENU_COLOR_HEX = {"green": "#16a34a", "orange": "#ea580c", "sky": "#0284c7", "red": "#dc2626", "pink": "#db2777", "violet": "#7c3aed", "slate": "#475569", "blue": "#2563eb", "cyan": "#0891b2", "zinc": "#52525b", "amber": "#d97706", "yellow": "#ca8a04", "lime": "#65a30d", "rose": "#e11d48", "indigo": "#4f46e5", "fuchsia": "#c026d3", "stone": "#57534e", "teal": "#0d9488", "purple": "#9333ea", "emerald": "#059669"};
+        const MENU_COTIZ_HEX = {"Autónomo": "#0284c7", "Empleado": "#ea580c", "Mixto": "#7c3aed"};
+            const MENU_BADGE_HEX = {"emerald": "#059669", "amber": "#f59e0b", "indigo": "#4338ca"};
+
+        function abrirMenu() {
+            menuPanel.classList.remove('hidden');
+            menuOverlay.classList.remove('hidden');
+            menuBtn.setAttribute('aria-expanded', 'true');
+        }
+        function cerrarMenu() {
+            menuPanel.classList.add('hidden');
+            menuOverlay.classList.add('hidden');
+            menuBtn.setAttribute('aria-expanded', 'false');
+        }
+        menuBtn.addEventListener('click', abrirMenu);
+        menuCloseBtn.addEventListener('click', cerrarMenu);
+        menuOverlay.addEventListener('click', cerrarMenu);
+
+        function normalizarTexto(s) {
+            return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+        }
+
+        function coincideBusquedaPalabras(texto, q) {
+            const palabrasTexto = normalizarTexto(texto).split(/\s+/).filter(Boolean);
+            const palabrasQuery = q.split(/\s+/).filter(Boolean);
+            return palabrasQuery.every(pq => palabrasTexto.some(pt => pt.startsWith(pq) || (pt.length >= 4 && pq.startsWith(pt) && pq.length - pt.length <= 3)));
+        }
+
+        if (menuSearchInput) {
+            menuSearchInput.addEventListener('input', () => {
+                const q = normalizarTexto(menuSearchInput.value.trim());
+                menuResultLink.classList.add('hidden');
+                if (q.length < 2) {
+                    menuSearchResults.classList.add('hidden');
+                    menuSearchResults.innerHTML = '';
+                    return;
+                }
+                const coincidencias = HUB_PROFESIONES.filter(p => coincideBusquedaPalabras(p.nombre + ' ' + (p.alias || ''), q)).slice(0, 8);
+                if (coincidencias.length === 0) {
+                    menuSearchResults.innerHTML = '<li class="px-4 py-3 text-slate-500">Sin resultados</li>';
+                    menuSearchResults.classList.remove('hidden');
+                    return;
+                }
+                menuSearchResults.innerHTML = coincidencias.map(p =>
+                    `<li class="px-4 py-3 hover:bg-slate-50 cursor-pointer border-b border-slate-100 last:border-0" data-slug="${p.slug}" data-propia="${p.propia}" data-nombre="${p.nombre}">${p.nombre}</li>`
+                ).join('');
+                menuSearchResults.classList.remove('hidden');
+            });
+
+            menuSearchResults.addEventListener('click', (e) => {
+                const li = e.target.closest('li[data-slug]');
+                if (!li) return;
+                const slug = li.dataset.slug;
+                const propia = li.dataset.propia === 'true';
+                const nombre = li.dataset.nombre;
+                const base = slug.startsWith('jubilacion-') ? slug : (propia ? slug : `jubilacion-${slug}`);
+
+                const p = HUB_PROFESIONES.find(x => x.slug === slug);
+                const hex = MENU_COLOR_HEX[(p && p.color) || 'slate'] || '#475569';
+                const badge = (p && p.cotizacion)
+                    ? `<span class="absolute top-3 right-3 text-[9px] font-bold uppercase tracking-wide text-white px-1.5 py-0.5 rounded-full" style="background-color:${MENU_COTIZ_HEX[p.cotizacion]}">${p.cotizacion}</span>`
+                    : (p && p.badge)
+                        ? `<span class="absolute top-3 right-3 text-[9px] font-bold uppercase tracking-wide text-white px-1.5 py-0.5 rounded-full" style="background-color:${MENU_BADGE_HEX[p.badgeColor] || '#475569'}">${p.badge}</span>`
+                        : '';
+                menuResultLink.innerHTML = `
+                    <a href="/${base}/" class="profession-card is-live block bg-white rounded-xl p-3 relative overflow-hidden hover:bg-slate-50" style="border:2px solid ${hex}">
+                        ${badge}
+                        <strong class="text-slate-900 text-sm block ${badge ? 'pr-16' : ''}">${nombre}</strong>
+                    </a>`;
+                menuResultLink.classList.remove('hidden');
+
+                menuSearchInput.value = nombre;
+                menuSearchResults.classList.add('hidden');
+            });
+
+            document.addEventListener('click', (e) => {
+                if (!e.target.closest('#menuSearch') && !e.target.closest('#menuSearchResults')) {
+                    menuSearchResults.classList.add('hidden');
+                }
+            });
+        }
+    })();
+</script>
+
+        <div class="max-w-5xl mx-auto px-6 py-7">
+            <a href="/" class="inline-block text-base md:text-lg font-semibold uppercase tracking-widest mb-3 no-underline"><span class="text-white">calculatujubilacion</span><span class="text-slate-400">.es</span></a>
+            <nav aria-label="Miga de pan" class="mb-3">
+                <ol class="flex items-center flex-wrap gap-1.5 text-base md:text-lg text-slate-300">
+                    <li><a href="/" class="hover:text-white transition-colors">Inicio</a></li>
+                    <li aria-hidden="true">›</li>
+                    <li><a href="/categoria-transporte-automocion.html" class="hover:text-white transition-colors">Transporte y Automoción</a></li>
+                    <li aria-hidden="true">›</li>
+                    <li class="text-slate-300" aria-current="page">Mecánicos Navales</li>
+                </ol>
+            </nav>
+            <style>.logo-caja{width:130px!important}@media (min-width:380px) and (max-width:767px){.logo-caja{width:145px!important}}@media (min-width:768px){.logo-ancho{padding-right:327px!important}.logo-caja{width:307px!important;height:164px!important;top:auto!important;bottom:-8px!important;transform:none!important}}@media (min-width:768px){.logo-caja{right:14px!important}}</style>
+            <div class="md:relative md:pr-40 logo-ancho">
+                <div class="flex items-center justify-between gap-1 md:block">
+                    <h1 class="text-2xl md:text-4xl font-bold">Jubilación de los Mecánicos Navales</h1>
+                    <div class="logo-caja shrink-0 md:absolute md:top-1/2 md:-translate-y-1/2 md:right-0 flex items-center justify-center w-[95px] h-[95px] md:w-[140px] md:h-[140px] drop-shadow-md" aria-hidden="true"><img src="/jubilacion-mecanicos-navales/logo.svg" alt="" width="200" height="107" decoding="async" class="w-full h-full" style="object-fit:contain"></div>
+                </div>
+                <p class="mt-3 text-slate-300 max-w-3xl">Cámara de máquinas o taller en tierra: cuánto te rebaja la edad cada año embarcado y qué pasa si acabas trabajando en tierra.</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-6 py-10" style="padding-bottom:0">
+        <section class="calc-sino border-sky-600" id="calcula">
+            <div class="calc-arriba__texto">
+                <img src="/calendario-jubilacion.webp" width="180" height="206" alt="">
+                <div>
+                    <h2>Calcula tu jubilación</h2>
+                    <p class="pregunta">¿Has trabajado alguna vez enrolado en un buque?</p>
+                </div>
+            </div>
+            <div class="opciones">
+                <div class="grupo">
+                    <button type="button" class="opcion" aria-expanded="false" aria-controls="lista-barco"><span><span class="resp">Sí</span><span class="dest"><strong>Calculadora del Régimen del Mar</strong> (con coeficiente)</span></span><span class="ir" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4l8 8-8 8"/></svg></span></button>
+                    <div class="puestos" id="lista-barco" hidden>
+                        <p><strong>¿En qué tipo de buque?</strong> Elige; dentro de la calculadora marcas el coeficiente de tu barco.</p>
+                        <a class="puesto" href="/marina-mercante/"><span class="puesto-txt"><strong>Mercante</strong><span>Carga, petroleros, remolcadores, pasaje: de 0,20 a 0,40</span></span><span class="ir" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4l8 8-8 8"/></svg></span></a>
+                        <a class="puesto" href="/pesca/"><span class="puesto-txt"><strong>Pesquero</strong><span>Según el tipo y el tonelaje del barco: de 0,15 a 0,40</span></span><span class="ir" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4l8 8-8 8"/></svg></span></a>
+                    </div>
+                </div>
+                <a class="opcion" href="/jubilacion-ordinaria/"><span><span class="resp">No</span><span class="dest"><strong>Calculadora general</strong> (siempre en taller, varadero o astillero)</span></span><span class="ir" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4l8 8-8 8"/></svg></span></a>
+            </div>
+            <p class="nota">Si hoy trabajas en tierra pero antes navegaste, contesta <strong>«Sí»</strong>: tus años a bordo siguen rebajando la edad.</p>
+            <script>
+                (function(){var b=document.querySelector('#calcula button.opcion'),d=document.getElementById('lista-barco'),g=b.parentNode;b.addEventListener('click',function(){var a=b.getAttribute('aria-expanded')!=='true';b.setAttribute('aria-expanded',a?'true':'false');d.hidden=!a;g.classList.toggle('abierto',a);});})();
+            </script>
+        </section>
+
+        <section id="oficio" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Mecánico naval: embarcado tienes coeficiente reductor; en tierra, no</h2>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Los <strong>mecánicos navales</strong> mantienen y reparan el motor principal, los generadores, las bombas, las depuradoras y el frío de los buques. A bordo hacen <strong>guardias</strong> (turnos de vigilancia en la cámara de máquinas) en pesqueros, mercantes, remolcadores o buques de pasaje; en tierra trabajan en talleres, varaderos y astilleros. Para tu jubilación, lo decisivo es si vas <strong>enrolado</strong> (inscrito en el rol, la lista oficial de la tripulación) o no.</p>
+            <div class="mt-5 mb-4 border-l-4 border-sky-400 bg-sky-50 p-4 text-lg text-slate-600 leading-7"><strong>Embarcado, tienes coeficiente reductor; en tierra, no.</strong> El tiempo a bordo rebaja tu edad de jubilación según el tipo de buque, no según tu puesto: el mecánico tiene el mismo coeficiente que el resto de la tripulación (Real Decreto 1311/2007, art. 1).</div>
+        </section>
+
+        <nav class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6" aria-label="Guía rápida"><div data-nosnippet>
+            <h2 class="text-xl font-bold text-slate-900 mb-1">Guía rápida</h2>
+            <p class="text-lg text-slate-600 mb-4">Pulsa un apartado para ir directo.</p>
+            <ul class="grid sm:grid-cols-2 gap-3">
+                <li><a href="#coeficiente" class="flex items-center gap-3 h-full rounded-xl border-2 border-sky-200 bg-sky-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-sky-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-sky-600 text-white flex items-center justify-center font-bold text-base">1</span><span class="flex-1">Coeficiente según el buque</span><svg class="w-6 h-6 flex-shrink-0 text-sky-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#tierra" class="flex items-center gap-3 h-full rounded-xl border-2 border-sky-200 bg-sky-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-sky-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-sky-600 text-white flex items-center justify-center font-bold text-base">2</span><span class="flex-1">Del barco al taller: tu coeficiente</span><svg class="w-6 h-6 flex-shrink-0 text-sky-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#cotizacion" class="flex items-center gap-3 h-full rounded-xl border-2 border-sky-200 bg-sky-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-sky-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-sky-600 text-white flex items-center justify-center font-bold text-base">3</span><span class="flex-1">Mercante o pesquero: cómo cotizas</span><svg class="w-6 h-6 flex-shrink-0 text-sky-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#salud" class="flex items-center gap-3 h-full rounded-xl border-2 border-sky-200 bg-sky-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-sky-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-sky-600 text-white flex items-center justify-center font-bold text-base">4</span><span class="flex-1">Enfermedades y no apto para embarcar</span><svg class="w-6 h-6 flex-shrink-0 text-sky-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#jubilado" class="flex items-center gap-3 h-full rounded-xl border-2 border-sky-200 bg-sky-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-sky-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-sky-600 text-white flex items-center justify-center font-bold text-base">5</span><span class="flex-1">Ya jubilado: taller, peritajes, docencia y recreo</span><svg class="w-6 h-6 flex-shrink-0 text-sky-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#preguntas-frecuentes" class="flex items-center gap-3 h-full rounded-xl border-2 border-sky-200 bg-sky-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-sky-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-sky-600 text-white flex items-center justify-center font-bold text-base">6</span><span class="flex-1">Preguntas frecuentes (25)</span><svg class="w-6 h-6 flex-shrink-0 text-sky-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#normativa-de-referencia" class="flex items-center gap-3 h-full rounded-xl border-2 border-sky-200 bg-sky-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-sky-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-sky-600 text-white flex items-center justify-center font-bold text-base">7</span><span class="flex-1">Normativa de referencia</span><svg class="w-6 h-6 flex-shrink-0 text-sky-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+            </ul>
+        </div></nav>
+
+        <section id="coeficiente" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Coeficiente reductor a bordo: cuánto rebaja cada año, según el buque</h2>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="inline-block bg-sky-50 text-sky-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Marina mercante</span>
+                <span class="inline-block bg-sky-50 text-sky-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Pesca</span>
+                <span class="inline-block bg-sky-50 text-sky-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Tope de 10 años</span>
+            </div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">En la <strong>marina mercante</strong>: 0,40 en petroleros, gaseros, quimiqueros y buques «supply» (de apoyo a plataformas); 0,35 en buques de carga, remolcadores de altura, plataformas, buques oceanográficos y de salvamento; 0,30 en mixtos de carga y pasaje; 0,25 en pasaje de más de 1.500 GT (arqueo bruto) y tráfico interior de puertos; y 0,20 en pasaje de hasta 1.500 GT. En la <strong>pesca</strong>: 0,40 en congeladores, bacaladeros y balleneros; 0,35 en arrastreros de más de 250 TRB (tonelaje de registro bruto); 0,30 en los demás pesqueros de más de 150 TRB; 0,25 en los de más de 10 y hasta 150 TRB; y 0,15 hasta 10 TRB (Real Decreto 1311/2007, art. 1).</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Se suman los días de cada coeficiente y se dividen entre 365; lo que pase de 100 días cuenta como año entero, y si sobran menos se pasan al coeficiente inmediatamente inferior. Cada año se multiplica por su coeficiente; la rebaja total no pasa de 10 años (art. 3 y Ley 47/2015, art. 30.3) ni te deja por debajo de los 52 (art. 206.6 de la Ley General de la Seguridad Social). Cuentan los días de trabajo efectivo a bordo, y también los desembarcos por enfermedad o accidente, las vacaciones y los permisos retribuidos (art. 2.1). El tiempo rebajado cuenta como cotizado solo para el porcentaje de la pensión, sin pasar del que tendrías trabajando hasta la edad ordinaria (art. 6 y Ley 47/2015, art. 30.3), y jubilarte así no lleva recorte.</p>
+            <div class="mt-5 mb-4 border-l-4 border-sky-400 bg-sky-50 p-4 text-lg text-slate-600 leading-7"><strong>Pide tu historial de navegación.</strong> Los días embarcados se prueban con la vida laboral, el historial de navegación, la libreta marítima y los roles (Real Decreto 1311/2007, art. 2.2); el Instituto Social de la Marina, que gestiona el Régimen del Mar, es quien los computa.</div>
+        </section>
+
+        <section id="tierra" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Si dejas el mar por un taller: qué pasa con el coeficiente ya ganado</h2>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="inline-block bg-sky-50 text-sky-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Cambio a tierra</span>
+                <span class="inline-block bg-sky-50 text-sky-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Alta</span>
+                <span class="inline-block bg-sky-50 text-sky-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Bandera extranjera</span>
+            </div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Si pasas a un varadero o taller en tierra, lo normal es cotizar en el Régimen General (art. 136.1) y dejas de sumar rebaja, pero <strong>no pierdes la ya ganada</strong>: quien te reconozca la jubilación aplica la reducción de tus años de mar (Real Decreto 1311/2007, art. 4). La condición es llegar a la jubilación de alta o en una situación asimilada (como cobrar el paro): si te jubilas sin estar de alta, los coeficientes del mar no se aplican (Ley 47/2015, art. 30.4).</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">El tiempo en buques de bandera extranjera cuenta para el coeficiente si el país tiene convenio de Seguridad Social con España y tu pensión se calcula sumando lo cotizado allí, o si mantuviste un convenio especial con la Seguridad Social española; sin convenio entre países, solo con convenio especial con el Instituto Social de la Marina (Real Decreto 1311/2007, art. 5).</p>
+        </section>
+
+        <section id="cotizacion" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Mercante o pesquero: cómo cotizas</h2>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="inline-block bg-sky-50 text-sky-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Grupos</span>
+                <span class="inline-block bg-sky-50 text-sky-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">A la parte</span>
+                <span class="inline-block bg-sky-50 text-sky-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Lagunas</span>
+            </div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Enrolado y a sueldo, en mercante o en pesca, y también a la parte en pesqueros de más de 150 TRB, estás en el grupo primero y cotizas por lo que cobras, con las reglas del Régimen General (Ley 47/2015, arts. 9.1 y 10.1.a). En la pesca <strong>a la parte</strong> (cobrando un porcentaje de la venta del pescado), los barcos de 10,01 a 150 TRB van a los grupos segundo A y B, y los de hasta 10 TRB al tercero: ahí la base la fija cada año una orden por provincias y modalidades, y se cotiza con un coeficiente corrector que la rebaja; tu pensión, en cambio, se calcula sobre la base entera (arts. 9.1.a, 10.1.b y c, y 11.3).</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">La pensión del Régimen del Mar se calcula igual que la del Régimen General (Ley 47/2015, art. 30.1). Con un contrato fijo-discontinuo por campañas, cada día de alta con ese contrato cuenta como día y medio (arts. 247.2 y 248.3), y los meses sin cotizar entre campañas se rellenan para la base reguladora como en el Régimen General (art. 209.1.b; <a href="/normativa.html#lagunas" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">lagunas</a>).</p>
+        </section>
+
+        <section id="salud" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Sordera, gases y no apto para embarcar: enfermedad e incapacidad</h2>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="inline-block bg-sky-50 text-sky-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Sordera</span>
+                <span class="inline-block bg-sky-50 text-sky-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Gases</span>
+                <span class="inline-block bg-sky-50 text-sky-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Aptitud</span>
+            </div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">El cuadro de enfermedades profesionales (Real Decreto 1299/2006) nombra expresamente la sordera por ruido de los <strong>motores diésel</strong> marítimos (2A0111). Recoge también el monóxido de carbono de los motores de explosión y las calderas navales (1T0105 y 1T0106), los hidrocarburos usados como combustibles y desengrasantes (1H0103) y el amianto de los aislamientos térmicos de la construcción naval (4C0105).</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Ser declarado <strong>no apto para embarcar</strong> no es una incapacidad permanente: esa la declara la entidad gestora con un expediente propio: el INSS (art. 200.1) o, en el Régimen del Mar, el Instituto Social de la Marina (Ley 47/2015, art. 43). Por enfermedad profesional o accidente de trabajo no se piden años cotizados para la incapacidad (art. 195.1), y si te tramitan como común algo del cuadro, puedes pedir que se determine su origen (Real Decreto 1430/2009, art. 6).</p>
+            <div class="mt-5 mb-4 border-l-4 border-sky-400 bg-sky-50 p-4 text-lg text-slate-600 leading-7"><strong>Sin insonorizar ni extraer gases, recargo.</strong> Si te lesionas o enfermas por faltar esas medidas, las prestaciones suben entre un 30 % y un 50 % a cargo del armador o la empresa (art. 164.1 y 2).</div>
+        </section>
+
+        <section id="jubilado" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Ya jubilado: taller, peritajes, docencia y recreo</h2>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Por tu cuenta, reparando motores, haciendo peritajes o dando clases, si tus ingresos del año no pasan del salario mínimo interprofesional la pensión es compatible y no cotizas (art. 213.4). Contratado a tiempo parcial por una empresa privada, con la jubilación flexible (art. 213.1). Patronear una embarcación de recreo por un sueldo es trabajar enrolado (Ley 47/2015, art. 3.a), y suspende la pensión salvo con la jubilación flexible (un contrato a tiempo parcial, con la pensión reducida) o la activa. Ojo: la activa no la puede usar quien se jubiló antes gracias al coeficiente: exige haber trabajado al menos un año más allá de la edad ordinaria, contada sin coeficientes (art. 214.1) (<a href="/normativa.html#activa-pluriactividad" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">detalles</a>).</p>
+        </section>
+
+        <section class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Profesiones relacionadas</h2>
+            <p class="text-lg leading-7 text-slate-600">A bordo trabajas con la tripulación de la <a href="/marina-mercante/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">marina mercante</a> y de la <a href="/pesca/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">pesca</a>, y en buques de rescate, con <a href="/jubilacion-salvamento-maritimo/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">salvamento marítimo</a>. En el astillero, con los <a href="/jubilacion-caldereros-navales/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">caldereros navales</a> y los <a href="/jubilacion-pintores-navales/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">pintores navales</a>; y si el barco es tuyo, mira <a href="/jubilacion-armadores/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">armadores</a>. Si a bordo llevabas sobre todo el frío de las bodegas, mira la de <a href="/jubilacion-tecnicos-refrigeracion-industrial/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">frigoristas</a>.</p>
+        </section>
+
+        <section id="preguntas-frecuentes" class="mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4 px-1">Preguntas frecuentes</h2>
+            <div class="space-y-3">
+                <h3 class="text-base font-bold uppercase tracking-wide text-slate-700 px-1">Encuadre y cotización</h3>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cómo computan los días de embarque para la jubilación de un mecánico naval?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>De dos formas.</strong> Como días cotizados, igual que en cualquier régimen; y además rebajan tu edad de jubilación con el coeficiente de tu buque: los días de cada coeficiente se dividen entre 365 (más de 100 días sobrantes cuentan como un año) y se multiplican por él, con un máximo de 10 años de rebaja (Real Decreto 1311/2007, arts. 1 y 3).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿A qué régimen pertenece un mecánico de barco que pasa a trabajar en un varadero?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Normalmente, al Régimen General</strong> (art. 136.1), o al de autónomos si trabaja por su cuenta (art. 305.1). El Régimen del Mar es para quien va enrolado como técnico o tripulante (Ley 47/2015, art. 3.a). Sus años de mar siguen rebajando su edad (Real Decreto 1311/2007, art. 4).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cómo influyen los días de descanso compensatorio de marea en la cotización?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Si te los pagan, cotizan como cualquier salario y suman días de alta</strong> (Ley 47/2015, art. 9.1). Para el coeficiente, la ley cuenta como tiempo a bordo las vacaciones, permisos y licencias retribuidas (art. 30.2; Real Decreto 1311/2007, art. 2.1). Comprueba en tu vida laboral que esos días figuran de alta.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cómo se calcula la base reguladora de la jubilación en el Régimen del Mar?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Igual que en el Régimen General</strong> (Ley 47/2015, art. 30.1; <a href="/normativa.html#base-reguladora" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">cómo se calcula</a>). En la pesca a la parte de los grupos segundo y tercero se usa la base entera, sin el coeficiente corrector con el que se cotiza (art. 11.3).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Qué ocurre con mi cotización si navego en buques con bandera extranjera?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Depende del país.</strong> Con convenio de Seguridad Social, ese tiempo cuenta para el coeficiente si tu pensión se calcula sumando lo cotizado allí, o si mantuviste un convenio especial con la Seguridad Social española; sin convenio entre países, solo con convenio especial con el Instituto Social de la Marina (Real Decreto 1311/2007, art. 5).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cómo se integran las lagunas de cotización entre campañas de pesca?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Como en el Régimen General</strong>, porque la pensión del mar sigue sus reglas (Ley 47/2015, art. 30.1): los 60 primeros meses vacíos se rellenan con la base mínima, del 61 al 84 con el 80 % y los demás con la mitad (art. 209.1.b). Si eres autónomo, no se rellenan (art. 318.d). Ningún mes vacío suma días de coeficiente.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Qué diferencias hay en la cotización entre buques mercantes y pesqueros?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>A sueldo, en mercante o en pesca, cotizas por lo que cobras</strong> (grupo primero, Ley 47/2015, arts. 9.1 y 10.1.a), igual que a la parte en pesqueros de más de 150 TRB. En la pesca a la parte, en barcos de hasta 150 TRB, la base la fija cada año una orden y se aplica un coeficiente corrector a la cotización, pero no a tu pensión (arts. 9.1.a, 10.1.b y c, y 11.3).</div>
+                </details>
+                <h3 class="text-base font-bold uppercase tracking-wide text-slate-700 px-1">Anticipar la jubilación</h3>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cómo pido el cálculo de mis coeficientes reductores al Instituto Social de la Marina?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Al pedir la jubilación,</strong> con la documentación que prueba tus días a bordo: vida laboral, historial de navegación, libreta marítima y roles, o certificados de la autoridad marítima (Real Decreto 1311/2007, art. 2.2). El Instituto Social de la Marina gestiona el Régimen del Mar (Ley 47/2015, art. 43).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Se puede adelantar la jubilación por el tiempo trabajado en cámara de máquinas?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí, si ibas enrolado:</strong> el coeficiente depende del buque, no de que estés en máquinas o en cubierta (Real Decreto 1311/2007, art. 1). En un taller en tierra no hay coeficiente.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Qué requisitos tiene la jubilación anticipada en el Régimen del Mar?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Los mismos que en el Régimen General</strong> (Ley 47/2015, art. 30.1): la voluntaria, hasta 2 años antes con 35 cotizados y una pensión que supere la mínima (art. 208); la involuntaria, hasta 4 con 33 y 6 meses inscrito como demandante de empleo, tras un despido de la lista legal (art. 207). Las dos recortan la pensión por cada mes de adelanto (arts. 207.2 y 208.2). Ojo: se cuentan desde la edad ordinaria sin aplicar los coeficientes (arts. 207.1.a y 208.1.a), así que no se suman a la rebaja del mar.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Se pierden las bonificaciones de embarque si los últimos años cotizo en tierra?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>No:</strong> la reducción por tus años de mar se aplica aunque te jubiles desde otro régimen (Real Decreto 1311/2007, art. 4). Lo que sí te la quita es jubilarte desde la «no alta», sin estar de alta ni en una situación asimilada (Ley 47/2015, art. 30.4).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puedo pedir la anticipada involuntaria si el buque se desguaza o queda amarrado?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Si te despiden por ello, sí:</strong> un despido colectivo, uno objetivo o el concurso de la empresa están en la lista del art. 207.1.d, con 33 años cotizados, 6 meses inscrito como demandante de empleo y la indemnización cobrada o reclamada con una demanda. Un amarre temporal sin despido no la abre.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Se aplican coeficientes a los mecánicos de remolcadores o de buques de pasaje?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí.</strong> Remolcadores de altura, 0,35; buques de pasaje de más de 1.500 GT, 0,25; de hasta 1.500 GT, 0,20; mixtos de carga y pasaje, 0,30 (Real Decreto 1311/2007, art. 1.a).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Hay penalización en la pensión si me jubilo antes aplicando los coeficientes del mar?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>No.</strong> El coeficiente no adelanta la jubilación: rebaja tu edad, y a esa edad te jubilas sin recorte. Además, el tiempo rebajado cuenta como cotizado para el porcentaje de la pensión (Ley 47/2015, art. 30.3; Real Decreto 1311/2007, art. 6).</div>
+                </details>
+                <h3 class="text-base font-bold uppercase tracking-wide text-slate-700 px-1">Salud e incapacidad</h3>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Qué pasa con mi jubilación si me declaran no apto para embarcar?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Dejas de sumar coeficiente, pero conservas el ganado</strong> (Real Decreto 1311/2007, art. 4). No ser apto no es una incapacidad permanente: esa se pide aparte, y la declara el INSS o, en el Régimen del Mar, el Instituto Social de la Marina (art. 200.1; Ley 47/2015, art. 43). Si la empresa te despide por ineptitud sobrevenida (Estatuto de los Trabajadores, art. 52.a), es un despido objetivo que abre la anticipada involuntaria (art. 207.1.d).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puedo pedir la incapacidad permanente por pérdida de audición en la cámara de máquinas?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí, si te impide las tareas fundamentales del oficio</strong> (art. 194 y disposición transitoria 26.ª). La sordera por motores diésel marítimos está en el cuadro (Real Decreto 1299/2006, 2A0111), así que como enfermedad profesional no se piden años cotizados (art. 195.1).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cómo paso de una baja larga por un accidente en alta mar a la jubilación?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Si ya tienes la edad, puedes pedir la jubilación estando de baja</strong>, y la baja termina cuando te la reconocen (art. 174.1). Los desembarcos por accidente cuentan como tiempo a bordo para el coeficiente (Real Decreto 1311/2007, art. 2.1).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Me darán la incapacidad total de mecánico naval por lesiones de espalda y hombros?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Si te impiden las tareas fundamentales del oficio</strong> (art. 194 y disposición transitoria 26.ª). Si saltaron trabajando, se presumen accidente de trabajo (art. 156.3); si son desgaste, son enfermedad común y piden años cotizados según tu edad (art. 195), salvo que pruebes que su causa exclusiva fue el trabajo: entonces cuentan como accidente y no se piden (arts. 156.2.e y 195.1).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Qué pensión me queda si paso de incapacidad total a jubilación al cumplir la edad?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>La misma.</strong> La pensión de incapacidad pasa a llamarse jubilación al llegar a la edad de la disposición transitoria 7.ª, sin cambiar su importe (art. 200.4).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Se reconoce enfermedad profesional por hidrocarburos y gases de los motores marinos?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí, en varios códigos:</strong> monóxido de carbono por motores de explosión y calderas navales (1T0105 y 1T0106) e hidrocarburos usados como combustibles y desengrasantes (1H0103), en el Real Decreto 1299/2006. Hay que acreditar la exposición.</div>
+                </details>
+                <h3 class="text-base font-bold uppercase tracking-wide text-slate-700 px-1">Compatibilidades</h3>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puede un mecánico naval jubilado trabajar reparando barcos en tierra?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Por su cuenta y sin pasar del salario mínimo en el año, sí</strong> (art. 213.4). Contratado por una empresa privada a tiempo parcial, con la jubilación flexible (art. 213.1); a jornada completa, solo con la activa, que no admite a quien se jubiló con coeficiente (art. 214.1). Con la flexible, la jornada va del 33 % al 80 % y, si esperas al menos seis meses desde que te jubilas para volver con contrato, cobras más: te añaden un 25 % de la pensión con jornadas del 55 % al 80 %, o un 15 % si son más cortas.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Es compatible la pensión del Régimen del Mar con hacer peritajes navales?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí, por tu cuenta y con ingresos del año por debajo del salario mínimo</strong>: no cotizas ni generas derechos nuevos (art. 213.4). Por encima, la jubilación activa, que no vale si te jubilaste antes con el coeficiente del mar (art. 214.1).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cómo funciona la jubilación activa para un mecánico naval con actividad por cuenta propia?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Tienes que haber retrasado la jubilación al menos un año desde la edad ordinaria</strong>, sin contar coeficientes: si te jubilaste antes gracias a tus años de mar, no puedes usarla (art. 214.1). Cobras del 45 % al 100 % según los años de demora (art. 214.2), y el 75 % si la demora fue de uno a tres años y tienes un trabajador indefinido con 18 meses de antigüedad o contratas a uno nuevo (art. 214.3).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puede un mecánico de barco jubilado dar clases en escuelas náutico-pesqueras?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí.</strong> Por tu cuenta y sin pasar del salario mínimo en el año (art. 213.4), o contratado a tiempo parcial por un centro privado con la jubilación flexible (art. 213.1). En un centro público, el trabajo suspende la pensión entera (art. 213.2).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Es compatible la pensión del mar con patronear embarcaciones de recreo?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Si cobras por ello, es trabajar enrolado</strong> (Ley 47/2015, art. 3.a.4.º), y la pensión se suspende salvo con la jubilación flexible (art. 213.1) o la activa, que no admite a quien se jubiló con coeficiente (art. 214.1). Patronear tu propio barco sin cobrar no es un trabajo.</div>
+                </details>
+            </div>
+        </section>
+
+        <section class="calc-arriba calc-final border-sky-600">
+            <h2>¿Lo calculamos con tus datos?</h2>
+            <a href="#calcula">
+                Elegir mi calculadora
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg>
+            </a>
+        </section>
+
+        <section id="normativa-de-referencia" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-1">Normativa de referencia</h2>
+            <p class="text-base text-slate-600 mb-4">Revisado en diciembre de 2026 · Fuentes: BOE y Seguridad Social</p>
+            <div class="grid md:grid-cols-2 gap-4">
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900"><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2007-18478" target="_blank" rel="noopener noreferrer" class="text-blue-700 underline underline-offset-2 hover:text-blue-900">Coeficientes del mar</a></h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">Real Decreto 1311/2007: escala por tipo de buque (art. 1), días computables y prueba (art. 2), cómputo (art. 3), cambio de actividad (art. 4), bandera extranjera (art. 5) y tiempo como cotizado (art. 6).</p>
+                </div>
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900"><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-11346" target="_blank" rel="noopener noreferrer" class="text-blue-700 underline underline-offset-2 hover:text-blue-900">Régimen del Mar</a></h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">Ley 47/2015: quién está incluido (art. 3), cotización por grupos (arts. 9 a 11), jubilación (art. 30) y gestión por el Instituto Social de la Marina (art. 43).</p>
+                </div>
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900"><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724" target="_blank" rel="noopener noreferrer" class="text-blue-700 underline underline-offset-2 hover:text-blue-900">Ley General de la Seguridad Social</a></h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">Arts. 136, 156, 164, 174, 194, 195, 200, 206 a 209, 213, 214, 247, 248, 305 y 318; disposiciones transitorias 7.ª y 26.ª. Enfermedades profesionales: Real Decreto 1299/2006 (2A0111, 1T0105, 1T0106, 1H0103, 4C0105).</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <section class="max-w-5xl mx-auto px-6 mt-6" style="margin-top:0">
+        <div class="bg-white rounded-2xl shadow-sm p-6 md:p-8">
+            <h2 class="text-xl font-bold text-slate-900 mb-2">¿Nos falta algo? Cuéntanoslo</h2>
+            <p class="text-base text-slate-600 mb-5">¿Tienes una duda, conoces un matiz de tu convenio, o simplemente quieres compartir tu experiencia en este oficio? Verás el comentario publicado tras su revisión.</p>
+            <div id="waline"><div class="cj-cargando" role="status"><span class="cj-rueda" aria-hidden="true"></span>Cargando comentarios…<span style="font-weight:400;font-size:16px;color:#b91c1c">En el móvil puede tardar unos segundos.</span></div></div>
+            <script type="module">
+                // Los comentarios se cargan solo cuando el lector se acerca a esta zona; antes se pedían siempre al abrir la página.
+                const cargarComentarios = async () => {
+                    const hoja = document.createElement('link');
+                    hoja.rel = 'stylesheet';
+                    hoja.href = '/vendor/waline-3.17.0/waline.css';
+                    document.head.appendChild(hoja);
+                    const { init } = await import('/vendor/waline-3.17.0/waline.js');
+                    // La lista de comentarios se pide siempre al servidor (sin copia guardada), para ver al momento los recién aprobados.
+                    const WALINE_SERVER = 'https://calculatujubilacion-comentarios.vercel.app';
+                    const fetchOriginal = window.fetch.bind(window);
+                    window.fetch = (entrada, opciones) => {
+                        try {
+                            const url = typeof entrada === 'string' ? entrada : entrada.url;
+                            const metodo = ((opciones && opciones.method) || (entrada && entrada.method) || 'GET').toUpperCase();
+                            if (url && url.indexOf(WALINE_SERVER) === 0 && metodo === 'GET') {
+                                return fetchOriginal(url + (url.indexOf('?') > -1 ? '&' : '?') + '_=' + Date.now(), Object.assign({}, opciones, { cache: 'no-store' }));
+                            }
+                        } catch (e) {}
+                        return fetchOriginal(entrada, opciones);
+                    };
+                    init({
+                        el: '#waline',
+                        serverURL: 'https://calculatujubilacion-comentarios.vercel.app',
+                        lang: 'es',
+                        meta: ['nick', 'mail', 'link'],
+                        requiredMeta: ['nick'],
+                        login: 'disable',
+                        avatar: 'hide',
+                        imageUploader: false,
+                        search: false,
+                        pageSize: 30,
+                        pageview: false,
+                        copyright: false,
+                        locale: {
+                            nick: 'Nombre o nick',
+                            nickError: 'Por favor, introduce tu nombre o apodo.',
+                            mail: 'Email',
+                            link: 'Profesión y/o ciudad',
+                        },
+                    });
+                    // El campo «Profesión y/o ciudad» es el campo de web de Waline, que convierte el nombre en un enlace.
+                    // Aquí el nombre no es nunca un enlace: ese texto se muestra como texto, junto al nombre.
+                    try {
+                        const contenedor = document.getElementById('waline');
+                        const quitarEnlaces = () => {
+                            contenedor.querySelectorAll('a.wl-nick').forEach((enlace) => {
+                                let texto = (enlace.getAttribute('href') || '').replace(/^(https?:)?\/\//i, '').replace(/\/$/, '');
+                                try { texto = decodeURIComponent(texto); } catch (e) {}
+                                const nombre = document.createElement('span');
+                                nombre.className = enlace.className;
+                                nombre.textContent = enlace.textContent;
+                                enlace.replaceWith(nombre);
+                                if (texto) {
+                                    const extra = document.createElement('span');
+                                    extra.className = 'wl-profesion';
+                                    extra.style.cssText = 'color:#6b7280;font-size:.85em;margin:0 .75em 0 .6em;display:inline-block;';
+                                    extra.textContent = '\u00a0\u00a0·\u00a0' + texto + '\u00a0\u00a0';
+                                    nombre.after(extra);
+                                }
+                            });
+                        };
+                        new MutationObserver(quitarEnlaces).observe(contenedor, { childList: true, subtree: true });
+                        quitarEnlaces();
+                    } catch (e) {}
+                };
+                const zonaComentarios = document.getElementById('waline');
+                if ('IntersectionObserver' in window) {
+                    const vigilante = new IntersectionObserver((entradas) => {
+                        if (entradas.some((e) => e.isIntersecting)) { vigilante.disconnect(); cargarComentarios().catch(() => {}); }
+                    }, { rootMargin: '2500px 0px' });
+                    vigilante.observe(zonaComentarios);
+                } else {
+                    cargarComentarios().catch(() => {});
+                }
+            </script>
+        </div>
+    </section>
+
+    <nav class="max-w-5xl mx-auto px-4 mt-8 pt-5 border-t border-slate-200 text-center" aria-label="Información del proyecto">
+        <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-3 text-lg text-slate-600">
+            <a href="/como-funciona.html" class="hover:text-slate-900 transition-colors">Cómo funciona</a>
+            <span class="text-slate-300">|</span>
+            <a href="/como-tramitar-tu-jubilacion.html" class="hover:text-slate-900 transition-colors">Trámites</a>
+            <span class="text-slate-300">|</span>
+            <a href="/edades-de-jubilacion-por-colectivo.html" class="hover:text-slate-900 transition-colors">Edades de jubilación</a>
+            <span class="text-slate-300">|</span>
+            <a href="/preguntas-frecuentes.html" class="hover:text-slate-900 transition-colors">Preguntas generales</a>
+            <span class="text-slate-300">|</span>
+            <a href="/normativa.html" class="hover:text-slate-900 transition-colors">Normativa general</a>
+            <span class="text-slate-300">|</span>
+            <a href="/privacidad.html" class="hover:text-slate-900 transition-colors">Privacidad</a>
+            <span class="text-slate-300">|</span>
+            <a href="/aviso-legal.html" class="hover:text-slate-900 transition-colors">Aviso legal</a>
+            <span class="text-slate-300">|</span>
+            <a href="/sobre-el-proyecto.html" class="hover:text-slate-900 transition-colors">Sobre el proyecto</a>
+            <span class="text-slate-300">|</span>
+        <a href="/contacto.html" class="hover:text-slate-900 transition-colors">Contacto</a>
+        <span class="text-slate-300">|</span>
+            <a href="https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/Vida+laboral+e+informes/Informes+sobre+tu+situacion+laboral/Informe+de+tu+vida+laboral"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="hover:text-slate-900 transition-colors">Consulta tu vida laboral</a>
+            <span class="text-slate-300">|</span>
+            <a href="https://buy.stripe.com/7sYdRa6twaA1aZiaDT8k800" target="_blank" rel="nofollow noopener noreferrer" class="hover:text-slate-900 transition-colors">☕ Apóyanos</a>
+        </div>
+    </nav>
+    <footer class="border-t border-slate-200 bg-white mt-10">
+        <div class="max-w-5xl mx-auto px-6 py-6 text-center text-lg">
+            <a href="/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#f5262e" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em;margin-right:.3em"><path d="M15 4l-8 8 8 8"/></svg>Todas las profesiones</a>
+            <p class="mt-3 text-base text-slate-600">© 2027 calculatujubilacion.es · <a href="/aviso-legal.html" class="hover:text-slate-900 underline underline-offset-2">Aviso legal</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,983 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+    <link rel="icon" href="/favicon.ico" sizes="32x32">
+    <link rel="icon" href="/favicon-16x16.png" sizes="16x16" type="image/png">
+    <link rel="icon" href="/favicon-32x32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#0f172a">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#0f172a">
+
+    <title>Jubilación de bomberos: análisis de mejora del coeficiente</title>
+
+    <meta name="description" content="Qué ganarían los bomberos con un coeficiente de 0,25 o 0,30 en lugar del 0,20 de hoy. Casos de 25 a 40 años.">
+    <link rel="canonical" href="https://calculatujubilacion.es/bomberos/analisis-de-mejora.html">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:url" content="https://calculatujubilacion.es/bomberos/analisis-de-mejora.html">
+    <meta property="og:site_name" content="calculatujubilacion.es">
+    <meta property="og:title" content="Análisis de mejora: ¿se ha quedado atrás la jubilación de los bomberos?">
+    <meta property="og:description" content="Qué ganarían los bomberos con un coeficiente de 0,25 o 0,30 en lugar del 0,20 de hoy. Casos de 25 a 40 años.">
+    <meta property="og:image" content="https://calculatujubilacion.es/og-analisis-bomberos.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Coeficiente 0,20 y suelo de 60 años hoy, frente a las opciones de 0,30 y 0,25 con suelo de 55 años">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Análisis de mejora: ¿se ha quedado atrás la jubilación de los bomberos?">
+    <meta name="twitter:description" content="Qué ganarían los bomberos con un coeficiente de 0,25 o 0,30 en lugar del 0,20 de hoy. Casos de 25 a 40 años.">
+    <meta name="twitter:image" content="https://calculatujubilacion.es/og-analisis-bomberos.png">
+
+    <link rel="stylesheet" href="/style.css?v=7ef143a3">
+
+    <style>
+        body {
+            font-family: system-ui, -apple-system, sans-serif;
+            background-color: #f8fafc;
+        }
+
+        .legal-card {
+            transition: transform 0.15s ease, box-shadow 0.15s ease;
+        }
+
+        .legal-card:hover {
+            transform: translateY(-2px);
+        }
+
+        .am-prop {
+            border-left: 6px solid #dc2626;
+            background: #fef2f2;
+            border-radius: 0.75rem;
+            padding: 1.1rem 1.25rem;
+        }
+        .am-prop .am-tag {
+            font-size: 0.8rem; font-weight: 700; letter-spacing: .06em;
+            text-transform: uppercase; color: #b91c1c;
+        }
+        .am-prop .am-big { font-size: 1.35rem; line-height: 1.5; font-weight: 700; color: #0f172a; margin-top: .25rem; }
+        .am-aviso {
+            border-left: 6px solid #f59e0b;
+            background: #fffbeb;
+            border-radius: 0.75rem;
+            padding: 1.1rem 1.25rem;
+        }
+        .am-aviso .am-tag { font-size: .8rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #b45309; }
+        .am-casos { display: grid; grid-template-columns: 1fr; gap: 1rem; }
+        @media (min-width: 640px) { .am-casos { grid-template-columns: 1fr 1fr; } }
+        .am-caso { border: 1px solid #e2e8f0; border-radius: 0.75rem; padding: 1rem 1.1rem; background: #fff; }
+        .am-caso h3 { font-weight: 700; color: #0f172a; font-size: 1.1rem; margin-bottom: .5rem; }
+        .am-fila { padding: .55rem 0; border-top: 1px solid #f1f5f9; }
+        .am-fila .am-ord { font-size: .85rem; color: #64748b; }
+        .am-fila .am-cambio { font-size: 1.05rem; color: #475569; }
+        .am-fila .am-cambio strong { color: #b91c1c; font-size: 1.05rem; }
+        .am-fila .am-gana { font-size: .9rem; color: #15803d; font-weight: 600; }
+        
+        .am-op { font-size: 1rem; color: #475569; margin-top: .15rem; }
+        .am-op strong { color: #b91c1c; font-size: 1.05rem; }
+        .am-op .am-gana { display: block; font-size: .85rem; color: #15803d; font-weight: 600; }
+        .am-fila .am-hoy { font-size: 1rem; color: #475569; }
+        .am-tabla-wrap { overflow-x: auto; }
+        .am-tabla { width: 100%; border-collapse: collapse; font-size: .95rem; }
+        .am-tabla th, .am-tabla td { text-align: left; padding: .55rem .5rem; border-bottom: 1px solid #e2e8f0; vertical-align: top; }
+        .am-tabla th { background: #f1f5f9; color: #334155; font-size: .85rem; text-transform: uppercase; letter-spacing: .04em; }
+        .am-tabla tr.am-nuestra td { background: #fef2f2; font-weight: 600; }
+
+    </style>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Inicio",
+      "item": "https://calculatujubilacion.es/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Bomberos",
+      "item": "https://calculatujubilacion.es/bomberos/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Análisis de mejora",
+      "item": "https://calculatujubilacion.es/bomberos/analisis-de-mejora.html"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Análisis de mejora: ¿se ha quedado atrás la jubilación de los bomberos?",
+  "description": "Qué ganarían los bomberos con un coeficiente de 0,25 o 0,30 en lugar del 0,20 de hoy. Casos de 25 a 40 años.",
+  "inLanguage": "es",
+  "datePublished": "2026-10-30T00:00:00+01:00",
+  "dateModified": "2026-11-05T00:00:00+01:00",
+  "mainEntityOfPage": "https://calculatujubilacion.es/bomberos/analisis-de-mejora.html",
+  "author": {
+    "@type": "Organization",
+    "name": "calculatujubilacion.es",
+    "url": "https://calculatujubilacion.es/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "calculatujubilacion.es",
+    "url": "https://calculatujubilacion.es/"
+  }
+}
+    </script>
+    <style>
+        :root {
+            --waline-theme-color: #2563eb !important;
+            --waline-active-color: #1d4ed8 !important;
+            --waline-border-color: #e5e7eb !important;
+            --waline-font-size: 18px !important;
+        }
+        .wl-power,
+        .wl-subscribe,
+        .wl-card-meta .wl-subscribe,
+        .wl-meta-head .wl-subscribe,
+        .wl-card-meta .wl-user-agent,
+        .wl-addr,
+        .wl-browser,
+        .wl-os,
+        .wl-editor-meta,
+        .wl-count,
+        .wl-rss,
+        a.wl-action[href*="markdown"],
+        .wl-action[title="Markdown Guide"],
+        .wl-user,
+        .wl-card-item > .wl-user,
+        img.wl-user-avatar,
+        .wl-action[title*="RSS"],
+        .wl-meta-item a[title*="RSS"],
+        a[href*="/api/comment/rss"] {
+            display: none !important;
+        }
+        /* Comentarios: letra igual que el resto de la página y aviso de carga visible */
+        .wl-panel, .wl-panel input, .wl-panel textarea, .wl-cards, .wl-sort, .wl-meta-head { font-family: inherit !important; }
+        .wl-header label, .wl-header input, .wl-editor, .wl-input, .wl-content, .wl-content p, .wl-nick { font-size: 18px !important; }
+        .wl-content { line-height: 1.6 !important; }
+        .wl-time, .wl-sort li, .wl-meta-head, .wl-text-number { font-size: 16px !important; }
+        .wl-loading svg { width: 56px !important; height: 56px !important; color: #f5262e !important; }
+        .wl-loading::after { content: "Cargando comentarios…"; display: block; margin-top: .5rem; font-size: 18px; font-weight: 600; color: #dc2626; }
+        .cj-cargando { display: flex; flex-direction: column; align-items: center; gap: .75rem; padding: 2rem 1rem; border: 2px dashed #f5262e; border-radius: 12px; background: #fef2f2; color: #b91c1c; font-size: 18px; font-weight: 600; text-align: center; }
+        .cj-cargando .cj-rueda { width: 48px; height: 48px; border: 6px solid #fecaca; border-top-color: #f5262e; border-radius: 50%; animation: cj-gira 0.9s linear infinite; }
+        @keyframes cj-gira { to { transform: rotate(360deg); } }
+        .wl-panel {
+            border-radius: 12px !important;
+            border: 1px solid #e5e7eb !important;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05) !important;
+        }
+        .wl-btn.primary {
+            border-radius: 8px !important;
+            font-weight: 600 !important;
+            padding: 0.5rem 1.5rem !important;
+        }
+    </style>
+</head>
+
+<body class="bg-slate-50 text-slate-800">
+
+    <!-- CABECERA -->
+    <header class="bg-slate-900 text-white relative shadow-xl border-b-4 border-red-600">
+<button id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="menuPanel" class="absolute top-2 right-2 z-30 w-11 h-11 flex items-center justify-center rounded-lg hover:bg-slate-800 transition-colors">
+    <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+</button>
+
+<div id="menuOverlay" class="hidden fixed inset-0 bg-black/40 z-40"></div>
+<div id="menuPanel" class="hidden fixed top-0 left-0 w-full sm:w-96 h-screen bg-white text-slate-800 shadow-2xl z-50 overflow-y-auto">
+    <div class="bg-slate-900 py-4 px-4 relative flex justify-center">
+        <button id="menuCloseBtn" aria-label="Cerrar menú" class="absolute top-3 right-3 w-8 h-8 flex items-center justify-center rounded-lg hover:bg-slate-800 text-slate-300">
+            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+        <a href="/" aria-label="Ir a la página de inicio de calculatujubilacion.es">
+            <img src="/logo-menu.webp" alt="calculatujubilacion.es" width="260" height="195" style="width:260px;height:auto;">
+        </a>
+    </div>
+    <div class="p-6 pt-5">
+        <div class="relative mb-6">
+            <input type="text" id="menuSearch" placeholder="Busca tu profesión (calculadora)…" autocomplete="off" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-base focus:ring-2 focus:ring-blue-500 outline-none">
+            <ul id="menuSearchResults" class="hidden absolute z-10 w-full mt-1 bg-white border border-slate-200 rounded-xl shadow-lg max-h-48 overflow-y-auto text-base"></ul>
+        </div>
+        <div id="menuResultLink" class="hidden mt-[-12px] mb-4"></div>
+
+        <nav class="space-y-1">
+            <a href="/" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-bold text-slate-900 border-b border-slate-100 mb-2 pb-4"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#f5262e" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em;margin-right:.3em"><path d="M15 4l-8 8 8 8"/></svg>Inicio (todas las profesiones)</a>
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Calcular</div>
+            <a href="/jubilacion-ordinaria/" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Calculadora general <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/profesiones-a-z.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Profesiones de la A a la Z <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/Vida+laboral+e+informes/Informes+sobre+tu+situacion+laboral/Informe+de+tu+vida+laboral" target="_blank" rel="noopener noreferrer" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Mira tus días cotizados (vida laboral) <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Entender tu jubilación</div>
+            <a href="/como-funciona.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Cómo funciona <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/preguntas-frecuentes.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Preguntas frecuentes <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/edades-de-jubilacion-por-colectivo.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Edades de jubilación por colectivo <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/normativa.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Normativa <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Lo de tu profesión</div>
+            <a href="/como-funciona-por-profesion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Cómo funciona, por profesión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/preguntas-frecuentes-por-profesion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Preguntas frecuentes, por profesión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/normativa-por-profesion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Normativa, por profesión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Después de calcular</div>
+            <a href="/como-tramitar-tu-jubilacion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Trámites para pedir la pensión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/computo-reciproco-militares-voluntarios.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Certificado de la mili, voluntarios y militares <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/mi-cuenta-atras/" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800"><span>Mi cuenta atrás<span id="menuCuentaAtrasInfo" class="block text-base font-normal text-slate-600"></span></span> <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">La web</div>
+            <a href="/sobre-el-proyecto.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Sobre el proyecto</a>
+            <a href="/contacto.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Contacto</a>
+            <a href="/privacidad.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Privacidad</a>
+            <a href="/aviso-legal.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Aviso legal</a>
+            <a href="https://buy.stripe.com/7sYdRa6twaA1aZiaDT8k800" target="_blank" rel="nofollow noopener noreferrer" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">☕ Apóyanos</a>
+        </nav>
+    </div>
+</div>
+
+<script src="/hub-profesiones.js?v=3b27c714" defer></script>
+<script src="/asistente-ia.js?v=473fc42f" defer></script>
+<script src="/cuenta-atras-menu.js?v=5" defer></script>
+<script>
+    (function () {
+        const menuBtn = document.getElementById('menuBtn');
+        const menuPanel = document.getElementById('menuPanel');
+        const menuOverlay = document.getElementById('menuOverlay');
+        const menuCloseBtn = document.getElementById('menuCloseBtn');
+        const menuSearchInput = document.getElementById('menuSearch');
+        const menuSearchResults = document.getElementById('menuSearchResults');
+        const menuResultLink = document.getElementById('menuResultLink');
+        const MENU_COLOR_HEX = {"green": "#16a34a", "orange": "#ea580c", "sky": "#0284c7", "red": "#dc2626", "pink": "#db2777", "violet": "#7c3aed", "slate": "#475569", "blue": "#2563eb", "cyan": "#0891b2", "zinc": "#52525b", "amber": "#d97706", "yellow": "#ca8a04", "lime": "#65a30d", "rose": "#e11d48", "indigo": "#4f46e5", "fuchsia": "#c026d3", "stone": "#57534e", "teal": "#0d9488", "purple": "#9333ea", "emerald": "#059669"};
+        const MENU_COTIZ_HEX = {"Autónomo": "#0284c7", "Empleado": "#ea580c", "Mixto": "#7c3aed"};
+            const MENU_BADGE_HEX = {"emerald": "#059669", "amber": "#f59e0b", "indigo": "#4338ca"};
+
+        function abrirMenu() {
+            menuPanel.classList.remove('hidden');
+            menuOverlay.classList.remove('hidden');
+            menuBtn.setAttribute('aria-expanded', 'true');
+        }
+        function cerrarMenu() {
+            menuPanel.classList.add('hidden');
+            menuOverlay.classList.add('hidden');
+            menuBtn.setAttribute('aria-expanded', 'false');
+        }
+        menuBtn.addEventListener('click', abrirMenu);
+        menuCloseBtn.addEventListener('click', cerrarMenu);
+        menuOverlay.addEventListener('click', cerrarMenu);
+
+        function normalizarTexto(s) {
+            return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+        }
+
+        function coincideBusquedaPalabras(texto, q) {
+            const palabrasTexto = normalizarTexto(texto).split(/\s+/).filter(Boolean);
+            const palabrasQuery = q.split(/\s+/).filter(Boolean);
+            return palabrasQuery.every(pq => palabrasTexto.some(pt => pt.startsWith(pq) || (pt.length >= 4 && pq.startsWith(pt) && pq.length - pt.length <= 3)));
+        }
+
+        if (menuSearchInput) {
+            menuSearchInput.addEventListener('input', () => {
+                const q = normalizarTexto(menuSearchInput.value.trim());
+                menuResultLink.classList.add('hidden');
+                if (q.length < 2) {
+                    menuSearchResults.classList.add('hidden');
+                    menuSearchResults.innerHTML = '';
+                    return;
+                }
+                const coincidencias = HUB_PROFESIONES.filter(p => coincideBusquedaPalabras(p.nombre + ' ' + (p.alias || ''), q)).slice(0, 8);
+                if (coincidencias.length === 0) {
+                    menuSearchResults.innerHTML = '<li class="px-4 py-3 text-slate-500">Sin resultados</li>';
+                    menuSearchResults.classList.remove('hidden');
+                    return;
+                }
+                menuSearchResults.innerHTML = coincidencias.map(p =>
+                    `<li class="px-4 py-3 hover:bg-slate-50 cursor-pointer border-b border-slate-100 last:border-0" data-slug="${p.slug}" data-propia="${p.propia}" data-nombre="${p.nombre}">${p.nombre}</li>`
+                ).join('');
+                menuSearchResults.classList.remove('hidden');
+            });
+
+            menuSearchResults.addEventListener('click', (e) => {
+                const li = e.target.closest('li[data-slug]');
+                if (!li) return;
+                const slug = li.dataset.slug;
+                const propia = li.dataset.propia === 'true';
+                const nombre = li.dataset.nombre;
+                const base = slug.startsWith('jubilacion-') ? slug : (propia ? slug : `jubilacion-${slug}`);
+
+                const p = HUB_PROFESIONES.find(x => x.slug === slug);
+                const hex = MENU_COLOR_HEX[(p && p.color) || 'slate'] || '#475569';
+                const badge = (p && p.cotizacion)
+                    ? `<span class="absolute top-3 right-3 text-[9px] font-bold uppercase tracking-wide text-white px-1.5 py-0.5 rounded-full" style="background-color:${MENU_COTIZ_HEX[p.cotizacion]}">${p.cotizacion}</span>`
+                    : (p && p.badge)
+                        ? `<span class="absolute top-3 right-3 text-[9px] font-bold uppercase tracking-wide text-white px-1.5 py-0.5 rounded-full" style="background-color:${MENU_BADGE_HEX[p.badgeColor] || '#475569'}">${p.badge}</span>`
+                        : '';
+                menuResultLink.innerHTML = `
+                    <a href="/${base}/" class="profession-card is-live block bg-white rounded-xl p-3 relative overflow-hidden hover:bg-slate-50" style="border:2px solid ${hex}">
+                        ${badge}
+                        <strong class="text-slate-900 text-sm block ${badge ? 'pr-16' : ''}">${nombre}</strong>
+                    </a>`;
+                menuResultLink.classList.remove('hidden');
+
+                menuSearchInput.value = nombre;
+                menuSearchResults.classList.add('hidden');
+            });
+
+            document.addEventListener('click', (e) => {
+                if (!e.target.closest('#menuSearch') && !e.target.closest('#menuSearchResults')) {
+                    menuSearchResults.classList.add('hidden');
+                }
+            });
+        }
+    })();
+</script>
+
+        <div class="max-w-5xl mx-auto px-4 md:px-6 py-5 md:py-7 flex items-center gap-4 md:gap-6 pr-10">
+<div class="flex-1 min-w-0 xl:pr-24">
+
+            <a href="/" class="inline-block text-base md:text-lg font-semibold uppercase tracking-widest mb-3 no-underline"><span class="text-white">calculatujubilacion</span><span class="text-slate-400">.es</span></a>
+
+            <nav aria-label="Miga de pan" class="mb-3">
+                <ol class="flex items-center flex-wrap gap-1.5 text-base md:text-lg text-slate-300">
+                    <li><a href="/" class="hover:text-white transition-colors">Inicio</a></li>
+                    <li aria-hidden="true">›</li>
+                    <li><a href="/bomberos/" class="hover:text-white transition-colors">Bomberos</a></li>
+                    <li aria-hidden="true">›</li>
+                    <li class="text-slate-300" aria-current="page">Análisis de mejora</li>
+                </ol>
+            </nav>
+
+            <h1 class="text-xl md:text-3xl font-black tracking-tight text-white leading-tight">
+                Análisis de mejora: ¿se ha quedado atrás la jubilación de los bomberos?
+            </h1>
+
+            <p class="mt-1 text-base md:text-lg font-medium text-slate-300 max-w-3xl">Qué adelanta hoy el 0,20 y qué cambiaría con 0,25 o 0,30 y un suelo de 55 años.</p>
+
+        </div>
+<div data-ilustracion class="block flex-shrink-0 xl:absolute xl:top-1/2 xl:-translate-y-1/2 xl:right-[50px] 2xl:right-[60px]" aria-hidden="true"><div class="flex items-center justify-center w-[85px] h-[95px] md:w-[130px] md:h-[145px] shrink-0 pointer-events-none" aria-hidden="true">
+                <img src="/bombero-escalera.webp" width="700" height="660"
+                     alt="Bombero subiendo una escalera"
+                     class="h-[92px] md:h-[140px] w-auto object-contain">
+            </div></div>
+</div>
+    </header>
+
+
+    <!-- CONTENIDO -->
+    <main class="max-w-5xl mx-auto px-6 py-10">
+
+        <!-- PUNTO DE PARTIDA Y PROPUESTA -->
+        <section class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-8">
+
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">
+                El coeficiente reductor de los bomberos no ha cambiado desde 2008
+            </h2>
+
+            <p class="text-lg leading-7 text-slate-600">
+                El coeficiente reductor de <strong>0,20</strong> se fijó cuando la edad
+                ordinaria de jubilación (la edad a la que te jubilas sin
+                adelanto) era <strong>65 años</strong> para todos. Hoy depende
+                de lo que hayas cotizado: <strong>65 años</strong> si
+                acreditas una carrera larga (38 años y 6 meses de cotización
+                desde 2027) y <strong>67</strong> si no llegas a ella.<sup><a href="#nota-edad-ordinaria" class="font-semibold text-blue-700 hover:text-blue-900 underline" aria-label="Ver nota sobre la edad ordinaria">[1]</a></sup>
+                El coeficiente sigue igual.
+                Esta página lo muestra con ejemplos y plantea dos mejoras.
+            </p>
+
+            <div class="am-prop mt-5">
+                <div class="am-tag">Dos opciones de mejora</div>
+                <div class="am-big">
+                    Opción 1: coeficiente de 0,30 y suelo de 55 años.
+                </div>
+                <div class="am-big">
+                    Opción 2: coeficiente de 0,25 y suelo de 55 años.
+                </div>
+                <p class="text-base text-slate-600 mt-2">
+                    Hoy: coeficiente de 0,20 y suelo de 60 años (59 con 35 años
+                    de servicio).
+                </p>
+            </div>
+
+            <p class="text-base leading-7 text-slate-600 mt-5">
+                No se plantea bajar al suelo general de 52 años: casi nadie
+                llegaría a él y la propuesta no busca jubilaciones tan
+                tempranas. Es un análisis con números redondos para que cada
+                bombero compare con su caso; no es una norma ni una iniciativa
+                oficial.
+            </p>
+
+            <div class="mt-5 flex flex-wrap gap-3">
+                <a href="/bomberos/" class="inline-block rounded-lg bg-blue-700 hover:bg-blue-800 text-white font-semibold px-5 py-3">Ir a la calculadora</a>
+                <a href="/edades-de-jubilacion-por-colectivo.html" class="inline-block rounded-lg border border-slate-300 text-slate-700 hover:bg-slate-50 font-semibold px-5 py-3">Ver edades por colectivo</a>
+            </div>
+
+        </section>
+
+
+        <!-- NORMA HOY -->
+        <section class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-8">
+
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">
+                Cómo funciona hoy
+            </h2>
+
+            <p class="text-lg leading-7 text-slate-600">
+                La edad de jubilación de un bombero es su <strong>edad
+                ordinaria menos 0,20 años por cada año completo</strong>
+                trabajado como bombero o bombero forestal. Con un suelo: nunca
+                antes de los <strong>60 años</strong>, o de los
+                <strong>59</strong> con 35 años de cotización efectiva en la
+                actividad (art. 2 del Real Decreto 383/2008).
+            </p>
+
+            <p class="text-lg leading-7 text-slate-600 mt-4">
+                El tiempo adelantado cuenta como cotizado solo para el
+                porcentaje de la pensión (art. 4). Los detalles están en la
+                <a href="/bomberos/normativa.html" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">normativa de bomberos</a>.
+            </p>
+
+        </section>
+
+
+        <!-- CASOS -->
+        <section class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-8">
+
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">
+                Casos: qué cambiaría
+            </h2>
+
+            <p class="text-lg leading-7 text-slate-600 mb-5">
+                Edad de jubilación hoy y con cada opción, desde 2027, según
+                los años completos de servicio que se tengan al jubilarse y con
+                edad ordinaria 67, la de la mayoría de carreras.<sup><a href="#nota-edad-ordinaria" class="font-semibold text-blue-700 hover:text-blue-900 underline" aria-label="Ver nota sobre la edad ordinaria">[1]</a></sup>
+            </p>
+
+            <div class="am-casos">
+                <div class="am-caso">
+                    <h3>25 años de servicio</h3>
+                    <div class="am-fila">
+                        <div class="am-hoy">Hoy: 62 años</div>
+                        <div class="am-op">Opción 1 (0,30): <strong>59 años y 6 meses</strong><span class="am-gana">2 años y 6 meses antes</span></div>
+                        <div class="am-op">Opción 2 (0,25): <strong>60 años y 9 meses</strong><span class="am-gana">1 año y 3 meses antes</span></div>
+                    </div>
+                </div>
+                <div class="am-caso">
+                    <h3>30 años de servicio</h3>
+                    <div class="am-fila">
+                        <div class="am-hoy">Hoy: 61 años</div>
+                        <div class="am-op">Opción 1 (0,30): <strong>58 años</strong><span class="am-gana">3 años antes</span></div>
+                        <div class="am-op">Opción 2 (0,25): <strong>59 años y 6 meses</strong><span class="am-gana">1 año y 6 meses antes</span></div>
+                    </div>
+                </div>
+                <div class="am-caso">
+                    <h3>35 años de servicio</h3>
+                    <div class="am-fila">
+                        <div class="am-hoy">Hoy: 60 años</div>
+                        <div class="am-op">Opción 1 (0,30): <strong>56 años y 6 meses</strong><span class="am-gana">3 años y 6 meses antes</span></div>
+                        <div class="am-op">Opción 2 (0,25): <strong>58 años y 3 meses</strong><span class="am-gana">1 año y 9 meses antes</span></div>
+                    </div>
+                </div>
+                <div class="am-caso">
+                    <h3>40 años de servicio</h3>
+                    <div class="am-fila">
+                        <div class="am-hoy">Hoy: 59 años</div>
+                        <div class="am-op">Opción 1 (0,30): <strong>55 años</strong><span class="am-gana">4 años antes</span></div>
+                        <div class="am-op">Opción 2 (0,25): <strong>57 años</strong><span class="am-gana">2 años antes</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <ul class="mt-6 space-y-3 text-lg leading-7 text-slate-600 list-disc pl-5">
+                <li>
+                    <strong class="text-slate-900">La carrera más habitual:</strong>
+                    con 30 años de servicio y edad ordinaria 67, hoy se llega a
+                    los 61 años. Serían 58 con la opción 1 y 59 y medio con la
+                    opción 2.
+                </li>
+                <li>
+                    <strong class="text-slate-900">Quien más cotiza, menos adelanta:</strong>
+                    con edad ordinaria 65, el suelo actual recorta hasta 2 años
+                    del adelanto que daría el coeficiente.
+                </li>
+                <li>
+                    <strong class="text-slate-900">El tiempo ha corrido en contra:</strong>
+                    en 2008, con ordinaria 65 para todos, 30 años de servicio
+                    daban acceso a los 60. Desde 2027, con ordinaria 67, esos mismos
+                    30 años dan los 61.
+                </li>
+            </ul>
+
+            <p class="text-base leading-7 text-slate-600 mt-5">
+                Con edad ordinaria 65 (carreras muy largas, de 38 años y 6
+                meses cotizados), con 30 años de servicio se pasa de los 60 años
+                de hoy a 56 con la opción 1 y a 57 y medio con la opción 2.
+            </p>
+
+        </section>
+
+
+        <!-- DONDE SE PIERDE EL ESFUERZO -->
+        <section class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-8">
+
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">
+                Dónde se pierde el esfuerzo: el suelo de los 60 y los 59 años
+            </h2>
+
+            <p class="text-lg leading-7 text-slate-600 mb-4">
+                El coeficiente adelanta tu jubilación 0,20 años por cada año
+                completo trabajado como bombero. Pero el decreto pone un suelo
+                (una edad por debajo de la cual no se puede bajar): 60 años, o
+                59 si acreditas 35 años de cotización efectiva. A partir de ahí,
+                cada año de servicio de más deja de adelantar nada. Así queda
+                desde 2027, según los años de servicio que tengas al jubilarte,
+                para quien no llega a 38 años y 6 meses cotizados (edad
+                ordinaria, la de jubilación sin adelanto, de 67 años) y para
+                quien sí llega (65 años)<sup><a href="#nota-edad-ordinaria" class="font-semibold text-blue-700 hover:text-blue-900 underline" aria-label="Ver nota sobre la edad ordinaria">[1]</a></sup>:
+            </p>
+
+            <div class="am-tabla-wrap">
+                <table class="am-tabla">
+                    <thead>
+                        <tr><th>Años de servicio</th><th>Edad ordinaria 67</th><th>Edad ordinaria 65</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>20</td><td>63 años</td><td>61 años</td></tr>
+                        <tr><td>25</td><td>62 años</td><td>60 años</td></tr>
+                        <tr><td>30</td><td>61 años</td><td>60 años</td></tr>
+                        <tr><td>34</td><td>60 años y 2 meses</td><td>60 años</td></tr>
+                        <tr><td>35</td><td>60 años</td><td>59 años</td></tr>
+                        <tr><td>36</td><td>59 años y 10 meses</td><td>59 años</td></tr>
+                        <tr><td>40</td><td>59 años</td><td>59 años</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p class="text-lg leading-7 text-slate-600 mt-5">
+                <strong class="text-slate-900">Con edad ordinaria 67</strong> el
+                suelo casi no se nota: llegas a los 60 años con 35 años de
+                servicio y solo bajas de ahí a partir de los 36.
+            </p>
+
+            <p class="text-lg leading-7 text-slate-600 mt-4">
+                <strong class="text-slate-900">Con edad ordinaria 65</strong> el
+                suelo sí corta. Se llega a los 60 años con 25 años de servicio, y
+                entre los 25 y los 34 años de servicio la edad no se mueve. A
+                los 35 hay un único salto, a los 59, y desde ahí tampoco mejora
+                más.
+            </p>
+
+            <div class="am-aviso mt-5">
+                <div class="am-tag">Lo que corta el suelo no se aprovecha</div>
+                <p class="text-lg leading-7 text-slate-700 mt-1">
+                    El tiempo adelantado cuenta como cotizado solo para el
+                    porcentaje de la pensión y solo si de verdad se adelanta
+                    (art. 4 del Real Decreto 383/2008). Esos años no adelantan la
+                    edad y tampoco mejoran el porcentaje. Además, aplicar el
+                    coeficiente lleva una cotización adicional, a cargo de la
+                    empresa y del trabajador (art. 206.4 de la Ley General de la
+                    Seguridad Social).
+                </p>
+            </div>
+
+            <p class="text-lg leading-7 text-slate-600 mt-5">
+                Por eso las dos opciones de mejora mueven el coeficiente y el
+                suelo a la vez: con un suelo de 55 años, los años de servicio de
+                más seguirían adelantando la jubilación. El suelo actual es una
+                regla general del decreto y esta propuesta es un análisis, no
+                una norma ni una iniciativa oficial.
+            </p>
+
+        </section>
+
+
+        <!-- EJEMPLO -->
+        <section class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-8">
+
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">
+                Un ejemplo completo
+            </h2>
+
+            <p class="text-lg leading-7 text-slate-600">
+                Un bombero que ingresó en octubre de 1997, con 25 años, lleva
+                hoy 29 años de servicio y unos 32 cotizados en total.
+                Su edad ordinaria es 67.
+            </p>
+
+            <ul class="mt-4 space-y-3 text-lg leading-7 text-slate-600 list-disc pl-5">
+                <li><strong class="text-slate-900">Con las reglas de hoy:</strong> se jubila a los 60 años y 2 meses (septiembre de 2032), con 34 años completos de servicio.</li>
+                <li><strong class="text-slate-900">Opción 2 (0,25):</strong> a los 58 años y 9 meses (marzo de 2031), con 33 años de servicio. Son 1 año y 5 meses antes.</li>
+                <li><strong class="text-slate-900">Opción 1 (0,30):</strong> a los 57 años y 4 meses (noviembre de 2029), con 32 años de servicio. Son 2 años y 9 meses antes.</li>
+            </ul>
+
+            <p class="text-base leading-7 text-slate-600 mt-4">
+                Al adelantarse la fecha, hay menos años de servicio acumulados:
+                el cálculo ya lo tiene en cuenta. El suelo de 55 años no llega
+                a aplicarse en ningún caso y el porcentaje de la pensión sigue
+                en el 100 %.
+            </p>
+
+        </section>
+
+
+        <!-- POR QUÉ LAS DOS COSAS -->
+        <section class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-8">
+
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">
+                Por qué hacen falta las dos cosas a la vez
+            </h2>
+
+            <p class="text-lg leading-7 text-slate-600">
+                Coeficiente y suelo funcionan juntos: cada uno, por separado,
+                apenas cambia nada.
+            </p>
+
+            <div class="am-aviso mt-5">
+                <div class="am-tag">Solo subir el coeficiente</div>
+                <p class="text-lg leading-7 text-slate-700 mt-1">
+                    Con 0,25 y el suelo en 60, un bombero con
+                    <strong>30 años de servicio y edad ordinaria 65</strong> se
+                    jubilaría a los 60, igual que hoy. El suelo se comería todo
+                    el avance.
+                </p>
+            </div>
+
+            <p class="text-lg leading-7 text-slate-600 mt-5">
+                Y al revés: bajar solo el suelo no cambia la carrera más
+                habitual (edad ordinaria 67), porque ahí el suelo ni siquiera
+                llega a aplicarse. Por eso las dos opciones mueven las dos
+                cosas. El suelo de 55 años solo se alcanzaría con carreras muy
+                largas.
+            </p>
+
+        </section>
+
+
+        <!-- COMPARACIÓN -->
+        <section class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-8">
+
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">
+                Otros colectivos: los más favorecidos
+            </h2>
+
+            <p class="text-lg leading-7 text-slate-600 mb-4">
+                Edad de jubilación con <strong>30 años de actividad</strong> y edad ordinaria 67:
+            </p>
+
+            <div class="am-tabla-wrap">
+                <table class="am-tabla">
+                    <thead>
+                        <tr><th>Colectivo</th><th>Regla</th><th>Edad</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Minería (categoría de 0,50)</td><td>Coeficiente 0,50; suelo general de 52</td><td>52 años</td></tr>
+                        <tr><td>Minería (0,40) y pilotos</td><td>Coeficiente 0,40; suelo general de 52</td><td>55 años</td></tr>
+                        <tr><td>Resto de personal de vuelo</td><td>Coeficiente 0,30</td><td>58 años</td></tr>
+                        <tr><td>Clases Pasivas, ingresados antes de 2011</td><td>Sin coeficiente: 60 años con 30 de servicio</td><td>60 años</td></tr>
+                        <tr><td>Bomberos, hoy</td><td>Coeficiente 0,20; suelo 60 (59 con 35 años)</td><td>61 años</td></tr>
+                        <tr class="am-nuestra"><td>Bomberos, opción 1</td><td>Coeficiente 0,30; suelo 55</td><td>58 años</td></tr>
+                        <tr class="am-nuestra"><td>Bomberos, opción 2</td><td>Coeficiente 0,25; suelo 55</td><td>59 años y 6 meses</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p class="text-base leading-7 text-slate-600 mt-4">
+                Con la opción 1 los bomberos igualarían al resto del personal
+                de vuelo y seguirían por detrás de pilotos y minería. En el
+                mar el adelanto llega a 10 años, con un mínimo real de 55.
+                Cada colectivo tiene sus coeficientes en su propio real
+                decreto; el resumen está en
+                <a href="/edades-de-jubilacion-por-colectivo.html" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">edades de jubilación por colectivo</a>.
+            </p>
+
+        </section>
+
+
+        <!-- EVIDENCIA Y PROCEDIMIENTO -->
+        <section class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-8">
+
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">
+                Qué exige el procedimiento y qué evidencia hay
+            </h2>
+
+            <p class="text-lg leading-7 text-slate-600">
+                El Real Decreto 402/2025 pide que la actividad sea
+                excepcionalmente penosa, tóxica, peligrosa o insalubre, con
+                <strong>elevados índices de morbilidad o mortalidad</strong>
+                (incapacidades temporales, incapacidades permanentes y
+                fallecimientos), y que no se pueda corregir cambiando las
+                condiciones de trabajo. Exige además un mínimo de 15 años de
+                trabajo efectivo en la actividad. Los coeficientes
+                de minería, vuelo y mar se fijaron antes, entre 1973 y 2007.
+            </p>
+
+            <div class="am-aviso mt-5">
+                <div class="am-tag">Lo que dice la IARC</div>
+                <p class="text-lg leading-7 text-slate-700 mt-1">
+                    En 2022 la Agencia Internacional de Investigación sobre el
+                    Cáncer (OMS) clasificó la exposición laboral como bombero
+                    en el <strong>Grupo 1: cancerígena para los humanos</strong>.
+                    Hay evidencia suficiente en mesotelioma y cáncer de vejiga,
+                    y limitada en colon, próstata, testículo, melanoma y
+                    linfoma no Hodgkin.
+                </p>
+            </div>
+
+            <p class="text-lg leading-7 text-slate-600 mt-5">
+                La Seguridad Social elabora el informe de morbilidad y
+                mortalidad (art. 14), con informes del INSST y de la
+                Inspección de Trabajo y una Comisión de Evaluación. El
+                procedimiento lo inician juntas las organizaciones sindicales
+                más representativas y la administración de la que dependa el
+                colectivo (art. 10), y los coeficientes existentes se revisan
+                cada diez años (art. 9). Otra vía sería modificar el Real
+                Decreto 383/2008 con otro real decreto, como hizo el Real
+                Decreto 817/2025. Cuál encaja mejor lo deben concretar los
+                juristas.
+            </p>
+
+        </section>
+
+
+        <!-- ALCANCE Y AVISOS -->
+        <section class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-8">
+
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">
+                Alcance y avisos
+            </h2>
+
+            <ul class="space-y-3 text-base leading-7 text-slate-600 list-disc pl-5">
+                <li>Solo se comparan edades y años: no hay importes ni coste para la Seguridad Social. Una mejora del coeficiente podría llevar asociada una cotización adicional, que no se analiza aquí.</li>
+                <li>Los casos usan años completos de servicio y carreras sin lagunas. Son una referencia orientativa; el reconocimiento de la pensión corresponde a la Seguridad Social.</li>
+                <li>La comparación se centra en colectivos con coeficientes superiores. Los coeficientes de otros colectivos proceden de la página de edades por colectivo; conviene contrastar la categoría exacta en el real decreto de cada uno.</li>
+                <li>Se comparan reglas de edad de jubilación, no la peligrosidad real de cada oficio.</li>
+                <li>Las dos opciones son un análisis, no una norma vigente ni una iniciativa oficial.</li>
+            </ul>
+
+        </section>
+
+
+        <!-- NOTA EDAD ORDINARIA -->
+        <section id="nota-edad-ordinaria" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-8">
+
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">
+                Nota [1]: por qué hablamos de edad ordinaria 65 y 67
+            </h2>
+
+            <p class="text-lg leading-7 text-slate-600">
+                La edad ordinaria es la de jubilación sin ningún adelanto, y la
+                ley fija dos según los años cotizados (art. 205.1.a de la Ley
+                General de la Seguridad Social y disposición transitoria
+                séptima). <strong class="text-slate-900">Desde 2027:</strong>
+                65 años si acreditas 38 años y 6 meses de cotización, y 67 si
+                no llegas. <strong class="text-slate-900">En 2026</strong> escala aún era gradual: 65 años con 38 años y 3 meses o más, y
+                66 años y 10 meses con menos.
+            </p>
+
+            <p class="text-lg leading-7 text-slate-600 mt-4">
+                Para contar esos años se toman años y meses completos, sin la
+                parte proporcional de las pagas extraordinarias. El tiempo que
+                adelanta el coeficiente de bombero no cuenta para llegar a ellos,
+                porque solo se computa como cotizado para el porcentaje de la
+                pensión (art. 4 del Real Decreto 383/2008).
+            </p>
+
+            <p class="text-lg leading-7 text-slate-600 mt-4">
+                En esta página, «edad ordinaria 67» es la de quien no llega a
+                esos años de cotización y «edad ordinaria 65» la de quien sí
+                llega, con las cifras de 2027 en adelante.
+            </p>
+
+        </section>
+
+
+        <!-- OPINIÓN -->
+        <section class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-8">
+
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">
+                ¿Ves tu caso reflejado?
+            </h2>
+
+            <p class="text-lg leading-7 text-slate-600">
+                Si echas en falta algún caso o ves un dato que no cuadra,
+                cuéntanoslo desde la <a href="/contacto.html" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">página de contacto</a>.
+                Esta página se actualizará con las aportaciones.
+            </p>
+
+        </section>
+
+
+        <!-- FUENTES Y ACTUALIZACIÓN -->
+        <section class="border-t border-slate-200 pt-6 text-sm text-slate-500">
+
+            <p>
+                <strong class="text-slate-700">Versión 4 · 5 de noviembre de 2026.</strong>
+                Historial: versión 1, primera versión (coeficiente 0,25 y suelo de 57); versión 2, dos opciones (0,30 y 0,25 con suelo de 55), ejemplos de otros colectivos y evidencia de la IARC; versión 3, casos con edad ordinaria 67 y un ejemplo completo; versión 4, apartado sobre el suelo de 60 y 59 años, con edad ordinaria 65 y 67, y nota aclaratoria sobre esas dos edades.
+            </p>
+
+            <p class="mt-3"><strong class="text-slate-700">Fuentes:</strong></p>
+            <ul class="mt-1 space-y-1 list-disc pl-5">
+                <li><a href="https://www.boe.es/eli/es/rd/2008/03/14/383/con/20250917" target="_blank" rel="noopener noreferrer" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">Real Decreto 383/2008, texto consolidado (BOE)</a></li>
+                <li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2025-10488" target="_blank" rel="noopener noreferrer" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">Real Decreto 402/2025, procedimiento de coeficientes reductores (BOE)</a></li>
+                <li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724&amp;p=20260204&amp;tn=1" target="_blank" rel="noopener noreferrer" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">Ley General de la Seguridad Social (BOE)</a></li>
+                <li><a href="https://www.iarc.who.int/wp-content/uploads/2022/07/pr317_E.pdf" target="_blank" rel="noopener noreferrer" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">IARC: comunicado sobre la exposición laboral como bombero (1-7-2022)</a></li>
+                <li><a href="/edades-de-jubilacion-por-colectivo.html" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">Edades de jubilación por colectivo</a></li>
+            </ul>
+
+        </section>
+
+
+        <!-- VOLVER -->
+        <div class="mt-8 text-center">
+
+            <a href="/bomberos/"
+               class="text-lg font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">
+                Volver a la calculadora
+            </a>
+
+        </div>
+
+    </main>
+
+    <section class="no-print max-w-5xl mx-auto px-6 mt-6" style="margin-top:0">
+        <div class="bg-white rounded-2xl shadow-sm p-6 md:p-8">
+            <h2 class="text-xl font-bold text-slate-900 mb-2">¿Nos falta algo? Cuéntanoslo</h2>
+            <p class="text-base text-slate-600 mb-5">¿Tienes una duda sobre este análisis o una propuesta de mejora? Verás el comentario publicado tras su revisión.</p>
+            <div id="waline"><div class="cj-cargando" role="status"><span class="cj-rueda" aria-hidden="true"></span>Cargando comentarios…<span style="font-weight:400;font-size:16px;color:#b91c1c">En el móvil puede tardar unos segundos.</span></div></div>
+            <script type="module">
+                // Los comentarios se cargan solo cuando el lector se acerca a esta zona; antes se pedían siempre al abrir la página.
+                const cargarComentarios = async () => {
+                    const hoja = document.createElement('link');
+                    hoja.rel = 'stylesheet';
+                    hoja.href = '/vendor/waline-3.17.0/waline.css';
+                    document.head.appendChild(hoja);
+                    const { init } = await import('/vendor/waline-3.17.0/waline.js');
+                    // La lista de comentarios se pide siempre al servidor (sin copia guardada), para ver al momento los recién aprobados.
+                    const WALINE_SERVER = 'https://calculatujubilacion-comentarios.vercel.app';
+                    const fetchOriginal = window.fetch.bind(window);
+                    window.fetch = (entrada, opciones) => {
+                        try {
+                            const url = typeof entrada === 'string' ? entrada : entrada.url;
+                            const metodo = ((opciones && opciones.method) || (entrada && entrada.method) || 'GET').toUpperCase();
+                            if (url && url.indexOf(WALINE_SERVER) === 0 && metodo === 'GET') {
+                                return fetchOriginal(url + (url.indexOf('?') > -1 ? '&' : '?') + '_=' + Date.now(), Object.assign({}, opciones, { cache: 'no-store' }));
+                            }
+                        } catch (e) {}
+                        return fetchOriginal(entrada, opciones);
+                    };
+                    init({
+                        el: '#waline',
+                        serverURL: 'https://calculatujubilacion-comentarios.vercel.app',
+                        lang: 'es',
+                        meta: ['nick', 'mail', 'link'],
+                        requiredMeta: ['nick'],
+                        login: 'disable',
+                        avatar: 'hide',
+                        imageUploader: false,
+                        search: false,
+                        pageSize: 30,
+                        pageview: false,
+                        copyright: false,
+                        locale: {
+                            nick: 'Nombre o nick',
+                            nickError: 'Por favor, introduce tu nombre o apodo.',
+                            mail: 'Email',
+                            link: 'Profesión y/o ciudad',
+                        },
+                    });
+                    // El campo «Profesión y/o ciudad» es el campo de web de Waline, que convierte el nombre en un enlace.
+                    // Aquí el nombre no es nunca un enlace: ese texto se muestra como texto, junto al nombre.
+                    try {
+                        const contenedor = document.getElementById('waline');
+                        const quitarEnlaces = () => {
+                            contenedor.querySelectorAll('a.wl-nick').forEach((enlace) => {
+                                let texto = (enlace.getAttribute('href') || '').replace(/^(https?:)?\/\//i, '').replace(/\/$/, '');
+                                try { texto = decodeURIComponent(texto); } catch (e) {}
+                                const nombre = document.createElement('span');
+                                nombre.className = enlace.className;
+                                nombre.textContent = enlace.textContent;
+                                enlace.replaceWith(nombre);
+                                if (texto) {
+                                    const extra = document.createElement('span');
+                                    extra.className = 'wl-profesion';
+                                    extra.style.cssText = 'color:#6b7280;font-size:.85em;margin:0 .75em 0 .6em;display:inline-block;';
+                                    extra.textContent = '\u00a0\u00a0·\u00a0' + texto + '\u00a0\u00a0';
+                                    nombre.after(extra);
+                                }
+                            });
+                        };
+                        new MutationObserver(quitarEnlaces).observe(contenedor, { childList: true, subtree: true });
+                        quitarEnlaces();
+                    } catch (e) {}
+                };
+                const zonaComentarios = document.getElementById('waline');
+                if ('IntersectionObserver' in window) {
+                    const vigilante = new IntersectionObserver((entradas) => {
+                        if (entradas.some((e) => e.isIntersecting)) { vigilante.disconnect(); cargarComentarios().catch(() => {}); }
+                    }, { rootMargin: '2500px 0px' });
+                    vigilante.observe(zonaComentarios);
+                } else {
+                    cargarComentarios().catch(() => {});
+                }
+            </script>
+        </div>
+    </section>
+
+
+    <!-- PIE -->
+    <!-- NAVEGACIÓN DEL PROYECTO -->
+    <nav class="no-print max-w-5xl mx-auto px-4 mt-8 pt-5 border-t border-slate-200 text-center" aria-label="Información del proyecto">
+        <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-3 text-lg text-slate-600">
+            <a href="/bomberos/como-funciona.html" class="hover:text-slate-900 transition-colors">Cómo funciona</a>
+            <span class="text-slate-300">|</span>
+            <a href="/como-tramitar-tu-jubilacion.html" class="hover:text-slate-900 transition-colors">Trámites</a>
+            <span class="text-slate-300">|</span>
+            <a href="/edades-de-jubilacion-por-colectivo.html" class="hover:text-slate-900 transition-colors">Edades de jubilación</a>
+            <span class="text-slate-300">|</span>
+            <a href="/bomberos/preguntas-frecuentes.html" class="hover:text-slate-900 transition-colors">Preguntas frecuentes</a>
+            <span class="text-slate-300">|</span>
+            <a href="/privacidad.html" class="hover:text-slate-900 transition-colors">Privacidad</a>
+            <span class="text-slate-300">|</span>
+            <a href="/aviso-legal.html" class="hover:text-slate-900 transition-colors">Aviso legal</a>
+            <span class="text-slate-300">|</span>
+            <a href="/sobre-el-proyecto.html" class="hover:text-slate-900 transition-colors">Sobre el proyecto</a>
+            <span class="text-slate-300">|</span>
+        <a href="/contacto.html" class="hover:text-slate-900 transition-colors">Contacto</a>
+        <span class="text-slate-300">|</span>
+            <a href="https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/Vida+laboral+e+informes/Informes+sobre+tu+situacion+laboral/Informe+de+tu+vida+laboral"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="hover:text-slate-900 transition-colors">Consulta tu vida laboral</a>
+            <span class="text-slate-300">|</span>
+            <a href="https://buy.stripe.com/7sYdRa6twaA1aZiaDT8k800" target="_blank" rel="nofollow noopener noreferrer" class="hover:text-slate-900 transition-colors">☕ Apóyanos</a>
+        </div>
+    </nav>
+
+    <footer class="border-t border-slate-200 bg-white mt-10">
+
+        <div class="max-w-5xl mx-auto px-6 py-6 text-center text-lg text-slate-500">
+
+            <a href="/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#f5262e" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em;margin-right:.3em"><path d="M15 4l-8 8 8 8"/></svg>Todas las profesiones</a>
+            <p class="mt-3 text-base text-slate-500">© 2027 calculatujubilacion.es · <a href="/aviso-legal.html" class="hover:text-slate-900 underline underline-offset-2">Aviso legal</a></p>
+        </div>
+
+    </footer>
+
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('/sw.js').catch((err) => {
+                    console.error('No se pudo registrar el Service Worker:', err);
+                });
+            });
+        }
+    </script>
+</body>
+</html>

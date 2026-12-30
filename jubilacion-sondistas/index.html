@@ -1,0 +1,973 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+    <link rel="icon" href="/favicon.ico" sizes="32x32">
+    <link rel="icon" href="/favicon-16x16.png" sizes="16x16" type="image/png">
+    <link rel="icon" href="/favicon-32x32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#0f172a">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#0f172a">
+    <title>Jubilación de Sondistas - Calculadora Gratuita</title>
+    <meta name="description" content="¿Cuándo te jubilas como sondista? Pon tus años y te sale el día, con el coeficiente si es en mina. Gratis.">
+    <link rel="canonical" href="https://calculatujubilacion.es/jubilacion-sondistas/">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:url" content="https://calculatujubilacion.es/jubilacion-sondistas/">
+    <meta property="og:site_name" content="calculatujubilacion.es">
+    <meta property="og:title" content="Jubilación de Sondistas - Calculadora Gratuita">
+    <meta property="og:description" content="¿Cuándo te jubilas como sondista? Pon tus años y te sale el día, con el coeficiente si es en mina. Gratis.">
+    <meta property="og:image" content="https://calculatujubilacion.es/og-construccion-reformas.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Jubilación de los Sondistas: edad y pensión">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Jubilación de Sondistas - Calculadora Gratuita">
+    <meta name="twitter:description" content="¿Cuándo te jubilas como sondista? Pon tus años y te sale el día, con el coeficiente si es en mina. Gratis.">
+    <meta name="twitter:image" content="https://calculatujubilacion.es/og-construccion-reformas.png">
+    <link rel="stylesheet" href="/style.css?v=7ef143a3">
+    <link rel="stylesheet" href="/calc-arriba.css?v=cf9b2968">
+    <style> body { font-family: system-ui, -apple-system, sans-serif; background-color: #f8fafc; } </style>
+    <style>
+        details[open] summary .plus { transform: rotate(180deg); }
+        .plus { transition: transform 0.15s ease; }
+    </style>
+    <style>
+        :root {
+            --waline-theme-color: #2563eb !important;
+            --waline-active-color: #1d4ed8 !important;
+            --waline-border-color: #e5e7eb !important;
+            --waline-font-size: 18px !important;
+        }
+        .wl-power,
+        .wl-subscribe,
+        .wl-card-meta .wl-subscribe,
+        .wl-meta-head .wl-subscribe,
+        .wl-card-meta .wl-user-agent,
+        .wl-addr,
+        .wl-browser,
+        .wl-os,
+        .wl-editor-meta,
+        .wl-count,
+        .wl-rss,
+        a.wl-action[href*="markdown"],
+        .wl-action[title="Markdown Guide"],
+        .wl-user,
+        .wl-card-item > .wl-user,
+        img.wl-user-avatar,
+        .wl-action[title*="RSS"],
+        .wl-meta-item a[title*="RSS"],
+        a[href*="/api/comment/rss"] {
+            display: none !important;
+        }
+        /* Comentarios: letra igual que el resto de la página y aviso de carga visible */
+        .wl-panel, .wl-panel input, .wl-panel textarea, .wl-cards, .wl-sort, .wl-meta-head { font-family: inherit !important; }
+        .wl-header label, .wl-header input, .wl-editor, .wl-input, .wl-content, .wl-content p, .wl-nick { font-size: 18px !important; }
+        .wl-content { line-height: 1.6 !important; }
+        .wl-time, .wl-sort li, .wl-meta-head, .wl-text-number { font-size: 16px !important; }
+        .wl-loading svg { width: 56px !important; height: 56px !important; color: #f5262e !important; }
+        .wl-loading::after { content: "Cargando comentarios…"; display: block; margin-top: .5rem; font-size: 18px; font-weight: 600; color: #dc2626; }
+        .cj-cargando { display: flex; flex-direction: column; align-items: center; gap: .75rem; padding: 2rem 1rem; border: 2px dashed #f5262e; border-radius: 12px; background: #fef2f2; color: #b91c1c; font-size: 18px; font-weight: 600; text-align: center; }
+        .cj-cargando .cj-rueda { width: 48px; height: 48px; border: 6px solid #fecaca; border-top-color: #f5262e; border-radius: 50%; animation: cj-gira 0.9s linear infinite; }
+        @keyframes cj-gira { to { transform: rotate(360deg); } }
+        .wl-panel {
+            border-radius: 12px !important;
+            border: 1px solid #e5e7eb !important;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05) !important;
+        }
+        .wl-btn.primary {
+            border-radius: 8px !important;
+            font-weight: 600 !important;
+            padding: 0.5rem 1.5rem !important;
+        }
+    </style>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "image": "https://calculatujubilacion.es/og-construccion-reformas.png",
+  "headline": "Jubilación de los Sondistas",
+  "description": "¿Cuándo te jubilas como sondista? Pon tus años y te sale el día, con el coeficiente si es en mina. Gratis.",
+  "inLanguage": "es-ES",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://calculatujubilacion.es/jubilacion-sondistas/"
+  },
+  "datePublished": "2026-12-05T00:00:00+01:00",
+  "dateModified": "2026-12-23T00:00:00+01:00",
+  "author": {
+    "@type": "Organization",
+    "name": "calculatujubilacion.es",
+    "url": "https://calculatujubilacion.es/sobre-el-proyecto.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "calculatujubilacion.es",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://calculatujubilacion.es/logo-calculatujubilacion.png"
+    }
+  }
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Inicio",
+      "item": "https://calculatujubilacion.es/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Construcción y Reformas",
+      "item": "https://calculatujubilacion.es/categoria-construccion-reformas.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Sondistas",
+      "item": "https://calculatujubilacion.es/jubilacion-sondistas/"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿En qué régimen cotiza un sondista según trabaje para geotecnia o para minería?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "En el Régimen General en los dos casos, si trabajas por cuenta ajena (art. 136.1); como autónomo, en el de autónomos (art. 305.1). La diferencia es que el trabajo para la minería (no del carbón) entra en el Estatuto del Minero y puede tener coeficiente reductor (Real Decreto 2366/1984); la minería del carbón tiene su propio régimen especial."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo influyen las dietas por desplazamiento y pernocta en mi futura pensión?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dentro de los límites del IRPF, no cotizan y no suman para la pensión (art. 147.2.a y b). Si una parte grande de lo que cobras va como dieta, tu base de cotización queda por debajo de lo que ganas. Lo que se paga por rendimiento o avance sí cotiza (art. 147.1)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué pasa con mi cotización entre una campaña y la siguiente?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Si cobras el paro contributivo, el Servicio Público de Empleo cotiza por ti (art. 273.1); con el subsidio para mayores de 52 años, cotiza para la jubilación, aunque no vale para los 15 años mínimos (art. 280.9). Sin contrato ni prestación, esos meses no suman años y son lagunas para la base reguladora (art. 209.1.b)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cuenta el tiempo cobrando el paro tras acabar una obra para llegar a los años de jubilación?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, el paro contributivo cotiza: el Servicio Público de Empleo ingresa las cotizaciones mientras lo cobras (art. 273.1), y esos meses cuentan como cotizados. El subsidio para mayores de 52 años cotiza para la jubilación, pero esas cotizaciones no sirven para llegar a los 15 años mínimos (art. 280.9)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo se rellenan las lagunas si paso temporadas sin contrato en empresas de perforación?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Para la base reguladora, con la base mínima los 60 primeros meses, los 24 siguientes con el 80 % de ella y con la mitad de esa base los demás (art. 209.1.b y disposición transitoria 41.ª). Esos meses no suman años cotizados."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cuenta igual el tiempo en sondeos de agua que en perforaciones de obra pública?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, para tus años cotizados cuenta el tiempo de alta, no el tipo de sondeo (art. 136.1). Solo el trabajo para la minería puede sumar además un coeficiente reductor (Real Decreto 2366/1984)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Afecta haber trabajado a través de empresas de trabajo temporal al cómputo de años?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Con una ETT estás de alta en el Régimen General como con cualquier empresa (art. 136.1), y cada día de alta cuenta. Revisa en tu vida laboral que constan todos los contratos de campaña."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Tienen los sondistas coeficiente reductor si trabajan en prospección minera?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, en la minería no del carbón. La escala del Real Decreto 2366/1984 da 0,30 al sondista de interior y 0,50 al oficial sondista inyectador de los frentes de arranque. Si perforas desde la superficie, como en casi toda la prospección, eres personal de exterior: 0,10 o 0,05 según los riesgos (art. 2.2 y anexo). El Estatuto del Minero incluye las labores de investigación y a los contratistas (Real Decreto 3255/1983, art. 1)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo jubilarme antes si manejo maquinaria de sondeos pesada en obras de construcción?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "En obra no hay coeficiente: tienes la anticipada voluntaria con 35 años cotizados, hasta 2 años antes y con recorte (art. 208), o la involuntaria tras un despido de la lista legal (art. 207). Si el cuerpo ya no te deja hacer el oficio, la vía es la incapacidad permanente (art. 194)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo pedir la anticipada involuntaria tras el fin de un contrato adscrito a una campaña de sondeos?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Es dudoso. Si tu contrato es indefinido adscrito a obra, su extinción por motivos inherentes a la persona trabajadora (Ley 32/2006, disposición adicional tercera) no está en la lista del art. 207.1.d. Sí abren la involuntaria el despido colectivo, el objetivo o el concurso de la empresa. Pregunta al INSS antes de dar el paso."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué penalización tiene la pensión si adelanto el retiro por desgaste físico?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Entre el 2,81 % y el 21 %, según los meses o fracción que te falten y los años que tengas cotizados, y se mantiene toda la vida (art. 208.2; los porcentajes). El coeficiente de la minería, en cambio, adelanta la edad sin recorte."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué cotización mínima se exige para la jubilación anticipada en cimentaciones especiales?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "35 años para la voluntaria, que adelanta como mucho 2 años (art. 208.1), y 33 años para la involuntaria, que adelanta hasta 4 (art. 207.1). En las dos, la mili cuenta hasta un año. El sector no cambia esos requisitos."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puede un operador de sonda pedir la jubilación parcial con contrato de relevo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, si la empresa la acepta y estás a tiempo completo: hasta 3 años antes, con 33 años cotizados, 6 de antigüedad en la empresa y una reducción de jornada del 25 % al 75 % (del 20 % al 33 % el primer año si adelantas más de 2), con un relevista contratado a la vez (art. 215.2). Desde tu edad ordinaria, sin relevista (art. 215.1)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué pensión me queda si me conceden la total por hernias discales?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La total paga el 55 % de tu base reguladora, o el 75 % desde los 55 años si te va a costar encontrar otro trabajo (art. 196 y su desarrollo reglamentario). Las hernias no están en el cuadro: salvo accidente o prueba de que su única causa es el trabajo, son enfermedad común (art. 156.2.e) y piden años cotizados (art. 195)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Se reconoce la pérdida de oído por el motor de la sonda como causa de incapacidad?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Puede llevar a una incapacidad si te impide las tareas fundamentales del oficio (art. 194). La sordera por ruido de 80 decibelios A o más está en el cuadro de enfermedades profesionales, que cita los perforadores en minas y túneles (Real Decreto 1299/2006, grupo 2, agente A); si te la tramitan como común, pide la determinación de contingencia (Real Decreto 1430/2009, art. 6)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Es enfermedad profesional el síndrome de vibraciones en las manos por el varillaje?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Puede serlo: el cuadro recoge los daños vasculares y osteoarticulares por vibraciones transmitidas a la mano y al brazo, y nombra las perforadoras y los taladros a percusión (Real Decreto 1299/2006, grupo 2, agente B). Si se reconoce, la incapacidad que derive no pide años cotizados (art. 195.1)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo pasar de una baja larga a la jubilación ordinaria sin volver al tajo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. Puedes pedir la jubilación estando de baja, y la baja se acaba cuando te la reconocen (art. 174.1). Con tu edad y los requisitos para jubilarte, ya no te reconocen una incapacidad por enfermedad común (art. 195.1)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo influyen las bajas largas por la columna en la base de mi pensión?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Durante la baja sigues cotizando, sea cual sea su causa (art. 144.4), así que esos meses no son laguna, salvo la prórroga que puede seguir a los 545 días mientras se decide la incapacidad, en la que no se cotiza (art. 174)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Es compatible la total de sondista con trabajar en un laboratorio geotécnico?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, si las funciones no coinciden con las de sondista (art. 198.1). Un puesto de laboratorio sin manejar la sonda ni cargar varillaje suele encajar; si cobras la total al 75 %, ese aumento puede ser incompatible con trabajar (art. 198.1)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo cobrar la jubilación y perforar pozos de agua por mi cuenta?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sin perder pensión, si lo que ganas en el año no pasa del salario mínimo interprofesional; entonces no cotizas ni generas derechos nuevos (solo por cuenta propia, art. 213.4). Por encima, tendrías que darte de alta y la pensión se suspende, salvo la jubilación activa (art. 214)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué requisitos tiene la jubilación activa si mantengo una empresa de sondeos con maquinaria y personal?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Haber llegado a tu edad ordinaria con el mínimo cotizado y haber retrasado la jubilación al menos un año (art. 214.1). Por cuenta propia, cobras el 75 % de la pensión, si la retrasaste entre uno y tres años, cuando tienes al menos un trabajador indefinido con 18 meses de antigüedad o contratas a uno nuevo que no haya trabajado para ti en los dos años anteriores (art. 214.3); si no, según los años que la retrasaste (art. 214.2)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Es compatible la total de sondista con trabajar de vigilante o conserje?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí: la pensión de la total es compatible con un sueldo en otra actividad cuyas funciones no coincidan con las de sondista (art. 198.1)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo compatibilizar la pensión con dar cursos de prevención o manejo de sondas?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Por tu cuenta, sí, sin pasar del salario mínimo interprofesional en el año (art. 213.4). Con un contrato a tiempo parcial, mediante la jubilación flexible, que rebaja la pensión según tu jornada (cómo funciona). Con la flexible, la jornada va del 33 % al 80 % y, si esperas al menos seis meses desde que te jubilas para volver con contrato, cobras más: te añaden un 25 % de la pensión con jornadas del 55 % al 80 %, o un 15 % si son más cortas."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué pasa con la pensión si una empresa de geotecnia me contrata a tiempo parcial como asesor?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Puedes seguir cobrando parte de ella con la jubilación flexible: la pensión se reduce en proporción a tu jornada (art. 213.1; cómo funciona). Si la empresa es del sector público, la pensión se suspende (art. 213.2)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo acogerme a la jubilación flexible reduciendo jornada en una campaña de perforación?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, ya jubilado, con un contrato a tiempo parcial con una empresa privada: cobras la pensión reducida en proporción a tu jornada (art. 213.1). Si lo que quieres es reducir la jornada antes de jubilarte, eso es la jubilación parcial (art. 215)."
+      }
+    }
+  ]
+}
+    </script>
+    <link rel="stylesheet" href="/calc-sino.css?v=8c7ce618">
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <header class="bg-slate-900 text-white relative border-b-4 border-orange-600">
+<button id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="menuPanel" class="absolute top-2 right-2 z-30 w-11 h-11 flex items-center justify-center rounded-lg hover:bg-slate-800 transition-colors">
+    <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+</button>
+
+<div id="menuOverlay" class="hidden fixed inset-0 bg-black/40 z-40"></div>
+<div id="menuPanel" class="hidden fixed top-0 left-0 w-full sm:w-96 h-screen bg-white text-slate-800 shadow-2xl z-50 overflow-y-auto">
+    <div class="bg-slate-900 py-4 px-4 relative flex justify-center">
+        <button id="menuCloseBtn" aria-label="Cerrar menú" class="absolute top-3 right-3 w-8 h-8 flex items-center justify-center rounded-lg hover:bg-slate-800 text-slate-300">
+            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+        <a href="/" aria-label="Ir a la página de inicio de calculatujubilacion.es">
+            <img loading="lazy" src="/logo-menu.webp" alt="calculatujubilacion.es" width="260" height="195" style="width:260px;height:auto;">
+        </a>
+    </div>
+    <div class="p-6 pt-5">
+        <div class="relative mb-6">
+            <input type="text" id="menuSearch" placeholder="Busca tu profesión (calculadora)…" autocomplete="off" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-base focus:ring-2 focus:ring-blue-500 outline-none">
+            <ul id="menuSearchResults" class="hidden absolute z-10 w-full mt-1 bg-white border border-slate-200 rounded-xl shadow-lg max-h-48 overflow-y-auto text-base"></ul>
+        </div>
+        <div id="menuResultLink" class="hidden mt-[-12px] mb-4"></div>
+
+        <nav class="space-y-1">
+            <a href="/" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-bold text-slate-900 border-b border-slate-100 mb-2 pb-4"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#f5262e" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em;margin-right:.3em"><path d="M15 4l-8 8 8 8"/></svg>Inicio (todas las profesiones)</a>
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Calcular</div>
+            <a href="/jubilacion-ordinaria/" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Calculadora general <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/profesiones-a-z.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Profesiones de la A a la Z <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/Vida+laboral+e+informes/Informes+sobre+tu+situacion+laboral/Informe+de+tu+vida+laboral" target="_blank" rel="noopener noreferrer" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Mira tus días cotizados (vida laboral) <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Entender tu jubilación</div>
+            <a href="/como-funciona.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Cómo funciona <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/preguntas-frecuentes.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Preguntas frecuentes <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/edades-de-jubilacion-por-colectivo.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Edades de jubilación por colectivo <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/normativa.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Normativa <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Lo de tu profesión</div>
+            <a href="/como-funciona-por-profesion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Cómo funciona, por profesión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/preguntas-frecuentes-por-profesion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Preguntas frecuentes, por profesión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/normativa-por-profesion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Normativa, por profesión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Después de calcular</div>
+            <a href="/como-tramitar-tu-jubilacion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Trámites para pedir la pensión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/computo-reciproco-militares-voluntarios.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Certificado de la mili, voluntarios y militares <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/mi-cuenta-atras/" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800"><span>Mi cuenta atrás<span id="menuCuentaAtrasInfo" class="block text-base font-normal text-slate-600"></span></span> <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">La web</div>
+            <a href="/sobre-el-proyecto.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Sobre el proyecto</a>
+            <a href="/contacto.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Contacto</a>
+            <a href="/privacidad.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Privacidad</a>
+            <a href="/aviso-legal.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Aviso legal</a>
+            <a href="https://buy.stripe.com/7sYdRa6twaA1aZiaDT8k800" target="_blank" rel="nofollow noopener noreferrer" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">☕ Apóyanos</a>
+        </nav>
+    </div>
+</div>
+
+<script src="/hub-profesiones.js?v=3b27c714" defer></script>
+<script src="/asistente-ia.js?v=473fc42f" defer></script>
+<script src="/cuenta-atras-menu.js?v=5" defer></script>
+<script>
+    (function () {
+        const menuBtn = document.getElementById('menuBtn');
+        const menuPanel = document.getElementById('menuPanel');
+        const menuOverlay = document.getElementById('menuOverlay');
+        const menuCloseBtn = document.getElementById('menuCloseBtn');
+        const menuSearchInput = document.getElementById('menuSearch');
+        const menuSearchResults = document.getElementById('menuSearchResults');
+        const menuResultLink = document.getElementById('menuResultLink');
+        const MENU_COLOR_HEX = {"green": "#16a34a", "orange": "#ea580c", "sky": "#0284c7", "red": "#dc2626", "pink": "#db2777", "violet": "#7c3aed", "slate": "#475569", "blue": "#2563eb", "cyan": "#0891b2", "zinc": "#52525b", "amber": "#d97706", "yellow": "#ca8a04", "lime": "#65a30d", "rose": "#e11d48", "indigo": "#4f46e5", "fuchsia": "#c026d3", "stone": "#57534e", "teal": "#0d9488", "purple": "#9333ea", "emerald": "#059669"};
+        const MENU_COTIZ_HEX = {"Autónomo": "#0284c7", "Empleado": "#ea580c", "Mixto": "#7c3aed"};
+            const MENU_BADGE_HEX = {"emerald": "#059669", "amber": "#f59e0b", "indigo": "#4338ca"};
+
+        function abrirMenu() {
+            menuPanel.classList.remove('hidden');
+            menuOverlay.classList.remove('hidden');
+            menuBtn.setAttribute('aria-expanded', 'true');
+        }
+        function cerrarMenu() {
+            menuPanel.classList.add('hidden');
+            menuOverlay.classList.add('hidden');
+            menuBtn.setAttribute('aria-expanded', 'false');
+        }
+        menuBtn.addEventListener('click', abrirMenu);
+        menuCloseBtn.addEventListener('click', cerrarMenu);
+        menuOverlay.addEventListener('click', cerrarMenu);
+
+        function normalizarTexto(s) {
+            return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+        }
+
+        function coincideBusquedaPalabras(texto, q) {
+            const palabrasTexto = normalizarTexto(texto).split(/\s+/).filter(Boolean);
+            const palabrasQuery = q.split(/\s+/).filter(Boolean);
+            return palabrasQuery.every(pq => palabrasTexto.some(pt => pt.startsWith(pq) || (pt.length >= 4 && pq.startsWith(pt) && pq.length - pt.length <= 3)));
+        }
+
+        if (menuSearchInput) {
+            menuSearchInput.addEventListener('input', () => {
+                const q = normalizarTexto(menuSearchInput.value.trim());
+                menuResultLink.classList.add('hidden');
+                if (q.length < 2) {
+                    menuSearchResults.classList.add('hidden');
+                    menuSearchResults.innerHTML = '';
+                    return;
+                }
+                const coincidencias = HUB_PROFESIONES.filter(p => coincideBusquedaPalabras(p.nombre + ' ' + (p.alias || ''), q)).slice(0, 8);
+                if (coincidencias.length === 0) {
+                    menuSearchResults.innerHTML = '<li class="px-4 py-3 text-slate-500">Sin resultados</li>';
+                    menuSearchResults.classList.remove('hidden');
+                    return;
+                }
+                menuSearchResults.innerHTML = coincidencias.map(p =>
+                    `<li class="px-4 py-3 hover:bg-slate-50 cursor-pointer border-b border-slate-100 last:border-0" data-slug="${p.slug}" data-propia="${p.propia}" data-nombre="${p.nombre}">${p.nombre}</li>`
+                ).join('');
+                menuSearchResults.classList.remove('hidden');
+            });
+
+            menuSearchResults.addEventListener('click', (e) => {
+                const li = e.target.closest('li[data-slug]');
+                if (!li) return;
+                const slug = li.dataset.slug;
+                const propia = li.dataset.propia === 'true';
+                const nombre = li.dataset.nombre;
+                const base = slug.startsWith('jubilacion-') ? slug : (propia ? slug : `jubilacion-${slug}`);
+
+                const p = HUB_PROFESIONES.find(x => x.slug === slug);
+                const hex = MENU_COLOR_HEX[(p && p.color) || 'slate'] || '#475569';
+                const badge = (p && p.cotizacion)
+                    ? `<span class="absolute top-3 right-3 text-[9px] font-bold uppercase tracking-wide text-white px-1.5 py-0.5 rounded-full" style="background-color:${MENU_COTIZ_HEX[p.cotizacion]}">${p.cotizacion}</span>`
+                    : (p && p.badge)
+                        ? `<span class="absolute top-3 right-3 text-[9px] font-bold uppercase tracking-wide text-white px-1.5 py-0.5 rounded-full" style="background-color:${MENU_BADGE_HEX[p.badgeColor] || '#475569'}">${p.badge}</span>`
+                        : '';
+                menuResultLink.innerHTML = `
+                    <a href="/${base}/" class="profession-card is-live block bg-white rounded-xl p-3 relative overflow-hidden hover:bg-slate-50" style="border:2px solid ${hex}">
+                        ${badge}
+                        <strong class="text-slate-900 text-sm block ${badge ? 'pr-16' : ''}">${nombre}</strong>
+                    </a>`;
+                menuResultLink.classList.remove('hidden');
+
+                menuSearchInput.value = nombre;
+                menuSearchResults.classList.add('hidden');
+            });
+
+            document.addEventListener('click', (e) => {
+                if (!e.target.closest('#menuSearch') && !e.target.closest('#menuSearchResults')) {
+                    menuSearchResults.classList.add('hidden');
+                }
+            });
+        }
+    })();
+</script>
+
+        <div class="max-w-5xl mx-auto px-6 py-7">
+            <a href="/" class="inline-block text-base md:text-lg font-semibold uppercase tracking-widest mb-3 no-underline"><span class="text-white">calculatujubilacion</span><span class="text-slate-400">.es</span></a>
+            <nav aria-label="Miga de pan" class="mb-3">
+                <ol class="flex items-center flex-wrap gap-1.5 text-base md:text-lg text-slate-300">
+                    <li><a href="/" class="hover:text-white transition-colors">Inicio</a></li>
+                    <li aria-hidden="true">›</li>
+                    <li><a href="/categoria-construccion-reformas.html" class="hover:text-white transition-colors">Construcción y Reformas</a></li>
+                    <li aria-hidden="true">›</li>
+                    <li class="text-slate-300" aria-current="page">Sondistas</li>
+                </ol>
+            </nav>
+            <style>.logo-caja{width:130px!important}@media (min-width:380px) and (max-width:767px){.logo-caja{width:170px!important}}@media (min-width:768px){.logo-ancho{padding-right:240px!important}.logo-caja{width:220px!important;height:116px!important;top:auto!important;bottom:-8px!important;transform:none!important}}@media (min-width:768px){.logo-caja{right:14px!important}}</style>
+            <div class="md:relative md:pr-40 logo-ancho">
+                <div class="flex items-center justify-between gap-1 md:block">
+                    <h1 class="text-2xl md:text-4xl font-bold">Jubilación de los Sondistas</h1>
+                    <div class="logo-caja shrink-0 md:absolute md:top-1/2 md:-translate-y-1/2 md:right-0 flex items-center justify-center w-[95px] h-[95px] md:w-[140px] md:h-[140px] drop-shadow-md" aria-hidden="true"><img src="/jubilacion-sondistas/logo.svg" alt="" width="200" height="105" decoding="async" class="w-full h-full" style="object-fit:contain"></div>
+                </div>
+                <p class="mt-3 text-slate-300 max-w-3xl">Mina u obra, dietas fuera de casa y campañas que acaban: qué cuenta para tu pensión y cuándo hay coeficiente.</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-6 py-10" style="padding-bottom:0">
+        <section class="calc-sino border-orange-600" id="calcula">
+            <div class="calc-arriba__texto">
+                <img src="/calendario-jubilacion.webp" width="180" height="206" alt="">
+                <div>
+                    <h2>Calcula tu jubilación</h2>
+                    <p class="pregunta">¿Has trabajado de sondista en minas?</p>
+                </div>
+            </div>
+            <div class="opciones">
+                <div class="grupo">
+                    <button type="button" class="opcion" aria-expanded="false" aria-controls="puestos-mina"><span><span class="resp">Sí</span><span class="dest"><strong>Calculadora de minería</strong> (con coeficiente)</span></span><span class="ir" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4l8 8-8 8"/></svg></span></button>
+                    <div class="puestos" id="puestos-mina" hidden>
+                        <p><strong>¿Cuál era tu puesto?</strong> Pulsa el tuyo y la calculadora se abre con tu coeficiente ya elegido.</p>
+                        <a class="puesto" href="/mineria/?coef=0.30"><span class="coef">0,30</span><span class="puesto-txt"><strong>Sondista de interior</strong><span>Dentro de la mina</span></span><span class="ir" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4l8 8-8 8"/></svg></span></a>
+                        <a class="puesto" href="/mineria/?coef=0.50"><span class="coef">0,50</span><span class="puesto-txt"><strong>Oficial sondista inyectador</strong><span>En frentes de arranque</span></span><span class="ir" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4l8 8-8 8"/></svg></span></a>
+                        <a class="puesto" href="/mineria/?coef=0.10"><span class="coef">0,10</span><span class="puesto-txt"><strong>Exterior con polvo</strong><span>Desde la superficie, con riesgo de polvo</span></span><span class="ir" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4l8 8-8 8"/></svg></span></a>
+                        <a class="puesto" href="/mineria/?coef=0.05"><span class="coef">0,05</span><span class="puesto-txt"><strong>Exterior sin polvo</strong><span>Desde la superficie, sin ese riesgo</span></span><span class="ir" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4l8 8-8 8"/></svg></span></a>
+                        <p class="pie">Si has tenido varios puestos, en la calculadora añades un periodo por cada uno. Los años de obra o geotecnia no se añaden: ya van en tu cotización total.</p>
+                    </div>
+                </div>
+                <a class="opcion" href="/jubilacion-ordinaria/"><span><span class="resp">No</span><span class="dest"><strong>Calculadora general</strong> (obra, geotecnia o pozos)</span></span><span class="ir" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4l8 8-8 8"/></svg></span></a>
+            </div>
+            <p class="nota">La minería del carbón tiene su propio régimen y no entra en esta calculadora.</p>
+            <script>
+                (function(){var b=document.querySelector('#calcula button.opcion'),d=document.getElementById('puestos-mina'),g=b.parentNode;b.addEventListener('click',function(){var a=b.getAttribute('aria-expanded')!=='true';b.setAttribute('aria-expanded',a?'true':'false');d.hidden=!a;g.classList.toggle('abierto',a);});})();
+            </script>
+        </section>
+
+        <section id="oficio" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Sondistas: con coeficiente en la mina, sin él en la obra y los pozos</h2>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Los <strong>sondistas</strong> (operadores de sonda de perforación) manejan las máquinas que perforan el terreno para estudiarlo: sondeos geotécnicos para edificios y obras públicas, pozos de agua, prospección minera y controles ambientales. Montan y desmontan el <strong>varillaje</strong> (las barras de acero que transmiten el giro a la herramienta), cambian la <strong>corona</strong> (la pieza de corte del extremo, de diamante o carburo), preparan los <strong>lodos</strong> de perforación (agua con bentonita o polímeros que enfría y sostiene el taladro) y colocan los <strong>testigos</strong> (las muestras cilíndricas de suelo o roca) en sus cajas. Es un oficio de campañas, con semanas o meses fuera de casa.</p>
+            <div class="mt-5 mb-4 border-l-4 border-orange-400 bg-orange-50 p-4 text-lg text-slate-600 leading-7"><strong>En la mina sí hay coeficiente; en la obra, no.</strong> La escala del Real Decreto 2366/1984 rebaja la edad de jubilación al <strong>sondista de interior</strong> (0,30 por año trabajado) y al <strong>oficial sondista inyectador</strong> que trabaja en los frentes de arranque (0,50); quien perfora desde la superficie es personal de exterior, con 0,10 o 0,05. Para la geotecnia, la obra pública y los pozos de agua no consta ningún coeficiente: te jubilas con las reglas generales.</div>
+        </section>
+
+        <nav class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6" aria-label="Guía rápida"><div data-nosnippet>
+            <h2 class="text-xl font-bold text-slate-900 mb-1">Guía rápida</h2>
+            <p class="text-lg text-slate-600 mb-4">Pulsa un apartado para ir directo.</p>
+            <ul class="grid sm:grid-cols-2 gap-3">
+                <li><a href="#mineria" class="flex items-center gap-3 h-full rounded-xl border-2 border-orange-200 bg-orange-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-orange-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-orange-600 text-white flex items-center justify-center font-bold text-base">1</span><span class="flex-1">Sondeos en la mina: quién tiene coeficiente</span><svg class="w-6 h-6 flex-shrink-0 text-orange-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#cotizacion" class="flex items-center gap-3 h-full rounded-xl border-2 border-orange-200 bg-orange-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-orange-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-orange-600 text-white flex items-center justify-center font-bold text-base">2</span><span class="flex-1">Dietas, pernoctas y campañas: qué cuenta para tu pensión</span><svg class="w-6 h-6 flex-shrink-0 text-orange-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#anticipar" class="flex items-center gap-3 h-full rounded-xl border-2 border-orange-200 bg-orange-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-orange-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-orange-600 text-white flex items-center justify-center font-bold text-base">3</span><span class="flex-1">Fin de campaña, despidos y jubilación anticipada</span><svg class="w-6 h-6 flex-shrink-0 text-orange-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#salud" class="flex items-center gap-3 h-full rounded-xl border-2 border-orange-200 bg-orange-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-orange-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-orange-600 text-white flex items-center justify-center font-bold text-base">4</span><span class="flex-1">Vibraciones, ruido y columna: cuándo hay incapacidad</span><svg class="w-6 h-6 flex-shrink-0 text-orange-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#jubilado" class="flex items-center gap-3 h-full rounded-xl border-2 border-orange-200 bg-orange-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-orange-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-orange-600 text-white flex items-center justify-center font-bold text-base">5</span><span class="flex-1">Pozos por tu cuenta, cursos y asesorías ya jubilado</span><svg class="w-6 h-6 flex-shrink-0 text-orange-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#preguntas-frecuentes" class="flex items-center gap-3 h-full rounded-xl border-2 border-orange-200 bg-orange-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-orange-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-orange-600 text-white flex items-center justify-center font-bold text-base">6</span><span class="flex-1">Preguntas frecuentes (25)</span><svg class="w-6 h-6 flex-shrink-0 text-orange-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#normativa-de-referencia" class="flex items-center gap-3 h-full rounded-xl border-2 border-orange-200 bg-orange-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-orange-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-orange-600 text-white flex items-center justify-center font-bold text-base">7</span><span class="flex-1">Normativa de referencia</span><svg class="w-6 h-6 flex-shrink-0 text-orange-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+            </ul>
+        </div></nav>
+
+        <section id="mineria" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Sondeos en la mina: quién tiene coeficiente</h2>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="inline-block bg-orange-50 text-orange-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Estatuto del Minero</span>
+                <span class="inline-block bg-orange-50 text-orange-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Interior</span>
+                <span class="inline-block bg-orange-50 text-orange-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Exterior</span>
+            </div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">El Estatuto del Minero se aplica a las empresas que explotan yacimientos minerales y también a las <strong>labores mineras de investigación</strong>, tanto si las hace la propia empresa como si las hacen <strong>contratistas, subcontratistas o compañías auxiliares</strong> (Real Decreto 3255/1983, art. 1). Por eso el sondista de una empresa de sondeos que perfora para una mina entra en él por ese trabajo, y no por los sondeos de obra que haga la misma empresa. La rebaja de edad se calcula multiplicando el coeficiente por el tiempo efectivamente trabajado en cada categoría (Real Decreto 2366/1984, art. 2.1).</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">En <strong>interior</strong>, el sondista tiene 0,30, y el oficial sondista inyectador, 0,50 si trabaja en los frentes de arranque (la zona de la mina donde se arranca el mineral) en condiciones de penosidad o peligrosidad parecidas a las de picadores y barrenistas. En <strong>exterior</strong>, que es donde se hace casi toda la prospección desde superficie, la escala da 0,10 a quien participa directamente en labores mineras con riesgo de polvo y 0,05 al resto de quienes participan directamente en ellas; la asignación de coeficientes a puestos concretos de exterior con riesgos específicos se hace por resolución de la Seguridad Social (art. 2.2 y anexo). Si perforas en una mina a cielo abierto, pide a tu empresa por escrito qué coeficiente tiene tu puesto.</p>
+            <div class="mt-5 mb-4 border-l-4 border-orange-400 bg-orange-50 p-4 text-lg text-slate-600 leading-7"><strong>La minería del carbón va aparte.</strong> Ese real decreto no alcanza a quien está en el Régimen Especial de la Minería del Carbón, que tiene sus propias reglas y no calcula la <a href="/mineria/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">calculadora de minería</a>. En cualquier caso, ningún coeficiente te deja jubilarte antes de los 52 años (Ley General de la Seguridad Social, art. 206.6).</div>
+        </section>
+
+        <section id="cotizacion" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Dietas, pernoctas y campañas: qué cuenta para tu pensión</h2>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="inline-block bg-orange-50 text-orange-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Dietas</span>
+                <span class="inline-block bg-orange-50 text-orange-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Avance por metro</span>
+                <span class="inline-block bg-orange-50 text-orange-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Lagunas</span>
+            </div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Lo que cobras por <strong>avance de perforación</strong> o por rendimiento es salario y cotiza (art. 147.1). Las <strong>dietas de manutención y pernocta</strong> y los gastos de viaje por trabajar lejos de tu centro habitual no cotizan dentro de los límites del IRPF (art. 147.2.a y b): no suman para la pensión ni para una incapacidad. Como pasas semanas fuera, una buena parte de lo que cobras puede ir por esa vía, y tu base de cotización queda por debajo de lo que ganas; el «plus de distancia», en cambio, cotiza entero (art. 147.2).</p>
+            <div class="mt-5 mb-4 border-l-4 border-orange-400 bg-orange-50 p-4 text-lg text-slate-600 leading-7"><strong>El paro también suma años.</strong> Mientras cobras la prestación contributiva tras una campaña, el Servicio Público de Empleo cotiza por ti (art. 273.1), y esos meses cuentan para tus años cotizados. Con el subsidio para mayores de 52 años, cotiza para la jubilación, aunque esas cotizaciones no sirven para llegar a los 15 años mínimos (art. 280.9).</div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Los meses sin contrato ni prestación son <strong>lagunas</strong>: no suman años y, para la base reguladora, se rellenan con la base mínima los 60 primeros, los 24 siguientes con el 80 % de ella y con la mitad de esa base los demás (art. 209.1.b y disposición transitoria 41.ª; <a href="/normativa.html#lagunas" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">cómo se rellenan</a>). Como fijo-discontinuo, cada día de alta cuenta 1,5, sin pasar de los días naturales del año (arts. 247.2 y 248.3). El tiempo con una empresa de trabajo temporal cuenta igual que con cualquier otra (art. 136.1), y para tus años cotizados vale lo mismo un sondeo de agua que uno de obra pública; solo en la mina se añade el coeficiente.</p>
+        </section>
+
+        <section id="anticipar" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Fin de campaña, despidos y jubilación anticipada</h2>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="inline-block bg-orange-50 text-orange-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Edad</span>
+                <span class="inline-block bg-orange-50 text-orange-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Involuntaria</span>
+                <span class="inline-block bg-orange-50 text-orange-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Voluntaria</span>
+            </div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Sin coeficiente, desde 2027 te jubilas sin recorte a los <strong>65 años</strong> con 38 años y 6 meses cotizados. Si a esa edad te faltan, puedes jubilarte el día que los completes o, como tarde, a los <strong>67</strong> (art. 205.1.a y disposición transitoria 7.ª). Con <strong>35 años cotizados</strong> puedes adelantar la jubilación hasta 2 años por tu voluntad, con un recorte por cada mes que adelantes, menor cuantos más años tengas cotizados; la mili cuenta hasta un año para llegar a los 35 y la pensión ya recortada tiene que superar la mínima que te correspondería a los 65 años (art. 208; <a href="/normativa.html#anticipada" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">los porcentajes</a>).</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">La <strong>anticipada involuntaria</strong> (hasta 4 años antes, con 33 años cotizados y 6 meses inscrito como demandante de empleo, y un recorte por cada mes) la abre un despido colectivo, un despido objetivo, el concurso de la empresa o su extinción, entre otras causas de una lista cerrada; en el despido colectivo y en el objetivo tienes que acreditar que cobraste la indemnización o que la reclamaste (art. 207.1.d). Si tu empresa es de la construcción y tienes un <strong>contrato indefinido adscrito a obra</strong>, su extinción al acabar la obra «por motivos inherentes a la persona trabajadora» (Ley 32/2006, disposición adicional tercera) no está en esa lista: pregunta al INSS antes de contar con ella.</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">La <strong>jubilación parcial</strong> con contrato de relevo tiene que aceptarla la empresa: hasta 3 años antes, con 33 años cotizados, 6 de antigüedad en la empresa y una reducción de jornada del 25 % al 75 % (el primer año, del 20 % al 33 % si adelantas más de 2 años) (art. 215.2; <a href="/normativa.html#parcial" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">requisitos</a>). Para que los sondistas de obra tuvieran un coeficiente, las organizaciones empresariales y sindicales tendrían que pedirlo juntas por el procedimiento del Real Decreto 402/2025 (art. 206; <a href="/normativa.html#comision-evaluacion" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">cómo es</a>).</p>
+        </section>
+
+        <section id="salud" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Vibraciones, ruido y columna: cuándo hay incapacidad</h2>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="inline-block bg-orange-50 text-orange-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Vibraciones</span>
+                <span class="inline-block bg-orange-50 text-orange-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Sordera</span>
+                <span class="inline-block bg-orange-50 text-orange-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Hernias</span>
+            </div>
+            <div class="mt-5 mb-4 border-l-4 border-orange-400 bg-orange-50 p-4 text-lg text-slate-600 leading-7"><strong>Lo que el cuadro de enfermedades profesionales recoge para tu oficio.</strong> Los daños por vibraciones en manos y brazos, que nombra las perforadoras y los taladros a percusión (grupo 2, agente B); la sordera por ruido de 80 decibelios A o más, que cita los martillos y perforadores neumáticos en minas y túneles (agente A); el túnel carpiano (agente F), y la silicosis por polvo de sílice en minas, túneles, canteras y obras públicas (grupo 4, agente A) (Real Decreto 1299/2006).</div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Las <strong>hernias y las lumbalgias</strong> por cargar varillaje no están en el cuadro: si salen de golpe trabajando, en tu jornada, se presumen accidente de trabajo (art. 156.3); si se forman con los años, enfermedad común, salvo que pruebes que su única causa es el trabajo, y entonces son accidente de trabajo (art. 156.2.e). Puedes pedir al INSS que determine su origen (Real Decreto 1430/2009, art. 6). El INSS valora si tus limitaciones te impiden las tareas fundamentales del oficio (art. 194): la <strong>total</strong> paga el 55 % de tu base reguladora, o el 75 % desde los 55 años si te va a costar encontrar otro trabajo (art. 196 y su desarrollo reglamentario), y si viene de un accidente, sea o no de trabajo, o de enfermedad profesional, no se piden años cotizados (art. 195.1).</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Si un atrapamiento en la cabeza de rotación o un golpe de varilla se debió a que faltaban protecciones, las prestaciones llevan un recargo del 30 % al 50 % a cargo de la empresa (art. 164.1). Durante una <strong>baja larga</strong> sigues cotizando (art. 144.4), salvo en la prórroga que puede seguir a los 545 días mientras se decide la incapacidad (art. 174). Si llegas a tu edad estando de baja, puedes pedir la jubilación sin volver a la máquina: la baja se acaba cuando te la reconocen (art. 174.1).</p>
+        </section>
+
+        <section id="jubilado" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Pozos por tu cuenta, cursos y asesorías ya jubilado</h2>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Con la pensión, un contrato la <strong>suspende</strong> (art. 213.1), salvo la <a href="/normativa.html#flexible" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">jubilación flexible</a>, con un contrato a tiempo parcial (por ejemplo, de asesor en una empresa de geotecnia) que rebaja la pensión según tu jornada, o la <a href="/normativa.html#activa-pluriactividad" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">jubilación activa</a>, que exige haber retrasado tu jubilación al menos un año desde tu edad ordinaria y no admite, para contar la edad, una jubilación con coeficiente o anticipada (art. 214.1). Por tu cuenta, perforando algún pozo o dando cursos, no pierdes pensión ni cotizas mientras lo que ganes en el año no pase del <strong>salario mínimo interprofesional</strong> (art. 213.4).</p>
+            <div class="mt-5 mb-4 border-l-4 border-orange-400 bg-orange-50 p-4 text-lg text-slate-600 leading-7"><strong>Si sigues con tu empresa de sondeos y tienes empleados.</strong> En la jubilación activa por cuenta propia, cobras el 75 % de la pensión, si retrasaste la jubilación entre uno y tres años, cuando tienes contratado al menos a un trabajador indefinido con 18 meses de antigüedad o contratas a uno nuevo que no haya trabajado para ti en los dos años anteriores (art. 214.3). Si no, el porcentaje depende de los años que retrasaste la jubilación (art. 214.2).</div>
+        </section>
+
+        <section class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Profesiones relacionadas</h2>
+            <p class="text-lg leading-7 text-slate-600">Si trabajas en una mina, consulta la calculadora de <a href="/mineria/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">minería</a>. Con explosivos en minas y obras están los <a href="/jubilacion-artilleros-voladuras/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">artilleros y barrenistas</a>, y en las obras subterráneas, los <a href="/jubilacion-operadores-tuneladora/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">operadores de tuneladora</a>. La maquinaria de obra la comparten los <a href="/jubilacion-operadores-maquinaria-movimiento-tierras/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">operadores de maquinaria de movimiento de tierras</a>. Quien trabaja a pie de máquina ayudándote con el varillaje y los lodos es el <a href="/jubilacion-peones-perforacion/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">peón de perforación</a>.</p>
+        </section>
+
+        <section id="preguntas-frecuentes" class="mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4 px-1">Preguntas frecuentes</h2>
+            <div class="space-y-3">
+                <h3 class="text-base font-bold uppercase tracking-wide text-slate-700 px-1">Encuadre y cotización</h3>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿En qué régimen cotiza un sondista según trabaje para geotecnia o para minería?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>En el Régimen General en los dos casos</strong>, si trabajas por cuenta ajena (art. 136.1); como autónomo, en el de autónomos (art. 305.1). La diferencia es que el trabajo para la minería (no del carbón) entra en el Estatuto del Minero y puede tener coeficiente reductor (Real Decreto 2366/1984); la minería del carbón tiene su propio régimen especial.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cómo influyen las dietas por desplazamiento y pernocta en mi futura pensión?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Dentro de los límites del IRPF, no cotizan</strong> y no suman para la pensión (art. 147.2.a y b). Si una parte grande de lo que cobras va como dieta, tu base de cotización queda por debajo de lo que ganas. Lo que se paga por rendimiento o avance sí cotiza (art. 147.1).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Qué pasa con mi cotización entre una campaña y la siguiente?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Si cobras el <strong>paro contributivo</strong>, el Servicio Público de Empleo cotiza por ti (art. 273.1); con el subsidio para mayores de 52 años, cotiza para la jubilación, aunque no vale para los 15 años mínimos (art. 280.9). Sin contrato ni prestación, esos meses <strong>no suman años</strong> y son lagunas para la base reguladora (art. 209.1.b).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cuenta el tiempo cobrando el paro tras acabar una obra para llegar a los años de jubilación?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí, el paro contributivo cotiza</strong>: el Servicio Público de Empleo ingresa las cotizaciones mientras lo cobras (art. 273.1), y esos meses cuentan como cotizados. El subsidio para mayores de 52 años cotiza para la jubilación, pero esas cotizaciones no sirven para llegar a los 15 años mínimos (art. 280.9).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cómo se rellenan las lagunas si paso temporadas sin contrato en empresas de perforación?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Para la base reguladora, con la base mínima los <strong>60 primeros</strong> meses, los 24 siguientes con el 80 % de ella y con la mitad de esa base los demás (art. 209.1.b y disposición transitoria 41.ª). Esos meses no suman años cotizados.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cuenta igual el tiempo en sondeos de agua que en perforaciones de obra pública?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí</strong>, para tus años cotizados cuenta el tiempo de alta, no el tipo de sondeo (art. 136.1). Solo el trabajo para la minería puede sumar además un coeficiente reductor (Real Decreto 2366/1984).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Afecta haber trabajado a través de empresas de trabajo temporal al cómputo de años?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>No.</strong> Con una ETT estás de alta en el Régimen General como con cualquier empresa (art. 136.1), y cada día de alta cuenta. Revisa en tu vida laboral que constan todos los contratos de campaña.</div>
+                </details>
+                <h3 class="text-base font-bold uppercase tracking-wide text-slate-700 px-1">Anticipar la jubilación</h3>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Tienen los sondistas coeficiente reductor si trabajan en prospección minera?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí, en la minería no del carbón.</strong> La escala del Real Decreto 2366/1984 da 0,30 al sondista de interior y 0,50 al oficial sondista inyectador de los frentes de arranque. Si perforas desde la superficie, como en casi toda la prospección, eres personal de exterior: 0,10 o 0,05 según los riesgos (art. 2.2 y anexo). El Estatuto del Minero incluye las labores de investigación y a los contratistas (Real Decreto 3255/1983, art. 1).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puedo jubilarme antes si manejo maquinaria de sondeos pesada en obras de construcción?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">En obra <strong>no hay coeficiente</strong>: tienes la anticipada voluntaria con 35 años cotizados, hasta 2 años antes y con recorte (art. 208), o la involuntaria tras un despido de la lista legal (art. 207). Si el cuerpo ya no te deja hacer el oficio, la vía es la incapacidad permanente (art. 194).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puedo pedir la anticipada involuntaria tras el fin de un contrato adscrito a una campaña de sondeos?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Es dudoso.</strong> Si tu contrato es indefinido adscrito a obra, su extinción por motivos inherentes a la persona trabajadora (Ley 32/2006, disposición adicional tercera) no está en la lista del art. 207.1.d. Sí abren la involuntaria el despido colectivo, el objetivo o el concurso de la empresa. Pregunta al INSS antes de dar el paso.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Qué penalización tiene la pensión si adelanto el retiro por desgaste físico?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Entre el 2</strong>,81 % y el 21 %, según los meses o fracción que te falten y los años que tengas cotizados, y se mantiene toda la vida (art. 208.2; <a href="/normativa.html#anticipada" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">los porcentajes</a>). El coeficiente de la minería, en cambio, adelanta la edad sin recorte.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Qué cotización mínima se exige para la jubilación anticipada en cimentaciones especiales?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>35 años</strong> para la voluntaria, que adelanta como mucho 2 años (art. 208.1), y <strong>33 años</strong> para la involuntaria, que adelanta hasta 4 (art. 207.1). En las dos, la mili cuenta hasta un año. El sector no cambia esos requisitos.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puede un operador de sonda pedir la jubilación parcial con contrato de relevo?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí, si la empresa la acepta</strong> y estás a tiempo completo: hasta 3 años antes, con 33 años cotizados, 6 de antigüedad en la empresa y una reducción de jornada del 25 % al 75 % (del 20 % al 33 % el primer año si adelantas más de 2), con un relevista contratado a la vez (art. 215.2). Desde tu edad ordinaria, sin relevista (art. 215.1).</div>
+                </details>
+                <h3 class="text-base font-bold uppercase tracking-wide text-slate-700 px-1">Salud e incapacidad</h3>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Qué pensión me queda si me conceden la total por hernias discales?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">La <strong>total</strong> paga el <strong>55 % de tu base reguladora</strong>, o el 75 % desde los 55 años si te va a costar encontrar otro trabajo (art. 196 y su desarrollo reglamentario). Las hernias no están en el cuadro: salvo accidente o prueba de que su única causa es el trabajo, son enfermedad común (art. 156.2.e) y piden años cotizados (art. 195).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Se reconoce la pérdida de oído por el motor de la sonda como causa de incapacidad?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Puede llevar a una incapacidad</strong> si te impide las tareas fundamentales del oficio (art. 194). La sordera por ruido de 80 decibelios A o más está en el cuadro de enfermedades profesionales, que cita los perforadores en minas y túneles (Real Decreto 1299/2006, grupo 2, agente A); si te la tramitan como común, pide la determinación de contingencia (Real Decreto 1430/2009, art. 6).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Es enfermedad profesional el síndrome de vibraciones en las manos por el varillaje?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Puede serlo</strong>: el cuadro recoge los daños vasculares y osteoarticulares por vibraciones transmitidas a la mano y al brazo, y nombra las perforadoras y los taladros a percusión (Real Decreto 1299/2006, grupo 2, agente B). Si se reconoce, la incapacidad que derive no pide años cotizados (art. 195.1).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puedo pasar de una baja larga a la jubilación ordinaria sin volver al tajo?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí.</strong> Puedes pedir la jubilación estando de baja, y la baja se acaba cuando te la reconocen (art. 174.1). Con tu edad y los requisitos para jubilarte, ya no te reconocen una incapacidad por enfermedad común (art. 195.1).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cómo influyen las bajas largas por la columna en la base de mi pensión?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Durante la baja sigues cotizando</strong>, sea cual sea su causa (art. 144.4), así que esos meses no son laguna, salvo la prórroga que puede seguir a los 545 días mientras se decide la incapacidad, en la que no se cotiza (art. 174).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Es compatible la total de sondista con trabajar en un laboratorio geotécnico?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí</strong>, si las funciones no coinciden con las de sondista (art. 198.1). Un puesto de laboratorio sin manejar la sonda ni cargar varillaje suele encajar; si cobras la total al 75 %, ese aumento puede ser incompatible con trabajar (art. 198.1).</div>
+                </details>
+                <h3 class="text-base font-bold uppercase tracking-wide text-slate-700 px-1">Compatibilidades</h3>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puedo cobrar la jubilación y perforar pozos de agua por mi cuenta?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sin perder pensión, si lo que ganas en el año no pasa del salario mínimo interprofesional</strong>; entonces no cotizas ni generas derechos nuevos (solo por cuenta propia, art. 213.4). Por encima, tendrías que darte de alta y la pensión se suspende, salvo la jubilación activa (art. 214).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Qué requisitos tiene la jubilación activa si mantengo una empresa de sondeos con maquinaria y personal?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Haber llegado a tu edad ordinaria con el mínimo cotizado y <strong>haber retrasado la jubilación al menos un año</strong> (art. 214.1). Por cuenta propia, cobras el 75 % de la pensión, si la retrasaste entre uno y tres años, cuando tienes al menos un trabajador indefinido con 18 meses de antigüedad o contratas a uno nuevo que no haya trabajado para ti en los dos años anteriores (art. 214.3); si no, según los años que la retrasaste (art. 214.2).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Es compatible la total de sondista con trabajar de vigilante o conserje?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí</strong>: la pensión de la total es compatible con un sueldo en otra actividad cuyas funciones no coincidan con las de sondista (art. 198.1).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puedo compatibilizar la pensión con dar cursos de prevención o manejo de sondas?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Por tu cuenta, <strong>sí, sin pasar del salario mínimo interprofesional en el año</strong> (art. 213.4). Con un contrato a tiempo parcial, mediante la jubilación flexible, que rebaja la pensión según tu jornada (<a href="/normativa.html#flexible" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">cómo funciona</a>). Con la flexible, la jornada va del 33 % al 80 % y, si esperas al menos seis meses desde que te jubilas para volver con contrato, cobras más: te añaden un 25 % de la pensión con jornadas del 55 % al 80 %, o un 15 % si son más cortas.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Qué pasa con la pensión si una empresa de geotecnia me contrata a tiempo parcial como asesor?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Puedes seguir cobrando parte de ella con la <strong>jubilación flexible</strong>: la pensión se reduce en proporción a tu jornada (art. 213.1; <a href="/normativa.html#flexible" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">cómo funciona</a>). Si la empresa es del sector público, la pensión se suspende (art. 213.2).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puedo acogerme a la jubilación flexible reduciendo jornada en una campaña de perforación?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí, ya jubilado</strong>, con un contrato a tiempo parcial con una empresa privada: cobras la pensión reducida en proporción a tu jornada (art. 213.1). Si lo que quieres es reducir la jornada antes de jubilarte, eso es la jubilación parcial (art. 215).</div>
+                </details>
+            </div>
+        </section>
+
+        <section class="calc-arriba calc-final border-orange-600">
+            <h2>¿Lo calculamos con tus datos?</h2>
+            <a href="#calcula">
+                Elegir mi calculadora
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg>
+            </a>
+        </section>
+
+        <section id="normativa-de-referencia" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-1">Normativa de referencia</h2>
+            <p class="text-base text-slate-600 mb-4">Revisado en diciembre de 2026 · Fuentes: BOE y Seguridad Social</p>
+            <div class="grid md:grid-cols-2 gap-4">
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900"><a href="https://www.boe.es/buscar/act.php?id=BOE-A-1985-806" target="_blank" rel="noopener noreferrer" class="text-blue-700 underline underline-offset-2 hover:text-blue-900">Coeficiente de la minería</a></h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">Real Decreto 2366/1984, arts. 1 y 2 y escala anexa (sondista de interior, 0,30; oficial sondista inyectador en frentes de arranque, 0,50; exterior, 0,10 y 0,05). Estatuto del Minero, Real Decreto 3255/1983, arts. 1 y 21.</p>
+                </div>
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900"><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724" target="_blank" rel="noopener noreferrer" class="text-blue-700 underline underline-offset-2 hover:text-blue-900">Ley General de la Seguridad Social</a></h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">Arts. 136, 144, 147, 156, 164, 174, 194, 195, 196, 198, 205, 206, 207, 208, 209, 213, 214, 215, 247, 248, 273, 280 y 305; disposiciones transitorias 7.ª y 41.ª.</p>
+                </div>
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900"><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2006-22169" target="_blank" rel="noopener noreferrer" class="text-blue-700 underline underline-offset-2 hover:text-blue-900">Enfermedades profesionales</a></h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">Real Decreto 1299/2006: grupo 2, agentes A, B y F; grupo 4, agente A. Origen de la contingencia: Real Decreto 1430/2009, art. 6.</p>
+                </div>
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900">Obra y coeficientes nuevos</h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">Contrato indefinido adscrito a obra: Ley 32/2006, disposición adicional tercera. Procedimiento para crear coeficientes: Real Decreto 402/2025.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <section class="max-w-5xl mx-auto px-6 mt-6" style="margin-top:0">
+        <div class="bg-white rounded-2xl shadow-sm p-6 md:p-8">
+            <h2 class="text-xl font-bold text-slate-900 mb-2">¿Nos falta algo? Cuéntanoslo</h2>
+            <p class="text-base text-slate-600 mb-5">¿Tienes una duda, conoces un matiz de tu convenio, o simplemente quieres compartir tu experiencia en este oficio? Verás el comentario publicado tras su revisión.</p>
+            <div id="waline"><div class="cj-cargando" role="status"><span class="cj-rueda" aria-hidden="true"></span>Cargando comentarios…<span style="font-weight:400;font-size:16px;color:#b91c1c">En el móvil puede tardar unos segundos.</span></div></div>
+            <script type="module">
+                // Los comentarios se cargan solo cuando el lector se acerca a esta zona; antes se pedían siempre al abrir la página.
+                const cargarComentarios = async () => {
+                    const hoja = document.createElement('link');
+                    hoja.rel = 'stylesheet';
+                    hoja.href = '/vendor/waline-3.17.0/waline.css';
+                    document.head.appendChild(hoja);
+                    const { init } = await import('/vendor/waline-3.17.0/waline.js');
+                    // La lista de comentarios se pide siempre al servidor (sin copia guardada), para ver al momento los recién aprobados.
+                    const WALINE_SERVER = 'https://calculatujubilacion-comentarios.vercel.app';
+                    const fetchOriginal = window.fetch.bind(window);
+                    window.fetch = (entrada, opciones) => {
+                        try {
+                            const url = typeof entrada === 'string' ? entrada : entrada.url;
+                            const metodo = ((opciones && opciones.method) || (entrada && entrada.method) || 'GET').toUpperCase();
+                            if (url && url.indexOf(WALINE_SERVER) === 0 && metodo === 'GET') {
+                                return fetchOriginal(url + (url.indexOf('?') > -1 ? '&' : '?') + '_=' + Date.now(), Object.assign({}, opciones, { cache: 'no-store' }));
+                            }
+                        } catch (e) {}
+                        return fetchOriginal(entrada, opciones);
+                    };
+                    init({
+                        el: '#waline',
+                        serverURL: 'https://calculatujubilacion-comentarios.vercel.app',
+                        lang: 'es',
+                        meta: ['nick', 'mail', 'link'],
+                        requiredMeta: ['nick'],
+                        login: 'disable',
+                        avatar: 'hide',
+                        imageUploader: false,
+                        search: false,
+                        pageSize: 30,
+                        pageview: false,
+                        copyright: false,
+                        locale: {
+                            nick: 'Nombre o nick',
+                            nickError: 'Por favor, introduce tu nombre o apodo.',
+                            mail: 'Email',
+                            link: 'Profesión y/o ciudad',
+                        },
+                    });
+                    // El campo «Profesión y/o ciudad» es el campo de web de Waline, que convierte el nombre en un enlace.
+                    // Aquí el nombre no es nunca un enlace: ese texto se muestra como texto, junto al nombre.
+                    try {
+                        const contenedor = document.getElementById('waline');
+                        const quitarEnlaces = () => {
+                            contenedor.querySelectorAll('a.wl-nick').forEach((enlace) => {
+                                let texto = (enlace.getAttribute('href') || '').replace(/^(https?:)?\/\//i, '').replace(/\/$/, '');
+                                try { texto = decodeURIComponent(texto); } catch (e) {}
+                                const nombre = document.createElement('span');
+                                nombre.className = enlace.className;
+                                nombre.textContent = enlace.textContent;
+                                enlace.replaceWith(nombre);
+                                if (texto) {
+                                    const extra = document.createElement('span');
+                                    extra.className = 'wl-profesion';
+                                    extra.style.cssText = 'color:#6b7280;font-size:.85em;margin:0 .75em 0 .6em;display:inline-block;';
+                                    extra.textContent = '\u00a0\u00a0·\u00a0' + texto + '\u00a0\u00a0';
+                                    nombre.after(extra);
+                                }
+                            });
+                        };
+                        new MutationObserver(quitarEnlaces).observe(contenedor, { childList: true, subtree: true });
+                        quitarEnlaces();
+                    } catch (e) {}
+                };
+                const zonaComentarios = document.getElementById('waline');
+                if ('IntersectionObserver' in window) {
+                    const vigilante = new IntersectionObserver((entradas) => {
+                        if (entradas.some((e) => e.isIntersecting)) { vigilante.disconnect(); cargarComentarios().catch(() => {}); }
+                    }, { rootMargin: '2500px 0px' });
+                    vigilante.observe(zonaComentarios);
+                } else {
+                    cargarComentarios().catch(() => {});
+                }
+            </script>
+        </div>
+    </section>
+
+    <nav class="max-w-5xl mx-auto px-4 mt-8 pt-5 border-t border-slate-200 text-center" aria-label="Información del proyecto">
+        <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-3 text-lg text-slate-600">
+            <a href="/como-funciona.html" class="hover:text-slate-900 transition-colors">Cómo funciona</a>
+            <span class="text-slate-300">|</span>
+            <a href="/como-tramitar-tu-jubilacion.html" class="hover:text-slate-900 transition-colors">Trámites</a>
+            <span class="text-slate-300">|</span>
+            <a href="/edades-de-jubilacion-por-colectivo.html" class="hover:text-slate-900 transition-colors">Edades de jubilación</a>
+            <span class="text-slate-300">|</span>
+            <a href="/preguntas-frecuentes.html" class="hover:text-slate-900 transition-colors">Preguntas generales</a>
+            <span class="text-slate-300">|</span>
+            <a href="/normativa.html" class="hover:text-slate-900 transition-colors">Normativa general</a>
+            <span class="text-slate-300">|</span>
+            <a href="/privacidad.html" class="hover:text-slate-900 transition-colors">Privacidad</a>
+            <span class="text-slate-300">|</span>
+            <a href="/aviso-legal.html" class="hover:text-slate-900 transition-colors">Aviso legal</a>
+            <span class="text-slate-300">|</span>
+            <a href="/sobre-el-proyecto.html" class="hover:text-slate-900 transition-colors">Sobre el proyecto</a>
+            <span class="text-slate-300">|</span>
+        <a href="/contacto.html" class="hover:text-slate-900 transition-colors">Contacto</a>
+        <span class="text-slate-300">|</span>
+            <a href="https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/Vida+laboral+e+informes/Informes+sobre+tu+situacion+laboral/Informe+de+tu+vida+laboral"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="hover:text-slate-900 transition-colors">Consulta tu vida laboral</a>
+            <span class="text-slate-300">|</span>
+            <a href="https://buy.stripe.com/7sYdRa6twaA1aZiaDT8k800" target="_blank" rel="nofollow noopener noreferrer" class="hover:text-slate-900 transition-colors">☕ Apóyanos</a>
+        </div>
+    </nav>
+    <footer class="border-t border-slate-200 bg-white mt-10">
+        <div class="max-w-5xl mx-auto px-6 py-6 text-center text-lg">
+            <a href="/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#f5262e" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em;margin-right:.3em"><path d="M15 4l-8 8 8 8"/></svg>Todas las profesiones</a>
+            <p class="mt-3 text-base text-slate-600">© 2027 calculatujubilacion.es · <a href="/aviso-legal.html" class="hover:text-slate-900 underline underline-offset-2">Aviso legal</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>

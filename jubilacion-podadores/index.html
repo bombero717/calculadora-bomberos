@@ -1,0 +1,954 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+    <link rel="icon" href="/favicon.ico" sizes="32x32">
+    <link rel="icon" href="/favicon-16x16.png" sizes="16x16" type="image/png">
+    <link rel="icon" href="/favicon-32x32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#0f172a">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#0f172a">
+    <title>Jubilación de Podadores - Calculadora Gratuita</title>
+    <meta name="description" content="¿Cuándo te jubilas como podador? Pon cuándo naciste y tus años cotizados y te sale el día. Gratis.">
+    <link rel="canonical" href="https://calculatujubilacion.es/jubilacion-podadores/">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:url" content="https://calculatujubilacion.es/jubilacion-podadores/">
+    <meta property="og:site_name" content="calculatujubilacion.es">
+    <meta property="og:title" content="Jubilación de Podadores - Calculadora Gratuita">
+    <meta property="og:description" content="¿Cuándo te jubilas como podador? Pon cuándo naciste y tus años cotizados y te sale el día. Gratis.">
+    <meta property="og:image" content="https://calculatujubilacion.es/og-jardineria-flores.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Jubilación de los Podadores: edad y pensión">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Jubilación de Podadores - Calculadora Gratuita">
+    <meta name="twitter:description" content="¿Cuándo te jubilas como podador? Pon cuándo naciste y tus años cotizados y te sale el día. Gratis.">
+    <meta name="twitter:image" content="https://calculatujubilacion.es/og-jardineria-flores.png">
+    <link rel="stylesheet" href="/style.css?v=7ef143a3">
+    <link rel="stylesheet" href="/calc-arriba.css?v=cf9b2968">
+    <style> body { font-family: system-ui, -apple-system, sans-serif; background-color: #f8fafc; } </style>
+    <style>
+        details[open] summary .plus { transform: rotate(180deg); }
+        .plus { transition: transform 0.15s ease; }
+    </style>
+    <style>
+        :root {
+            --waline-theme-color: #2563eb !important;
+            --waline-active-color: #1d4ed8 !important;
+            --waline-border-color: #e5e7eb !important;
+            --waline-font-size: 18px !important;
+        }
+        .wl-power,
+        .wl-subscribe,
+        .wl-card-meta .wl-subscribe,
+        .wl-meta-head .wl-subscribe,
+        .wl-card-meta .wl-user-agent,
+        .wl-addr,
+        .wl-browser,
+        .wl-os,
+        .wl-editor-meta,
+        .wl-count,
+        .wl-rss,
+        a.wl-action[href*="markdown"],
+        .wl-action[title="Markdown Guide"],
+        .wl-user,
+        .wl-card-item > .wl-user,
+        img.wl-user-avatar,
+        .wl-action[title*="RSS"],
+        .wl-meta-item a[title*="RSS"],
+        a[href*="/api/comment/rss"] {
+            display: none !important;
+        }
+        /* Comentarios: letra igual que el resto de la página y aviso de carga visible */
+        .wl-panel, .wl-panel input, .wl-panel textarea, .wl-cards, .wl-sort, .wl-meta-head { font-family: inherit !important; }
+        .wl-header label, .wl-header input, .wl-editor, .wl-input, .wl-content, .wl-content p, .wl-nick { font-size: 18px !important; }
+        .wl-content { line-height: 1.6 !important; }
+        .wl-time, .wl-sort li, .wl-meta-head, .wl-text-number { font-size: 16px !important; }
+        .wl-loading svg { width: 56px !important; height: 56px !important; color: #f5262e !important; }
+        .wl-loading::after { content: "Cargando comentarios…"; display: block; margin-top: .5rem; font-size: 18px; font-weight: 600; color: #dc2626; }
+        .cj-cargando { display: flex; flex-direction: column; align-items: center; gap: .75rem; padding: 2rem 1rem; border: 2px dashed #f5262e; border-radius: 12px; background: #fef2f2; color: #b91c1c; font-size: 18px; font-weight: 600; text-align: center; }
+        .cj-cargando .cj-rueda { width: 48px; height: 48px; border: 6px solid #fecaca; border-top-color: #f5262e; border-radius: 50%; animation: cj-gira 0.9s linear infinite; }
+        @keyframes cj-gira { to { transform: rotate(360deg); } }
+        .wl-panel {
+            border-radius: 12px !important;
+            border: 1px solid #e5e7eb !important;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05) !important;
+        }
+        .wl-btn.primary {
+            border-radius: 8px !important;
+            font-weight: 600 !important;
+            padding: 0.5rem 1.5rem !important;
+        }
+    </style>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "image": "https://calculatujubilacion.es/og-jardineria-flores.png",
+  "headline": "Jubilación de los Podadores",
+  "description": "¿Cuándo te jubilas como podador? Pon cuándo naciste y tus años cotizados y te sale el día. Gratis.",
+  "inLanguage": "es-ES",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://calculatujubilacion.es/jubilacion-podadores/"
+  },
+  "datePublished": "2026-12-06T00:00:00+01:00",
+  "dateModified": "2026-12-06T00:00:00+01:00",
+  "author": {
+    "@type": "Organization",
+    "name": "calculatujubilacion.es",
+    "url": "https://calculatujubilacion.es/sobre-el-proyecto.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "calculatujubilacion.es",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://calculatujubilacion.es/logo-calculatujubilacion.png"
+    }
+  }
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Inicio",
+      "item": "https://calculatujubilacion.es/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Jardinería y Flores",
+      "item": "https://calculatujubilacion.es/categoria-jardineria-flores.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Podadores",
+      "item": "https://calculatujubilacion.es/jubilacion-podadores/"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Cómo cotiza un podador en el régimen agrario para la jubilación?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Por jornadas reales o por bases mensuales, según elija la empresa; con contrato indefinido que no sea fijo-discontinuo, por bases mensuales (art. 255.2.b). Los días de alta en que no trabajas son periodos de inactividad, y esa cuota la pagas tú (art. 255.3.a). Los días de actividad y los de inactividad cuentan para la jubilación (art. 256.3)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué pasa con mi jubilación si trabajo de podador como fijo-discontinuo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "El tiempo en alta con tu contrato fijo-discontinuo cuenta 1,5 para completar los años exigidos y para el porcentaje de la pensión, sin pasar de los días del año (arts. 247.2 y 248.3)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo cuentan las jornadas reales de poda para la pensión?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cada jornada real es un día cotizado. Si en un mes tus jornadas no llegan al 76,67 % de los días en alta, hay periodo de inactividad, salvo que hagas cinco jornadas por semana para el mismo empresario según tu convenio (art. 253.1). Comprueba tus jornadas en tu vida laboral."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Computan los periodos de inactividad entre campañas de poda para jubilarme?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, si sigues en el sistema agrario y pagas su cuota. Para quedarte necesitas 30 jornadas reales en 365 días y pedirlo en los tres meses siguientes a la última (art. 253.2). Con dos meses seguidos sin pagar, la Tesorería te da de baja (art. 253.4.b), y los meses sin cotizar en el sistema agrario no se rellenan para la base reguladora (art. 256.7)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo afecta a la pensión ser podador autónomo y asalariado agrario a la vez?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cotizas en los dos sitios: como asalariado, en el sistema agrario del Régimen General (art. 252.1), y como autónomo, en el régimen de autónomos (RETA, art. 305.1). Si en cada uno cumples por separado los requisitos de la jubilación, puedes cobrar dos pensiones."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué pensión le queda a un podador que siempre ha cotizado por bases mínimas?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La que salga de esas bases, y si no llega a la mínima, el complemento a mínimos: lo cobras si tus otros ingresos del año no pasan del límite de la Ley de Presupuestos y resides en España (art. 59.1). Si fuiste del sistema agrario, recuerda que sus meses sin cotizar no se rellenan (art. 256.7)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo influye el subsidio agrario en el cálculo de la jubilación?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Mientras lo cobras, el SEPE cotiza por ti con la base mínima, y esos meses cuentan para tu jubilación (art. 288.1.c); tienes que seguir en el sistema agrario (art. 289.4). Es para quienes viven en Andalucía y Extremadura (art. 288.1), y las jornadas que uses para él no valen después para el paro general (art. 287.3)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Se puede jubilar antes un podador de altura por el riesgo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No por el oficio. El riesgo de caída no rebaja la edad: no consta ningún coeficiente para los podadores. Te quedan la anticipada voluntaria y la involuntaria, que recortan la pensión (arts. 207 y 208), o la incapacidad permanente si ya no puedes trabajar (art. 194)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Existen coeficientes reductores para podadores o motosierristas?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. No consta ninguno aprobado. Para crear uno, el procedimiento es el del Real Decreto 402/2025 (cómo es): lo piden juntas las organizaciones sindicales y empresariales con datos de siniestralidad y penosidad del oficio."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué requisitos tiene la jubilación anticipada voluntaria de un podador agrícola?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "35 años cotizados, como mucho 2 años antes y una pensión que supere la mínima que te correspondería a los 65 (art. 208.1). Desde el sistema agrario, además, 6 de tus 10 últimos años cotizados tienen que ser de actividad efectiva o paro contributivo en ese sistema (art. 256.4)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué penalización tiene un podador si se jubila antes de la edad legal?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Un recorte por cada mes que adelantes. En la voluntaria, adelantando 24 meses, va del 21 % con menos de 38 años y 6 meses cotizados al 13 % con 44 años y 6 meses o más (art. 208.2). La involuntaria tiene su propia escala (art. 207.2; los porcentajes)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Hay jubilación anticipada involuntaria en la poda por despido o fin de campaña?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Por despido sí; por fin de campaña no. La abren el despido colectivo, el objetivo, el concurso de la empresa (su quiebra) y otras causas de una lista que la ley fija sin admitir más (art. 207.1.d), con 33 años cotizados y además 6 meses inscrito como demandante de empleo. En el despido colectivo y en el objetivo tienes que haber cobrado la indemnización o haber demandado por ella o contra el despido."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo jubilarse antes en trabajos forestales y de jardinería?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Con las mismas anticipadas que el resto (arts. 207 y 208): en jardinería no hay coeficiente, y el de los agentes forestales es solo para ese cuerpo. Si podas en una explotación agraria o forestal dentro del sistema agrario, añade la regla de los 6 años de actividad en los 10 últimos (art. 256.4)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Me darán la incapacidad permanente total por una lesión de hombro?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Si te impide las tareas fundamentales de la poda (art. 194 y disposición transitoria 26.ª). La tendinitis crónica del manguito rotador por trabajar con el brazo levantado está en el cuadro de enfermedades profesionales (Real Decreto 1299/2006, 2D0101); si te la tramitan como común, pide que se determine su origen (Real Decreto 1430/2009, art. 6). La total paga una pensión vitalicia (art. 196.2)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué pasa si me caigo podando un árbol y no puedo volver a trabajar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Si trabajas para otro, es accidente de trabajo (art. 156.3), y la incapacidad que te reconozcan no pide años cotizados (art. 195.1). El INSS declara el grado (art. 200.1): parcial, total, absoluta o gran incapacidad (art. 194). Si faltaban línea de vida o arnés, la empresa paga un recargo del 30 % al 50 % (art. 164.1)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Se reconoce la artrosis de las manos como enfermedad profesional en la poda?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Con ese nombre, no; por vibraciones, sí puede. El cuadro recoge los daños de huesos y articulaciones de mano y brazo por las vibraciones de sierras mecánicas y desbrozadoras (2B0201), y las tendinitis y el dedo en resorte por agarrar fuerte con giros de muñeca (2D0301). Fuera de esos casos, tienes que probar que la causa exclusiva fue el trabajo (art. 156.2.e)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué pensión queda por incapacidad permanente si ya no puedo podar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Depende del grado (art. 194). La total, para tu profesión habitual, es una pensión vitalicia que sube en el porcentaje que fija el reglamento si por tu edad te costará encontrar otro trabajo (art. 196.2). Por enfermedad común sí se piden años cotizados, según tu edad (art. 195)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo paso de una baja larga por un accidente de motosierra a la jubilación?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Puedes pedir la jubilación estando de baja, y la baja se acaba cuando te la reconocen (art. 174.1). Si no tienes edad, a los 545 días se acaba la baja y el INSS tiene hasta 90 días para valorar tu incapacidad (art. 174.2). Si ya tenías incapacidad, pasa a llamarse jubilación al llegar a la edad de la disposición transitoria 7.ª, sin cambiar su importe (art. 200.4)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué hago si me deniegan la incapacidad y ya no tengo fuerza en los brazos?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Reclama ante el INSS en los 30 días siguientes a la notificación; es el paso previo para poder demandar después en el juzgado de lo social (Ley 36/2011, art. 71). Si tu dolencia está en el cuadro (hombro, codo, muñeca o vibraciones), pide al INSS que la reconozca como profesional (Real Decreto 1430/2009, art. 6). Si te la deniegan en un expediente iniciado antes de los 545 días de baja, solo el INSS puede darte una nueva baja por la misma dolencia en los 180 días siguientes (art. 174.1)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo cobrar la pensión de jubilación y seguir podando mis propios olivos?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, si tus ingresos anuales totales por ese trabajo no pasan del salario mínimo interprofesional: no cotizas y esa actividad no genera nuevos derechos (solo por cuenta propia, art. 213.4). Si cobras complemento a mínimos, esos ingresos cuentan para su límite (art. 59.1)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Es compatible la jubilación agraria con hacer podas puntuales para terceros?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Por tu cuenta, sí, sin pasar del salario mínimo en el año (art. 213.4). Contratado por otro, la pensión se suspende, salvo con la jubilación flexible a tiempo parcial en una empresa privada o con la activa (arts. 213.1 y 214)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo funciona la jubilación activa para un podador autónomo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tienes que haber retrasado la jubilación al menos un año desde tu edad ordinaria (art. 214.1). Cobras del 45 % al 100 % de la pensión según los años de demora (art. 214.2), y el 75 % si la demora fue de uno a tres años y tienes un trabajador indefinido con 18 meses de antigüedad o contratas a uno nuevo (art. 214.3). Mientras tanto no cobras el complemento a mínimos (art. 214.2), y no vale con una jubilación anticipada (art. 214.1; detalles)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué ingresos agrícolas son compatibles con la pensión de jubilación?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Los de tu trabajo por cuenta propia mientras no pasen del salario mínimo interprofesional en el año (art. 213.4). Por encima, tendrías que darte de alta, y la pensión solo sigue con la jubilación activa, que exige haber retrasado tu jubilación al menos un año (art. 214.1)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo jubilarme y trabajar unas horas al día como podador?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, con la jubilación flexible: un contrato a tiempo parcial con una empresa privada y la pensión reducida en proporción a tu jornada (art. 213.1). Con un ayuntamiento u otra administración no vale (art. 213.2). Con la flexible, la jornada va del 33 % al 80 % y, si esperas al menos seis meses desde que te jubilas para volver con contrato, cobras más: te añaden un 25 % de la pensión con jornadas del 55 % al 80 %, o un 15 % si son más cortas."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo compatibilizar una incapacidad total de podador con otro trabajo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, si las funciones no coinciden con las de la poda (art. 198.1); si el nuevo trabajo repite tareas de la poda, no vale. Si cobras la total incrementada por la dificultad de encontrar empleo, ese incremento puede declararse incompatible con trabajar (art. 198.1, segundo párrafo)."
+      }
+    }
+  ]
+}
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <header class="bg-slate-900 text-white relative border-b-4 border-lime-600">
+<button id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="menuPanel" class="absolute top-2 right-2 z-30 w-11 h-11 flex items-center justify-center rounded-lg hover:bg-slate-800 transition-colors">
+    <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+</button>
+
+<div id="menuOverlay" class="hidden fixed inset-0 bg-black/40 z-40"></div>
+<div id="menuPanel" class="hidden fixed top-0 left-0 w-full sm:w-96 h-screen bg-white text-slate-800 shadow-2xl z-50 overflow-y-auto">
+    <div class="bg-slate-900 py-4 px-4 relative flex justify-center">
+        <button id="menuCloseBtn" aria-label="Cerrar menú" class="absolute top-3 right-3 w-8 h-8 flex items-center justify-center rounded-lg hover:bg-slate-800 text-slate-300">
+            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+        <a href="/" aria-label="Ir a la página de inicio de calculatujubilacion.es">
+            <img loading="lazy" src="/logo-menu.webp" alt="calculatujubilacion.es" width="260" height="195" style="width:260px;height:auto;">
+        </a>
+    </div>
+    <div class="p-6 pt-5">
+        <div class="relative mb-6">
+            <input type="text" id="menuSearch" placeholder="Busca tu profesión (calculadora)…" autocomplete="off" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-base focus:ring-2 focus:ring-blue-500 outline-none">
+            <ul id="menuSearchResults" class="hidden absolute z-10 w-full mt-1 bg-white border border-slate-200 rounded-xl shadow-lg max-h-48 overflow-y-auto text-base"></ul>
+        </div>
+        <div id="menuResultLink" class="hidden mt-[-12px] mb-4"></div>
+
+        <nav class="space-y-1">
+            <a href="/" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-bold text-slate-900 border-b border-slate-100 mb-2 pb-4"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#f5262e" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em;margin-right:.3em"><path d="M15 4l-8 8 8 8"/></svg>Inicio (todas las profesiones)</a>
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Calcular</div>
+            <a href="/jubilacion-ordinaria/" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Calculadora general <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/profesiones-a-z.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Profesiones de la A a la Z <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/Vida+laboral+e+informes/Informes+sobre+tu+situacion+laboral/Informe+de+tu+vida+laboral" target="_blank" rel="noopener noreferrer" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Mira tus días cotizados (vida laboral) <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Entender tu jubilación</div>
+            <a href="/como-funciona.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Cómo funciona <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/preguntas-frecuentes.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Preguntas frecuentes <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/edades-de-jubilacion-por-colectivo.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Edades de jubilación por colectivo <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/normativa.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Normativa <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Lo de tu profesión</div>
+            <a href="/como-funciona-por-profesion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Cómo funciona, por profesión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/preguntas-frecuentes-por-profesion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Preguntas frecuentes, por profesión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/normativa-por-profesion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Normativa, por profesión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Después de calcular</div>
+            <a href="/como-tramitar-tu-jubilacion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Trámites para pedir la pensión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/computo-reciproco-militares-voluntarios.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Certificado de la mili, voluntarios y militares <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/mi-cuenta-atras/" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800"><span>Mi cuenta atrás<span id="menuCuentaAtrasInfo" class="block text-base font-normal text-slate-600"></span></span> <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">La web</div>
+            <a href="/sobre-el-proyecto.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Sobre el proyecto</a>
+            <a href="/contacto.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Contacto</a>
+            <a href="/privacidad.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Privacidad</a>
+            <a href="/aviso-legal.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Aviso legal</a>
+            <a href="https://buy.stripe.com/7sYdRa6twaA1aZiaDT8k800" target="_blank" rel="nofollow noopener noreferrer" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">☕ Apóyanos</a>
+        </nav>
+    </div>
+</div>
+
+<script src="/hub-profesiones.js?v=3b27c714" defer></script>
+<script src="/asistente-ia.js?v=473fc42f" defer></script>
+<script src="/cuenta-atras-menu.js?v=5" defer></script>
+<script>
+    (function () {
+        const menuBtn = document.getElementById('menuBtn');
+        const menuPanel = document.getElementById('menuPanel');
+        const menuOverlay = document.getElementById('menuOverlay');
+        const menuCloseBtn = document.getElementById('menuCloseBtn');
+        const menuSearchInput = document.getElementById('menuSearch');
+        const menuSearchResults = document.getElementById('menuSearchResults');
+        const menuResultLink = document.getElementById('menuResultLink');
+        const MENU_COLOR_HEX = {"green": "#16a34a", "orange": "#ea580c", "sky": "#0284c7", "red": "#dc2626", "pink": "#db2777", "violet": "#7c3aed", "slate": "#475569", "blue": "#2563eb", "cyan": "#0891b2", "zinc": "#52525b", "amber": "#d97706", "yellow": "#ca8a04", "lime": "#65a30d", "rose": "#e11d48", "indigo": "#4f46e5", "fuchsia": "#c026d3", "stone": "#57534e", "teal": "#0d9488", "purple": "#9333ea", "emerald": "#059669"};
+        const MENU_COTIZ_HEX = {"Autónomo": "#0284c7", "Empleado": "#ea580c", "Mixto": "#7c3aed"};
+            const MENU_BADGE_HEX = {"emerald": "#059669", "amber": "#f59e0b", "indigo": "#4338ca"};
+
+        function abrirMenu() {
+            menuPanel.classList.remove('hidden');
+            menuOverlay.classList.remove('hidden');
+            menuBtn.setAttribute('aria-expanded', 'true');
+        }
+        function cerrarMenu() {
+            menuPanel.classList.add('hidden');
+            menuOverlay.classList.add('hidden');
+            menuBtn.setAttribute('aria-expanded', 'false');
+        }
+        menuBtn.addEventListener('click', abrirMenu);
+        menuCloseBtn.addEventListener('click', cerrarMenu);
+        menuOverlay.addEventListener('click', cerrarMenu);
+
+        function normalizarTexto(s) {
+            return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+        }
+
+        function coincideBusquedaPalabras(texto, q) {
+            const palabrasTexto = normalizarTexto(texto).split(/\s+/).filter(Boolean);
+            const palabrasQuery = q.split(/\s+/).filter(Boolean);
+            return palabrasQuery.every(pq => palabrasTexto.some(pt => pt.startsWith(pq) || (pt.length >= 4 && pq.startsWith(pt) && pq.length - pt.length <= 3)));
+        }
+
+        if (menuSearchInput) {
+            menuSearchInput.addEventListener('input', () => {
+                const q = normalizarTexto(menuSearchInput.value.trim());
+                menuResultLink.classList.add('hidden');
+                if (q.length < 2) {
+                    menuSearchResults.classList.add('hidden');
+                    menuSearchResults.innerHTML = '';
+                    return;
+                }
+                const coincidencias = HUB_PROFESIONES.filter(p => coincideBusquedaPalabras(p.nombre + ' ' + (p.alias || ''), q)).slice(0, 8);
+                if (coincidencias.length === 0) {
+                    menuSearchResults.innerHTML = '<li class="px-4 py-3 text-slate-500">Sin resultados</li>';
+                    menuSearchResults.classList.remove('hidden');
+                    return;
+                }
+                menuSearchResults.innerHTML = coincidencias.map(p =>
+                    `<li class="px-4 py-3 hover:bg-slate-50 cursor-pointer border-b border-slate-100 last:border-0" data-slug="${p.slug}" data-propia="${p.propia}" data-nombre="${p.nombre}">${p.nombre}</li>`
+                ).join('');
+                menuSearchResults.classList.remove('hidden');
+            });
+
+            menuSearchResults.addEventListener('click', (e) => {
+                const li = e.target.closest('li[data-slug]');
+                if (!li) return;
+                const slug = li.dataset.slug;
+                const propia = li.dataset.propia === 'true';
+                const nombre = li.dataset.nombre;
+                const base = slug.startsWith('jubilacion-') ? slug : (propia ? slug : `jubilacion-${slug}`);
+
+                const p = HUB_PROFESIONES.find(x => x.slug === slug);
+                const hex = MENU_COLOR_HEX[(p && p.color) || 'slate'] || '#475569';
+                const badge = (p && p.cotizacion)
+                    ? `<span class="absolute top-3 right-3 text-[9px] font-bold uppercase tracking-wide text-white px-1.5 py-0.5 rounded-full" style="background-color:${MENU_COTIZ_HEX[p.cotizacion]}">${p.cotizacion}</span>`
+                    : (p && p.badge)
+                        ? `<span class="absolute top-3 right-3 text-[9px] font-bold uppercase tracking-wide text-white px-1.5 py-0.5 rounded-full" style="background-color:${MENU_BADGE_HEX[p.badgeColor] || '#475569'}">${p.badge}</span>`
+                        : '';
+                menuResultLink.innerHTML = `
+                    <a href="/${base}/" class="profession-card is-live block bg-white rounded-xl p-3 relative overflow-hidden hover:bg-slate-50" style="border:2px solid ${hex}">
+                        ${badge}
+                        <strong class="text-slate-900 text-sm block ${badge ? 'pr-16' : ''}">${nombre}</strong>
+                    </a>`;
+                menuResultLink.classList.remove('hidden');
+
+                menuSearchInput.value = nombre;
+                menuSearchResults.classList.add('hidden');
+            });
+
+            document.addEventListener('click', (e) => {
+                if (!e.target.closest('#menuSearch') && !e.target.closest('#menuSearchResults')) {
+                    menuSearchResults.classList.add('hidden');
+                }
+            });
+        }
+    })();
+</script>
+
+        <div class="max-w-5xl mx-auto px-6 py-7">
+            <a href="/" class="inline-block text-base md:text-lg font-semibold uppercase tracking-widest mb-3 no-underline"><span class="text-white">calculatujubilacion</span><span class="text-slate-400">.es</span></a>
+            <nav aria-label="Miga de pan" class="mb-3">
+                <ol class="flex items-center flex-wrap gap-1.5 text-base md:text-lg text-slate-300">
+                    <li><a href="/" class="hover:text-white transition-colors">Inicio</a></li>
+                    <li aria-hidden="true">›</li>
+                    <li><a href="/categoria-jardineria-flores.html" class="hover:text-white transition-colors">Jardinería y Flores</a></li>
+                    <li aria-hidden="true">›</li>
+                    <li class="text-slate-300" aria-current="page">Podadores</li>
+                </ol>
+            </nav>
+            <style>.logo-caja{width:130px!important}@media (min-width:768px){.logo-ancho{padding-right:290px!important}.logo-caja{width:270px!important;height:184px!important;top:auto!important;bottom:-8px!important;transform:none!important}}@media (min-width:768px){.logo-caja{right:14px!important}}</style>
+            <div class="md:relative md:pr-40 logo-ancho">
+                <div class="flex items-center justify-between gap-1 md:block">
+                    <h1 class="text-2xl md:text-4xl font-bold">Jubilación de los Podadores</h1>
+                    <div class="logo-caja shrink-0 md:absolute md:top-1/2 md:-translate-y-1/2 md:right-0 flex items-center justify-center w-[95px] h-[95px] md:w-[140px] md:h-[140px] drop-shadow-md" aria-hidden="true"><img src="/jubilacion-podadores/logo.svg" alt="" width="200" height="136" decoding="async" class="w-full h-full" style="object-fit:contain"></div>
+                </div>
+                <p class="mt-3 text-slate-300 max-w-3xl">Olivo, frutal, palmera o arbolado urbano: qué régimen te toca, cómo cuentan las campañas y qué lesiones reconoce el cuadro.</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-6 py-10" style="padding-bottom:0">
+        <section class="calc-arriba border-lime-600">
+            <div class="calc-arriba__texto">
+                <img src="/calendario-jubilacion.webp" width="180" height="206" alt="">
+                <div>
+                    <h2>Calcula tu jubilación</h2>
+                    <p>Pon tu fecha de nacimiento y tiempo cotizado.</p>
+                </div>
+            </div>
+            <a href="/jubilacion-ordinaria/">
+                Ir a la calculadora
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg>
+            </a>
+        </section>
+
+
+        <section id="oficio" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Jubilación de un podador: reglas generales, en el campo y en altura</h2>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Los <strong>podadores</strong> cortan, aclaran y sanean las ramas de olivos, viñas, cítricos y frutales, del arbolado de calles y parques y de los montes. En altura trabajan con <strong>trepa</strong> (subiendo al árbol con cuerdas y arnés) o desde una plataforma elevadora; en las <strong>palmeras</strong>, el palmerero sube al tronco para quitar las hojas secas. Se manejan tijeras manuales y neumáticas, podadoras de pértiga y motosierras, y se recogen o trituran los restos. Es un trabajo a la intemperie y, en el campo, casi siempre por campañas.</p>
+            <div class="mt-5 mb-4 border-l-4 border-lime-400 bg-lime-50 p-4 text-lg text-slate-600 leading-7"><strong>No hay coeficiente reductor para los podadores.</strong> En el BOE no consta ninguno para este oficio, ni en el campo ni en altura, así que te jubilas con las reglas generales. Si un día se aprueba, tendrá que pasar por el procedimiento del Real Decreto 402/2025 (<a href="/normativa.html#comision-evaluacion" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">cómo es</a>).</div>
+        </section>
+
+        <nav class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6" aria-label="Guía rápida"><div data-nosnippet>
+            <h2 class="text-xl font-bold text-slate-900 mb-1">Guía rápida</h2>
+            <p class="text-lg text-slate-600 mb-4">Pulsa un apartado para ir directo.</p>
+            <ul class="grid sm:grid-cols-2 gap-3">
+                <li><a href="#regimen" class="flex items-center gap-3 h-full rounded-xl border-2 border-lime-200 bg-lime-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-lime-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-lime-600 text-white flex items-center justify-center font-bold text-base">1</span><span class="flex-1">Sistema agrario o régimen común: depende de qué podes</span><svg class="w-6 h-6 flex-shrink-0 text-lime-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#campanas" class="flex items-center gap-3 h-full rounded-xl border-2 border-lime-200 bg-lime-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-lime-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-lime-600 text-white flex items-center justify-center font-bold text-base">2</span><span class="flex-1">Campañas cortas, huecos y bases mínimas</span><svg class="w-6 h-6 flex-shrink-0 text-lime-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#anticipar" class="flex items-center gap-3 h-full rounded-xl border-2 border-lime-200 bg-lime-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-lime-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-lime-600 text-white flex items-center justify-center font-bold text-base">3</span><span class="flex-1">Edad, anticipada y fin de campaña</span><svg class="w-6 h-6 flex-shrink-0 text-lime-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#salud" class="flex items-center gap-3 h-full rounded-xl border-2 border-lime-200 bg-lime-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-lime-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-lime-600 text-white flex items-center justify-center font-bold text-base">4</span><span class="flex-1">Hombro, codo, manos y caídas: qué reconoce el cuadro</span><svg class="w-6 h-6 flex-shrink-0 text-lime-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#jubilado" class="flex items-center gap-3 h-full rounded-xl border-2 border-lime-200 bg-lime-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-lime-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-lime-600 text-white flex items-center justify-center font-bold text-base">5</span><span class="flex-1">Ya jubilado: tus olivos y alguna poda suelta</span><svg class="w-6 h-6 flex-shrink-0 text-lime-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#preguntas-frecuentes" class="flex items-center gap-3 h-full rounded-xl border-2 border-lime-200 bg-lime-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-lime-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-lime-600 text-white flex items-center justify-center font-bold text-base">6</span><span class="flex-1">Preguntas frecuentes (25)</span><svg class="w-6 h-6 flex-shrink-0 text-lime-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#normativa-de-referencia" class="flex items-center gap-3 h-full rounded-xl border-2 border-lime-200 bg-lime-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-lime-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-lime-600 text-white flex items-center justify-center font-bold text-base">7</span><span class="flex-1">Normativa de referencia</span><svg class="w-6 h-6 flex-shrink-0 text-lime-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+            </ul>
+        </div></nav>
+
+        <section id="regimen" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Sistema agrario o régimen común: depende de qué podes</h2>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="inline-block bg-lime-50 text-lime-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Sistema agrario</span>
+                <span class="inline-block bg-lime-50 text-lime-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Jornadas reales</span>
+                <span class="inline-block bg-lime-50 text-lime-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Autónomos</span>
+            </div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Si podas olivos, viñas o frutales por cuenta ajena en <strong>explotaciones agrarias</strong>, estás en el Sistema Especial para Trabajadores por Cuenta Ajena Agrarios, dentro del Régimen General; también las labores forestales en esas explotaciones (art. 252.1). Si podas arbolado urbano o jardines para una ayuntamiento o empresa de jardinería, estás en el Régimen General común (art. 136.1); tu vida laboral dice en cuál figuras. Por tu cuenta, para otros, vas al régimen de autónomos (art. 305.1); el sistema especial agrario de autónomos es solo para el titular de su propia explotación que vive sobre todo de ella (art. 324.1).</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">En el sistema agrario, la empresa puede cotizar por <strong>jornadas reales</strong> (los días que de verdad trabajas) o por bases mensuales; con contrato indefinido que no sea fijo-discontinuo, por bases mensuales (art. 255.2.b). Los días de alta sin trabajar son <strong>periodos de inactividad</strong>: hay inactividad en un mes si tus jornadas reales no llegan al 76,67 % de los días en alta (en un mes de 30 días, menos de 23 jornadas), y esa cuota la pagas tú (arts. 253.1 y 255.3.a). Para seguir en el sistema entre campañas necesitas 30 jornadas reales en 365 días y pedirlo en los tres meses siguientes a la última (art. 253.2).</p>
+            <div class="mt-5 mb-4 border-l-4 border-lime-400 bg-lime-50 p-4 text-lg text-slate-600 leading-7"><strong>Paga las cuotas de inactividad.</strong> Cuentan para la jubilación, pero si no estás al corriente de ellas no te reconocen las prestaciones, y con dos meses seguidos sin pagar te sacan del sistema (arts. 253.4 y 256.2 y 3).</div>
+        </section>
+
+        <section id="campanas" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Campañas cortas, huecos y bases mínimas</h2>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="inline-block bg-lime-50 text-lime-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Fijo-discontinuo</span>
+                <span class="inline-block bg-lime-50 text-lime-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Lagunas</span>
+                <span class="inline-block bg-lime-50 text-lime-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Paro agrario</span>
+            </div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Con un contrato fijo-discontinuo, el tiempo en alta con ese contrato cuenta 1,5 para completar los años exigidos y para el porcentaje de la pensión, sin pasar de los días del año (arts. 247.2 y 248.3); con un contrato a tiempo parcial cuenta todo el tiempo en alta, sea cual sea la jornada (art. 247.1).</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Lo que más pesa al podador agrario está en otro sitio: en el sistema agrario por cuenta ajena, los meses sin cotizar <strong>no se rellenan</strong> para la base reguladora (la media de bases con la que se calcula tu pensión); solo cuentan los periodos realmente cotizados (art. 256.7). El relleno con la base mínima (<a href="/normativa.html#lagunas" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">lagunas</a>; art. 209.1.b) sí vale para los meses del Régimen General común, por ejemplo en una empresa de jardinería.</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Mientras cobras el <strong>paro contributivo</strong> agrario, el SEPE ingresa la cotización y te descuenta el 26,50 % de tu parte (art. 289.2), y tienes que seguir en el sistema agrario (art. 289.4). Si vives en Andalucía o Extremadura y cobras el subsidio de eventuales agrarios o la renta agraria, el SEPE cotiza por ti con la base mínima mientras lo cobras (art. 288.1.c); las jornadas que uses para ellos ya no sirven para el paro general, y al revés (art. 287.3).</p>
+            <div class="mt-5 mb-4 border-l-4 border-lime-400 bg-lime-50 p-4 text-lg text-slate-600 leading-7"><strong>Si tu pensión sale baja, existe el complemento a mínimos.</strong> Lo cobras si tus otros ingresos del año no pasan del límite que fija cada año la Ley de Presupuestos y resides en España (art. 59.1).</div>
+        </section>
+
+        <section id="anticipar" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Edad, anticipada y fin de campaña</h2>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="inline-block bg-lime-50 text-lime-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Edad</span>
+                <span class="inline-block bg-lime-50 text-lime-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Voluntaria</span>
+                <span class="inline-block bg-lime-50 text-lime-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Involuntaria</span>
+            </div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Desde 2027 te jubilas a los 65 años con 38 años y 6 meses cotizados. Si a esa edad te faltan, puedes jubilarte el día que los completes o, como tarde, a los 67 (art. 205.1.a y disposición transitoria 7.ª). La voluntaria adelanta hasta 2 años con 35 cotizados (art. 208; <a href="/normativa.html#anticipada" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">los recortes</a>); la involuntaria, hasta 4 años, con 33 años cotizados y además 6 meses inscrito como demandante de empleo, solo tras un despido colectivo u objetivo, un concurso u otra causa de la lista cerrada del art. 207.1.d. Que se acabe la poda o la campaña no está en esa lista.</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Desde el sistema agrario, las dos anticipadas piden algo más: que de tus <strong>diez últimos años cotizados, al menos seis</strong> sean de actividad efectiva en ese sistema; el paro contributivo agrario también cuenta, pero los meses de inactividad no (art. 256.4). La mili cuenta hasta un año para llegar a los 33 o 35 años (arts. 207.1.c y 208.1.b).</p>
+        </section>
+
+        <section id="salud" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Hombro, codo, manos y caídas: qué reconoce el cuadro</h2>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="inline-block bg-lime-50 text-lime-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Hombro</span>
+                <span class="inline-block bg-lime-50 text-lime-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Vibraciones</span>
+                <span class="inline-block bg-lime-50 text-lime-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Caídas</span>
+            </div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">El cuadro de enfermedades profesionales (Real Decreto 1299/2006, grupo 2) recoge lo que más desgasta al podador: el <strong>manguito rotador</strong> del hombro por trabajar con el brazo levantado (2D0101), la <strong>epicondilitis</strong> del codo (2D0201), las tendinitis y el dedo en resorte por agarrar fuerte con giros de muñeca (2D0301), el <strong>túnel carpiano</strong> (2F0201) y la compresión del nervio radial, que nombra la presión de la tijera (2F0601). Las <strong>vibraciones</strong> de sierras mecánicas y desbrozadoras dan daños vasculares y de huesos y articulaciones en mano y brazo (2B0101 y 2B0201).</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Las lumbalgias y las hernias por cargar o por posturas no están en la lista principal del cuadro: si aparecen de golpe trabajando, se presumen accidente de trabajo (art. 156.3); si se forman con los años, son enfermedad común salvo que pruebes que su causa exclusiva fue el trabajo (art. 156.2.e). Puedes pedir que se determine su origen (Real Decreto 1430/2009, art. 6). Si eres asalariado, una caída del árbol o de la escalera, o un corte con la motosierra, es accidente de trabajo, y la incapacidad que deje no pide años cotizados (art. 195.1).</p>
+            <div class="mt-5 mb-4 border-l-4 border-lime-400 bg-lime-50 p-4 text-lg text-slate-600 leading-7"><strong>Sin línea de vida ni arnés, recargo.</strong> Si te lesionas porque faltaban las protecciones, las prestaciones de ese accidente suben entre un 30 % y un 50 % a cargo de la empresa, que no puede asegurarlo (art. 164.1 y 2).</div>
+        </section>
+
+        <section id="jubilado" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Ya jubilado: tus olivos y alguna poda suelta</h2>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Por tu cuenta, si lo que ganas en el año no pasa del salario mínimo interprofesional, la pensión es compatible, no cotizas y esa actividad no genera nuevos derechos (art. 213.4). Para trabajar para otro, la jubilación flexible permite un contrato a tiempo parcial en una empresa privada, con la pensión reducida según tu jornada (art. 213.1 y 2; <a href="/normativa.html#flexible" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">cómo funciona</a>); la jubilación activa exige haber retrasado un año la jubilación y no admite las anticipadas (art. 214.1).</p>
+        </section>
+
+        <section class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Profesiones relacionadas</h2>
+            <p class="text-lg leading-7 text-slate-600">En el campo trabajas al lado de los <a href="/jubilacion-peones-agricolas/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">peones agrícolas</a>, los <a href="/jubilacion-viticultores/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">viticultores</a> y los <a href="/jubilacion-agricultores/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">agricultores</a>. En parques y calles, de los <a href="/jubilacion-jardineros/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">jardineros</a>; en el monte, de los <a href="/jubilacion-lenadores-motosierristas/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">leñadores y motosierristas</a> y los <a href="/jubilacion-peones-forestales/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">peones forestales</a>; y colgado de cuerdas, de quienes hacen <a href="/jubilacion-trabajos-verticales/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">trabajos verticales</a>. En el arbolado urbano trabajan también los <a href="/jubilacion-arboristas/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">arboristas</a>.</p>
+        </section>
+
+        <section id="preguntas-frecuentes" class="mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4 px-1">Preguntas frecuentes</h2>
+            <div class="space-y-3">
+                <h3 class="text-base font-bold uppercase tracking-wide text-slate-700 px-1">Encuadre y cotización</h3>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cómo cotiza un podador en el régimen agrario para la jubilación?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Por jornadas reales o por bases mensuales</strong>, según elija la empresa; con contrato indefinido que no sea fijo-discontinuo, por bases mensuales (art. 255.2.b). Los días de alta en que no trabajas son periodos de inactividad, y esa cuota la pagas tú (art. 255.3.a). Los días de actividad y los de inactividad cuentan para la jubilación (art. 256.3).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Qué pasa con mi jubilación si trabajo de podador como fijo-discontinuo?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>El tiempo en alta con tu contrato fijo-discontinuo cuenta 1,5</strong> para completar los años exigidos y para el porcentaje de la pensión, sin pasar de los días del año (arts. 247.2 y 248.3).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cómo cuentan las jornadas reales de poda para la pensión?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Cada jornada real es un día cotizado.</strong> Si en un mes tus jornadas no llegan al 76,67 % de los días en alta, hay periodo de inactividad, salvo que hagas cinco jornadas por semana para el mismo empresario según tu convenio (art. 253.1). Comprueba tus jornadas en tu vida laboral.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Computan los periodos de inactividad entre campañas de poda para jubilarme?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí, si sigues en el sistema agrario y pagas su cuota.</strong> Para quedarte necesitas 30 jornadas reales en 365 días y pedirlo en los tres meses siguientes a la última (art. 253.2). Con dos meses seguidos sin pagar, la Tesorería te da de baja (art. 253.4.b), y los meses sin cotizar en el sistema agrario no se rellenan para la base reguladora (art. 256.7).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cómo afecta a la pensión ser podador autónomo y asalariado agrario a la vez?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Cotizas en los dos sitios</strong>: como asalariado, en el sistema agrario del Régimen General (art. 252.1), y como autónomo, en el régimen de autónomos (RETA, art. 305.1). Si en cada uno cumples por separado los requisitos de la jubilación, puedes cobrar dos pensiones.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Qué pensión le queda a un podador que siempre ha cotizado por bases mínimas?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>La que salga de esas bases, y si no llega a la mínima, el complemento a mínimos</strong>: lo cobras si tus otros ingresos del año no pasan del límite de la Ley de Presupuestos y resides en España (art. 59.1). Si fuiste del sistema agrario, recuerda que sus meses sin cotizar no se rellenan (art. 256.7).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cómo influye el subsidio agrario en el cálculo de la jubilación?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Mientras lo cobras, el SEPE cotiza por ti</strong> con la base mínima, y esos meses cuentan para tu jubilación (art. 288.1.c); tienes que seguir en el sistema agrario (art. 289.4). Es para quienes viven en Andalucía y Extremadura (art. 288.1), y las jornadas que uses para él no valen después para el paro general (art. 287.3).</div>
+                </details>
+                <h3 class="text-base font-bold uppercase tracking-wide text-slate-700 px-1">Anticipar la jubilación</h3>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Se puede jubilar antes un podador de altura por el riesgo?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>No por el oficio.</strong> El riesgo de caída no rebaja la edad: no consta ningún coeficiente para los podadores. Te quedan la anticipada voluntaria y la involuntaria, que recortan la pensión (arts. 207 y 208), o la incapacidad permanente si ya no puedes trabajar (art. 194).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Existen coeficientes reductores para podadores o motosierristas?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>No.</strong> No consta ninguno aprobado. Para crear uno, el procedimiento es el del Real Decreto 402/2025 (<a href="/normativa.html#comision-evaluacion" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">cómo es</a>): lo piden juntas las organizaciones sindicales y empresariales con datos de siniestralidad y penosidad del oficio.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Qué requisitos tiene la jubilación anticipada voluntaria de un podador agrícola?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>35 años cotizados, como mucho 2 años antes</strong> y una pensión que supere la mínima que te correspondería a los 65 (art. 208.1). Desde el sistema agrario, además, 6 de tus 10 últimos años cotizados tienen que ser de actividad efectiva o paro contributivo en ese sistema (art. 256.4).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Qué penalización tiene un podador si se jubila antes de la edad legal?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Un recorte por cada mes que adelantes.</strong> En la voluntaria, adelantando 24 meses, va del 21 % con menos de 38 años y 6 meses cotizados al 13 % con 44 años y 6 meses o más (art. 208.2). La involuntaria tiene su propia escala (art. 207.2; <a href="/normativa.html#anticipada" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">los porcentajes</a>).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Hay jubilación anticipada involuntaria en la poda por despido o fin de campaña?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Por despido sí; por fin de campaña no.</strong> La abren el despido colectivo, el objetivo, el concurso de la empresa (su quiebra) y otras causas de una lista que la ley fija sin admitir más (art. 207.1.d), con 33 años cotizados y además 6 meses inscrito como demandante de empleo. En el despido colectivo y en el objetivo tienes que haber cobrado la indemnización o haber demandado por ella o contra el despido.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cómo jubilarse antes en trabajos forestales y de jardinería?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Con las mismas anticipadas que el resto</strong> (arts. 207 y 208): en jardinería no hay coeficiente, y el de los <a href="/jubilacion-agentes-forestales/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">agentes forestales</a> es solo para ese cuerpo. Si podas en una explotación agraria o forestal dentro del sistema agrario, añade la regla de los 6 años de actividad en los 10 últimos (art. 256.4).</div>
+                </details>
+                <h3 class="text-base font-bold uppercase tracking-wide text-slate-700 px-1">Salud e incapacidad</h3>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Me darán la incapacidad permanente total por una lesión de hombro?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Si te impide las tareas fundamentales de la poda</strong> (art. 194 y disposición transitoria 26.ª). La tendinitis crónica del manguito rotador por trabajar con el brazo levantado está en el cuadro de enfermedades profesionales (Real Decreto 1299/2006, 2D0101); si te la tramitan como común, pide que se determine su origen (Real Decreto 1430/2009, art. 6). La total paga una pensión vitalicia (art. 196.2).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Qué pasa si me caigo podando un árbol y no puedo volver a trabajar?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Si trabajas para otro, es accidente de trabajo</strong> (art. 156.3), y la incapacidad que te reconozcan no pide años cotizados (art. 195.1). El INSS declara el grado (art. 200.1): parcial, total, absoluta o gran incapacidad (art. 194). Si faltaban línea de vida o arnés, la empresa paga un recargo del 30 % al 50 % (art. 164.1).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Se reconoce la artrosis de las manos como enfermedad profesional en la poda?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Con ese nombre, no; por vibraciones, sí puede.</strong> El cuadro recoge los daños de huesos y articulaciones de mano y brazo por las vibraciones de sierras mecánicas y desbrozadoras (2B0201), y las tendinitis y el dedo en resorte por agarrar fuerte con giros de muñeca (2D0301). Fuera de esos casos, tienes que probar que la causa exclusiva fue el trabajo (art. 156.2.e).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Qué pensión queda por incapacidad permanente si ya no puedo podar?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Depende del grado</strong> (art. 194). La total, para tu profesión habitual, es una pensión vitalicia que sube en el porcentaje que fija el reglamento si por tu edad te costará encontrar otro trabajo (art. 196.2). Por enfermedad común sí se piden años cotizados, según tu edad (art. 195).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cómo paso de una baja larga por un accidente de motosierra a la jubilación?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Puedes pedir la jubilación estando de baja</strong>, y la baja se acaba cuando te la reconocen (art. 174.1). Si no tienes edad, a los 545 días se acaba la baja y el INSS tiene hasta 90 días para valorar tu incapacidad (art. 174.2). Si ya tenías incapacidad, pasa a llamarse jubilación al llegar a la edad de la disposición transitoria 7.ª, sin cambiar su importe (art. 200.4).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Qué hago si me deniegan la incapacidad y ya no tengo fuerza en los brazos?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Reclama ante el INSS en los 30 días siguientes</strong> a la notificación; es el paso previo para poder demandar después en el juzgado de lo social (Ley 36/2011, art. 71). Si tu dolencia está en el cuadro (hombro, codo, muñeca o vibraciones), pide al INSS que la reconozca como profesional (Real Decreto 1430/2009, art. 6). Si te la deniegan en un expediente iniciado antes de los 545 días de baja, solo el INSS puede darte una nueva baja por la misma dolencia en los 180 días siguientes (art. 174.1).</div>
+                </details>
+                <h3 class="text-base font-bold uppercase tracking-wide text-slate-700 px-1">Compatibilidades</h3>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puedo cobrar la pensión de jubilación y seguir podando mis propios olivos?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí, si tus ingresos anuales totales por ese trabajo no pasan del salario mínimo interprofesional</strong>: no cotizas y esa actividad no genera nuevos derechos (solo por cuenta propia, art. 213.4). Si cobras complemento a mínimos, esos ingresos cuentan para su límite (art. 59.1).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Es compatible la jubilación agraria con hacer podas puntuales para terceros?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Por tu cuenta, sí, sin pasar del salario mínimo en el año</strong> (art. 213.4). Contratado por otro, la pensión se suspende, salvo con la jubilación flexible a tiempo parcial en una empresa privada o con la activa (arts. 213.1 y 214).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cómo funciona la jubilación activa para un podador autónomo?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Tienes que haber retrasado la jubilación al menos un año</strong> desde tu edad ordinaria (art. 214.1). Cobras del 45 % al 100 % de la pensión según los años de demora (art. 214.2), y el 75 % si la demora fue de uno a tres años y tienes un trabajador indefinido con 18 meses de antigüedad o contratas a uno nuevo (art. 214.3). Mientras tanto no cobras el complemento a mínimos (art. 214.2), y no vale con una jubilación anticipada (art. 214.1; <a href="/normativa.html#activa-pluriactividad" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">detalles</a>).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Qué ingresos agrícolas son compatibles con la pensión de jubilación?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Los de tu trabajo por cuenta propia mientras no pasen del salario mínimo interprofesional en el año</strong> (art. 213.4). Por encima, tendrías que darte de alta, y la pensión solo sigue con la jubilación activa, que exige haber retrasado tu jubilación al menos un año (art. 214.1).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puedo jubilarme y trabajar unas horas al día como podador?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí, con la jubilación flexible</strong>: un contrato a tiempo parcial con una empresa privada y la pensión reducida en proporción a tu jornada (art. 213.1). Con un ayuntamiento u otra administración no vale (art. 213.2). Con la flexible, la jornada va del 33 % al 80 % y, si esperas al menos seis meses desde que te jubilas para volver con contrato, cobras más: te añaden un 25 % de la pensión con jornadas del 55 % al 80 %, o un 15 % si son más cortas.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puedo compatibilizar una incapacidad total de podador con otro trabajo?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí, si las funciones no coinciden con las de la poda</strong> (art. 198.1); si el nuevo trabajo repite tareas de la poda, no vale. Si cobras la total incrementada por la dificultad de encontrar empleo, ese incremento puede declararse incompatible con trabajar (art. 198.1, segundo párrafo).</div>
+                </details>
+            </div>
+        </section>
+
+        <section class="calc-arriba calc-final border-lime-600">
+            <h2>¿Lo calculamos con tus datos?</h2>
+            <a href="/jubilacion-ordinaria/">
+                Ir a la calculadora
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg>
+            </a>
+        </section>
+
+        <section id="normativa-de-referencia" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-1">Normativa de referencia</h2>
+            <p class="text-base text-slate-600 mb-4">Revisado en diciembre de 2026 · Fuentes: BOE y Seguridad Social</p>
+            <div class="grid md:grid-cols-2 gap-4">
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900"><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724" target="_blank" rel="noopener noreferrer" class="text-blue-700 underline underline-offset-2 hover:text-blue-900">Ley General de la Seguridad Social</a></h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">Arts. 59, 136, 156, 164, 174, 194, 195, 196, 198, 200, 205 a 209, 213, 214, 247, 248, 305 y 324; sistema agrario, arts. 252 a 256; paro agrario, arts. 287 a 289; disposición transitoria 7.ª.</p>
+                </div>
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900"><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2006-22169" target="_blank" rel="noopener noreferrer" class="text-blue-700 underline underline-offset-2 hover:text-blue-900">Enfermedades profesionales</a></h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">Real Decreto 1299/2006, grupo 2: agentes B (vibraciones), D (hombro, codo y muñeca) y F (túnel carpiano y nervio radial). Origen de la contingencia: Real Decreto 1430/2009, art. 6.</p>
+                </div>
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900">Coeficientes reductores</h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">No consta ninguno para los podadores. Procedimiento para crearlos: Real Decreto 402/2025.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <section class="max-w-5xl mx-auto px-6 mt-6" style="margin-top:0">
+        <div class="bg-white rounded-2xl shadow-sm p-6 md:p-8">
+            <h2 class="text-xl font-bold text-slate-900 mb-2">¿Nos falta algo? Cuéntanoslo</h2>
+            <p class="text-base text-slate-600 mb-5">¿Tienes una duda, conoces un matiz de tu convenio, o simplemente quieres compartir tu experiencia en este oficio? Verás el comentario publicado tras su revisión.</p>
+            <div id="waline"><div class="cj-cargando" role="status"><span class="cj-rueda" aria-hidden="true"></span>Cargando comentarios…<span style="font-weight:400;font-size:16px;color:#b91c1c">En el móvil puede tardar unos segundos.</span></div></div>
+            <script type="module">
+                // Los comentarios se cargan solo cuando el lector se acerca a esta zona; antes se pedían siempre al abrir la página.
+                const cargarComentarios = async () => {
+                    const hoja = document.createElement('link');
+                    hoja.rel = 'stylesheet';
+                    hoja.href = '/vendor/waline-3.17.0/waline.css';
+                    document.head.appendChild(hoja);
+                    const { init } = await import('/vendor/waline-3.17.0/waline.js');
+                    // La lista de comentarios se pide siempre al servidor (sin copia guardada), para ver al momento los recién aprobados.
+                    const WALINE_SERVER = 'https://calculatujubilacion-comentarios.vercel.app';
+                    const fetchOriginal = window.fetch.bind(window);
+                    window.fetch = (entrada, opciones) => {
+                        try {
+                            const url = typeof entrada === 'string' ? entrada : entrada.url;
+                            const metodo = ((opciones && opciones.method) || (entrada && entrada.method) || 'GET').toUpperCase();
+                            if (url && url.indexOf(WALINE_SERVER) === 0 && metodo === 'GET') {
+                                return fetchOriginal(url + (url.indexOf('?') > -1 ? '&' : '?') + '_=' + Date.now(), Object.assign({}, opciones, { cache: 'no-store' }));
+                            }
+                        } catch (e) {}
+                        return fetchOriginal(entrada, opciones);
+                    };
+                    init({
+                        el: '#waline',
+                        serverURL: 'https://calculatujubilacion-comentarios.vercel.app',
+                        lang: 'es',
+                        meta: ['nick', 'mail', 'link'],
+                        requiredMeta: ['nick'],
+                        login: 'disable',
+                        avatar: 'hide',
+                        imageUploader: false,
+                        search: false,
+                        pageSize: 30,
+                        pageview: false,
+                        copyright: false,
+                        locale: {
+                            nick: 'Nombre o nick',
+                            nickError: 'Por favor, introduce tu nombre o apodo.',
+                            mail: 'Email',
+                            link: 'Profesión y/o ciudad',
+                        },
+                    });
+                    // El campo «Profesión y/o ciudad» es el campo de web de Waline, que convierte el nombre en un enlace.
+                    // Aquí el nombre no es nunca un enlace: ese texto se muestra como texto, junto al nombre.
+                    try {
+                        const contenedor = document.getElementById('waline');
+                        const quitarEnlaces = () => {
+                            contenedor.querySelectorAll('a.wl-nick').forEach((enlace) => {
+                                let texto = (enlace.getAttribute('href') || '').replace(/^(https?:)?\/\//i, '').replace(/\/$/, '');
+                                try { texto = decodeURIComponent(texto); } catch (e) {}
+                                const nombre = document.createElement('span');
+                                nombre.className = enlace.className;
+                                nombre.textContent = enlace.textContent;
+                                enlace.replaceWith(nombre);
+                                if (texto) {
+                                    const extra = document.createElement('span');
+                                    extra.className = 'wl-profesion';
+                                    extra.style.cssText = 'color:#6b7280;font-size:.85em;margin:0 .75em 0 .6em;display:inline-block;';
+                                    extra.textContent = '\u00a0\u00a0·\u00a0' + texto + '\u00a0\u00a0';
+                                    nombre.after(extra);
+                                }
+                            });
+                        };
+                        new MutationObserver(quitarEnlaces).observe(contenedor, { childList: true, subtree: true });
+                        quitarEnlaces();
+                    } catch (e) {}
+                };
+                const zonaComentarios = document.getElementById('waline');
+                if ('IntersectionObserver' in window) {
+                    const vigilante = new IntersectionObserver((entradas) => {
+                        if (entradas.some((e) => e.isIntersecting)) { vigilante.disconnect(); cargarComentarios().catch(() => {}); }
+                    }, { rootMargin: '2500px 0px' });
+                    vigilante.observe(zonaComentarios);
+                } else {
+                    cargarComentarios().catch(() => {});
+                }
+            </script>
+        </div>
+    </section>
+
+    <nav class="max-w-5xl mx-auto px-4 mt-8 pt-5 border-t border-slate-200 text-center" aria-label="Información del proyecto">
+        <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-3 text-lg text-slate-600">
+            <a href="/como-funciona.html" class="hover:text-slate-900 transition-colors">Cómo funciona</a>
+            <span class="text-slate-300">|</span>
+            <a href="/como-tramitar-tu-jubilacion.html" class="hover:text-slate-900 transition-colors">Trámites</a>
+            <span class="text-slate-300">|</span>
+            <a href="/edades-de-jubilacion-por-colectivo.html" class="hover:text-slate-900 transition-colors">Edades de jubilación</a>
+            <span class="text-slate-300">|</span>
+            <a href="/preguntas-frecuentes.html" class="hover:text-slate-900 transition-colors">Preguntas generales</a>
+            <span class="text-slate-300">|</span>
+            <a href="/normativa.html" class="hover:text-slate-900 transition-colors">Normativa general</a>
+            <span class="text-slate-300">|</span>
+            <a href="/privacidad.html" class="hover:text-slate-900 transition-colors">Privacidad</a>
+            <span class="text-slate-300">|</span>
+            <a href="/aviso-legal.html" class="hover:text-slate-900 transition-colors">Aviso legal</a>
+            <span class="text-slate-300">|</span>
+            <a href="/sobre-el-proyecto.html" class="hover:text-slate-900 transition-colors">Sobre el proyecto</a>
+            <span class="text-slate-300">|</span>
+        <a href="/contacto.html" class="hover:text-slate-900 transition-colors">Contacto</a>
+        <span class="text-slate-300">|</span>
+            <a href="https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/Vida+laboral+e+informes/Informes+sobre+tu+situacion+laboral/Informe+de+tu+vida+laboral"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="hover:text-slate-900 transition-colors">Consulta tu vida laboral</a>
+            <span class="text-slate-300">|</span>
+            <a href="https://buy.stripe.com/7sYdRa6twaA1aZiaDT8k800" target="_blank" rel="nofollow noopener noreferrer" class="hover:text-slate-900 transition-colors">☕ Apóyanos</a>
+        </div>
+    </nav>
+    <footer class="border-t border-slate-200 bg-white mt-10">
+        <div class="max-w-5xl mx-auto px-6 py-6 text-center text-lg">
+            <a href="/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#f5262e" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em;margin-right:.3em"><path d="M15 4l-8 8 8 8"/></svg>Todas las profesiones</a>
+            <p class="mt-3 text-base text-slate-600">© 2027 calculatujubilacion.es · <a href="/aviso-legal.html" class="hover:text-slate-900 underline underline-offset-2">Aviso legal</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>

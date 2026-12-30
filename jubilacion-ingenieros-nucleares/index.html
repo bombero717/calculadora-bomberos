@@ -1,0 +1,953 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+    <link rel="icon" href="/favicon.ico" sizes="32x32">
+    <link rel="icon" href="/favicon-16x16.png" sizes="16x16" type="image/png">
+    <link rel="icon" href="/favicon-32x32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#0f172a">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#0f172a">
+    <title>Jubilación de Ingenieros Nucleares - Calculadora Gratuita</title>
+    <meta name="description" content="¿Cuándo te jubilas como ingeniero nuclear? Pon cuándo naciste y tus años trabajados y te sale el día. Gratis.">
+    <link rel="canonical" href="https://calculatujubilacion.es/jubilacion-ingenieros-nucleares/">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:url" content="https://calculatujubilacion.es/jubilacion-ingenieros-nucleares/">
+    <meta property="og:site_name" content="calculatujubilacion.es">
+    <meta property="og:title" content="Jubilación de Ingenieros Nucleares - Calculadora Gratuita">
+    <meta property="og:description" content="¿Cuándo te jubilas como ingeniero nuclear? Pon cuándo naciste y tus años trabajados y te sale el día. Gratis.">
+    <meta property="og:image" content="https://calculatujubilacion.es/og-ingenieria-arquitectura.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Jubilación de los Ingenieros Nucleares: edad y pensión">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Jubilación de Ingenieros Nucleares - Calculadora Gratuita">
+    <meta name="twitter:description" content="¿Cuándo te jubilas como ingeniero nuclear? Pon cuándo naciste y tus años trabajados y te sale el día. Gratis.">
+    <meta name="twitter:image" content="https://calculatujubilacion.es/og-ingenieria-arquitectura.png">
+    <link rel="stylesheet" href="/style.css?v=7ef143a3">
+    <link rel="stylesheet" href="/calc-arriba.css?v=cf9b2968">
+    <style> body { font-family: system-ui, -apple-system, sans-serif; background-color: #f8fafc; } </style>
+    <style>
+        details[open] summary .plus { transform: rotate(180deg); }
+        .plus { transition: transform 0.15s ease; }
+    </style>
+    <style>
+        :root {
+            --waline-theme-color: #2563eb !important;
+            --waline-active-color: #1d4ed8 !important;
+            --waline-border-color: #e5e7eb !important;
+            --waline-font-size: 18px !important;
+        }
+        .wl-power,
+        .wl-subscribe,
+        .wl-card-meta .wl-subscribe,
+        .wl-meta-head .wl-subscribe,
+        .wl-card-meta .wl-user-agent,
+        .wl-addr,
+        .wl-browser,
+        .wl-os,
+        .wl-editor-meta,
+        .wl-count,
+        .wl-rss,
+        a.wl-action[href*="markdown"],
+        .wl-action[title="Markdown Guide"],
+        .wl-user,
+        .wl-card-item > .wl-user,
+        img.wl-user-avatar,
+        .wl-action[title*="RSS"],
+        .wl-meta-item a[title*="RSS"],
+        a[href*="/api/comment/rss"] {
+            display: none !important;
+        }
+        /* Comentarios: letra igual que el resto de la página y aviso de carga visible */
+        .wl-panel, .wl-panel input, .wl-panel textarea, .wl-cards, .wl-sort, .wl-meta-head { font-family: inherit !important; }
+        .wl-header label, .wl-header input, .wl-editor, .wl-input, .wl-content, .wl-content p, .wl-nick { font-size: 18px !important; }
+        .wl-content { line-height: 1.6 !important; }
+        .wl-time, .wl-sort li, .wl-meta-head, .wl-text-number { font-size: 16px !important; }
+        .wl-loading svg { width: 56px !important; height: 56px !important; color: #f5262e !important; }
+        .wl-loading::after { content: "Cargando comentarios…"; display: block; margin-top: .5rem; font-size: 18px; font-weight: 600; color: #dc2626; }
+        .cj-cargando { display: flex; flex-direction: column; align-items: center; gap: .75rem; padding: 2rem 1rem; border: 2px dashed #f5262e; border-radius: 12px; background: #fef2f2; color: #b91c1c; font-size: 18px; font-weight: 600; text-align: center; }
+        .cj-cargando .cj-rueda { width: 48px; height: 48px; border: 6px solid #fecaca; border-top-color: #f5262e; border-radius: 50%; animation: cj-gira 0.9s linear infinite; }
+        @keyframes cj-gira { to { transform: rotate(360deg); } }
+        .wl-panel {
+            border-radius: 12px !important;
+            border: 1px solid #e5e7eb !important;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05) !important;
+        }
+        .wl-btn.primary {
+            border-radius: 8px !important;
+            font-weight: 600 !important;
+            padding: 0.5rem 1.5rem !important;
+        }
+    </style>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "image": "https://calculatujubilacion.es/og-ingenieria-arquitectura.png",
+  "headline": "Jubilación de los Ingenieros Nucleares",
+  "description": "¿Cuándo te jubilas como ingeniero nuclear? Pon cuándo naciste y tus años trabajados y te sale el día. Gratis.",
+  "inLanguage": "es-ES",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://calculatujubilacion.es/jubilacion-ingenieros-nucleares/"
+  },
+  "datePublished": "2026-12-01T00:00:00+01:00",
+  "dateModified": "2026-12-26T00:00:00+01:00",
+  "author": {
+    "@type": "Organization",
+    "name": "calculatujubilacion.es",
+    "url": "https://calculatujubilacion.es/sobre-el-proyecto.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "calculatujubilacion.es",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://calculatujubilacion.es/logo-calculatujubilacion.png"
+    }
+  }
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Inicio",
+      "item": "https://calculatujubilacion.es/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Ingeniería y Arquitectura Técnica",
+      "item": "https://calculatujubilacion.es/categoria-ingenieria-arquitectura.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Ingenieros Nucleares",
+      "item": "https://calculatujubilacion.es/jubilacion-ingenieros-nucleares/"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Cómo influyen las bases máximas en la jubilación de un ingeniero nuclear?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tu base de cotización no pasa de la base máxima, aunque cobres más (art. 147). Lo que cobres por encima paga la cotización de solidaridad, que no genera pensión. Con bases en el tope, tu pensión puede llegar a la máxima (art. 57)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo cotizan las guardias técnicas y los retenes en una central nuclear?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Como el resto del sueldo: son salario y entran en la base de cotización (art. 147.1), hasta la base máxima. Las horas extraordinarias, en cambio, no cuentan para la pensión (art. 147.2.e)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cotiza igual un ingeniero nuclear en un organismo regulador que en una central privada?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Depende de si eres funcionario y de cuándo entraste. En una empresa privada cotizas en el Régimen General. En un organismo público, si eres funcionario de carrera desde antes de 2011, estás en Clases Pasivas; si entraste después o eres laboral, en el Régimen General (Ley General de la Seguridad Social, disposición adicional 3.ª)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué lagunas deja en mi cotización una estancia en el extranjero?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ninguna si tu empresa española te desplaza a la Unión Europea, el Espacio Económico Europeo o Suiza por hasta 24 meses: sigues cotizando en España (Reglamento (CE) 883/2004, art. 12). Si cotizas allí, esos años se suman para el derecho. Fuera de esos países y sin convenio, el tiempo trabajado para una empresa de allí queda como laguna; si te traslada tu empresa española, sigues en situación asimilada al alta (Real Decreto 84/1996, art. 36.1.5.º)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo se suman las cotizaciones de un ingeniero nuclear expatriado para la jubilación?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dentro de la Unión Europea, el Espacio Económico Europeo y Suiza, se suman para tener derecho, y cada país paga la parte que le toca (Reglamento (CE) 883/2004, arts. 6 y 52). Con otros países depende del convenio de Seguridad Social que tenga España con cada uno."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo se calcula la base reguladora si he cotizado siempre por el tope máximo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Con la media de tus bases de los años que marca la ley (cómo se calcula). Con bases en el tope la base reguladora sale alta y lo normal es que la pensión quede limitada por la pensión máxima (art. 57). En Clases Pasivas no cuentan tus bases: la pensión sale del haber regulador de tu subgrupo (Real Decreto Legislativo 670/1987, art. 30)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puede un ingeniero nuclear cobrar más que la pensión máxima?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La pensión, no: tiene ese tope (art. 57). Tampoco la suma de dos pensiones. Pero si retrasas la jubilación, el 4 % por año completo que no quepa bajo el tope se te paga cada año aparte (art. 210.2), también en Clases Pasivas (disposición adicional 17.ª)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puede jubilarse antes un ingeniero de central nuclear por su voluntad?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, hasta 2 años antes con 35 años cotizados, como cualquier trabajador del Régimen General (art. 208), con un recorte por cada mes. En Clases Pasivas, desde los 60 años con 30 de servicios y sin recorte por la edad (Real Decreto Legislativo 670/1987, art. 28.2.b)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Hay coeficientes reductores de la edad de jubilación para los ingenieros nucleares?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Ninguna norma del BOE los recoge. Un coeficiente nuevo tendría que pedirse por el procedimiento del Real Decreto 402/2025 y no podría dejar la edad por debajo de los 52 años (cómo funciona)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo adelantar la jubilación si cierran o desmantelan mi central nuclear?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Solo si el cierre acaba en un despido colectivo u objetivo por causas económicas, técnicas, organizativas o de producción: entonces tienes la anticipada involuntaria, hasta 4 años antes con 33 cotizados y 6 meses inscrito como demandante de empleo, demostrando que cobraste la indemnización o que la reclamaste (art. 207). Si sigues en la empresa para el desmantelamiento, no hay cese."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cuánto se recorta la pensión por jubilarse antes de la edad ordinaria?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Un porcentaje por cada mes de adelanto, que se mantiene toda la vida y es menor cuantos más años tengas cotizados (arts. 207 y 208; la tabla). En Clases Pasivas, la voluntaria a los 60 no tiene recorte por la edad."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Pueden los ingenieros de una central nuclear pedir la jubilación parcial con contrato de relevo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, en el Régimen General, si trabajas a jornada completa, con 33 años cotizados, seis en la empresa y su acuerdo: reduces tu jornada, cobras parte de la pensión y, antes de tu edad ordinaria, la empresa contrata a un relevista indefinido y a tiempo completo (art. 215.2; requisitos). Se puede pedir como mucho tres años antes de tu edad ordinaria. La Ley de Clases Pasivas no regula la jubilación parcial."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Trabajar a turnos en sala de control rebaja la edad de jubilación?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Los turnos no dan ningún coeficiente reductor. Lo que sí hacen es subir tu base con los pluses, hasta la base máxima (art. 147.1)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Da derecho a incapacidad permanente perder la licencia de operación nuclear?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No por sí sola. El INSS valora si tus limitaciones te impiden las tareas fundamentales de tu profesión (art. 194). Si te reconoce la total, cobras el 55 % de tu base reguladora, o el 75 % desde los 55 años mientras no trabajes (art. 196 y su desarrollo reglamentario)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué pasa con mi jubilación si pierdo la aptitud médica para trabajar con radiaciones?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No te jubila ni te da una pensión: causas baja como trabajador expuesto de categoría A (Real Decreto 1029/2022, art. 45). Si la empresa te da un puesto sin exposición, sigues cotizando, con bases más bajas si cobras menos; si no lo tiene, puede extinguir el contrato por ineptitud sobrevenida (Estatuto de los Trabajadores, art. 52.a). Solo si no puedes hacer tu profesión entra en juego la incapacidad permanente."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Es compatible la incapacidad permanente total con la docencia o la consultoría nuclear?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, si las funciones no son las de tu profesión (art. 198.1). Dar clases o asesorar en oficina puede serlo si tu incapacidad es para el trabajo en planta. Si cobras la total al 75 %, el aumento se deja de cobrar mientras trabajes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué pasa con la licencia de operador si tengo una baja larga?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La licencia depende del organismo regulador, no de la Seguridad Social. Para tu pensión, la baja cotiza mientras dura (art. 144.4). Si llega a su duración máxima, el INSS decide si pasas a incapacidad permanente (art. 174)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo se reconoce una enfermedad profesional por radiaciones ionizantes y qué pensión da?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Está en el cuadro (Real Decreto 1299/2006, grupo 2, agente I, y grupo 6, agente N, para los cánceres); la reconoce la mutua o el INSS con tu historial dosimétrico. La incapacidad que venga de ella no pide años cotizados (art. 195.1), y si faltaban medidas de seguridad lleva un recargo del 30 % al 50 % a cargo de la empresa (art. 164.1)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué ocurre si me reubican en la planta por motivos de salud antes de jubilarme?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sigues trabajando y cotizando con el sueldo del puesto nuevo (art. 147.1). Si te reconocen después una incapacidad total, tienes 10 días naturales para pedir por escrito seguir, y la empresa, tres meses para adaptarte el puesto o darte una vacante (Estatuto de los Trabajadores, art. 49.1.n). En Clases Pasivas, si no puedes hacer las funciones de tu cuerpo, pasas a la jubilación por incapacidad para el servicio (Real Decreto Legislativo 670/1987, art. 28.2.c)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo hacer peritajes nucleares cobrando la pensión de jubilación?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Con pensión del Régimen General, sí, sin perder nada si en el año no ganas más que el salario mínimo interprofesional (solo por cuenta propia, art. 213.4); por encima, con la jubilación activa (art. 214). Con Clases Pasivas, por regla general no si la actividad te da de alta en la Seguridad Social (Real Decreto Legislativo 670/1987, art. 33.2)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo funciona la jubilación activa para un ingeniero nuclear consultor?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tienes que haber retrasado tu jubilación al menos un año desde tu edad ordinaria (art. 214). Cobras una parte de la pensión mientras trabajas (cuánta). No vale para un puesto en el sector público. En Clases Pasivas solo cabe si te jubilaste por la forzosa al menos un año después de tu edad (art. 33.2)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo cobrar la pensión y ser asesor en seguridad nuclear?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Con pensión del Régimen General, sí: por tu cuenta y sin pasar del salario mínimo en el año, sin tocar la pensión (art. 213.4); con más actividad, la activa o la flexible. Con Clases Pasivas, por regla general no si te da de alta en la Seguridad Social (art. 33.2). Si el puesto es en un organismo público, la pensión es incompatible mientras lo ocupes (Ley 53/1984, art. 3.2)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo funciona la jubilación flexible para un ingeniero nuclear a tiempo parcial?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Con un contrato a tiempo parcial, del 33 % al 80 % de la jornada, la pensión se reduce en proporción (cómo funciona). Si esperas al menos seis meses desde que te jubilas para volver con contrato, cobras más: te añaden un 25 % de la pensión con jornadas del 55 % al 80 %, o un 15 % si son más cortas. Por tu cuenta, como consultor, cobras el 25 % de la pensión si en los tres años antes de jubilarte no estuviste de alta como autónomo (Real Decreto 416/2026, arts. 3 y 4). No cabe si cobraste la demora como pago único o mezcla (art. 6.2). Es del Régimen General; con Clases Pasivas, por regla general no puedes trabajar dado de alta (art. 33.2)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo cobrar la pensión española y hacer consultoría nuclear en otros países?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Con pensión del Régimen General y una actividad que cotice en España, las reglas de siempre: salario mínimo al año por tu cuenta (art. 213.4), activa o flexible. Si cotizas en otro país, pregunta al INSS antes de empezar: dentro de la Unión Europea ese trabajo puede tratarse como si fuera en España (Reglamento (CE) 883/2004, art. 5). Con Clases Pasivas, por regla general no puedes trabajar dado de alta (art. 33.2)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo dar clases en la universidad estando jubilado de una central nuclear?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "En una universidad pública, no mientras tengas la plaza, salvo como profesor emérito: es un puesto del sector público, incompatible con la pensión (Ley 53/1984, art. 3.2; art. 213.2). En una privada, con pensión del Régimen General, puedes con la flexible o la activa, o por tu cuenta sin pasar del salario mínimo en el año (art. 213.4); con Clases Pasivas, por regla general no si te dan de alta (art. 33.2)."
+      }
+    }
+  ]
+}
+    </script>
+    <link rel="stylesheet" href="/calc-sino.css?v=8c7ce618">
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <header class="bg-slate-900 text-white relative border-b-4 border-cyan-600">
+<button id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="menuPanel" class="absolute top-2 right-2 z-30 w-11 h-11 flex items-center justify-center rounded-lg hover:bg-slate-800 transition-colors">
+    <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+</button>
+
+<div id="menuOverlay" class="hidden fixed inset-0 bg-black/40 z-40"></div>
+<div id="menuPanel" class="hidden fixed top-0 left-0 w-full sm:w-96 h-screen bg-white text-slate-800 shadow-2xl z-50 overflow-y-auto">
+    <div class="bg-slate-900 py-4 px-4 relative flex justify-center">
+        <button id="menuCloseBtn" aria-label="Cerrar menú" class="absolute top-3 right-3 w-8 h-8 flex items-center justify-center rounded-lg hover:bg-slate-800 text-slate-300">
+            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+        <a href="/" aria-label="Ir a la página de inicio de calculatujubilacion.es">
+            <img loading="lazy" src="/logo-menu.webp" alt="calculatujubilacion.es" width="260" height="195" style="width:260px;height:auto;">
+        </a>
+    </div>
+    <div class="p-6 pt-5">
+        <div class="relative mb-6">
+            <input type="text" id="menuSearch" placeholder="Busca tu profesión (calculadora)…" autocomplete="off" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-base focus:ring-2 focus:ring-blue-500 outline-none">
+            <ul id="menuSearchResults" class="hidden absolute z-10 w-full mt-1 bg-white border border-slate-200 rounded-xl shadow-lg max-h-48 overflow-y-auto text-base"></ul>
+        </div>
+        <div id="menuResultLink" class="hidden mt-[-12px] mb-4"></div>
+
+        <nav class="space-y-1">
+            <a href="/" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-bold text-slate-900 border-b border-slate-100 mb-2 pb-4"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#f5262e" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em;margin-right:.3em"><path d="M15 4l-8 8 8 8"/></svg>Inicio (todas las profesiones)</a>
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Calcular</div>
+            <a href="/jubilacion-ordinaria/" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Calculadora general <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/profesiones-a-z.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Profesiones de la A a la Z <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/Vida+laboral+e+informes/Informes+sobre+tu+situacion+laboral/Informe+de+tu+vida+laboral" target="_blank" rel="noopener noreferrer" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Mira tus días cotizados (vida laboral) <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Entender tu jubilación</div>
+            <a href="/como-funciona.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Cómo funciona <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/preguntas-frecuentes.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Preguntas frecuentes <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/edades-de-jubilacion-por-colectivo.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Edades de jubilación por colectivo <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/normativa.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Normativa <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Lo de tu profesión</div>
+            <a href="/como-funciona-por-profesion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Cómo funciona, por profesión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/preguntas-frecuentes-por-profesion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Preguntas frecuentes, por profesión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/normativa-por-profesion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Normativa, por profesión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Después de calcular</div>
+            <a href="/como-tramitar-tu-jubilacion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Trámites para pedir la pensión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/computo-reciproco-militares-voluntarios.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Certificado de la mili, voluntarios y militares <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/mi-cuenta-atras/" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800"><span>Mi cuenta atrás<span id="menuCuentaAtrasInfo" class="block text-base font-normal text-slate-600"></span></span> <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">La web</div>
+            <a href="/sobre-el-proyecto.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Sobre el proyecto</a>
+            <a href="/contacto.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Contacto</a>
+            <a href="/privacidad.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Privacidad</a>
+            <a href="/aviso-legal.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Aviso legal</a>
+            <a href="https://buy.stripe.com/7sYdRa6twaA1aZiaDT8k800" target="_blank" rel="nofollow noopener noreferrer" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">☕ Apóyanos</a>
+        </nav>
+    </div>
+</div>
+
+<script src="/hub-profesiones.js?v=3b27c714" defer></script>
+<script src="/asistente-ia.js?v=473fc42f" defer></script>
+<script src="/cuenta-atras-menu.js?v=5" defer></script>
+<script>
+    (function () {
+        const menuBtn = document.getElementById('menuBtn');
+        const menuPanel = document.getElementById('menuPanel');
+        const menuOverlay = document.getElementById('menuOverlay');
+        const menuCloseBtn = document.getElementById('menuCloseBtn');
+        const menuSearchInput = document.getElementById('menuSearch');
+        const menuSearchResults = document.getElementById('menuSearchResults');
+        const menuResultLink = document.getElementById('menuResultLink');
+        const MENU_COLOR_HEX = {"green": "#16a34a", "orange": "#ea580c", "sky": "#0284c7", "red": "#dc2626", "pink": "#db2777", "violet": "#7c3aed", "slate": "#475569", "blue": "#2563eb", "cyan": "#0891b2", "zinc": "#52525b", "amber": "#d97706", "yellow": "#ca8a04", "lime": "#65a30d", "rose": "#e11d48", "indigo": "#4f46e5", "fuchsia": "#c026d3", "stone": "#57534e", "teal": "#0d9488", "purple": "#9333ea", "emerald": "#059669"};
+        const MENU_COTIZ_HEX = {"Autónomo": "#0284c7", "Empleado": "#ea580c", "Mixto": "#7c3aed"};
+            const MENU_BADGE_HEX = {"emerald": "#059669", "amber": "#f59e0b", "indigo": "#4338ca"};
+
+        function abrirMenu() {
+            menuPanel.classList.remove('hidden');
+            menuOverlay.classList.remove('hidden');
+            menuBtn.setAttribute('aria-expanded', 'true');
+        }
+        function cerrarMenu() {
+            menuPanel.classList.add('hidden');
+            menuOverlay.classList.add('hidden');
+            menuBtn.setAttribute('aria-expanded', 'false');
+        }
+        menuBtn.addEventListener('click', abrirMenu);
+        menuCloseBtn.addEventListener('click', cerrarMenu);
+        menuOverlay.addEventListener('click', cerrarMenu);
+
+        function normalizarTexto(s) {
+            return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+        }
+
+        function coincideBusquedaPalabras(texto, q) {
+            const palabrasTexto = normalizarTexto(texto).split(/\s+/).filter(Boolean);
+            const palabrasQuery = q.split(/\s+/).filter(Boolean);
+            return palabrasQuery.every(pq => palabrasTexto.some(pt => pt.startsWith(pq) || (pt.length >= 4 && pq.startsWith(pt) && pq.length - pt.length <= 3)));
+        }
+
+        if (menuSearchInput) {
+            menuSearchInput.addEventListener('input', () => {
+                const q = normalizarTexto(menuSearchInput.value.trim());
+                menuResultLink.classList.add('hidden');
+                if (q.length < 2) {
+                    menuSearchResults.classList.add('hidden');
+                    menuSearchResults.innerHTML = '';
+                    return;
+                }
+                const coincidencias = HUB_PROFESIONES.filter(p => coincideBusquedaPalabras(p.nombre + ' ' + (p.alias || ''), q)).slice(0, 8);
+                if (coincidencias.length === 0) {
+                    menuSearchResults.innerHTML = '<li class="px-4 py-3 text-slate-500">Sin resultados</li>';
+                    menuSearchResults.classList.remove('hidden');
+                    return;
+                }
+                menuSearchResults.innerHTML = coincidencias.map(p =>
+                    `<li class="px-4 py-3 hover:bg-slate-50 cursor-pointer border-b border-slate-100 last:border-0" data-slug="${p.slug}" data-propia="${p.propia}" data-nombre="${p.nombre}">${p.nombre}</li>`
+                ).join('');
+                menuSearchResults.classList.remove('hidden');
+            });
+
+            menuSearchResults.addEventListener('click', (e) => {
+                const li = e.target.closest('li[data-slug]');
+                if (!li) return;
+                const slug = li.dataset.slug;
+                const propia = li.dataset.propia === 'true';
+                const nombre = li.dataset.nombre;
+                const base = slug.startsWith('jubilacion-') ? slug : (propia ? slug : `jubilacion-${slug}`);
+
+                const p = HUB_PROFESIONES.find(x => x.slug === slug);
+                const hex = MENU_COLOR_HEX[(p && p.color) || 'slate'] || '#475569';
+                const badge = (p && p.cotizacion)
+                    ? `<span class="absolute top-3 right-3 text-[9px] font-bold uppercase tracking-wide text-white px-1.5 py-0.5 rounded-full" style="background-color:${MENU_COTIZ_HEX[p.cotizacion]}">${p.cotizacion}</span>`
+                    : (p && p.badge)
+                        ? `<span class="absolute top-3 right-3 text-[9px] font-bold uppercase tracking-wide text-white px-1.5 py-0.5 rounded-full" style="background-color:${MENU_BADGE_HEX[p.badgeColor] || '#475569'}">${p.badge}</span>`
+                        : '';
+                menuResultLink.innerHTML = `
+                    <a href="/${base}/" class="profession-card is-live block bg-white rounded-xl p-3 relative overflow-hidden hover:bg-slate-50" style="border:2px solid ${hex}">
+                        ${badge}
+                        <strong class="text-slate-900 text-sm block ${badge ? 'pr-16' : ''}">${nombre}</strong>
+                    </a>`;
+                menuResultLink.classList.remove('hidden');
+
+                menuSearchInput.value = nombre;
+                menuSearchResults.classList.add('hidden');
+            });
+
+            document.addEventListener('click', (e) => {
+                if (!e.target.closest('#menuSearch') && !e.target.closest('#menuSearchResults')) {
+                    menuSearchResults.classList.add('hidden');
+                }
+            });
+        }
+    })();
+</script>
+
+        <div class="max-w-5xl mx-auto px-6 py-7">
+            <a href="/" class="inline-block text-base md:text-lg font-semibold uppercase tracking-widest mb-3 no-underline"><span class="text-white">calculatujubilacion</span><span class="text-slate-400">.es</span></a>
+            <nav aria-label="Miga de pan" class="mb-3">
+                <ol class="flex items-center flex-wrap gap-1.5 text-base md:text-lg text-slate-300">
+                    <li><a href="/" class="hover:text-white transition-colors">Inicio</a></li>
+                    <li aria-hidden="true">›</li>
+                    <li><a href="/categoria-ingenieria-arquitectura.html" class="hover:text-white transition-colors">Ingeniería y Arquitectura Técnica</a></li>
+                    <li aria-hidden="true">›</li>
+                    <li class="text-slate-300" aria-current="page">Ingenieros Nucleares</li>
+                </ol>
+            </nav>
+            <style>.logo-caja{width:130px!important}@media (min-width:380px) and (max-width:767px){.logo-caja{width:145px!important}}@media (min-width:768px){.logo-ancho{padding-right:289px!important}.logo-caja{width:269px!important;height:176px!important;top:auto!important;bottom:-8px!important;transform:none!important}}@media (min-width:768px){.logo-caja{right:14px!important}}</style>
+            <div class="md:relative md:pr-40 logo-ancho">
+                <div class="flex items-center justify-between gap-1 md:block">
+                    <h1 class="text-2xl md:text-4xl font-bold">Jubilación de los Ingenieros Nucleares</h1>
+                    <div class="logo-caja shrink-0 md:absolute md:top-1/2 md:-translate-y-1/2 md:right-0 flex items-center justify-center w-[95px] h-[95px] md:w-[140px] md:h-[140px] drop-shadow-md" aria-hidden="true"><img src="/jubilacion-ingenieros-nucleares/logo.svg" alt="" width="200" height="131" decoding="async" class="w-full h-full" style="object-fit:contain"></div>
+                </div>
+                <p class="mt-3 text-slate-300 max-w-3xl">Base máxima, CSN o empresa privada y proyectos fuera: qué decide tu pensión y qué puedes hacer ya jubilado.</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-6 py-10" style="padding-bottom:0">
+        <section class="calc-sino border-cyan-600" id="calcula">
+            <div class="calc-arriba__texto">
+                <img src="/calendario-jubilacion.webp" width="180" height="206" alt="">
+                <div>
+                    <h2>Calcula tu jubilación</h2>
+                    <p class="pregunta">¿Eres funcionario de carrera del Estado desde antes de 2011?</p>
+                </div>
+            </div>
+            <div class="opciones">
+                <a class="opcion" href="/administracion-general-estado/"><span><span class="resp">Sí</span><span class="dest"><strong>Calculadora de funcionarios del Estado</strong> (Clases Pasivas)</span></span><span class="ir" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4l8 8-8 8"/></svg></span></a>
+                <a class="opcion" href="/jubilacion-ordinaria/"><span><span class="resp">No</span><span class="dest"><strong>Calculadora general</strong> (Seguridad Social)</span></span><span class="ir" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4l8 8-8 8"/></svg></span></a>
+            </div>
+            <p class="nota">Si trabajas en una empresa o una ingeniería, eres personal laboral o entraste en 2011 o después, la respuesta es <strong>«No»</strong>.</p>
+        </section>
+
+        <section id="oficio" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">La ingeniería nuclear no tiene edad especial de jubilación</h2>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Los <strong>ingenieros nucleares</strong> diseñan y analizan la seguridad de las instalaciones nucleares y radiactivas, gestionan el combustible, dirigen la operación y el mantenimiento, preparan el desmantelamiento y se ocupan de los residuos y la protección radiológica. Trabajan en centrales en funcionamiento o en desmantelamiento, en ingenierías y consultoras, en instalaciones de residuos y en los organismos de supervisión. En la oficina técnica el horario suele ser de día; en las salas de control hay turnos y retenes (estar localizable para una emergencia), y en las <strong>paradas de recarga</strong> (cuando se para el reactor para cambiar combustible e inspeccionar) se trabaja en planta con equipos de protección.</p>
+            <div class="mt-5 border-l-4 border-cyan-400 bg-cyan-50 p-4 text-lg text-slate-600 leading-7"><strong>No hay edad especial para la ingeniería nuclear.</strong> Ningún coeficiente del BOE rebaja la jubilación de quien trabaja en este campo. Lo que más cambia tu caso es otra cosa: si eres funcionario del Estado desde antes de 2011, en Clases Pasivas, o cotizas en el Régimen General como el resto de ingenieros.</div>
+        </section>
+
+        <nav class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6" aria-label="Guía rápida"><div data-nosnippet>
+            <h2 class="text-xl font-bold text-slate-900 mb-1">Guía rápida</h2>
+            <p class="text-lg text-slate-600 mb-4">Pulsa un apartado para ir directo.</p>
+            <ul class="grid sm:grid-cols-2 gap-3">
+                <li><a href="#tope" class="flex items-center gap-3 h-full rounded-xl border-2 border-cyan-200 bg-cyan-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-cyan-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-cyan-600 text-white flex items-center justify-center font-bold text-base">1</span><span class="flex-1">Cotizar en el tope: base máxima, pensión máxima y demora</span><svg class="w-6 h-6 flex-shrink-0 text-cyan-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#csn" class="flex items-center gap-3 h-full rounded-xl border-2 border-cyan-200 bg-cyan-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-cyan-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-cyan-600 text-white flex items-center justify-center font-bold text-base">2</span><span class="flex-1">Funcionario del Consejo de Seguridad Nuclear: Clases Pasivas o Régimen General</span><svg class="w-6 h-6 flex-shrink-0 text-cyan-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#extranjero" class="flex items-center gap-3 h-full rounded-xl border-2 border-cyan-200 bg-cyan-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-cyan-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-cyan-600 text-white flex items-center justify-center font-bold text-base">3</span><span class="flex-1">Proyectos en el extranjero y otras salidas</span><svg class="w-6 h-6 flex-shrink-0 text-cyan-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#salud" class="flex items-center gap-3 h-full rounded-xl border-2 border-cyan-200 bg-cyan-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-cyan-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-cyan-600 text-white flex items-center justify-center font-bold text-base">4</span><span class="flex-1">Aptitud médica, licencia e incapacidad</span><svg class="w-6 h-6 flex-shrink-0 text-cyan-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#jubilado" class="flex items-center gap-3 h-full rounded-xl border-2 border-cyan-200 bg-cyan-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-cyan-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-cyan-600 text-white flex items-center justify-center font-bold text-base">5</span><span class="flex-1">Peritajes, consultoría y docencia ya jubilado</span><svg class="w-6 h-6 flex-shrink-0 text-cyan-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#preguntas-frecuentes" class="flex items-center gap-3 h-full rounded-xl border-2 border-cyan-200 bg-cyan-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-cyan-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-cyan-600 text-white flex items-center justify-center font-bold text-base">6</span><span class="flex-1">Preguntas frecuentes (25)</span><svg class="w-6 h-6 flex-shrink-0 text-cyan-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#normativa-de-referencia" class="flex items-center gap-3 h-full rounded-xl border-2 border-cyan-200 bg-cyan-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-cyan-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-cyan-600 text-white flex items-center justify-center font-bold text-base">7</span><span class="flex-1">Normativa de referencia</span><svg class="w-6 h-6 flex-shrink-0 text-cyan-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+            </ul>
+        </div></nav>
+
+        <section id="tope" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Cotizar en el tope: base máxima, pensión máxima y demora</h2>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="inline-block bg-cyan-50 text-cyan-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Base máxima</span>
+                <span class="inline-block bg-cyan-50 text-cyan-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Pensión máxima</span>
+                <span class="inline-block bg-cyan-50 text-cyan-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Demora</span>
+            </div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">En la empresa privada, todo lo que cobras por tu trabajo, incluidas las <strong>guardias técnicas, los retenes, los turnos y la nocturnidad</strong>, entra en tu base de cotización (Ley General de la Seguridad Social, art. 147.1), pero solo hasta la <strong>base máxima</strong> (el tope de lo que se cotiza para la pensión). Si tu sueldo ya pasa de ese tope, un plus más no sube tu base. Las horas extraordinarias no cuentan nunca para la pensión, aunque lleven su propia cuota en la nómina (art. 147.2.e).</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Por lo que cobres encima de la base máxima se paga una cuota extra, la <a href="/normativa.html#solidaridad" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">cotización de solidaridad</a>, que no da más pensión. Y la pensión que te salga de la <a href="/normativa.html#base-reguladora" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">base reguladora</a> (la media de tus bases de los últimos años) no puede pasar de la <a href="/normativa.html#pension-maxima" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">pensión máxima</a> que fija cada año la ley de presupuestos (art. 57).</p>
+            <div class="mt-5 border-l-4 border-cyan-400 bg-cyan-50 p-4 text-lg text-slate-600 leading-7"><strong>Aunque llegues a la pensión máxima, retrasar la jubilación sigue contando.</strong> Por cada año completo que trabajes después de tu edad ordinaria puedes elegir un 4 % más de pensión, un pago único o, con dos años completos o más, una mezcla de los dos; si el 4 % no cabe bajo la pensión máxima, la parte que sobra se te paga cada año aparte (art. 210.2; Real Decreto 371/2023). Ojo: con el pago único o la mezcla ya no podrás ir después a la jubilación flexible (Real Decreto 416/2026, art. 6.2).</div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Si además de tu puesto haces peritajes o consultoría por tu cuenta, cotizas también como autónomo (art. 305.1). Al jubilarte puedes cobrar dos pensiones, una por cada régimen, si en cada uno reúnes por separado los años que se piden, pero entre las dos no pueden pasar de la pensión máxima (art. 57).</p>
+        </section>
+
+        <section id="csn" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Funcionario del Consejo de Seguridad Nuclear: Clases Pasivas o Régimen General</h2>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="inline-block bg-cyan-50 text-cyan-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Clases Pasivas</span>
+                <span class="inline-block bg-cyan-50 text-cyan-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Jubilación a los 60</span>
+                <span class="inline-block bg-cyan-50 text-cyan-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Cómputo recíproco</span>
+            </div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Si eres <strong>funcionario de carrera del Estado desde antes del 1 de enero de 2011</strong>, por ejemplo en el Consejo de Seguridad Nuclear, estás en <strong>Clases Pasivas</strong>, el régimen de pensiones de esos funcionarios. Si entraste después, o eres personal laboral, cotizas en el Régimen General (Ley General de la Seguridad Social, disposición adicional 3.ª). En Clases Pasivas puedes jubilarte voluntariamente a los <strong>60 años con 30 años de servicios</strong> (Real Decreto Legislativo 670/1987, art. 28.2.b), sin recorte por la edad: la pensión sale de tus años de servicio y del haber regulador de tu subgrupo, no de tu nómina (arts. 30 y 31); el haber regulador es una cantidad fija por subgrupo (A1, A2…) que marca cada año la ley de presupuestos. En Clases Pasivas la forzosa llega a los 65, y puedes pedir seguir en activo hasta los 70 (Estatuto Básico del Empleado Público, art. 67.3); si eres funcionario en el Régimen General, la forzosa va con tu edad ordinaria de jubilación. En Clases Pasivas, cada año completo que sigues después de los 65 te da el mismo incentivo por demora que en el Régimen General (Real Decreto Legislativo 670/1987, disposición adicional 17.ª).</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Los años que trabajaste antes en una empresa, una ingeniería o una central se suman a los de funcionario por el <strong>cómputo recíproco</strong> (sumar lo cotizado en los dos regímenes), siempre que no coincidan en el tiempo (Real Decreto 691/1991; Real Decreto Legislativo 670/1987, art. 32.1.e). Si los necesitas para llegar a los 30 años, los cinco últimos tienen que ser de servicio al Estado (disposición adicional 16.ª). La mili obligatoria no cuenta como servicio en Clases Pasivas (art. 32.3).</p>
+            <div class="mt-5 border-l-4 border-cyan-400 bg-cyan-50 p-4 text-lg text-slate-600 leading-7"><strong>Con pensión de Clases Pasivas, trabajar después tiene más límites.</strong> Por regla general, la pensión es incompatible con un trabajo que te dé de alta en la Seguridad Social, y la jubilación activa solo cabe si te jubilaste por la forzosa al menos un año después de la edad que te tocaba (Real Decreto Legislativo 670/1987, art. 33.2). Tampoco puedes cobrar otra remuneración pagada con dinero público, salvo las excepciones de la Ley 53/1984 (art. 33.1). Antes de aceptar una consultoría, mira de qué régimen cobras tu pensión: las reglas cambian.</div>
+        </section>
+
+        <section id="extranjero" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Proyectos en el extranjero y otras salidas</h2>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="inline-block bg-cyan-50 text-cyan-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Desplazamiento</span>
+                <span class="inline-block bg-cyan-50 text-cyan-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Unión Europea</span>
+                <span class="inline-block bg-cyan-50 text-cyan-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Cierre</span>
+            </div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Si tu empresa española te envía a un proyecto en otro país de la Unión Europea, del Espacio Económico Europeo o a Suiza por un tiempo previsto de <strong>hasta 24 meses</strong>, sigues cotizando en España (Reglamento (CE) 883/2004, art. 12). Si te contrata una empresa de allí, cotizas allí, y esos periodos se suman a los españoles para tener derecho a pensión; cada país paga la parte que le toca (arts. 6 y 52). Con el resto de países depende del convenio de Seguridad Social que haya: sin convenio, los años trabajados para una empresa de allí no cuentan en España y quedan como lagunas. Si te traslada tu empresa española, sigues en situación asimilada al alta (Real Decreto 84/1996, art. 36.1.5.º): comprueba en tu vida laboral que cotiza por ti.</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">El cierre de una central no adelanta tu jubilación por sí mismo. Con <strong>35 años cotizados</strong> puedes irte hasta 2 años antes por tu voluntad (art. 208). Si el cierre acaba en un despido colectivo o en un despido objetivo por causas económicas, técnicas, organizativas o de producción, tienes la anticipada involuntaria: hasta 4 años antes con 33 cotizados y 6 meses inscrito como demandante de empleo, demostrando que cobraste la indemnización o que la reclamaste (art. 207). En las dos hay un recorte por cada mes (<a href="/normativa.html#anticipada" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">cuánto</a>). Sin recorte, desde 2027 te jubilas a los <strong>65 años</strong> con 38 años y 6 meses cotizados. Si a esa edad te faltan, puedes jubilarte el día que los completes o, como tarde, a los <strong>67</strong>.</p>
+        </section>
+
+        <section id="salud" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Aptitud médica, licencia e incapacidad</h2>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Si el servicio médico te retira la <strong>aptitud para trabajar con radiaciones</strong>, causas baja como trabajador expuesto de categoría A, el que puede recibir más dosis y pasa revisión médica (Real Decreto 1029/2022, art. 45). Si la empresa tiene un puesto sin exposición, sigues trabajando y cotizando, y si cobras menos, tus bases bajan; si no lo tiene, puede llegar a extinguir el contrato por ineptitud sobrevenida (Estatuto de los Trabajadores, art. 52.a). Ni eso ni perder la licencia de operación son por sí solos una incapacidad: el INSS valora si tus limitaciones te impiden las tareas fundamentales de tu profesión (art. 194). Si te reconoce la <strong>total</strong>, tienes 10 días naturales para pedir por escrito seguir; la empresa, tres meses para adaptarte el puesto o darte una vacante, y solo puede extinguir el contrato si no es posible o si la rechazas (Estatuto de los Trabajadores, art. 49.1.n). En Clases Pasivas, quien no puede hacer las funciones de su cuerpo pasa a la jubilación por incapacidad permanente para el servicio (Real Decreto Legislativo 670/1987, art. 28.2.c).</p>
+            <div class="mt-5 border-l-4 border-cyan-400 bg-cyan-50 p-4 text-lg text-slate-600 leading-7"><strong>Las enfermedades por radiaciones ionizantes están en el cuadro de enfermedades profesionales</strong> (Real Decreto 1299/2006, grupo 2, agente I, y grupo 6, agente N, que nombra las centrales nucleares). Si te reconocen una, la incapacidad no pide años cotizados (art. 195.1), y si faltaban medidas de seguridad las prestaciones suben entre un 30 % y un 50 %, a cargo de la empresa (art. 164.1).</div>
+        </section>
+
+        <section id="jubilado" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Peritajes, consultoría y docencia ya jubilado</h2>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Con pensión del Régimen General puedes hacer peritajes, asesorar o dar cursos por tu cuenta sin perder nada mientras lo que ganes en el año no pase del <strong>salario mínimo interprofesional</strong>; entonces tampoco cotizas (art. 213.4). Para más actividad tienes la <a href="/normativa.html#activa-pluriactividad" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">jubilación activa</a>, si retrasaste la jubilación al menos un año desde tu edad ordinaria (art. 214), o la <a href="/normativa.html#flexible" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">flexible</a>: con un contrato a tiempo parcial, del 33 % al 80 % de la jornada, la pensión se reduce según tu jornada; por tu cuenta, cobras el 25 % de la pensión si en los tres años antes de jubilarte no estuviste de alta como autónomo (Real Decreto 416/2026, arts. 3 y 4). Un puesto en el sector público, como una plaza de profesor en una universidad pública, es incompatible con la pensión mientras lo ocupes, salvo como profesor emérito (Ley 53/1984, art. 3.2; Ley General de la Seguridad Social, art. 213.2).</p>
+        </section>
+
+        <section class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Profesiones relacionadas</h2>
+            <p class="text-lg leading-7 text-slate-600">En la central trabajas con los <a href="/jubilacion-tecnicos-central-nuclear/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">técnicos de central nuclear</a> y los <a href="/jubilacion-tecnicos-proteccion-radiologica/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">técnicos de protección radiológica</a>. Entre las ingenierías, la más cercana es la de los <a href="/jubilacion-ingenieros-industriales/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">ingenieros industriales</a>.</p>
+        </section>
+
+        <section id="preguntas-frecuentes" class="mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4 px-1">Preguntas frecuentes</h2>
+            <div class="space-y-3">
+                <h3 class="text-base font-bold uppercase tracking-wide text-slate-700 px-1">Encuadre y cotización</h3>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cómo influyen las bases máximas en la jubilación de un ingeniero nuclear?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Tu base de cotización <strong>no pasa de la base máxima</strong>, aunque cobres más (art. 147). Lo que cobres por encima paga la <a href="/normativa.html#solidaridad" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">cotización de solidaridad</a>, que no genera pensión. Con bases en el tope, tu pensión puede llegar a la máxima (art. 57).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cómo cotizan las guardias técnicas y los retenes en una central nuclear?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Como el resto del sueldo</strong>: son salario y entran en la base de cotización (art. 147.1), hasta la base máxima. Las horas extraordinarias, en cambio, <strong>no cuentan para la pensión</strong> (art. 147.2.e).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cotiza igual un ingeniero nuclear en un organismo regulador que en una central privada?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Depende de si eres funcionario y de cuándo entraste.</strong> En una empresa privada cotizas en el Régimen General. En un organismo público, si eres funcionario de carrera desde <strong>antes de 2011</strong>, estás en <strong>Clases Pasivas</strong>; si entraste después o eres laboral, en el Régimen General (Ley General de la Seguridad Social, disposición adicional 3.ª).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Qué lagunas deja en mi cotización una estancia en el extranjero?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Ninguna si tu empresa española te desplaza</strong> a la Unión Europea, el Espacio Económico Europeo o Suiza por hasta 24 meses: sigues cotizando en España (Reglamento (CE) 883/2004, art. 12). Si cotizas allí, esos años se suman para el derecho. Fuera de esos países y sin convenio, el tiempo trabajado para una empresa de allí queda como laguna; si te traslada tu empresa española, sigues en situación asimilada al alta (Real Decreto 84/1996, art. 36.1.5.º).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cómo se suman las cotizaciones de un ingeniero nuclear expatriado para la jubilación?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Dentro de la Unión Europea, el Espacio Económico Europeo y Suiza, se suman</strong> para tener derecho, y <strong>cada país paga la parte que le toca</strong> (Reglamento (CE) 883/2004, arts. 6 y 52). Con otros países depende del convenio de Seguridad Social que tenga España con cada uno.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cómo se calcula la base reguladora si he cotizado siempre por el tope máximo?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Con la media de tus bases</strong> de los años que marca la ley (<a href="/normativa.html#base-reguladora" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">cómo se calcula</a>). Con bases en el tope la base reguladora sale alta y lo normal es que la pensión quede limitada por la <strong>pensión máxima</strong> (art. 57). En Clases Pasivas no cuentan tus bases: la pensión sale del haber regulador de tu subgrupo (Real Decreto Legislativo 670/1987, art. 30).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puede un ingeniero nuclear cobrar más que la pensión máxima?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>La pensión, no</strong>: tiene ese tope (art. 57). Tampoco la suma de dos pensiones. Pero si retrasas la jubilación, el 4 % por año completo que no quepa bajo el tope <strong>se te paga cada año aparte</strong> (art. 210.2), también en Clases Pasivas (disposición adicional 17.ª).</div>
+                </details>
+                <h3 class="text-base font-bold uppercase tracking-wide text-slate-700 px-1">Anticipar la jubilación</h3>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puede jubilarse antes un ingeniero de central nuclear por su voluntad?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí, hasta 2 años antes con 35 años cotizados</strong>, como cualquier trabajador del Régimen General (art. 208), con un recorte por cada mes. En Clases Pasivas, desde los <strong>60 años con 30 de servicios</strong> y sin recorte por la edad (Real Decreto Legislativo 670/1987, art. 28.2.b).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Hay coeficientes reductores de la edad de jubilación para los ingenieros nucleares?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>No.</strong> Ninguna norma del BOE los recoge. Un coeficiente nuevo tendría que pedirse por el procedimiento del Real Decreto 402/2025 y no podría dejar la edad por debajo de los 52 años (<a href="/normativa.html#comision-evaluacion" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">cómo funciona</a>).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puedo adelantar la jubilación si cierran o desmantelan mi central nuclear?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Solo si el cierre acaba en un despido</strong> colectivo u objetivo por causas económicas, técnicas, organizativas o de producción: entonces tienes la anticipada involuntaria, <strong>hasta 4 años antes con 33 cotizados</strong> y 6 meses inscrito como demandante de empleo, demostrando que cobraste la indemnización o que la reclamaste (art. 207). Si sigues en la empresa para el desmantelamiento, no hay cese.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cuánto se recorta la pensión por jubilarse antes de la edad ordinaria?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Un porcentaje por cada mes de adelanto</strong>, que se mantiene toda la vida y es menor cuantos más años tengas cotizados (arts. 207 y 208; <a href="/normativa.html#anticipada" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">la tabla</a>). En Clases Pasivas, la voluntaria a los 60 no tiene recorte por la edad.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Pueden los ingenieros de una central nuclear pedir la jubilación parcial con contrato de relevo?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Sí, en el Régimen General, si trabajas a jornada completa, con 33 años cotizados, seis en la empresa y su acuerdo: reduces tu jornada, cobras parte de la pensión y, antes de tu edad ordinaria, la empresa contrata a un relevista indefinido y a tiempo completo (art. 215.2; <a href="/normativa.html#parcial" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">requisitos</a>). Se puede pedir como mucho tres años antes de tu edad ordinaria. La Ley de Clases Pasivas no regula la jubilación parcial.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Trabajar a turnos en sala de control rebaja la edad de jubilación?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>No.</strong> Los turnos no dan ningún coeficiente reductor. Lo que sí hacen es subir tu base con los pluses, hasta la base máxima (art. 147.1).</div>
+                </details>
+                <h3 class="text-base font-bold uppercase tracking-wide text-slate-700 px-1">Salud e incapacidad</h3>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Da derecho a incapacidad permanente perder la licencia de operación nuclear?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>No por sí sola.</strong> El INSS valora si tus limitaciones te impiden las tareas fundamentales de tu profesión (art. 194). Si te reconoce la <strong>total</strong>, cobras el <strong>55 % de tu base reguladora</strong>, o el 75 % desde los 55 años mientras no trabajes (art. 196 y su desarrollo reglamentario).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Qué pasa con mi jubilación si pierdo la aptitud médica para trabajar con radiaciones?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>No te jubila ni te da una pensión</strong>: causas baja como trabajador expuesto de categoría A (Real Decreto 1029/2022, art. 45). Si la empresa te da un puesto sin exposición, sigues cotizando, con bases más bajas si cobras menos; si no lo tiene, puede extinguir el contrato por ineptitud sobrevenida (Estatuto de los Trabajadores, art. 52.a). Solo si no puedes hacer tu profesión entra en juego la incapacidad permanente.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Es compatible la incapacidad permanente total con la docencia o la consultoría nuclear?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí, si las funciones no son las de tu profesión</strong> (art. 198.1). Dar clases o asesorar en oficina puede serlo si tu incapacidad es para el trabajo en planta. Si cobras la total al 75 %, el aumento se deja de cobrar mientras trabajes.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Qué pasa con la licencia de operador si tengo una baja larga?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">La licencia depende del organismo regulador, no de la Seguridad Social. <strong>Para tu pensión, la baja cotiza</strong> mientras dura (art. 144.4). Si llega a su duración máxima, el INSS decide si pasas a incapacidad permanente (art. 174).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cómo se reconoce una enfermedad profesional por radiaciones ionizantes y qué pensión da?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Está en el cuadro</strong> (Real Decreto 1299/2006, grupo 2, agente I, y grupo 6, agente N, para los cánceres); la reconoce la mutua o el INSS con tu historial dosimétrico. La incapacidad que venga de ella <strong>no pide años cotizados</strong> (art. 195.1), y si faltaban medidas de seguridad lleva un recargo del 30 % al 50 % a cargo de la empresa (art. 164.1).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Qué ocurre si me reubican en la planta por motivos de salud antes de jubilarme?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sigues trabajando y cotizando con el sueldo del puesto nuevo</strong> (art. 147.1). Si te reconocen después una incapacidad total, tienes 10 días naturales para pedir por escrito seguir, y la empresa, <strong>tres meses</strong> para adaptarte el puesto o darte una vacante (Estatuto de los Trabajadores, art. 49.1.n). En Clases Pasivas, si no puedes hacer las funciones de tu cuerpo, pasas a la jubilación por incapacidad para el servicio (Real Decreto Legislativo 670/1987, art. 28.2.c).</div>
+                </details>
+                <h3 class="text-base font-bold uppercase tracking-wide text-slate-700 px-1">Compatibilidades</h3>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puedo hacer peritajes nucleares cobrando la pensión de jubilación?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Con pensión del Régimen General, <strong>sí, sin perder nada si en el año no ganas más que el salario mínimo interprofesional</strong> (solo por cuenta propia, art. 213.4); por encima, con la jubilación activa (art. 214). Con Clases Pasivas, <strong>por regla general no</strong> si la actividad te da de alta en la Seguridad Social (Real Decreto Legislativo 670/1987, art. 33.2).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cómo funciona la jubilación activa para un ingeniero nuclear consultor?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Tienes que haber retrasado tu jubilación al menos un año</strong> desde tu edad ordinaria (art. 214). Cobras una parte de la pensión mientras trabajas (<a href="/normativa.html#activa-pluriactividad" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">cuánta</a>). No vale para un puesto en el sector público. En Clases Pasivas solo cabe si te jubilaste por la forzosa al menos un año después de tu edad (art. 33.2).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puedo cobrar la pensión y ser asesor en seguridad nuclear?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Con pensión del Régimen General, <strong>sí</strong>: por tu cuenta y sin pasar del salario mínimo en el año, sin tocar la pensión (art. 213.4); con más actividad, la activa o la flexible. Con Clases Pasivas, <strong>por regla general no</strong> si te da de alta en la Seguridad Social (art. 33.2). Si el puesto es en un organismo público, la pensión es incompatible mientras lo ocupes (Ley 53/1984, art. 3.2).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cómo funciona la jubilación flexible para un ingeniero nuclear a tiempo parcial?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Con un contrato a tiempo parcial, del 33 % al 80 % de la jornada, la pensión se reduce en proporción</strong> (<a href="/normativa.html#flexible" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">cómo funciona</a>). Si esperas al menos seis meses desde que te jubilas para volver con contrato, cobras más: te añaden un 25 % de la pensión con jornadas del 55 % al 80 %, o un 15 % si son más cortas. Por tu cuenta, como consultor, cobras <strong>el 25 % de la pensión</strong> si en los tres años antes de jubilarte no estuviste de alta como autónomo (Real Decreto 416/2026, arts. 3 y 4). No cabe si cobraste la demora como pago único o mezcla (art. 6.2). Es del Régimen General; con Clases Pasivas, por regla general no puedes trabajar dado de alta (art. 33.2).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puedo cobrar la pensión española y hacer consultoría nuclear en otros países?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Con pensión del Régimen General y una actividad que cotice en España, las reglas de siempre: <strong>salario mínimo al año</strong> por tu cuenta (art. 213.4), activa o flexible. Si cotizas en otro país, <strong>pregunta al INSS antes de empezar</strong>: dentro de la Unión Europea ese trabajo puede tratarse como si fuera en España (Reglamento (CE) 883/2004, art. 5). Con Clases Pasivas, por regla general no puedes trabajar dado de alta (art. 33.2).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puedo dar clases en la universidad estando jubilado de una central nuclear?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>En una universidad pública, no mientras tengas la plaza</strong>, salvo como profesor emérito: es un puesto del sector público, incompatible con la pensión (Ley 53/1984, art. 3.2; art. 213.2). En una privada, con pensión del Régimen General, puedes con la flexible o la activa, o por tu cuenta sin pasar del salario mínimo en el año (art. 213.4); con Clases Pasivas, por regla general no si te dan de alta (art. 33.2).</div>
+                </details>
+            </div>
+        </section>
+
+        <section class="calc-arriba calc-final border-cyan-600">
+            <h2>¿Lo calculamos con tus datos?</h2>
+            <a href="#calcula">
+                Elegir mi calculadora
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg>
+            </a>
+        </section>
+
+        <section id="normativa-de-referencia" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-1">Normativa de referencia</h2>
+            <p class="text-base text-slate-600 mb-4">Revisado en diciembre de 2026 · Fuentes: BOE y Seguridad Social</p>
+            <div class="grid md:grid-cols-2 gap-4">
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900"><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724" target="_blank" rel="noopener noreferrer" class="text-blue-700 underline underline-offset-2 hover:text-blue-900">Ley General de la Seguridad Social</a></h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">Arts. 57, 144, 147, 164, 174, 194, 195, 196, 198, 205, 207, 208, 210, 213, 214, 215 y 305; disposición transitoria 7.ª.</p>
+                </div>
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900"><a href="https://www.boe.es/buscar/act.php?id=BOE-A-1987-12636" target="_blank" rel="noopener noreferrer" class="text-blue-700 underline underline-offset-2 hover:text-blue-900">Ley de Clases Pasivas del Estado</a></h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">Real Decreto Legislativo 670/1987: arts. 28.2.b y 28.2.c (jubilación voluntaria y por incapacidad), 30 y 31 (haber regulador), 32 (cómputo de servicios), 33 (compatibilidad) y disposiciones adicionales 16.ª y 17.ª. Entrada en el Régimen General desde 2011: Ley General de la Seguridad Social, disposición adicional 3.ª. Cómputo recíproco: Real Decreto 691/1991.</p>
+                </div>
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900">Empleo público y trabajo</h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">Estatuto Básico del Empleado Público, art. 67.3 (forzosa y prolongación). Incompatibilidades: Ley 53/1984, art. 3.2, y Ley General de la Seguridad Social, art. 213.2. Estatuto de los Trabajadores, art. 49.1.n. Demora: Real Decreto 371/2023. Jubilación flexible: Real Decreto 416/2026, arts. 3, 4 y 6.</p>
+                </div>
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900">Salud, radiación y otros países</h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">Enfermedades profesionales: Real Decreto 1299/2006 (grupo 2, agente I, y grupo 6, agente N). Aptitud radiológica: Real Decreto 1029/2022, art. 45; Estatuto de los Trabajadores, art. 52.a. Coeficientes reductores: Real Decreto 402/2025. Unión Europea: Reglamento (CE) 883/2004, arts. 6, 12 y 52.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <section class="max-w-5xl mx-auto px-6 mt-6" style="margin-top:0">
+        <div class="bg-white rounded-2xl shadow-sm p-6 md:p-8">
+            <h2 class="text-xl font-bold text-slate-900 mb-2">¿Nos falta algo? Cuéntanoslo</h2>
+            <p class="text-base text-slate-600 mb-5">¿Tienes una duda, conoces un matiz de tu convenio, o simplemente quieres compartir tu experiencia en este oficio? Verás el comentario publicado tras su revisión.</p>
+            <div id="waline"><div class="cj-cargando" role="status"><span class="cj-rueda" aria-hidden="true"></span>Cargando comentarios…<span style="font-weight:400;font-size:16px;color:#b91c1c">En el móvil puede tardar unos segundos.</span></div></div>
+            <script type="module">
+                // Los comentarios se cargan solo cuando el lector se acerca a esta zona; antes se pedían siempre al abrir la página.
+                const cargarComentarios = async () => {
+                    const hoja = document.createElement('link');
+                    hoja.rel = 'stylesheet';
+                    hoja.href = '/vendor/waline-3.17.0/waline.css';
+                    document.head.appendChild(hoja);
+                    const { init } = await import('/vendor/waline-3.17.0/waline.js');
+                    // La lista de comentarios se pide siempre al servidor (sin copia guardada), para ver al momento los recién aprobados.
+                    const WALINE_SERVER = 'https://calculatujubilacion-comentarios.vercel.app';
+                    const fetchOriginal = window.fetch.bind(window);
+                    window.fetch = (entrada, opciones) => {
+                        try {
+                            const url = typeof entrada === 'string' ? entrada : entrada.url;
+                            const metodo = ((opciones && opciones.method) || (entrada && entrada.method) || 'GET').toUpperCase();
+                            if (url && url.indexOf(WALINE_SERVER) === 0 && metodo === 'GET') {
+                                return fetchOriginal(url + (url.indexOf('?') > -1 ? '&' : '?') + '_=' + Date.now(), Object.assign({}, opciones, { cache: 'no-store' }));
+                            }
+                        } catch (e) {}
+                        return fetchOriginal(entrada, opciones);
+                    };
+                    init({
+                        el: '#waline',
+                        serverURL: 'https://calculatujubilacion-comentarios.vercel.app',
+                        lang: 'es',
+                        meta: ['nick', 'mail', 'link'],
+                        requiredMeta: ['nick'],
+                        login: 'disable',
+                        avatar: 'hide',
+                        imageUploader: false,
+                        search: false,
+                        pageSize: 30,
+                        pageview: false,
+                        copyright: false,
+                        locale: {
+                            nick: 'Nombre o nick',
+                            nickError: 'Por favor, introduce tu nombre o apodo.',
+                            mail: 'Email',
+                            link: 'Profesión y/o ciudad',
+                        },
+                    });
+                    // El campo «Profesión y/o ciudad» es el campo de web de Waline, que convierte el nombre en un enlace.
+                    // Aquí el nombre no es nunca un enlace: ese texto se muestra como texto, junto al nombre.
+                    try {
+                        const contenedor = document.getElementById('waline');
+                        const quitarEnlaces = () => {
+                            contenedor.querySelectorAll('a.wl-nick').forEach((enlace) => {
+                                let texto = (enlace.getAttribute('href') || '').replace(/^(https?:)?\/\//i, '').replace(/\/$/, '');
+                                try { texto = decodeURIComponent(texto); } catch (e) {}
+                                const nombre = document.createElement('span');
+                                nombre.className = enlace.className;
+                                nombre.textContent = enlace.textContent;
+                                enlace.replaceWith(nombre);
+                                if (texto) {
+                                    const extra = document.createElement('span');
+                                    extra.className = 'wl-profesion';
+                                    extra.style.cssText = 'color:#6b7280;font-size:.85em;margin:0 .75em 0 .6em;display:inline-block;';
+                                    extra.textContent = '\u00a0\u00a0·\u00a0' + texto + '\u00a0\u00a0';
+                                    nombre.after(extra);
+                                }
+                            });
+                        };
+                        new MutationObserver(quitarEnlaces).observe(contenedor, { childList: true, subtree: true });
+                        quitarEnlaces();
+                    } catch (e) {}
+                };
+                const zonaComentarios = document.getElementById('waline');
+                if ('IntersectionObserver' in window) {
+                    const vigilante = new IntersectionObserver((entradas) => {
+                        if (entradas.some((e) => e.isIntersecting)) { vigilante.disconnect(); cargarComentarios().catch(() => {}); }
+                    }, { rootMargin: '2500px 0px' });
+                    vigilante.observe(zonaComentarios);
+                } else {
+                    cargarComentarios().catch(() => {});
+                }
+            </script>
+        </div>
+    </section>
+
+    <nav class="max-w-5xl mx-auto px-4 mt-8 pt-5 border-t border-slate-200 text-center" aria-label="Información del proyecto">
+        <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-3 text-lg text-slate-600">
+            <a href="/como-funciona.html" class="hover:text-slate-900 transition-colors">Cómo funciona</a>
+            <span class="text-slate-300">|</span>
+            <a href="/como-tramitar-tu-jubilacion.html" class="hover:text-slate-900 transition-colors">Trámites</a>
+            <span class="text-slate-300">|</span>
+            <a href="/edades-de-jubilacion-por-colectivo.html" class="hover:text-slate-900 transition-colors">Edades de jubilación</a>
+            <span class="text-slate-300">|</span>
+            <a href="/preguntas-frecuentes.html" class="hover:text-slate-900 transition-colors">Preguntas generales</a>
+            <span class="text-slate-300">|</span>
+            <a href="/normativa.html" class="hover:text-slate-900 transition-colors">Normativa general</a>
+            <span class="text-slate-300">|</span>
+            <a href="/privacidad.html" class="hover:text-slate-900 transition-colors">Privacidad</a>
+            <span class="text-slate-300">|</span>
+            <a href="/aviso-legal.html" class="hover:text-slate-900 transition-colors">Aviso legal</a>
+            <span class="text-slate-300">|</span>
+            <a href="/sobre-el-proyecto.html" class="hover:text-slate-900 transition-colors">Sobre el proyecto</a>
+            <span class="text-slate-300">|</span>
+        <a href="/contacto.html" class="hover:text-slate-900 transition-colors">Contacto</a>
+        <span class="text-slate-300">|</span>
+            <a href="https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/Vida+laboral+e+informes/Informes+sobre+tu+situacion+laboral/Informe+de+tu+vida+laboral"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="hover:text-slate-900 transition-colors">Consulta tu vida laboral</a>
+            <span class="text-slate-300">|</span>
+            <a href="https://buy.stripe.com/7sYdRa6twaA1aZiaDT8k800" target="_blank" rel="nofollow noopener noreferrer" class="hover:text-slate-900 transition-colors">☕ Apóyanos</a>
+        </div>
+    </nav>
+    <footer class="border-t border-slate-200 bg-white mt-10">
+        <div class="max-w-5xl mx-auto px-6 py-6 text-center text-lg">
+            <a href="/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#f5262e" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em;margin-right:.3em"><path d="M15 4l-8 8 8 8"/></svg>Todas las profesiones</a>
+            <p class="mt-3 text-base text-slate-600">© 2027 calculatujubilacion.es · <a href="/aviso-legal.html" class="hover:text-slate-900 underline underline-offset-2">Aviso legal</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>

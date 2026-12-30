@@ -1,0 +1,969 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+    <link rel="icon" href="/favicon.ico" sizes="32x32">
+    <link rel="icon" href="/favicon-16x16.png" sizes="16x16" type="image/png">
+    <link rel="icon" href="/favicon-32x32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#0f172a">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#0f172a">
+    <title>Jubilación de Radiofísicos Hospitalarios - Calculadora Gratuita</title>
+    <meta name="description" content="¿Cuándo te jubilas como radiofísico de hospital? Pon cuándo naciste y tus años cotizados y te sale el día. Gratis.">
+    <link rel="canonical" href="https://calculatujubilacion.es/jubilacion-radiofisicos-hospitalarios/">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:url" content="https://calculatujubilacion.es/jubilacion-radiofisicos-hospitalarios/">
+    <meta property="og:site_name" content="calculatujubilacion.es">
+    <meta property="og:title" content="Jubilación de Radiofísicos Hospitalarios - Calculadora Gratuita">
+    <meta property="og:description" content="¿Cuándo te jubilas como radiofísico de hospital? Pon cuándo naciste y tus años cotizados y te sale el día. Gratis.">
+    <meta property="og:image" content="https://calculatujubilacion.es/og-sanidad.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Jubilación de los Radiofísicos Hospitalarios: edad y pensión">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Jubilación de Radiofísicos Hospitalarios - Calculadora Gratuita">
+    <meta name="twitter:description" content="¿Cuándo te jubilas como radiofísico de hospital? Pon cuándo naciste y tus años cotizados y te sale el día. Gratis.">
+    <meta name="twitter:image" content="https://calculatujubilacion.es/og-sanidad.png">
+    <link rel="stylesheet" href="/style.css?v=7ef143a3">
+    <link rel="stylesheet" href="/calc-arriba.css?v=cf9b2968">
+    <style> body { font-family: system-ui, -apple-system, sans-serif; background-color: #f8fafc; } </style>
+    <style>
+        details[open] summary .plus { transform: rotate(180deg); }
+        .plus { transition: transform 0.15s ease; }
+    </style>
+    <style>
+        :root {
+            --waline-theme-color: #2563eb !important;
+            --waline-active-color: #1d4ed8 !important;
+            --waline-border-color: #e5e7eb !important;
+            --waline-font-size: 18px !important;
+        }
+        .wl-power,
+        .wl-subscribe,
+        .wl-card-meta .wl-subscribe,
+        .wl-meta-head .wl-subscribe,
+        .wl-card-meta .wl-user-agent,
+        .wl-addr,
+        .wl-browser,
+        .wl-os,
+        .wl-editor-meta,
+        .wl-count,
+        .wl-rss,
+        a.wl-action[href*="markdown"],
+        .wl-action[title="Markdown Guide"],
+        .wl-user,
+        .wl-card-item > .wl-user,
+        img.wl-user-avatar,
+        .wl-action[title*="RSS"],
+        .wl-meta-item a[title*="RSS"],
+        a[href*="/api/comment/rss"] {
+            display: none !important;
+        }
+        /* Comentarios: letra igual que el resto de la página y aviso de carga visible */
+        .wl-panel, .wl-panel input, .wl-panel textarea, .wl-cards, .wl-sort, .wl-meta-head { font-family: inherit !important; }
+        .wl-header label, .wl-header input, .wl-editor, .wl-input, .wl-content, .wl-content p, .wl-nick { font-size: 18px !important; }
+        .wl-content { line-height: 1.6 !important; }
+        .wl-time, .wl-sort li, .wl-meta-head, .wl-text-number { font-size: 16px !important; }
+        .wl-loading svg { width: 56px !important; height: 56px !important; color: #f5262e !important; }
+        .wl-loading::after { content: "Cargando comentarios…"; display: block; margin-top: .5rem; font-size: 18px; font-weight: 600; color: #dc2626; }
+        .cj-cargando { display: flex; flex-direction: column; align-items: center; gap: .75rem; padding: 2rem 1rem; border: 2px dashed #f5262e; border-radius: 12px; background: #fef2f2; color: #b91c1c; font-size: 18px; font-weight: 600; text-align: center; }
+        .cj-cargando .cj-rueda { width: 48px; height: 48px; border: 6px solid #fecaca; border-top-color: #f5262e; border-radius: 50%; animation: cj-gira 0.9s linear infinite; }
+        @keyframes cj-gira { to { transform: rotate(360deg); } }
+        .wl-panel {
+            border-radius: 12px !important;
+            border: 1px solid #e5e7eb !important;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05) !important;
+        }
+        .wl-btn.primary {
+            border-radius: 8px !important;
+            font-weight: 600 !important;
+            padding: 0.5rem 1.5rem !important;
+        }
+    </style>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "image": "https://calculatujubilacion.es/og-sanidad.png",
+  "headline": "Jubilación de los Radiofísicos Hospitalarios",
+  "description": "¿Cuándo te jubilas como radiofísico de hospital? Pon cuándo naciste y tus años cotizados y te sale el día. Gratis.",
+  "inLanguage": "es-ES",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://calculatujubilacion.es/jubilacion-radiofisicos-hospitalarios/"
+  },
+  "datePublished": "2026-12-03T00:00:00+01:00",
+  "dateModified": "2026-12-26T00:00:00+01:00",
+  "author": {
+    "@type": "Organization",
+    "name": "calculatujubilacion.es",
+    "url": "https://calculatujubilacion.es/sobre-el-proyecto.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "calculatujubilacion.es",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://calculatujubilacion.es/logo-calculatujubilacion.png"
+    }
+  }
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Inicio",
+      "item": "https://calculatujubilacion.es/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Sanidad",
+      "item": "https://calculatujubilacion.es/categoria-sanidad.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Radiofísicos Hospitalarios",
+      "item": "https://calculatujubilacion.es/jubilacion-radiofisicos-hospitalarios/"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Cómo cotiza para la jubilación la residencia de Radiofísica Hospitalaria?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Como un empleo más. Durante la residencia tienes una relación laboral especial y estás de alta en el Régimen General (Real Decreto 1146/2006): esos años cuentan como cotizados y para tu base reguladora."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué régimen de jubilación tiene un radiofísico en un hospital público?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Con nombramiento estatutario, fijo, interino o eventual, el Régimen General (art. 136). No es Clases Pasivas aunque entraras antes de 2011: ese régimen es de los funcionarios de carrera del Estado nombrados antes de esa fecha (Ley General de la Seguridad Social, disposición adicional 3.ª)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo influyen las guardias técnicas y las calibraciones nocturnas en la base reguladora?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Si se pagan como guardias o atención continuada, cotizan como el resto del sueldo (art. 147.1) y suben tu base hasta la base máxima. Si se pagan como horas extraordinarias, no cuentan para la pensión (art. 147.2.e). En ningún caso suman días: cada jornada es un día de alta."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo cotiza un radiofísico que compagina el hospital público y una clínica privada?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Si en la clínica eres asalariado, es pluriempleo: cotizan las dos y la base máxima se reparte entre ellas (Real Decreto 2064/1995, art. 9). Si trabajas por tu cuenta, cotizas además en el RETA (art. 305.1) y puedes tener dos pensiones si cumples en cada régimen. Antes necesitas la compatibilidad del puesto público (Ley 53/1984)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué pasa con la pensión si he cotizado por la base máxima casi toda la vida laboral?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Que tu pensión puede llegar a la pensión máxima, si tienes los años que dan el 100 %, pero no pasar de ella (art. 57). Lo cotizado por encima del tope (la cotización de solidaridad) no da más pensión. Retrasar la jubilación sigue sirviendo: lo que no quepa bajo la máxima se cobra aparte cada año (art. 210.2)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Afecta cambiar de comunidad autónoma a mi carrera de cotización como radiofísico?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No la corta. La Seguridad Social es una sola: cada servicio de salud cotiza por ti mientras estás de alta y todo queda en la misma vida laboral. Solo son huecos los meses entre un nombramiento y otro; si caen en los años de cálculo, se rellenan con la base mínima (art. 209.1.b)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cuentan los trienios y la carrera profesional para la cuantía de la jubilación?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, a través de la base de cotización. Son salario y cotizan (art. 147.1) hasta la base máxima, así que suben tu base reguladora. No suman años cotizados."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puede un radiofísico hospitalario jubilarse anticipadamente de forma voluntaria?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, hasta 2 años antes de tu edad ordinaria con 35 años cotizados (art. 208), con un recorte por cada mes que adelantes. La pensión ya recortada tiene que ser mayor que la pensión mínima que te correspondería."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo se penaliza la pensión de un radiofísico por jubilarse antes de la edad ordinaria?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Con un recorte por cada mes de adelanto, que depende de tus años cotizados y no se recupera nunca (arts. 207 y 208). Es el mismo en la sanidad pública y en la privada. Tablas en jubilación anticipada."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Existe la jubilación parcial con contrato de relevo para el personal estatutario sanitario?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No está clara. El Estatuto Marco la menciona (Ley 55/2003, arts. 26.4 y 77.4) y el proyecto del nuevo Estatuto Marco la contemplaba, pero decayó en octubre de 2026, al disolverse las Cortes. Pregunta a tu servicio de salud. En una clínica privada sí existe, con 33 años cotizados, seis en la empresa, su acuerdo y contrato de relevo (art. 215). La parcial se puede pedir como mucho tres años antes de tu edad ordinaria."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Se puede adelantar la jubilación por trabajar en zonas con radiaciones ionizantes?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. No hay ningún coeficiente reductor para la radiofísica ni para el trabajo con radiaciones en los hospitales. La exposición cuenta en el cuadro de enfermedades profesionales (Real Decreto 1299/2006), no en la edad. Un coeficiente nuevo exigiría el procedimiento del Real Decreto 402/2025."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué requisitos tiene la jubilación anticipada si solo he trabajado en la sanidad privada?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Los mismos que en la pública: por tu voluntad, hasta 2 años antes con 35 años cotizados (art. 208); tras un despido colectivo o por causas objetivas (Estatuto de los Trabajadores, art. 52), hasta 4 años antes con 33 y 6 meses inscrito como demandante de empleo (art. 207). Para la involuntaria tendrás que acreditar que cobraste la indemnización o que la reclamaste."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿El recorte de la anticipada es distinto si me jubilo desde una plaza estatutaria?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. El personal estatutario se jubila con las reglas de la Seguridad Social y el recorte es el mismo que en la privada (arts. 207 y 208). Lo propio de la plaza es la jubilación forzosa al cumplir la edad ordinaria (Estatuto Básico del Empleado Público, art. 67.4) y la posible prolongación hasta los 70 (Ley 55/2003, art. 26)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué pasa con mi jubilación si me declaran una incapacidad permanente por sobreexposición a radiaciones?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Si viene de una enfermedad profesional, no se piden años cotizados (art. 195.1), y si faltaron medidas de protección las prestaciones suben entre un 30 % y un 50 % a cargo de quien te emplea (art. 164.1). Al cumplir 67 años, la pensión pasa a llamarse de jubilación con la misma cuantía (art. 200.4)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puede un radiofísico obtener la incapacidad permanente total por problemas de visión para planificar dosis?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Depende de si te impiden las tareas fundamentales de tu profesión, que es lo que valora el INSS (art. 194). Si te la reconocen, cobras el 55 % de tu base reguladora (art. 196.2) y puedes trabajar en otra cosa (art. 198.1)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué pensión queda si una baja larga por estrés hospitalario termina en incapacidad?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "El estrés y el desgaste profesional no están en el cuadro de enfermedades profesionales: salvo que se pruebe que el trabajo fue su causa exclusiva (art. 156.2.e), la incapacidad es por enfermedad común y pide años cotizados según tu edad (art. 195). La total paga el 55 % de tu base reguladora y la absoluta, el 100 % (art. 196). La baja cotiza mientras dura (art. 144.4)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Se considera enfermedad profesional el desgaste lumbar por mover fantomas de calibración?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No: no está en el cuadro (Real Decreto 1299/2006). Solo podría reconocerse como accidente de trabajo si se prueba que mover los maniquíes (fantomas) fue su causa exclusiva (art. 156.2.e). Si no, la baja es por enfermedad común."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué pasa con mi puesto si el servicio de prevención me retira la aptitud radiológica antes de jubilarme?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No te jubila ni te da una pensión. Si eres de categoría A, causas baja como trabajador expuesto (Real Decreto 1029/2022, art. 45) y pasas a tareas sin exposición si las hay, cotizando igual. En una clínica sin otro puesto, el contrato puede acabar por ineptitud sobrevenida (Estatuto de los Trabajadores, art. 52.a). Ese despido sí cuenta para la anticipada involuntaria si cumples sus requisitos (art. 207.1.d)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo pasar de incapacidad permanente a jubilación al cumplir la edad legal?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, sin pedirlo: al cumplir 67 años, la pensión de incapacidad pasa a llamarse de jubilación, con la misma cuantía (art. 200.4)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Es compatible cobrar la pensión y seguir como asesor de protección radiológica?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, sin perder pensión si lo que ganas en el año no pasa del salario mínimo interprofesional y trabajas por tu cuenta (art. 213.4). Por encima, la jubilación activa (art. 214) o la flexible, con contrato a tiempo parcial o por tu cuenta (Real Decreto 416/2026, arts. 3 y 4). Un puesto de asesor en un hospital público es del sector público e incompatible con la pensión (Ley 53/1984, art. 3.2)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puede un radiofísico jubilado trabajar como perito judicial en dosimetría clínica?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. Los peritajes por tu cuenta son compatibles sin cotizar mientras los ingresos del año no pasen del salario mínimo interprofesional (art. 213.4). Si tienes que darte de alta como autónomo, la pensión se suspende (art. 213.1), salvo con la activa, que pide haber retrasado tu jubilación al menos un año (art. 214), o con la flexible por cuenta propia, que paga el 25 % de la pensión (Real Decreto 416/2026, art. 4)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo funciona la jubilación activa para un radiofísico hospitalario?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tienes que haberte jubilado al menos un año después de tu edad ordinaria; no vale desde una anticipada (art. 214). Cobras entre el 45 % de la pensión, con un año de retraso, y el 100 %, con cinco, mientras trabajas por cuenta ajena o propia (cuánta). No vale para un puesto del sector público, como una plaza en un hospital público."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Es compatible la pensión con la docencia universitaria o con cursos de formación médica?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "En una universidad pública, no mientras tengas la plaza, salvo como profesor emérito (Ley 53/1984, art. 3.2; art. 213.2). Cursos o clases por tu cuenta: sí, sin pasar del salario mínimo en el año (art. 213.4). Con contrato en un centro privado, la flexible o la activa."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo cobrar la pensión completa si hago consultoría privada esporádica para fabricantes de aceleradores?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, mientras lo que factures en el año no pase del salario mínimo interprofesional y lo hagas por tu cuenta (art. 213.4): ni cotizas ni pierdes pensión. Si te contratan, la pensión se suspende mientras trabajes, salvo con la flexible o la activa (art. 213.1). La flexible también cabe por tu cuenta (Real Decreto 416/2026, art. 4)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué trámites hay que hacer para compatibilizar la jubilación con una actividad investigadora remunerada?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Depende de cómo te paguen. Con un contrato de investigación, te dan de alta y la pensión se suspende (art. 213.1), salvo que pidas al INSS la flexible (con jornada parcial) o la activa. En un organismo público, el puesto es incompatible con la pensión (Ley 53/1984, art. 3.2). Por tu cuenta y sin pasar del salario mínimo en el año, no necesitas alta (art. 213.4)."
+      }
+    }
+  ]
+}
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <header class="bg-slate-900 text-white relative border-b-4 border-red-600">
+<button id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="menuPanel" class="absolute top-2 right-2 z-30 w-11 h-11 flex items-center justify-center rounded-lg hover:bg-slate-800 transition-colors">
+    <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+</button>
+
+<div id="menuOverlay" class="hidden fixed inset-0 bg-black/40 z-40"></div>
+<div id="menuPanel" class="hidden fixed top-0 left-0 w-full sm:w-96 h-screen bg-white text-slate-800 shadow-2xl z-50 overflow-y-auto">
+    <div class="bg-slate-900 py-4 px-4 relative flex justify-center">
+        <button id="menuCloseBtn" aria-label="Cerrar menú" class="absolute top-3 right-3 w-8 h-8 flex items-center justify-center rounded-lg hover:bg-slate-800 text-slate-300">
+            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+        <a href="/" aria-label="Ir a la página de inicio de calculatujubilacion.es">
+            <img loading="lazy" src="/logo-menu.webp" alt="calculatujubilacion.es" width="260" height="195" style="width:260px;height:auto;">
+        </a>
+    </div>
+    <div class="p-6 pt-5">
+        <div class="relative mb-6">
+            <input type="text" id="menuSearch" placeholder="Busca tu profesión (calculadora)…" autocomplete="off" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-base focus:ring-2 focus:ring-blue-500 outline-none">
+            <ul id="menuSearchResults" class="hidden absolute z-10 w-full mt-1 bg-white border border-slate-200 rounded-xl shadow-lg max-h-48 overflow-y-auto text-base"></ul>
+        </div>
+        <div id="menuResultLink" class="hidden mt-[-12px] mb-4"></div>
+
+        <nav class="space-y-1">
+            <a href="/" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-bold text-slate-900 border-b border-slate-100 mb-2 pb-4"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#f5262e" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em;margin-right:.3em"><path d="M15 4l-8 8 8 8"/></svg>Inicio (todas las profesiones)</a>
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Calcular</div>
+            <a href="/jubilacion-ordinaria/" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Calculadora general <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/profesiones-a-z.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Profesiones de la A a la Z <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/Vida+laboral+e+informes/Informes+sobre+tu+situacion+laboral/Informe+de+tu+vida+laboral" target="_blank" rel="noopener noreferrer" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Mira tus días cotizados (vida laboral) <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Entender tu jubilación</div>
+            <a href="/como-funciona.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Cómo funciona <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/preguntas-frecuentes.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Preguntas frecuentes <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/edades-de-jubilacion-por-colectivo.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Edades de jubilación por colectivo <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/normativa.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Normativa <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Lo de tu profesión</div>
+            <a href="/como-funciona-por-profesion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Cómo funciona, por profesión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/preguntas-frecuentes-por-profesion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Preguntas frecuentes, por profesión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/normativa-por-profesion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Normativa, por profesión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Después de calcular</div>
+            <a href="/como-tramitar-tu-jubilacion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Trámites para pedir la pensión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/computo-reciproco-militares-voluntarios.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Certificado de la mili, voluntarios y militares <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/mi-cuenta-atras/" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800"><span>Mi cuenta atrás<span id="menuCuentaAtrasInfo" class="block text-base font-normal text-slate-600"></span></span> <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">La web</div>
+            <a href="/sobre-el-proyecto.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Sobre el proyecto</a>
+            <a href="/contacto.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Contacto</a>
+            <a href="/privacidad.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Privacidad</a>
+            <a href="/aviso-legal.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Aviso legal</a>
+            <a href="https://buy.stripe.com/7sYdRa6twaA1aZiaDT8k800" target="_blank" rel="nofollow noopener noreferrer" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">☕ Apóyanos</a>
+        </nav>
+    </div>
+</div>
+
+<script src="/hub-profesiones.js?v=3b27c714" defer></script>
+<script src="/asistente-ia.js?v=473fc42f" defer></script>
+<script src="/cuenta-atras-menu.js?v=5" defer></script>
+<script>
+    (function () {
+        const menuBtn = document.getElementById('menuBtn');
+        const menuPanel = document.getElementById('menuPanel');
+        const menuOverlay = document.getElementById('menuOverlay');
+        const menuCloseBtn = document.getElementById('menuCloseBtn');
+        const menuSearchInput = document.getElementById('menuSearch');
+        const menuSearchResults = document.getElementById('menuSearchResults');
+        const menuResultLink = document.getElementById('menuResultLink');
+        const MENU_COLOR_HEX = {"green": "#16a34a", "orange": "#ea580c", "sky": "#0284c7", "red": "#dc2626", "pink": "#db2777", "violet": "#7c3aed", "slate": "#475569", "blue": "#2563eb", "cyan": "#0891b2", "zinc": "#52525b", "amber": "#d97706", "yellow": "#ca8a04", "lime": "#65a30d", "rose": "#e11d48", "indigo": "#4f46e5", "fuchsia": "#c026d3", "stone": "#57534e", "teal": "#0d9488", "purple": "#9333ea", "emerald": "#059669"};
+        const MENU_COTIZ_HEX = {"Autónomo": "#0284c7", "Empleado": "#ea580c", "Mixto": "#7c3aed"};
+            const MENU_BADGE_HEX = {"emerald": "#059669", "amber": "#f59e0b", "indigo": "#4338ca"};
+
+        function abrirMenu() {
+            menuPanel.classList.remove('hidden');
+            menuOverlay.classList.remove('hidden');
+            menuBtn.setAttribute('aria-expanded', 'true');
+        }
+        function cerrarMenu() {
+            menuPanel.classList.add('hidden');
+            menuOverlay.classList.add('hidden');
+            menuBtn.setAttribute('aria-expanded', 'false');
+        }
+        menuBtn.addEventListener('click', abrirMenu);
+        menuCloseBtn.addEventListener('click', cerrarMenu);
+        menuOverlay.addEventListener('click', cerrarMenu);
+
+        function normalizarTexto(s) {
+            return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+        }
+
+        function coincideBusquedaPalabras(texto, q) {
+            const palabrasTexto = normalizarTexto(texto).split(/\s+/).filter(Boolean);
+            const palabrasQuery = q.split(/\s+/).filter(Boolean);
+            return palabrasQuery.every(pq => palabrasTexto.some(pt => pt.startsWith(pq) || (pt.length >= 4 && pq.startsWith(pt) && pq.length - pt.length <= 3)));
+        }
+
+        if (menuSearchInput) {
+            menuSearchInput.addEventListener('input', () => {
+                const q = normalizarTexto(menuSearchInput.value.trim());
+                menuResultLink.classList.add('hidden');
+                if (q.length < 2) {
+                    menuSearchResults.classList.add('hidden');
+                    menuSearchResults.innerHTML = '';
+                    return;
+                }
+                const coincidencias = HUB_PROFESIONES.filter(p => coincideBusquedaPalabras(p.nombre + ' ' + (p.alias || ''), q)).slice(0, 8);
+                if (coincidencias.length === 0) {
+                    menuSearchResults.innerHTML = '<li class="px-4 py-3 text-slate-500">Sin resultados</li>';
+                    menuSearchResults.classList.remove('hidden');
+                    return;
+                }
+                menuSearchResults.innerHTML = coincidencias.map(p =>
+                    `<li class="px-4 py-3 hover:bg-slate-50 cursor-pointer border-b border-slate-100 last:border-0" data-slug="${p.slug}" data-propia="${p.propia}" data-nombre="${p.nombre}">${p.nombre}</li>`
+                ).join('');
+                menuSearchResults.classList.remove('hidden');
+            });
+
+            menuSearchResults.addEventListener('click', (e) => {
+                const li = e.target.closest('li[data-slug]');
+                if (!li) return;
+                const slug = li.dataset.slug;
+                const propia = li.dataset.propia === 'true';
+                const nombre = li.dataset.nombre;
+                const base = slug.startsWith('jubilacion-') ? slug : (propia ? slug : `jubilacion-${slug}`);
+
+                const p = HUB_PROFESIONES.find(x => x.slug === slug);
+                const hex = MENU_COLOR_HEX[(p && p.color) || 'slate'] || '#475569';
+                const badge = (p && p.cotizacion)
+                    ? `<span class="absolute top-3 right-3 text-[9px] font-bold uppercase tracking-wide text-white px-1.5 py-0.5 rounded-full" style="background-color:${MENU_COTIZ_HEX[p.cotizacion]}">${p.cotizacion}</span>`
+                    : (p && p.badge)
+                        ? `<span class="absolute top-3 right-3 text-[9px] font-bold uppercase tracking-wide text-white px-1.5 py-0.5 rounded-full" style="background-color:${MENU_BADGE_HEX[p.badgeColor] || '#475569'}">${p.badge}</span>`
+                        : '';
+                menuResultLink.innerHTML = `
+                    <a href="/${base}/" class="profession-card is-live block bg-white rounded-xl p-3 relative overflow-hidden hover:bg-slate-50" style="border:2px solid ${hex}">
+                        ${badge}
+                        <strong class="text-slate-900 text-sm block ${badge ? 'pr-16' : ''}">${nombre}</strong>
+                    </a>`;
+                menuResultLink.classList.remove('hidden');
+
+                menuSearchInput.value = nombre;
+                menuSearchResults.classList.add('hidden');
+            });
+
+            document.addEventListener('click', (e) => {
+                if (!e.target.closest('#menuSearch') && !e.target.closest('#menuSearchResults')) {
+                    menuSearchResults.classList.add('hidden');
+                }
+            });
+        }
+    })();
+</script>
+
+        <div class="max-w-5xl mx-auto px-6 py-7">
+            <a href="/" class="inline-block text-base md:text-lg font-semibold uppercase tracking-widest mb-3 no-underline"><span class="text-white">calculatujubilacion</span><span class="text-slate-400">.es</span></a>
+            <nav aria-label="Miga de pan" class="mb-3">
+                <ol class="flex items-center flex-wrap gap-1.5 text-base md:text-lg text-slate-300">
+                    <li><a href="/" class="hover:text-white transition-colors">Inicio</a></li>
+                    <li aria-hidden="true">›</li>
+                    <li><a href="/categoria-sanidad.html" class="hover:text-white transition-colors">Sanidad</a></li>
+                    <li aria-hidden="true">›</li>
+                    <li class="text-slate-300" aria-current="page">Radiofísicos Hospitalarios</li>
+                </ol>
+            </nav>
+            <style>.logo-caja{width:130px!important}@media (min-width:380px) and (max-width:767px){.logo-caja{width:140px!important}}@media (min-width:768px){.logo-ancho{padding-right:240px!important}.logo-caja{width:220px!important;height:100px!important;top:auto!important;bottom:-8px!important;transform:none!important}}@media (min-width:768px){.logo-caja{right:14px!important}}</style>
+            <div class="md:relative md:pr-40 logo-ancho">
+                <div class="flex items-center justify-between gap-1 md:block">
+                    <h1 class="text-2xl md:text-4xl font-bold">Jubilación de los Radiofísicos Hospitalarios</h1>
+                    <div class="logo-caja shrink-0 md:absolute md:top-1/2 md:-translate-y-1/2 md:right-0 flex items-center justify-center w-[95px] h-[95px] md:w-[140px] md:h-[140px] drop-shadow-md" aria-hidden="true"><img src="/jubilacion-radiofisicos-hospitalarios/logo.svg" alt="" width="200" height="91" decoding="async" class="w-full h-full" style="object-fit:contain"></div>
+                </div>
+                <p class="mt-3 text-slate-300 max-w-3xl">Plaza pública, clínica o por tu cuenta, y radiación: qué decide tu pensión.</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-6 py-10" style="padding-bottom:0">
+        <section class="calc-arriba border-red-600">
+            <div class="calc-arriba__texto">
+                <img src="/calendario-jubilacion.webp" width="180" height="206" alt="">
+                <div>
+                    <h2>Calcula tu jubilación</h2>
+                    <p>Pon tu fecha de nacimiento y tiempo cotizado.</p>
+                </div>
+            </div>
+            <a href="/jubilacion-ordinaria/">
+                Ir a la calculadora
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg>
+            </a>
+        </section>
+
+
+        <section id="oficio" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">La radiación no adelanta la jubilación del radiofísico hospitalario</h2>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Los <strong>radiofísicos hospitalarios</strong> (especialistas en Radiofísica Hospitalaria, también llamados físicos médicos) calculan y planifican la dosis de cada tratamiento de radioterapia, ponen a punto y calibran los aceleradores lineales, los equipos de braquiterapia (fuentes radiactivas que se colocan dentro o junto al tumor), los TAC y las gammacámaras, y llevan la protección radiológica del hospital: blindajes, niveles de radiación y dosis del personal. Muchas calibraciones se hacen con la máquina parada, de tarde, de noche o en fin de semana, y algunos centros tienen localización para incidencias. Se llega con un grado en Física u otra carrera científica y la residencia en un centro acreditado.</p>
+            <div class="mt-5 mb-4 border-l-4 border-red-400 bg-red-50 p-4 text-lg text-slate-600 leading-7"><strong>La radiación no adelanta tu jubilación.</strong> Ningún coeficiente del BOE rebaja la edad de los radiofísicos: la exposición cuenta para las enfermedades profesionales, no para la edad. Lo que más cambia tu caso es el tipo de plaza: estatutaria en un servicio de salud, laboral en una clínica privada o por tu cuenta.</div>
+        </section>
+
+        <nav class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6" aria-label="Guía rápida"><div data-nosnippet>
+            <h2 class="text-xl font-bold text-slate-900 mb-1">Guía rápida</h2>
+            <p class="text-lg text-slate-600 mb-4">Pulsa un apartado para ir directo.</p>
+            <ul class="grid sm:grid-cols-2 gap-3">
+                <li><a href="#plaza" class="flex items-center gap-3 h-full rounded-xl border-2 border-red-200 bg-red-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-red-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-red-600 text-white flex items-center justify-center font-bold text-base">1</span><span class="flex-1">Plaza estatutaria, clínica privada o por tu cuenta</span><svg class="w-6 h-6 flex-shrink-0 text-red-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#residencia" class="flex items-center gap-3 h-full rounded-xl border-2 border-red-200 bg-red-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-red-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-red-600 text-white flex items-center justify-center font-bold text-base">2</span><span class="flex-1">Residencia, interinidades y cambio de comunidad</span><svg class="w-6 h-6 flex-shrink-0 text-red-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#base" class="flex items-center gap-3 h-full rounded-xl border-2 border-red-200 bg-red-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-red-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-red-600 text-white flex items-center justify-center font-bold text-base">3</span><span class="flex-1">Calibraciones fuera de hora, guardias y base máxima</span><svg class="w-6 h-6 flex-shrink-0 text-red-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#adelantar" class="flex items-center gap-3 h-full rounded-xl border-2 border-red-200 bg-red-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-red-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-red-600 text-white flex items-center justify-center font-bold text-base">4</span><span class="flex-1">Adelantar la jubilación: sin coeficiente, con las vías de siempre</span><svg class="w-6 h-6 flex-shrink-0 text-red-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#salud" class="flex items-center gap-3 h-full rounded-xl border-2 border-red-200 bg-red-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-red-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-red-600 text-white flex items-center justify-center font-bold text-base">5</span><span class="flex-1">Dosis, aptitud médica y enfermedad profesional</span><svg class="w-6 h-6 flex-shrink-0 text-red-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#jubilado" class="flex items-center gap-3 h-full rounded-xl border-2 border-red-200 bg-red-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-red-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-red-600 text-white flex items-center justify-center font-bold text-base">6</span><span class="flex-1">Asesorar, peritar, enseñar o investigar ya jubilado</span><svg class="w-6 h-6 flex-shrink-0 text-red-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#preguntas-frecuentes" class="flex items-center gap-3 h-full rounded-xl border-2 border-red-200 bg-red-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-red-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-red-600 text-white flex items-center justify-center font-bold text-base">7</span><span class="flex-1">Preguntas frecuentes (25)</span><svg class="w-6 h-6 flex-shrink-0 text-red-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#normativa-de-referencia" class="flex items-center gap-3 h-full rounded-xl border-2 border-red-200 bg-red-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-red-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-red-600 text-white flex items-center justify-center font-bold text-base">8</span><span class="flex-1">Normativa de referencia</span><svg class="w-6 h-6 flex-shrink-0 text-red-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+            </ul>
+        </div></nav>
+
+        <section id="plaza" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Plaza estatutaria, clínica privada o por tu cuenta</h2>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="inline-block bg-red-50 text-red-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Régimen General</span>
+                <span class="inline-block bg-red-50 text-red-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Edad forzosa</span>
+                <span class="inline-block bg-red-50 text-red-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">RETA</span>
+            </div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Con <strong>nombramiento estatutario</strong> en un servicio de salud cotizas en el <strong>Régimen General</strong>, seas fijo, interino o eventual (Ley General de la Seguridad Social, art. 136). Haber entrado antes de 2011 no te lleva a Clases Pasivas (el sistema de pensiones propio de los funcionarios del Estado): ese régimen es de los funcionarios de carrera del Estado nombrados antes del 1 de enero de 2011 (Ley General de la Seguridad Social, disposición adicional 3.ª). Si tu plaza fuera de ese tipo, usa la <a href="/administracion-general-estado/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">calculadora de funcionarios del Estado</a>; allí la voluntaria es a los 60 años con 30 de servicios (Real Decreto Legislativo 670/1987, art. 28.2.b).</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">En la plaza estatutaria, la jubilación forzosa llega a tu edad ordinaria: <strong>65 años</strong> con 38 años y 6 meses cotizados; si a esa edad te faltan, el día que los completes o, como tarde, a los <strong>67</strong> (Estatuto Básico del Empleado Público, arts. 2.4 y 67.4). Puedes pedir seguir en activo <strong>hasta los 70</strong> si acreditas capacidad funcional, y tu servicio de salud decide según sus necesidades; si al llegar a tu edad ordinaria te faltan seis años o menos para tener derecho a pensión, cabe una prórroga solo hasta completarlos (Ley 55/2003, art. 26). En una clínica privada la ley no fija una jubilación forzosa: un convenio solo puede fijar el fin del contrato por edad, por regla general, desde los 68 años (Estatuto de los Trabajadores, disposición adicional 10.ª).</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">La edad sin recorte es la de la Seguridad Social, en la pública y en la privada: desde 2027, <strong>65 años</strong> con 38 años y 6 meses cotizados. Si a esa edad te faltan, puedes jubilarte el día que los completes o, como tarde, a los <strong>67</strong> (art. 205.1.a y disposición transitoria 7.ª). Hacen falta 15 años cotizados, dos de ellos dentro de los últimos quince. Si haces dosimetría, auditorías o peritajes por tu cuenta, cotizas además en el RETA, el régimen de autónomos (art. 305.1).</p>
+        </section>
+
+        <section id="residencia" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Residencia, interinidades y cambio de comunidad</h2>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="inline-block bg-red-50 text-red-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Residencia</span>
+                <span class="inline-block bg-red-50 text-red-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Nombramientos temporales</span>
+                <span class="inline-block bg-red-50 text-red-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Lagunas</span>
+            </div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Los años de <strong>residencia cotizan como cualquier empleo</strong>: el residente tiene una relación laboral especial y está de alta en el Régimen General (Real Decreto 1146/2006). Están ya en tu vida laboral y cuentan como años cotizados y para la base reguladora.</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Después suelen llegar los nombramientos temporales, a veces en varios servicios de salud. <strong>Cambiar de comunidad no corta tu carrera</strong>: la Seguridad Social es una sola y cada servicio de salud cotiza por ti mientras estás de alta. Los meses sin nombramiento son huecos; si caen dentro de los años que sirven para calcular tu pensión, se rellenan con la base mínima, los 60 primeros al 100 %, los 24 siguientes al 80 % y el resto al 50 % (art. 209.1.b; <a href="/normativa.html#lagunas" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">lagunas</a>; disposición transitoria 41.ª; <a href="/normativa.html#brecha-genero" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">brecha de género</a>). Mientras cobras el paro, el Servicio Público de Empleo cotiza por ti (art. 273).</p>
+        </section>
+
+        <section id="base" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Calibraciones fuera de hora, guardias y base máxima</h2>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="inline-block bg-red-50 text-red-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Base de cotización</span>
+                <span class="inline-block bg-red-50 text-red-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Dos empleos</span>
+                <span class="inline-block bg-red-50 text-red-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Demora</span>
+            </div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Lo que cobras por <strong>guardias, localizaciones o atención continuada</strong> es salario y cotiza (art. 147.1), igual que los trienios y la carrera profesional. Si una calibración a máquina parada se te paga como <strong>horas extraordinarias</strong>, no sube tu base para la pensión: las horas extra se quedan fuera de la base de cotización por contingencias comunes, que es la que cuenta (art. 147.2.e). Ninguna guardia suma tiempo: una noche de controles de calidad es un día de alta como otro cualquiera.</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Tu base no pasa de la <strong>base máxima</strong>, aunque cobres más. Por lo que supere ese tope se paga la <a href="/normativa.html#solidaridad" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">cotización de solidaridad</a>, que no genera pensión, y la pensión que salga de tu <a href="/normativa.html#base-reguladora" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">base reguladora</a> no puede pasar de la <a href="/normativa.html#pension-maxima" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">pensión máxima</a> (art. 57). Si ya estás en el tope, un plus más no mejora tu jubilación.</p>
+            <div class="mt-5 mb-4 border-l-4 border-red-400 bg-red-50 p-4 text-lg text-slate-600 leading-7"><strong>Llegar a la pensión máxima no quita sentido a retrasar la jubilación.</strong> Por cada año completo que trabajes pasada tu edad ordinaria eliges un 4 % más, un pago único o, si son dos años completos o más, una mezcla, y la parte del 4 % que no quepa bajo la máxima se te abona aparte cada año (art. 210.2; Real Decreto 371/2023). En la plaza estatutaria, seguir más allá de tu edad ordinaria exige que te concedan la prolongación (Ley 55/2003, art. 26.2).</div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Para compaginar el hospital público con una clínica necesitas antes la compatibilidad del puesto público (Ley 53/1984). Si en la clínica también eres asalariado, es <strong>pluriempleo</strong>: cotizan las dos y la base máxima se reparte entre ellas (Real Decreto 2064/1995, art. 9). Si la actividad privada es por tu cuenta, cotizas además en el RETA y puedes llegar a <strong>dos pensiones</strong>, una por régimen, si en cada uno reúnes por separado los años que se piden; juntas no pasan de la pensión máxima (art. 57).</p>
+        </section>
+
+        <section id="adelantar" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Adelantar la jubilación: sin coeficiente, con las vías de siempre</h2>
+            <p class="text-lg leading-7 text-slate-600 mb-4"><strong>Para la radiofísica no hay coeficiente reductor</strong> en el BOE. Uno nuevo solo puede llegar por el procedimiento del Real Decreto 402/2025, que piden juntos los sindicatos y la parte empleadora con datos de siniestralidad, incapacidades y penosidad, y nunca dejaría la edad por debajo de los 52 años (art. 206; <a href="/normativa.html#comision-evaluacion" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">cómo funciona</a>).</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Con <strong>35 años cotizados</strong> puedes irte hasta <strong>2 años antes</strong> por tu voluntad (art. 208), con un recorte por cada mes de adelanto que no se recupera (<a href="/normativa.html#anticipada" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">cuánto</a>). La <strong>involuntaria</strong> permite hasta 4 años con 33 cotizados y 6 meses inscrito como demandante de empleo, pero solo tras un cese de la lista de la ley, como un despido colectivo o un despido por causas objetivas del Estatuto de los Trabajadores en una clínica (art. 207.1.d). El fin de un nombramiento temporal no vale. La mili obligatoria cuenta hasta un año para llegar a los 33 o 35 años (arts. 207.1.c y 208.1.b; <a href="/normativa.html#servicio-militar" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">servicio militar</a>).</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">La <strong>discapacidad</strong> sí adelanta la edad: con un 65 % o más, cada año trabajado con ella la rebaja en 0,25 años, o 0,50 si necesitas ayuda de otra persona (Real Decreto 1539/2003); con un 45 % por una de las patologías de la lista, desde los 56 años, con 15 años trabajados teniendo ya esa enfermedad y 5 de ellos con esa discapacidad (Real Decreto 1851/2009, reformado en 2023). Al pedirla tienes que estar de alta o en situación asimilada, por ejemplo cobrando el paro. Más en <a href="/jubilacion-discapacidad/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">jubilación con discapacidad</a>.</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">La <strong>jubilación parcial con contrato de relevo</strong> (art. 215) es para quien trabaja por cuenta ajena: en una clínica se pacta con la empresa. En la plaza estatutaria no está clara: el Estatuto Marco la nombra (Ley 55/2003, arts. 26.4 y 77.4) y el proyecto del nuevo Estatuto Marco la contemplaba, pero decayó en octubre de 2026, al disolverse las Cortes. Pregunta a tu servicio de salud antes de contar con ella (<a href="/normativa.html#parcial" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">jubilación parcial</a>).</p>
+        </section>
+
+        <section id="salud" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Dosis, aptitud médica y enfermedad profesional</h2>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="inline-block bg-red-50 text-red-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Dosimetría</span>
+                <span class="inline-block bg-red-50 text-red-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Enfermedad profesional</span>
+                <span class="inline-block bg-red-50 text-red-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Incapacidad</span>
+            </div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">El cuadro de enfermedades profesionales nombra tu trabajo: los <strong>trabajos en radiodiagnóstico, radioterapia y aplicación de isótopos radiactivos en clínicas y hospitales</strong> figuran en el grupo 2, agente I (código 2I0107), y para los cánceres, en el grupo 6, agente N (por ejemplo, el 6N0207 para el carcinoma de piel) (Real Decreto 1299/2006). Una enfermedad del cuadro contraída en una actividad del cuadro es profesional (art. 157). Tu prueba de la exposición es el historial dosimétrico: tus dosis quedan en el Banco Dosimétrico Nacional del Consejo de Seguridad Nuclear (Real Decreto 1029/2022, art. 32).</p>
+            <div class="mt-5 mb-4 border-l-4 border-red-400 bg-red-50 p-4 text-lg text-slate-600 leading-7"><strong>Con una enfermedad profesional o un accidente de trabajo, la incapacidad no pide años cotizados</strong> (art. 195.1). Y si faltaron blindajes, dosimetría u otras medidas de protección, las prestaciones suben entre un 30 % y un 50 %, a cargo de quien te emplea (art. 164.1).</div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">El <strong>desgaste lumbar</strong> por mover maniquíes (fantomas) y detectores de calibración, la fatiga visual ante las pantallas de planificación o el agotamiento profesional no están en el cuadro. Solo serían accidente de trabajo si se prueba que el trabajo fue su causa exclusiva (art. 156.2.e); si no, la baja es por enfermedad común, y entonces la incapacidad sí pide años cotizados según tu edad (art. 195). Al asalariado que se lesiona de golpe durante la jornada se le presume accidente de trabajo (art. 156.3). La total paga el 55 % de tu base reguladora (art. 196.2) y te deja trabajar en otra cosa (art. 198.1).</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Si eres de categoría A (el trabajador expuesto que puede recibir más dosis y pasa revisión médica) y te declaran <strong>no apto para trabajar con radiaciones</strong>, causas baja como trabajador expuesto (Real Decreto 1029/2022, art. 45). No es una pensión: sigues trabajando y cotizando en tareas sin exposición, como la planificación o el cálculo, si tu centro las tiene. En una clínica sin otro puesto, el contrato podría acabar por ineptitud sobrevenida (Estatuto de los Trabajadores, art. 52.a). Ese despido objetivo <strong>sí cuenta para la anticipada involuntaria</strong>, si tienes 33 años cotizados y estás a 4 años o menos de tu edad ordinaria (art. 207.1.d). Al cumplir 67 años, una pensión de incapacidad pasa a llamarse de jubilación, con la misma cuantía (art. 200.4).</p>
+        </section>
+
+        <section id="jubilado" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Asesorar, peritar, enseñar o investigar ya jubilado</h2>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Con la pensión del Régimen General puedes hacer <strong>asesoría de protección radiológica, peritajes de dosimetría o consultoría para fabricantes</strong> por tu cuenta sin perder nada mientras lo que ganes en el año no pase del <strong>salario mínimo interprofesional</strong>; entonces tampoco cotizas (art. 213.4). Si pasas de ahí y tienes que darte de alta, la pensión se suspende mientras trabajes (art. 213.1), salvo con la <a href="/normativa.html#activa-pluriactividad" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">jubilación activa</a>, que pide haber retrasado la jubilación al menos un año desde tu edad ordinaria (art. 214), o con la <a href="/normativa.html#flexible" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">flexible</a>: con contrato a tiempo parcial, del 33 % al 80 % de la jornada, la pensión baja según tu jornada; por tu cuenta, cobras el 25 % si en los tres años antes de jubilarte no estuviste de alta como autónomo (Real Decreto 416/2026, arts. 3 y 4). Con la flexible, si esperas al menos seis meses desde que te jubilas para volver con contrato, cobras más: te añaden un 25 % de la pensión con jornadas del 55 % al 80 %, o un 15 % si son más cortas.</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Un <strong>puesto en el sector público</strong>, como una plaza en un hospital, una universidad o un centro de investigación públicos, es incompatible con cobrar la pensión mientras lo ocupes, y ahí no cabe la activa (Ley 53/1984, art. 3.2; art. 213.2). Quedan fuera los profesores universitarios eméritos y el <strong>personal emérito</strong> que los servicios de salud pueden nombrar entre licenciados sanitarios jubilados, con la pensión compatible pero sin que la suma pase de lo que cobrabas antes (Ley 55/2003, disposición adicional 4.ª y art. 77.3). La ley cuenta como licenciados sanitarios a los especialistas en Ciencias de la Salud con licenciatura, como los radiofísicos (Ley 44/2003, art. 6.3); cada comunidad fija los requisitos.</p>
+        </section>
+
+        <section class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Profesiones relacionadas</h2>
+            <p class="text-lg leading-7 text-slate-600">En el servicio trabajas con los <a href="/jubilacion-medicos-radiologos/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">médicos radiólogos</a>, los <a href="/jubilacion-tecnicos-radiologia/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">técnicos de radiología</a> y los <a href="/jubilacion-tecnicos-proteccion-radiologica/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">técnicos de protección radiológica</a>. Las reglas comunes de la plaza pública están en la ficha del <a href="/jubilacion-personal-estatutario-sanidad-publica/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">personal estatutario de la sanidad pública</a>, y la residencia, en la de los <a href="/jubilacion-medicos-internos-residentes-mir/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">médicos internos residentes</a>. Fuera del hospital, la física de las radiaciones lleva también a los <a href="/jubilacion-ingenieros-nucleares/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">ingenieros nucleares</a>.</p>
+        </section>
+
+        <section id="preguntas-frecuentes" class="mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4 px-1">Preguntas frecuentes</h2>
+            <div class="space-y-3">
+                <h3 class="text-base font-bold uppercase tracking-wide text-slate-700 px-1">Encuadre y cotización</h3>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cómo cotiza para la jubilación la residencia de Radiofísica Hospitalaria?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Como un empleo más.</strong> Durante la residencia tienes una relación laboral especial y estás <strong>de alta en el Régimen General</strong> (Real Decreto 1146/2006): esos años cuentan como cotizados y para tu base reguladora.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Qué régimen de jubilación tiene un radiofísico en un hospital público?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Con nombramiento estatutario, fijo, interino o eventual, el <strong>Régimen General</strong> (art. 136). <strong>No es Clases Pasivas</strong> aunque entraras antes de 2011: ese régimen es de los funcionarios de carrera del Estado nombrados antes de esa fecha (Ley General de la Seguridad Social, disposición adicional 3.ª).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cómo influyen las guardias técnicas y las calibraciones nocturnas en la base reguladora?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Si se pagan como <strong>guardias o atención continuada, cotizan</strong> como el resto del sueldo (art. 147.1) y suben tu base hasta la base máxima. Si se pagan como <strong>horas extraordinarias, no cuentan para la pensión</strong> (art. 147.2.e). En ningún caso suman días: cada jornada es un día de alta.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cómo cotiza un radiofísico que compagina el hospital público y una clínica privada?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Si en la clínica eres asalariado, es <strong>pluriempleo</strong>: cotizan las dos y la base máxima se reparte entre ellas (Real Decreto 2064/1995, art. 9). Si trabajas por tu cuenta, cotizas además en el <strong>RETA</strong> (art. 305.1) y puedes tener dos pensiones si cumples en cada régimen. Antes necesitas la compatibilidad del puesto público (Ley 53/1984).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Qué pasa con la pensión si he cotizado por la base máxima casi toda la vida laboral?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Que <strong>tu pensión puede llegar a la pensión máxima</strong>, si tienes los años que dan el 100 %, pero no pasar de ella (art. 57). Lo cotizado por encima del tope (la <a href="/normativa.html#solidaridad" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">cotización de solidaridad</a>) no da más pensión. Retrasar la jubilación sigue sirviendo: lo que no quepa bajo la máxima se cobra aparte cada año (art. 210.2).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Afecta cambiar de comunidad autónoma a mi carrera de cotización como radiofísico?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>No la corta.</strong> La Seguridad Social es una sola: cada servicio de salud cotiza por ti mientras estás de alta y todo queda en la misma vida laboral. Solo son huecos los meses entre un nombramiento y otro; si caen en los años de cálculo, se rellenan con la base mínima (art. 209.1.b).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cuentan los trienios y la carrera profesional para la cuantía de la jubilación?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí, a través de la base de cotización.</strong> Son salario y cotizan (art. 147.1) hasta la base máxima, así que suben tu base reguladora. <strong>No suman años</strong> cotizados.</div>
+                </details>
+                <h3 class="text-base font-bold uppercase tracking-wide text-slate-700 px-1">Anticipar la jubilación</h3>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puede un radiofísico hospitalario jubilarse anticipadamente de forma voluntaria?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí, hasta 2 años antes de tu edad ordinaria con 35 años cotizados</strong> (art. 208), con un recorte por cada mes que adelantes. La pensión ya recortada tiene que ser mayor que la pensión mínima que te correspondería.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cómo se penaliza la pensión de un radiofísico por jubilarse antes de la edad ordinaria?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Con <strong>un recorte por cada mes de adelanto, que depende de tus años cotizados</strong> y no se recupera nunca (arts. 207 y 208). Es el mismo en la sanidad pública y en la privada. Tablas en <a href="/normativa.html#anticipada" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">jubilación anticipada</a>.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Existe la jubilación parcial con contrato de relevo para el personal estatutario sanitario?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>No está clara.</strong> El Estatuto Marco la menciona (Ley 55/2003, arts. 26.4 y 77.4) y el proyecto del nuevo Estatuto Marco la contemplaba, pero decayó en octubre de 2026, al disolverse las Cortes. Pregunta a tu servicio de salud. En una clínica privada sí existe, con 33 años cotizados, seis en la empresa, su acuerdo y contrato de relevo (art. 215). La parcial se puede pedir como mucho tres años antes de tu edad ordinaria.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Se puede adelantar la jubilación por trabajar en zonas con radiaciones ionizantes?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>No.</strong> No hay ningún coeficiente reductor para la radiofísica ni para el trabajo con radiaciones en los hospitales. La exposición cuenta en el cuadro de enfermedades profesionales (Real Decreto 1299/2006), no en la edad. Un coeficiente nuevo exigiría el procedimiento del Real Decreto 402/2025.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Qué requisitos tiene la jubilación anticipada si solo he trabajado en la sanidad privada?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Los mismos que en la pública</strong>: por tu voluntad, <strong>hasta 2 años antes con 35 años cotizados</strong> (art. 208); tras un despido colectivo o por causas objetivas (Estatuto de los Trabajadores, art. 52), <strong>hasta 4 años antes con 33</strong> y 6 meses inscrito como demandante de empleo (art. 207). Para la involuntaria tendrás que acreditar que cobraste la indemnización o que la reclamaste.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿El recorte de la anticipada es distinto si me jubilo desde una plaza estatutaria?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>No.</strong> El personal estatutario se jubila con las reglas de la Seguridad Social y el recorte es el mismo que en la privada (arts. 207 y 208). Lo propio de la plaza es la jubilación forzosa al cumplir la edad ordinaria (Estatuto Básico del Empleado Público, art. 67.4) y la posible prolongación hasta los 70 (Ley 55/2003, art. 26).</div>
+                </details>
+                <h3 class="text-base font-bold uppercase tracking-wide text-slate-700 px-1">Salud e incapacidad</h3>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Qué pasa con mi jubilación si me declaran una incapacidad permanente por sobreexposición a radiaciones?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Si viene de una enfermedad profesional, <strong>no se piden años cotizados</strong> (art. 195.1), y si faltaron medidas de protección las prestaciones suben <strong>entre un 30 % y un 50 %</strong> a cargo de quien te emplea (art. 164.1). Al cumplir 67 años, la pensión pasa a llamarse de jubilación con la misma cuantía (art. 200.4).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puede un radiofísico obtener la incapacidad permanente total por problemas de visión para planificar dosis?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Depende de si te impiden las tareas fundamentales de tu profesión</strong>, que es lo que valora el INSS (art. 194). Si te la reconocen, cobras el <strong>55 % de tu base reguladora</strong> (art. 196.2) y puedes trabajar en otra cosa (art. 198.1).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Qué pensión queda si una baja larga por estrés hospitalario termina en incapacidad?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">El estrés y el desgaste profesional <strong>no están en el cuadro de enfermedades profesionales</strong>: salvo que se pruebe que el trabajo fue su causa exclusiva (art. 156.2.e), la incapacidad es por <strong>enfermedad común</strong> y pide años cotizados según tu edad (art. 195). La total paga el 55 % de tu base reguladora y la absoluta, el 100 % (art. 196). La baja cotiza mientras dura (art. 144.4).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Se considera enfermedad profesional el desgaste lumbar por mover fantomas de calibración?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>No: no está en el cuadro</strong> (Real Decreto 1299/2006). Solo podría reconocerse como accidente de trabajo si se prueba que mover los maniquíes (fantomas) fue su causa exclusiva (art. 156.2.e). Si no, la baja es por enfermedad común.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Qué pasa con mi puesto si el servicio de prevención me retira la aptitud radiológica antes de jubilarme?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>No te jubila ni te da una pensión.</strong> Si eres de categoría A, causas baja como trabajador expuesto (Real Decreto 1029/2022, art. 45) y pasas a tareas sin exposición si las hay, cotizando igual. En una clínica sin otro puesto, el contrato puede acabar por ineptitud sobrevenida (Estatuto de los Trabajadores, art. 52.a). <strong>Ese despido sí cuenta para la anticipada involuntaria</strong> si cumples sus requisitos (art. 207.1.d).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puedo pasar de incapacidad permanente a jubilación al cumplir la edad legal?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí, sin pedirlo</strong>: al cumplir 67 años, la pensión de incapacidad pasa a llamarse de jubilación, <strong>con la misma cuantía</strong> (art. 200.4).</div>
+                </details>
+                <h3 class="text-base font-bold uppercase tracking-wide text-slate-700 px-1">Compatibilidades</h3>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Es compatible cobrar la pensión y seguir como asesor de protección radiológica?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí, sin perder pensión si lo que ganas en el año no pasa del salario mínimo interprofesional</strong> y trabajas por tu cuenta (art. 213.4). Por encima, la jubilación activa (art. 214) o la flexible, con contrato a tiempo parcial o por tu cuenta (Real Decreto 416/2026, arts. 3 y 4). Un puesto de asesor en un hospital público es del sector público e incompatible con la pensión (Ley 53/1984, art. 3.2).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puede un radiofísico jubilado trabajar como perito judicial en dosimetría clínica?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí.</strong> Los peritajes por tu cuenta son compatibles sin cotizar mientras los ingresos del año no pasen del salario mínimo interprofesional (art. 213.4). Si tienes que darte de alta como autónomo, la pensión se suspende (art. 213.1), salvo con la activa, que pide haber retrasado tu jubilación al menos un año (art. 214), o con la flexible por cuenta propia, que paga el 25 % de la pensión (Real Decreto 416/2026, art. 4).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cómo funciona la jubilación activa para un radiofísico hospitalario?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Tienes que haberte jubilado al menos un año después de tu edad ordinaria; no vale desde una anticipada (art. 214). Cobras entre el 45 % de la pensión, con un año de retraso, y el 100 %, con cinco, mientras trabajas por cuenta ajena o propia (<a href="/normativa.html#activa-pluriactividad" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">cuánta</a>). <strong>No vale para un puesto del sector público</strong>, como una plaza en un hospital público.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Es compatible la pensión con la docencia universitaria o con cursos de formación médica?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>En una universidad pública, no mientras tengas la plaza</strong>, salvo como profesor emérito (Ley 53/1984, art. 3.2; art. 213.2). Cursos o clases por tu cuenta: <strong>sí, sin pasar del salario mínimo en el año</strong> (art. 213.4). Con contrato en un centro privado, la flexible o la activa.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puedo cobrar la pensión completa si hago consultoría privada esporádica para fabricantes de aceleradores?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí, mientras lo que factures en el año no pase del salario mínimo interprofesional</strong> y lo hagas por tu cuenta (art. 213.4): ni cotizas ni pierdes pensión. Si te contratan, la pensión se suspende mientras trabajes, salvo con la flexible o la activa (art. 213.1). La flexible también cabe por tu cuenta (Real Decreto 416/2026, art. 4).</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Qué trámites hay que hacer para compatibilizar la jubilación con una actividad investigadora remunerada?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Depende de cómo te paguen. Con un <strong>contrato de investigación</strong>, te dan de alta y la pensión se suspende (art. 213.1), salvo que pidas al INSS la <strong>flexible</strong> (con jornada parcial) o la <strong>activa</strong>. En un organismo público, el puesto es incompatible con la pensión (Ley 53/1984, art. 3.2). Por tu cuenta y sin pasar del salario mínimo en el año, no necesitas alta (art. 213.4).</div>
+                </details>
+            </div>
+        </section>
+
+        <section class="calc-arriba calc-final border-red-600">
+            <h2>¿Lo calculamos con tus datos?</h2>
+            <a href="/jubilacion-ordinaria/">
+                Ir a la calculadora
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg>
+            </a>
+        </section>
+
+        <section id="normativa-de-referencia" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-1">Normativa de referencia</h2>
+            <p class="text-base text-slate-600 mb-4">Revisado en diciembre de 2026 · Fuentes: BOE y Seguridad Social</p>
+            <div class="grid md:grid-cols-2 gap-4">
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900"><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724" target="_blank" rel="noopener noreferrer" class="text-blue-700 underline underline-offset-2 hover:text-blue-900">Ley General de la Seguridad Social</a></h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">Arts. 57, 136, 144, 147, 156, 157, 164, 194, 195, 196, 198, 200, 205, 206, 207, 208, 209, 210, 213, 214, 215, 273 y 305; disposiciones transitorias 7.ª y 41.ª.</p>
+                </div>
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900">Personal estatutario y empleo público</h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">Estatuto Básico del Empleado Público: arts. 2.4 y 67.4 (edad forzosa). Ley 55/2003 (Estatuto Marco): art. 26 (prolongación y prórroga), arts. 26.4 y 77.4 (parcial), art. 77.3 y disposición adicional 4.ª (personal emérito). Ley 44/2003, art. 6.3. Residencia: Real Decreto 1146/2006. Incompatibilidades: Ley 53/1984, art. 3.2. Clases Pasivas: Real Decreto-ley 13/2010, art. 20, y Real Decreto Legislativo 670/1987, art. 28.2.b.</p>
+                </div>
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900">Trabajo en la privada y modalidades</h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">Estatuto de los Trabajadores: art. 52.a y disposición adicional 10.ª. Pluriempleo: Real Decreto 2064/1995, art. 9. Demora: Real Decreto 371/2023. Jubilación flexible: Real Decreto 416/2026, arts. 3 y 4. Discapacidad: Real Decreto 1539/2003 y Real Decreto 1851/2009.</p>
+                </div>
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900">Radiación y salud</h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7">Enfermedades profesionales: Real Decreto 1299/2006 (grupo 2, agente I, código 2I0107; grupo 6, agente N, código 6N0207). Protección frente a las radiaciones: Real Decreto 1029/2022, arts. 32 y 45. Coeficientes reductores: Real Decreto 402/2025 y Orden PJC/1146/2025.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <section class="max-w-5xl mx-auto px-6 mt-6" style="margin-top:0">
+        <div class="bg-white rounded-2xl shadow-sm p-6 md:p-8">
+            <h2 class="text-xl font-bold text-slate-900 mb-2">¿Nos falta algo? Cuéntanoslo</h2>
+            <p class="text-base text-slate-600 mb-5">¿Tienes una duda, conoces un matiz de tu convenio, o simplemente quieres compartir tu experiencia en este oficio? Verás el comentario publicado tras su revisión.</p>
+            <div id="waline"><div class="cj-cargando" role="status"><span class="cj-rueda" aria-hidden="true"></span>Cargando comentarios…<span style="font-weight:400;font-size:16px;color:#b91c1c">En el móvil puede tardar unos segundos.</span></div></div>
+            <script type="module">
+                // Los comentarios se cargan solo cuando el lector se acerca a esta zona; antes se pedían siempre al abrir la página.
+                const cargarComentarios = async () => {
+                    const hoja = document.createElement('link');
+                    hoja.rel = 'stylesheet';
+                    hoja.href = '/vendor/waline-3.17.0/waline.css';
+                    document.head.appendChild(hoja);
+                    const { init } = await import('/vendor/waline-3.17.0/waline.js');
+                    // La lista de comentarios se pide siempre al servidor (sin copia guardada), para ver al momento los recién aprobados.
+                    const WALINE_SERVER = 'https://calculatujubilacion-comentarios.vercel.app';
+                    const fetchOriginal = window.fetch.bind(window);
+                    window.fetch = (entrada, opciones) => {
+                        try {
+                            const url = typeof entrada === 'string' ? entrada : entrada.url;
+                            const metodo = ((opciones && opciones.method) || (entrada && entrada.method) || 'GET').toUpperCase();
+                            if (url && url.indexOf(WALINE_SERVER) === 0 && metodo === 'GET') {
+                                return fetchOriginal(url + (url.indexOf('?') > -1 ? '&' : '?') + '_=' + Date.now(), Object.assign({}, opciones, { cache: 'no-store' }));
+                            }
+                        } catch (e) {}
+                        return fetchOriginal(entrada, opciones);
+                    };
+                    init({
+                        el: '#waline',
+                        serverURL: 'https://calculatujubilacion-comentarios.vercel.app',
+                        lang: 'es',
+                        meta: ['nick', 'mail', 'link'],
+                        requiredMeta: ['nick'],
+                        login: 'disable',
+                        avatar: 'hide',
+                        imageUploader: false,
+                        search: false,
+                        pageSize: 30,
+                        pageview: false,
+                        copyright: false,
+                        locale: {
+                            nick: 'Nombre o nick',
+                            nickError: 'Por favor, introduce tu nombre o apodo.',
+                            mail: 'Email',
+                            link: 'Profesión y/o ciudad',
+                        },
+                    });
+                    // El campo «Profesión y/o ciudad» es el campo de web de Waline, que convierte el nombre en un enlace.
+                    // Aquí el nombre no es nunca un enlace: ese texto se muestra como texto, junto al nombre.
+                    try {
+                        const contenedor = document.getElementById('waline');
+                        const quitarEnlaces = () => {
+                            contenedor.querySelectorAll('a.wl-nick').forEach((enlace) => {
+                                let texto = (enlace.getAttribute('href') || '').replace(/^(https?:)?\/\//i, '').replace(/\/$/, '');
+                                try { texto = decodeURIComponent(texto); } catch (e) {}
+                                const nombre = document.createElement('span');
+                                nombre.className = enlace.className;
+                                nombre.textContent = enlace.textContent;
+                                enlace.replaceWith(nombre);
+                                if (texto) {
+                                    const extra = document.createElement('span');
+                                    extra.className = 'wl-profesion';
+                                    extra.style.cssText = 'color:#6b7280;font-size:.85em;margin:0 .75em 0 .6em;display:inline-block;';
+                                    extra.textContent = '\u00a0\u00a0·\u00a0' + texto + '\u00a0\u00a0';
+                                    nombre.after(extra);
+                                }
+                            });
+                        };
+                        new MutationObserver(quitarEnlaces).observe(contenedor, { childList: true, subtree: true });
+                        quitarEnlaces();
+                    } catch (e) {}
+                };
+                const zonaComentarios = document.getElementById('waline');
+                if ('IntersectionObserver' in window) {
+                    const vigilante = new IntersectionObserver((entradas) => {
+                        if (entradas.some((e) => e.isIntersecting)) { vigilante.disconnect(); cargarComentarios().catch(() => {}); }
+                    }, { rootMargin: '2500px 0px' });
+                    vigilante.observe(zonaComentarios);
+                } else {
+                    cargarComentarios().catch(() => {});
+                }
+            </script>
+        </div>
+    </section>
+
+    <nav class="max-w-5xl mx-auto px-4 mt-8 pt-5 border-t border-slate-200 text-center" aria-label="Información del proyecto">
+        <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-3 text-lg text-slate-600">
+            <a href="/como-funciona.html" class="hover:text-slate-900 transition-colors">Cómo funciona</a>
+            <span class="text-slate-300">|</span>
+            <a href="/como-tramitar-tu-jubilacion.html" class="hover:text-slate-900 transition-colors">Trámites</a>
+            <span class="text-slate-300">|</span>
+            <a href="/edades-de-jubilacion-por-colectivo.html" class="hover:text-slate-900 transition-colors">Edades de jubilación</a>
+            <span class="text-slate-300">|</span>
+            <a href="/preguntas-frecuentes.html" class="hover:text-slate-900 transition-colors">Preguntas generales</a>
+            <span class="text-slate-300">|</span>
+            <a href="/normativa.html" class="hover:text-slate-900 transition-colors">Normativa general</a>
+            <span class="text-slate-300">|</span>
+            <a href="/privacidad.html" class="hover:text-slate-900 transition-colors">Privacidad</a>
+            <span class="text-slate-300">|</span>
+            <a href="/aviso-legal.html" class="hover:text-slate-900 transition-colors">Aviso legal</a>
+            <span class="text-slate-300">|</span>
+            <a href="/sobre-el-proyecto.html" class="hover:text-slate-900 transition-colors">Sobre el proyecto</a>
+            <span class="text-slate-300">|</span>
+        <a href="/contacto.html" class="hover:text-slate-900 transition-colors">Contacto</a>
+        <span class="text-slate-300">|</span>
+            <a href="https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/Vida+laboral+e+informes/Informes+sobre+tu+situacion+laboral/Informe+de+tu+vida+laboral"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="hover:text-slate-900 transition-colors">Consulta tu vida laboral</a>
+            <span class="text-slate-300">|</span>
+            <a href="https://buy.stripe.com/7sYdRa6twaA1aZiaDT8k800" target="_blank" rel="nofollow noopener noreferrer" class="hover:text-slate-900 transition-colors">☕ Apóyanos</a>
+        </div>
+    </nav>
+    <footer class="border-t border-slate-200 bg-white mt-10">
+        <div class="max-w-5xl mx-auto px-6 py-6 text-center text-lg">
+            <a href="/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#f5262e" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em;margin-right:.3em"><path d="M15 4l-8 8 8 8"/></svg>Todas las profesiones</a>
+            <p class="mt-3 text-base text-slate-600">© 2027 calculatujubilacion.es · <a href="/aviso-legal.html" class="hover:text-slate-900 underline underline-offset-2">Aviso legal</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,928 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+    <link rel="icon" href="/favicon.ico" sizes="32x32">
+    <link rel="icon" href="/favicon-16x16.png" sizes="16x16" type="image/png">
+    <link rel="icon" href="/favicon-32x32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#0f172a">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#0f172a">
+    <title>Jubilación de Grabadores de Datos - Calculadora Gratuita</title>
+    <meta name="description" content="¿Cuándo te jubilas como grabador de datos? Pon cuándo naciste y tus años cotizados y te sale el día. Gratis.">
+    <link rel="canonical" href="https://calculatujubilacion.es/jubilacion-grabadores-datos/">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:url" content="https://calculatujubilacion.es/jubilacion-grabadores-datos/">
+    <meta property="og:site_name" content="calculatujubilacion.es">
+    <meta property="og:title" content="Jubilación de Grabadores de Datos - Calculadora Gratuita">
+    <meta property="og:description" content="¿Cuándo te jubilas como grabador de datos? Pon cuándo naciste y tus años cotizados y te sale el día. Gratis.">
+    <meta property="og:image" content="https://calculatujubilacion.es/og-tecnologia-informatica.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Jubilación de Grabadores de Datos">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Jubilación de Grabadores de Datos - Calculadora Gratuita">
+    <meta name="twitter:description" content="¿Cuándo te jubilas como grabador de datos? Pon cuándo naciste y tus años cotizados y te sale el día. Gratis.">
+    <meta name="twitter:image" content="https://calculatujubilacion.es/og-tecnologia-informatica.png">
+    <link rel="stylesheet" href="/style.css?v=7ef143a3">
+    <link rel="stylesheet" href="/calc-arriba.css?v=cf9b2968">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    <style> body { font-family: system-ui, -apple-system, sans-serif; background-color: #f8fafc; } </style>
+    <style>
+        details[open] summary .plus { transform: rotate(180deg); }
+        .plus { transition: transform 0.15s ease; }
+    </style>
+    <style>
+        :root {
+            --waline-theme-color: #2563eb !important;
+            --waline-active-color: #1d4ed8 !important;
+            --waline-border-color: #e5e7eb !important;
+            --waline-font-size: 18px !important;
+        }
+        .wl-power,
+        .wl-subscribe,
+        .wl-card-meta .wl-subscribe,
+        .wl-meta-head .wl-subscribe,
+        .wl-card-meta .wl-user-agent,
+        .wl-addr,
+        .wl-browser,
+        .wl-os,
+        .wl-editor-meta,
+        .wl-count,
+        .wl-rss,
+        a.wl-action[href*="markdown"],
+        .wl-action[title="Markdown Guide"],
+        .wl-user,
+        .wl-card-item > .wl-user,
+        img.wl-user-avatar,
+        .wl-action[title*="RSS"],
+        .wl-meta-item a[title*="RSS"],
+        a[href*="/api/comment/rss"] {
+            display: none !important;
+        }
+        /* Comentarios: letra igual que el resto de la página y aviso de carga visible */
+        .wl-panel, .wl-panel input, .wl-panel textarea, .wl-cards, .wl-sort, .wl-meta-head { font-family: inherit !important; }
+        .wl-header label, .wl-header input, .wl-editor, .wl-input, .wl-content, .wl-content p, .wl-nick { font-size: 18px !important; }
+        .wl-content { line-height: 1.6 !important; }
+        .wl-time, .wl-sort li, .wl-meta-head, .wl-text-number { font-size: 16px !important; }
+        .wl-loading svg { width: 56px !important; height: 56px !important; color: #f5262e !important; }
+        .wl-loading::after { content: "Cargando comentarios…"; display: block; margin-top: .5rem; font-size: 18px; font-weight: 600; color: #dc2626; }
+        .cj-cargando { display: flex; flex-direction: column; align-items: center; gap: .75rem; padding: 2rem 1rem; border: 2px dashed #f5262e; border-radius: 12px; background: #fef2f2; color: #b91c1c; font-size: 18px; font-weight: 600; text-align: center; }
+        .cj-cargando .cj-rueda { width: 48px; height: 48px; border: 6px solid #fecaca; border-top-color: #f5262e; border-radius: 50%; animation: cj-gira 0.9s linear infinite; }
+        @keyframes cj-gira { to { transform: rotate(360deg); } }
+        .wl-panel {
+            border-radius: 12px !important;
+            border: 1px solid #e5e7eb !important;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05) !important;
+        }
+        .wl-btn.primary {
+            border-radius: 8px !important;
+            font-weight: 600 !important;
+            padding: 0.5rem 1.5rem !important;
+        }
+    </style>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "image": "https://calculatujubilacion.es/og-tecnologia-informatica.png",
+  "headline": "Jubilación de Grabadores de Datos",
+  "description": "¿Cuándo te jubilas como grabador de datos? Pon cuándo naciste y tus años cotizados y te sale el día. Gratis.",
+  "inLanguage": "es-ES",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://calculatujubilacion.es/jubilacion-grabadores-datos/"
+  },
+  "datePublished": "2026-10-06T00:00:00+02:00",
+  "dateModified": "2026-12-26T00:00:00+01:00",
+  "author": {
+    "@type": "Organization",
+    "name": "calculatujubilacion.es",
+    "url": "https://calculatujubilacion.es/sobre-el-proyecto.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "calculatujubilacion.es",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://calculatujubilacion.es/logo-calculatujubilacion.png"
+    }
+  }
+}
+    </script>
+        <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Inicio",
+      "item": "https://calculatujubilacion.es/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Tecnología e Informática",
+      "item": "https://calculatujubilacion.es/categoria-tecnologia-informatica.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Grabadores de Datos",
+      "item": "https://calculatujubilacion.es/jubilacion-grabadores-datos/"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿En qué Régimen de la Seguridad Social se encuadran los Grabadores de Datos?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Los grabadores de datos por cuenta ajena cotizan en el Régimen General, y los freelance en el RETA. Trabajan en empresas de servicios auxiliares, centros de proceso de datos, ETT, plataformas BPO, entidades financieras, aseguradoras o administraciones públicas. El convenio aplicable depende de la actividad de la empresa (contact center, servicios auxiliares u oficinas y despachos, entre otros). El régimen determina la forma de cotizar, pero no cambia los requisitos generales de la pensión."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cuál es la edad ordinaria de jubilación para un Grabador de Datos y qué requisitos exige?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Desde 2027 te jubilas a los 65 años con 38 años y 6 meses cotizados. Si a esa edad te faltan, puedes jubilarte el día que los completes o, como tarde, a los 67. Es necesario haber cotizado al menos 15 años, y 2 de ellos dentro de los últimos 15 años anteriores al hecho causante. Puedes ver el cuadro general en la página de jubilación ordinaria."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Disponen los Grabadores de Datos de coeficientes reductores por el uso continuado de PVD y los movimientos repetitivos?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Ninguna norma reconoce hoy un coeficiente reductor para esta actividad. El procedimiento general (RD 402/2025 y Orden PJC/1146/2025) necesita que sindicatos y patronal lo soliciten a la vez; luego decide el Gobierno, con el informe de la comisión de evaluación. Mientras tanto, las vías para adelantar el retiro son la anticipada voluntaria o involuntaria y la jubilación parcial."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo cotizan los pluses de velocidad, productividad, nocturnidad y pantallas?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cotizan todos, porque la base incluye toda la remuneración, sea cual sea su denominación. Entran el salario base, los complementos de convenio, los incentivos por volumen de documentos o registros, el plus de pantalla y los de nocturnidad o turnicidad. Las horas extraordinarias cotizan aparte y no cuentan para la base de la jubilación (art. 147.2.e TRLGSS). Todo ello se refleja después en la base reguladora de la pensión."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo se calcula la base reguladora de la pensión de un Grabador de Datos?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Se calcula sobre las bases de cotización de los últimos ~25 años, con la regla transitoria más favorable tras la reforma del RDL 2/2023. El INSS aplica de oficio la opción que más te beneficie. Las bases antiguas se actualizan según el IPC. El resultado depende de tus bases reales, no del puesto, así que revisar tu vida laboral y tus bases es el primer paso antes de simular."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cuáles son las cuantías clave de pensión máxima, base máxima, MEI y cotización de solidaridad?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "El tope de la pensión pública y la base máxima de cotización se fijan cada año: la parte del sueldo que supera la base no suma a la pensión. Sobre ese exceso se paga además la cotización adicional de solidaridad (art. 19 bis TRLGSS), por tramos progresivos, y el MEI se añade a la cotización por contingencias comunes, repartido entre empresa y trabajador (el autónomo lo paga entero). Para los importes vigentes, consulta pensión máxima, cifras del año y solidaridad. Para un grabador de datos, estos topes apenas son relevantes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Tiene derecho a complemento por mínimos un Grabador de Datos cuya pensión calculada sea inferior a la mínima legal?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, si cumples los requisitos de residencia en España y de límite de ingresos. El complemento eleva la pensión hasta la mínima que te corresponde según tu situación familiar. Los límites de ingresos y las cuantías se actualizan cada año, y se pierde si tus rentas los superan. En carreras con bases bajas o tiempo parcial, este complemento puede ser decisivo, así que conviene consultar las cuantías vigentes en la web de la Seguridad Social."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo se corrigen los periodos sin cotizar (lagunas) en la carrera de un Grabador de Datos?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Los 60 primeros meses sin cotizar se rellenan con el 100% de la base mínima, del 61 al 84 con el 80% y el resto con el 50%, a mujeres y hombres (disposición transitoria 41.ª). Si has trabajado en el RETA o tienes lagunas largas, consulta tu vida laboral y pide asesoramiento. Además, la rotación y las campañas temporales de este sector hacen conveniente revisar los periodos antes de solicitar la pensión."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cuándo y en qué condiciones puede un Grabador de Datos acceder a la jubilación anticipada voluntaria?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Puedes adelantarla hasta 2 años respecto a tu edad ordinaria (63 años si a los 65 llegarías a 38 años y 6 meses cotizados, o 65 años si no). Exige 35 años cotizados, con 2 en los últimos 15, y que la pensión resultante tras aplicar el coeficiente reductor sea superior a la mínima que te correspondería. El recorte es para siempre y depende de los meses que adelantes y de los años cotizados. Con bases bajas, lo que suele fallar es superar esa pensión mínima."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué ocurre si un Grabador de Datos pierde su empleo por un ERE, cierre de la contrata o extinción de la plantilla?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Puedes acceder a la jubilación anticipada involuntaria, hasta 4 años antes de la edad ordinaria (61 años si a los 65 tendrías 38 años y 6 meses cotizados, o 63 años si no). Exige 33 años cotizados, un cese no voluntario por causas como despido colectivo, despido objetivo o extinción por resolución judicial en concurso, y 6 meses de inscripción como demandante de empleo. A igual adelanto recorta igual o menos que la voluntaria; con 4 años, hasta el 30 %."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puede un Grabador de Datos acogerse a la jubilación parcial combinando reducción de jornada con un contrato de relevo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, si trabajas por cuenta ajena (art. 215 TRLGSS). Reduces tu jornada entre un 25% y un 75% y la empresa contrata a un relevista; se exigen jornada completa, 6 años de antigüedad en la empresa, 33 años cotizados y que te falten como mucho 3 para tu edad ordinaria (jubilación parcial). Sin relevo, la jubilación parcial se hace después de la edad ordinaria. La flexible amplía las opciones."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué beneficios obtiene un Grabador de Datos si sigue trabajando más allá de su edad ordinaria?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Obtienes un incentivo por cada año completo de jubilación demorada. Puedes elegir entre un porcentaje adicional sobre la pensión (un 4% por año completo), una cantidad a tanto alzado o, a partir de dos años completos, una fórmula mixta. El importe del pago único depende de la pensión y de los años cotizados. Es una vía útil si tu carrera es larga y quieres mejorar la pensión, aunque también podrías optar por compatibilizar pensión y trabajo mediante la jubilación activa."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Es compatible cobrar la pensión de jubilación y seguir trabajando como Grabador de Datos, autónomo o por cuenta ajena?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, mediante la jubilación activa (art. 214 TRLGSS, reformada por el RDL 11/2024). Debes jubilarte al menos un año después de la edad ordinaria y cobrarás entre el 45 % y el 100 % de la pensión según los años de demora (el 75 % con uno a tres años si, siendo autónomo, tienes contratado a un trabajador indefinido con 18 meses de antigüedad). En este régimen se aplica una cotización especial de solidaridad. Puedes ampliar el marco general en jubilación de autónomos."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo funciona la jubilación flexible para un Grabador de Datos que ya cobra la pensión y vuelve a trabajar a tiempo parcial?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Con el RD 416/2026 puedes trabajar a tiempo parcial en una empresa privada y la pensión se te descuenta en igual medida que la jornada (jubilación flexible). Grabar datos por libre solo cabe si no fuiste autónomo en los tres años previos al retiro, con el 25 % de la pensión. Las cotizaciones de ese periodo no mejoran la pensión ya reconocida (art. 7), salvo si vienes de una anticipada involuntaria; si te jubilaste al menos un año después de la edad ordinaria, compárala con la activa, que paga del 45 % al 100 %. Consulta en el INSS cómo se aplica a tu caso."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puede un Grabador de Datos jubilado hacer proyectos esporádicos de digitalización o etiquetado de datos sin darse de alta en el RETA?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, siempre que los ingresos anuales de ese trabajo propio no superen el SMI anual (solo por cuenta propia, art. 213.4 TRLGSS). En ese caso no hay obligación de alta en el RETA ni de cotizar. Sí debes declarar esos ingresos en el IRPF. Si superas el SMI de forma habitual, tendrás que darte de alta, y entonces habrá que ver cómo encaja con la jubilación activa."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué ocurre si un Grabador de Datos sufre una enfermedad profesional crónica y se le reconoce una incapacidad permanente?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Depende del grado. En la incapacidad permanente total cobras el 55% de la base reguladora, y es compatible con otro trabajo distinto; desde los 55 años puede ser el 75% mientras no tengas empleo. En la absoluta cobras el 100%. Al cumplir 67 años, la pensión de incapacidad permanente se convierte en pensión de jubilación. El reconocimiento depende de las limitaciones funcionales acreditadas, no solo del diagnóstico."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cuáles son las enfermedades profesionales de los Grabadores de Datos y qué responsabilidad tiene la empresa por falta de ergonomía?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "El cuadro del RD 1299/2006 recoge patologías por posturas forzadas y movimientos repetitivos, entre ellas algunas de mano y muñeca, como el síndrome del túnel carpiano. La fatiga visual se aborda desde la prevención (RD 488/1997, sobre pantallas de visualización). Si la empresa no evaluó riesgos, no respetó pausas o no facilitó mobiliario adecuado, puede tener que asumir un recargo del 30% al 50% sobre la prestación, no asegurable."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué protección otorga el sistema por maternidad y brecha de género a las Grabadoras de Datos?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "El sistema cubre el riesgo durante el embarazo (100% de la base reguladora, calculada como en contingencias profesionales), el nacimiento y cuidado de menor (20 semanas al 100%) y computa como cotizado el primer trienio de excedencia por cuidado de hijos. Además, existe el complemento de brecha de género (art. 60 TRLGSS), que se cobra por cada hijo y se actualiza cada año; en brecha de género está la cuantía vigente; pueden pedirlo la madre o el padre, y si lo piden los dos se reconoce a quien tenga la pensión más baja."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Permite el servicio militar obligatorio o la prestación social sustitutoria completar la carencia mínima?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Solo en parte. El periodo de mili o prestación social sustitutoria cuenta hasta 1 año para completar la cotización exigida en las modalidades de jubilación anticipada, voluntaria o involuntaria. No sirve para completar los 15 años de carencia de la jubilación ordinaria. Conviene acreditarlo con la documentación militar o de la prestación sustitutoria al solicitar la pensión."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Pueden los Grabadores de Datos cotizar retroactivamente por antiguos periodos de beca o prácticas formativas?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí: si hiciste prácticas formativas sin remunerar antes de 2024, puedes computar hasta 1.825 días con un convenio especial con la TGSS pedido antes del 31 de diciembre de 2028 (DA 52ª TRLGSS). Tiene un coste que se calcula con las bases y reglas fijadas por la Tesorería, así que conviene simular antes. Esos años pueden ayudar a llegar a los 35 o 38 años y 6 meses que condicionan la anticipada y la edad ordinaria."
+      }
+    }
+  ]
+}
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <header class="bg-slate-900 text-white relative border-b-4 border-blue-600">
+<button id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="menuPanel" class="absolute top-2 right-2 z-30 w-11 h-11 flex items-center justify-center rounded-lg hover:bg-slate-800 transition-colors">
+    <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+</button>
+
+<div id="menuOverlay" class="hidden fixed inset-0 bg-black/40 z-40"></div>
+<div id="menuPanel" class="hidden fixed top-0 left-0 w-full sm:w-96 h-screen bg-white text-slate-800 shadow-2xl z-50 overflow-y-auto">
+    <div class="bg-slate-900 py-4 px-4 relative flex justify-center">
+        <button id="menuCloseBtn" aria-label="Cerrar menú" class="absolute top-3 right-3 w-8 h-8 flex items-center justify-center rounded-lg hover:bg-slate-800 text-slate-300">
+            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+        <a href="/" aria-label="Ir a la página de inicio de calculatujubilacion.es">
+            <img loading="lazy" src="/logo-menu.webp" alt="calculatujubilacion.es" width="260" height="195" style="width:260px;height:auto;">
+        </a>
+    </div>
+    <div class="p-6 pt-5">
+        <div class="relative mb-6">
+            <input type="text" id="menuSearch" placeholder="Busca tu profesión (calculadora)…" autocomplete="off" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-base focus:ring-2 focus:ring-blue-500 outline-none">
+            <ul id="menuSearchResults" class="hidden absolute z-10 w-full mt-1 bg-white border border-slate-200 rounded-xl shadow-lg max-h-48 overflow-y-auto text-base"></ul>
+        </div>
+        <div id="menuResultLink" class="hidden mt-[-12px] mb-4"></div>
+
+        <nav class="space-y-1">
+            <a href="/" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-bold text-slate-900 border-b border-slate-100 mb-2 pb-4"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#f5262e" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em;margin-right:.3em"><path d="M15 4l-8 8 8 8"/></svg>Inicio (todas las profesiones)</a>
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Calcular</div>
+            <a href="/jubilacion-ordinaria/" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Calculadora general <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/profesiones-a-z.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Profesiones de la A a la Z <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/Vida+laboral+e+informes/Informes+sobre+tu+situacion+laboral/Informe+de+tu+vida+laboral" target="_blank" rel="noopener noreferrer" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Mira tus días cotizados (vida laboral) <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Entender tu jubilación</div>
+            <a href="/como-funciona.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Cómo funciona <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/preguntas-frecuentes.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Preguntas frecuentes <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/edades-de-jubilacion-por-colectivo.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Edades de jubilación por colectivo <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/normativa.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Normativa <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Lo de tu profesión</div>
+            <a href="/como-funciona-por-profesion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Cómo funciona, por profesión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/preguntas-frecuentes-por-profesion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Preguntas frecuentes, por profesión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/normativa-por-profesion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Normativa, por profesión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">Después de calcular</div>
+            <a href="/como-tramitar-tu-jubilacion.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Trámites para pedir la pensión <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/computo-reciproco-militares-voluntarios.html" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800">Certificado de la mili, voluntarios y militares <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+            <a href="/mi-cuenta-atras/" style="margin-left:.75rem" class="flex items-center justify-between px-4 py-3 mb-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-base text-slate-800"><span>Mi cuenta atrás<span id="menuCuentaAtrasInfo" class="block text-base font-normal text-slate-600"></span></span> <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></span></a>
+
+            <div class="px-3 pt-5 pb-2 text-lg font-bold text-slate-900">La web</div>
+            <a href="/sobre-el-proyecto.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Sobre el proyecto</a>
+            <a href="/contacto.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Contacto</a>
+            <a href="/privacidad.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Privacidad</a>
+            <a href="/aviso-legal.html" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">Aviso legal</a>
+            <a href="https://buy.stripe.com/7sYdRa6twaA1aZiaDT8k800" target="_blank" rel="nofollow noopener noreferrer" class="block py-3 px-3 rounded-lg hover:bg-slate-50 font-medium">☕ Apóyanos</a>
+        </nav>
+    </div>
+</div>
+
+<script src="/hub-profesiones.js?v=3b27c714" defer></script>
+<script src="/asistente-ia.js?v=473fc42f" defer></script>
+<script src="/cuenta-atras-menu.js?v=5" defer></script>
+<script>
+    (function () {
+        const menuBtn = document.getElementById('menuBtn');
+        const menuPanel = document.getElementById('menuPanel');
+        const menuOverlay = document.getElementById('menuOverlay');
+        const menuCloseBtn = document.getElementById('menuCloseBtn');
+        const menuSearchInput = document.getElementById('menuSearch');
+        const menuSearchResults = document.getElementById('menuSearchResults');
+        const menuResultLink = document.getElementById('menuResultLink');
+        const MENU_COLOR_HEX = {"green": "#16a34a", "orange": "#ea580c", "sky": "#0284c7", "red": "#dc2626", "pink": "#db2777", "violet": "#7c3aed", "slate": "#475569", "blue": "#2563eb", "cyan": "#0891b2", "zinc": "#52525b", "amber": "#d97706", "yellow": "#ca8a04", "lime": "#65a30d", "rose": "#e11d48", "indigo": "#4f46e5", "fuchsia": "#c026d3", "stone": "#57534e", "teal": "#0d9488", "purple": "#9333ea", "emerald": "#059669"};
+        const MENU_COTIZ_HEX = {"Autónomo": "#0284c7", "Empleado": "#ea580c", "Mixto": "#7c3aed"};
+            const MENU_BADGE_HEX = {"emerald": "#059669", "amber": "#f59e0b", "indigo": "#4338ca"};
+
+        function abrirMenu() {
+            menuPanel.classList.remove('hidden');
+            menuOverlay.classList.remove('hidden');
+            menuBtn.setAttribute('aria-expanded', 'true');
+        }
+        function cerrarMenu() {
+            menuPanel.classList.add('hidden');
+            menuOverlay.classList.add('hidden');
+            menuBtn.setAttribute('aria-expanded', 'false');
+        }
+        menuBtn.addEventListener('click', abrirMenu);
+        menuCloseBtn.addEventListener('click', cerrarMenu);
+        menuOverlay.addEventListener('click', cerrarMenu);
+
+        function normalizarTexto(s) {
+            return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+        }
+
+        function coincideBusquedaPalabras(texto, q) {
+            const palabrasTexto = normalizarTexto(texto).split(/\s+/).filter(Boolean);
+            const palabrasQuery = q.split(/\s+/).filter(Boolean);
+            return palabrasQuery.every(pq => palabrasTexto.some(pt => pt.startsWith(pq) || (pt.length >= 4 && pq.startsWith(pt) && pq.length - pt.length <= 3)));
+        }
+
+        if (menuSearchInput) {
+            menuSearchInput.addEventListener('input', () => {
+                const q = normalizarTexto(menuSearchInput.value.trim());
+                menuResultLink.classList.add('hidden');
+                if (q.length < 2) {
+                    menuSearchResults.classList.add('hidden');
+                    menuSearchResults.innerHTML = '';
+                    return;
+                }
+                const coincidencias = HUB_PROFESIONES.filter(p => coincideBusquedaPalabras(p.nombre + ' ' + (p.alias || ''), q)).slice(0, 8);
+                if (coincidencias.length === 0) {
+                    menuSearchResults.innerHTML = '<li class="px-4 py-3 text-slate-500">Sin resultados</li>';
+                    menuSearchResults.classList.remove('hidden');
+                    return;
+                }
+                menuSearchResults.innerHTML = coincidencias.map(p =>
+                    `<li class="px-4 py-3 hover:bg-slate-50 cursor-pointer border-b border-slate-100 last:border-0" data-slug="${p.slug}" data-propia="${p.propia}" data-nombre="${p.nombre}">${p.nombre}</li>`
+                ).join('');
+                menuSearchResults.classList.remove('hidden');
+            });
+
+            menuSearchResults.addEventListener('click', (e) => {
+                const li = e.target.closest('li[data-slug]');
+                if (!li) return;
+                const slug = li.dataset.slug;
+                const propia = li.dataset.propia === 'true';
+                const nombre = li.dataset.nombre;
+                const base = slug.startsWith('jubilacion-') ? slug : (propia ? slug : `jubilacion-${slug}`);
+
+                const p = HUB_PROFESIONES.find(x => x.slug === slug);
+                const hex = MENU_COLOR_HEX[(p && p.color) || 'slate'] || '#475569';
+                const badge = (p && p.cotizacion)
+                    ? `<span class="absolute top-3 right-3 text-[9px] font-bold uppercase tracking-wide text-white px-1.5 py-0.5 rounded-full" style="background-color:${MENU_COTIZ_HEX[p.cotizacion]}">${p.cotizacion}</span>`
+                    : (p && p.badge)
+                        ? `<span class="absolute top-3 right-3 text-[9px] font-bold uppercase tracking-wide text-white px-1.5 py-0.5 rounded-full" style="background-color:${MENU_BADGE_HEX[p.badgeColor] || '#475569'}">${p.badge}</span>`
+                        : '';
+                menuResultLink.innerHTML = `
+                    <a href="/${base}/" class="profession-card is-live block bg-white rounded-xl p-3 relative overflow-hidden hover:bg-slate-50" style="border:2px solid ${hex}">
+                        ${badge}
+                        <strong class="text-slate-900 text-sm block ${badge ? 'pr-16' : ''}">${nombre}</strong>
+                    </a>`;
+                menuResultLink.classList.remove('hidden');
+
+                menuSearchInput.value = nombre;
+                menuSearchResults.classList.add('hidden');
+            });
+
+            document.addEventListener('click', (e) => {
+                if (!e.target.closest('#menuSearch') && !e.target.closest('#menuSearchResults')) {
+                    menuSearchResults.classList.add('hidden');
+                }
+            });
+        }
+    })();
+</script>
+
+        <div class="max-w-5xl mx-auto px-6 py-7">
+            <a href="/" class="inline-block text-base md:text-lg font-semibold uppercase tracking-widest mb-3 no-underline"><span class="text-white">calculatujubilacion</span><span class="text-slate-400">.es</span></a>
+            <nav aria-label="Miga de pan" class="mb-3">
+                <ol class="flex items-center flex-wrap gap-1.5 text-base md:text-lg text-slate-300">
+                    <li><a href="/" class="hover:text-white transition-colors">Inicio</a></li>
+                    <li aria-hidden="true">›</li>
+                    <li><a href="/categoria-tecnologia-informatica.html" class="hover:text-white transition-colors">Tecnología e Informática</a></li>
+                    <li aria-hidden="true">›</li>
+                    <li class="text-slate-300" aria-current="page">Grabadores de Datos</li>
+                </ol>
+            </nav>
+            <div class="md:relative md:pr-40">
+                <div class="flex items-center justify-between gap-1 md:block">
+                    <h1 class="text-3xl md:text-4xl font-bold">Jubilación de Grabadores de Datos</h1>
+                    <div class="shrink-0 md:absolute md:top-1/2 md:-translate-y-1/2 md:right-0 flex items-center justify-center w-[95px] h-[95px] md:w-[140px] md:h-[140px] text-blue-400 text-7xl md:text-9xl drop-shadow-md" aria-hidden="true"><i class="fa-solid fa-keyboard"></i></div>
+                </div>
+                <p class="mt-3 text-slate-300 max-w-3xl">Sin coeficiente reductor: edad ordinaria, con jornada parcial y bases bajas como claves.</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-6 py-10" style="padding-bottom:0">
+        <section class="calc-arriba border-blue-600">
+            <div class="calc-arriba__texto">
+                <img src="/calendario-jubilacion.webp" width="180" height="206" alt="">
+                <div>
+                    <h2>Calcula tu jubilación</h2>
+                    <p>Pon tu fecha de nacimiento y tiempo cotizado.</p>
+                </div>
+            </div>
+            <a href="/jubilacion-ordinaria/">
+                Ir a la calculadora
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg>
+            </a>
+        </section>
+
+
+        <section id="regimen" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">¿En qué régimen cotiza un grabador de datos?</h2>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="inline-block bg-blue-50 text-blue-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Régimen General</span>
+                <span class="inline-block bg-blue-50 text-blue-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">RETA si eres freelance</span>
+                <span class="inline-block bg-blue-50 text-blue-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Convenio del sector</span>
+            </div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">La mayoría de grabadores de datos, auxiliares de digitalización y operadores de entrada de datos trabajan por cuenta ajena y cotizan en el <strong>Régimen General</strong>. Lo hacen en empresas de servicios auxiliares, centros de proceso de datos, empresas de externalización de procesos (BPO), ETT, entidades financieras, aseguradoras o administraciones públicas.</p>
+            <div class="border-l-4 border-blue-400 bg-blue-50 p-4 text-lg font-semibold text-slate-800 italic mb-2">La edad de jubilación y el cálculo de la pensión son los generales: tu profesión no tiene reglas propias.</div>
+        </section>
+
+        <nav class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6" aria-label="Guía rápida"><div data-nosnippet>
+            <h2 class="text-xl font-bold text-slate-900 mb-1">Guía rápida</h2>
+            <p class="text-lg text-slate-600 mb-4">Pulsa un apartado para ir directo.</p>
+            <ul class="grid sm:grid-cols-2 gap-3">
+                <li><a href="#detalle-encuadre" class="flex items-center gap-3 h-full rounded-xl border-2 border-blue-200 bg-blue-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-blue-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center font-bold text-base">1</span><span class="flex-1">Grabadores de datos: freelance en el RETA y el convenio que te aplica</span><svg class="w-6 h-6 flex-shrink-0 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#base-pension" class="flex items-center gap-3 h-full rounded-xl border-2 border-blue-200 bg-blue-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-blue-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center font-bold text-base">2</span><span class="flex-1">Base de cotización y cálculo de la pensión</span><svg class="w-6 h-6 flex-shrink-0 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#edad" class="flex items-center gap-3 h-full rounded-xl border-2 border-blue-200 bg-blue-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-blue-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center font-bold text-base">3</span><span class="flex-1">Edad de jubilación: sin coeficientes reductores, con alternativas</span><svg class="w-6 h-6 flex-shrink-0 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#salud" class="flex items-center gap-3 h-full rounded-xl border-2 border-blue-200 bg-blue-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-blue-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center font-bold text-base">4</span><span class="flex-1">Teclado, pantallas y salud: incapacidad y enfermedad profesional</span><svg class="w-6 h-6 flex-shrink-0 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#carrera" class="flex items-center gap-3 h-full rounded-xl border-2 border-blue-200 bg-blue-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-blue-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center font-bold text-base">5</span><span class="flex-1">Lagunas, maternidad, mili y prácticas: completa tu carrera</span><svg class="w-6 h-6 flex-shrink-0 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#preguntas-frecuentes" class="flex items-center gap-3 h-full rounded-xl border-2 border-blue-200 bg-blue-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-blue-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center font-bold text-base">6</span><span class="flex-1">Preguntas frecuentes (20)</span><svg class="w-6 h-6 flex-shrink-0 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+                <li><a href="#normativa-de-referencia" class="flex items-center gap-3 h-full rounded-xl border-2 border-blue-200 bg-blue-50 px-4 py-3 text-lg font-semibold text-slate-900 hover:border-blue-500 transition-colors"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center font-bold text-base">7</span><span class="flex-1">Normativa de referencia</span><svg class="w-6 h-6 flex-shrink-0 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg></a></li>
+            </ul>
+        </div></nav>
+
+        <section id="detalle-encuadre" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Grabadores de datos: freelance en el RETA y el convenio que te aplica</h2>
+
+            <p class="text-lg leading-7 text-slate-600 mb-4">Quien presta el servicio por su cuenta, como <strong>freelance para varios clientes</strong>, cotiza en el <strong>RETA</strong>. El convenio aplicable depende de la actividad de la empresa (contact center, servicios auxiliares, oficinas y despachos u otro), por lo que conviene mirar el de tu contrato.</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Si tus tareas se parecen a las de <a href="/jubilacion-administrativos/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">administrativos</a> o <a href="/jubilacion-teleoperadores/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">teleoperadores</a>, la lógica de cotización es la misma. Lo que cambia es el convenio y la categoría profesional.</p>
+        </section>
+
+        <section id="base-pension" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Base de cotización y cálculo de la pensión</h2>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="inline-block bg-blue-50 text-blue-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Incentivos cotizan</span>
+                <span class="inline-block bg-blue-50 text-blue-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Tiempo parcial</span>
+                <span class="inline-block bg-blue-50 text-blue-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Últimos ~25 años</span>
+            </div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">La base de cotización incluye <strong>toda la remuneración</strong> que percibes, sea cual sea su nombre. Por eso los incentivos y los pluses forman parte de la base y acaban reflejándose en la pensión.</p>
+            <ul class="space-y-3 text-lg leading-7 text-slate-600 mb-4">
+                <li><strong>Salario base y complementos de convenio.</strong> Cotizan íntegramente.</li>
+                <li><strong>Incentivos de productividad.</strong> Los ligados al volumen de documentos o registros procesados también cotizan.</li>
+                <li><strong>Pluses de pantalla, nocturnidad o turnicidad.</strong> Si los cobras con carácter regular, forman parte de la base.</li>
+                <li><strong>Horas extraordinarias.</strong> Cotizan aparte y no cuentan para la base de la jubilación (art. 147.2.e TRLGSS).</li>
+            </ul>
+            <p class="text-lg leading-7 text-slate-600 mb-4">La pensión se calcula sobre las bases de cotización de los <strong>últimos ~25 años</strong>, aplicando la regla transitoria que resulte más favorable. Tu pensión depende de las bases reales: carreras largas con bases bajas dan pensiones ajustadas, y el complemento por mínimos puede cubrir parte de la diferencia.</p>
+            <div class="mt-5 border-l-4 border-blue-400 bg-blue-50 p-4 text-lg text-slate-600 leading-7"><strong>Jornada parcial.</strong> Es habitual en este sector. Desde el 1 de octubre de 2023, cada día de alta cuenta como día cotizado completo para la carencia, con independencia de las horas. Vale también para los años de antes. Esto facilita llegar a los 15 años mínimos, pero la base reguladora sigue reflejando lo que cotizaste.</div>
+        </section>
+
+        <section id="edad" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Edad de jubilación: sin coeficientes reductores, con alternativas</h2>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="inline-block bg-blue-50 text-blue-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">65 o 67 años</span>
+                <span class="inline-block bg-blue-50 text-blue-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Sin coeficientes</span>
+                <span class="inline-block bg-blue-50 text-blue-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Anticipada y flexible</span>
+            </div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">Desde 2027 te jubilas a los <strong>65 años</strong> con 38 años y 6 meses cotizados. Si a esa edad te faltan, puedes jubilarte el día que los completes o, como tarde, a los <strong>67</strong>. Para cobrar pensión contributiva hacen falta <strong>15 años</strong> cotizados, 2 de ellos en los últimos 15. Más detalle en <a href="/jubilacion-ordinaria/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">jubilación ordinaria</a>.</p>
+            <p class="text-lg leading-7 text-slate-600 mb-4"><strong>No existen coeficientes reductores</strong> para grabadores de datos: ninguna norma reconoce esta actividad como penosa a efectos de adelantar la edad. El procedimiento general (RD 402/2025 y Orden PJC/1146/2025) arranca cuando sindicatos y patronal lo piden juntos, y el reconocimiento depende de la <a href="/normativa.html#comision-evaluacion" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">comisión de evaluación</a> y de la norma que lo apruebe.</p>
+            <ul class="space-y-3 text-lg leading-7 text-slate-600 mb-4">
+                <li><strong>Anticipada voluntaria.</strong> Hasta 2 años antes de la edad ordinaria, con 35 años cotizados y una pensión resultante superior a la mínima que te correspondería. Con bases bajas este último requisito es el que más limita.</li>
+                <li><strong>Anticipada involuntaria.</strong> Hasta 4 años antes, con 33 años cotizados y cese no voluntario (por ejemplo, despido colectivo u objetivo) y 6 meses de inscripción como demandante de empleo. Si el cese es un despido, tienes que haber cobrado la indemnización o haberla reclamado en el juzgado.</li>
+                <li><strong>Jubilación parcial con relevo.</strong> Reduces jornada y se contrata a un relevista; exige 6 años en la empresa y 33 cotizados, y se pide hasta 3 años antes de tu edad.</li>
+                <li><strong>Jubilación flexible.</strong> Con el RD 416/2026, ya jubilado, puedes volver con un contrato del 33 % al 80 % de la jornada; la pensión se reduce en la misma proporción (<a href="/normativa.html#flexible" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">jubilación flexible</a>). Si esperas al menos seis meses desde que te jubilas para volver con contrato, cobras más: te añaden un 25 % de la pensión con jornadas del 55 % al 80 %, o un 15 % si son más cortas.</li>
+                <li><strong>Jubilación activa y demorada.</strong> Si retrasas el retiro, ganas un incremento por año demorado o puedes compatibilizar pensión y trabajo.</li>
+            </ul>
+        </section>
+
+        <section id="salud" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Teclado, pantallas y salud: incapacidad y enfermedad profesional</h2>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="inline-block bg-blue-50 text-blue-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">PVD</span>
+                <span class="inline-block bg-blue-50 text-blue-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Túnel carpiano</span>
+                <span class="inline-block bg-blue-50 text-blue-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Incapacidad permanente</span>
+            </div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">El trabajo continuado con teclado y pantalla puede dar lugar a patologías de manos, muñecas, cervicales y vista. Las <strong>pantallas de visualización de datos</strong> están reguladas por el RD 488/1997, que exige evaluación de riesgos, mobiliario adecuado y pausas o cambios de actividad.</p>
+            <ul class="space-y-3 text-lg leading-7 text-slate-600 mb-4">
+                <li><strong>Enfermedad profesional.</strong> El cuadro del RD 1299/2006 recoge patologías por posturas forzadas y movimientos repetitivos, entre ellas algunas de muñeca y mano. Que se reconozca como profesional depende del caso concreto.</li>
+                <li><strong>Incapacidad permanente total.</strong> Pensión del 55% de la base reguladora, que puede ser del 75% en mayores de 55 años mientras no trabajes.</li>
+                <li><strong>Incapacidad permanente absoluta.</strong> 100% de la base reguladora, para cualquier profesión.</li>
+                <li><strong>Paso a jubilación.</strong> Al cumplir 67 años, la pensión de incapacidad permanente se convierte en pensión de jubilación.</li>
+            </ul>
+            <div class="mt-5 border-l-4 border-blue-400 bg-blue-50 p-4 text-lg text-slate-600 leading-7">Si la enfermedad se debe a falta de medidas de prevención (evaluación de riesgos, pausas, mobiliario), la empresa puede tener que pagar un <strong>recargo del 30% al 50%</strong> sobre la prestación, y no es asegurable.</div>
+        </section>
+
+        <section id="carrera" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Lagunas, maternidad, mili y prácticas: completa tu carrera</h2>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="inline-block bg-blue-50 text-blue-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Lagunas</span>
+                <span class="inline-block bg-blue-50 text-blue-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Brecha de género</span>
+                <span class="inline-block bg-blue-50 text-blue-700 text-base font-bold uppercase tracking-wide px-3 py-1 rounded-full">Convenio especial</span>
+            </div>
+            <p class="text-lg leading-7 text-slate-600 mb-4">La rotación y la temporalidad dejan huecos. Los <strong>60 primeros meses sin cotizar</strong> se rellenan con el 100% de la base mínima, del 61 al 84 con el 80% y el resto con el 50%. Revisa tu vida laboral para detectar lagunas y periodos no reconocidos.</p>
+            <ul class="space-y-3 text-lg leading-7 text-slate-600 mb-4">
+                <li><strong>Brecha de género.</strong> Existe el complemento de brecha de género (art. 60 TRLGSS), que se cobra por cada hijo y se actualiza cada año; en <a href="/normativa.html#brecha-genero" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">brecha de género</a> está la cuantía vigente; se reconoce por defecto a las madres.</li>
+                <li><strong>Excedencia por cuidado de hijos.</strong> El primer trienio computa como cotizado.</li>
+                <li><strong>Mili o prestación social sustitutoria.</strong> Cuenta hasta 1 año para completar la cotización exigida en la jubilación anticipada, no para la ordinaria. Cómo pedir el certificado a Defensa, en la <a href="/computo-reciproco-militares-voluntarios.html" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">guía del cómputo recíproco</a>.</li>
+                <li><strong>Prácticas y becas.</strong> Si hiciste prácticas formativas sin remunerar antes de 2024, puedes computar hasta 1.825 días con un convenio especial con la TGSS pedido antes del 31 de diciembre de 2028 (DA 52ª TRLGSS).</li>
+            </ul>
+            <p class="text-lg leading-7 text-slate-600 mb-4"><strong>Errores típicos.</strong> Esperar una edad reducida por el desgaste con pantallas, pedir la anticipada voluntaria sin comprobar si la pensión supera la mínima y no revisar la vida laboral. Si tu perfil es más administrativo, mira también <a href="/jubilacion-secretarias/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">secretarias</a> y <a href="/jubilacion-contables/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">contables</a>; si das el salto a tareas técnicas, <a href="/jubilacion-programadores/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">programadores</a>.</p>
+        </section>
+
+        <section id="preguntas-frecuentes" class="mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4 px-1">Preguntas frecuentes</h2>
+            <div class="space-y-3">
+                <h3 class="text-base font-bold uppercase tracking-wide text-blue-700 px-1">Régimen, edad y requisitos</h3>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿En qué Régimen de la Seguridad Social se encuadran los Grabadores de Datos?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Los grabadores de datos por cuenta ajena cotizan en el <strong>Régimen General</strong>, y los freelance en el <strong>RETA</strong>. Trabajan en empresas de servicios auxiliares, centros de proceso de datos, ETT, plataformas BPO, entidades financieras, aseguradoras o administraciones públicas. El convenio aplicable depende de la actividad de la empresa (contact center, servicios auxiliares u oficinas y despachos, entre otros). El régimen determina la forma de cotizar, pero no cambia los requisitos generales de la pensión.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cuál es la edad ordinaria de jubilación para un Grabador de Datos y qué requisitos exige?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Desde 2027 te jubilas a los <strong>65 años</strong> con 38 años y 6 meses cotizados. Si a esa edad te faltan, puedes jubilarte el día que los completes o, como tarde, a los <strong>67</strong>. Es necesario haber cotizado al menos <strong>15 años</strong>, y 2 de ellos dentro de los últimos 15 años anteriores al hecho causante. Puedes ver el cuadro general en la página de <a href="/jubilacion-ordinaria/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">jubilación ordinaria</a>.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Disponen los Grabadores de Datos de coeficientes reductores por el uso continuado de PVD y los movimientos repetitivos?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>No.</strong> Ninguna norma reconoce hoy un coeficiente reductor para esta actividad. El procedimiento general (RD 402/2025 y Orden PJC/1146/2025) necesita que sindicatos y patronal lo soliciten a la vez; luego decide el Gobierno, con el informe de la <a href="/normativa.html#comision-evaluacion" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">comisión de evaluación</a>. Mientras tanto, las vías para adelantar el retiro son la anticipada voluntaria o involuntaria y la jubilación parcial.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cómo cotizan los pluses de velocidad, productividad, nocturnidad y pantallas?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Cotizan todos</strong>, porque la base incluye toda la remuneración, sea cual sea su denominación. Entran el salario base, los complementos de convenio, los incentivos por volumen de documentos o registros, el plus de pantalla y los de nocturnidad o turnicidad. Las horas extraordinarias cotizan aparte y no cuentan para la base de la jubilación (art. 147.2.e TRLGSS). Todo ello se refleja después en la base reguladora de la pensión.</div>
+                </details>
+                <h3 class="text-base font-bold uppercase tracking-wide text-blue-700 px-1">Cálculo, cuantías y lagunas</h3>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cómo se calcula la base reguladora de la pensión de un Grabador de Datos?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Se calcula sobre las <strong>bases de cotización de los últimos ~25 años</strong>, con la regla transitoria más favorable tras la reforma del RDL 2/2023. El INSS aplica de oficio la opción que más te beneficie. Las bases antiguas se actualizan según el IPC. El resultado depende de tus bases reales, no del puesto, así que revisar tu vida laboral y tus bases es el primer paso antes de simular.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cuáles son las cuantías clave de pensión máxima, base máxima, MEI y cotización de solidaridad?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">El tope de la pensión pública y la base máxima de cotización se fijan cada año: <strong>la parte del sueldo que supera la base no suma a la pensión</strong>. Sobre ese exceso se paga además la cotización adicional de solidaridad (art. 19 bis TRLGSS), por tramos progresivos, y el MEI se añade a la cotización por contingencias comunes, repartido entre empresa y trabajador (el autónomo lo paga entero). Para los importes vigentes, consulta <a href="/normativa.html#pension-maxima" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">pensión máxima</a>, <a href="/normativa.html#cifras-2026" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">cifras del año</a> y <a href="/normativa.html#solidaridad" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">solidaridad</a>. Para un grabador de datos, <strong>estos topes apenas son relevantes</strong>.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Tiene derecho a complemento por mínimos un Grabador de Datos cuya pensión calculada sea inferior a la mínima legal?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Sí, si cumples los requisitos de <strong>residencia en España</strong> y de <strong>límite de ingresos</strong>. El complemento eleva la pensión hasta la mínima que te corresponde según tu situación familiar. Los límites de ingresos y las cuantías se actualizan cada año, y se pierde si tus rentas los superan. En carreras con bases bajas o tiempo parcial, este complemento puede ser decisivo, así que conviene consultar las cuantías vigentes en la web de la Seguridad Social.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cómo se corrigen los periodos sin cotizar (lagunas) en la carrera de un Grabador de Datos?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Los <strong>60 primeros meses sin cotizar</strong> se rellenan con el 100% de la base mínima, del 61 al 84 con el 80% y el resto con el 50%, a mujeres y hombres (disposición transitoria 41.ª). Si has trabajado en el RETA o tienes lagunas largas, consulta tu vida laboral y pide asesoramiento. Además, la rotación y las campañas temporales de este sector hacen conveniente revisar los periodos antes de solicitar la pensión.</div>
+                </details>
+                <h3 class="text-base font-bold uppercase tracking-wide text-blue-700 px-1">Anticipada, parcial y demorada</h3>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cuándo y en qué condiciones puede un Grabador de Datos acceder a la jubilación anticipada voluntaria?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Puedes adelantarla hasta <strong>2 años</strong> respecto a tu edad ordinaria (63 años si a los 65 llegarías a 38 años y 6 meses cotizados, o 65 años si no). Exige <strong>35 años cotizados</strong>, con 2 en los últimos 15, y que la pensión resultante tras aplicar el coeficiente reductor sea <strong>superior a la mínima</strong> que te correspondería. El recorte es para siempre y depende de los meses que adelantes y de los años cotizados. Con bases bajas, lo que suele fallar es superar esa pensión mínima.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Qué ocurre si un Grabador de Datos pierde su empleo por un ERE, cierre de la contrata o extinción de la plantilla?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Puedes acceder a la <strong>jubilación anticipada involuntaria</strong>, hasta <strong>4 años</strong> antes de la edad ordinaria (61 años si a los 65 tendrías 38 años y 6 meses cotizados, o 63 años si no). Exige <strong>33 años cotizados</strong>, un cese no voluntario por causas como despido colectivo, despido objetivo o extinción por resolución judicial en concurso, y <strong>6 meses</strong> de inscripción como demandante de empleo. A igual adelanto recorta igual o menos que la voluntaria; con 4 años, hasta el 30 %.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puede un Grabador de Datos acogerse a la jubilación parcial combinando reducción de jornada con un contrato de relevo?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí</strong>, si trabajas por cuenta ajena (art. 215 TRLGSS). Reduces tu jornada <strong>entre un 25% y un 75%</strong> y la empresa contrata a un relevista; se exigen jornada completa, 6 años de antigüedad en la empresa, 33 años cotizados y que te falten como mucho 3 para tu edad ordinaria (<a href="/normativa.html#parcial" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">jubilación parcial</a>). <strong>Sin relevo, la jubilación parcial se hace después de la edad ordinaria</strong>. La flexible amplía las opciones.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Qué beneficios obtiene un Grabador de Datos si sigue trabajando más allá de su edad ordinaria?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Obtienes un incentivo por cada año completo de <strong>jubilación demorada</strong>. Puedes elegir entre un porcentaje adicional sobre la pensión (un 4% por año completo), una cantidad a tanto alzado o, a partir de dos años completos, una fórmula mixta. El importe del pago único depende de la pensión y de los años cotizados. Es una vía útil si tu carrera es larga y quieres mejorar la pensión, aunque también podrías optar por compatibilizar pensión y trabajo mediante la jubilación activa.</div>
+                </details>
+                <h3 class="text-base font-bold uppercase tracking-wide text-blue-700 px-1">Compatibilidad con el trabajo</h3>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Es compatible cobrar la pensión de jubilación y seguir trabajando como Grabador de Datos, autónomo o por cuenta ajena?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí</strong>, <strong>mediante la jubilación activa</strong> (art. 214 TRLGSS, reformada por el RDL 11/2024). <strong>Debes jubilarte al menos un año después de la edad ordinaria</strong> y cobrarás entre el 45 % y el 100 % de la pensión <strong>según los años de demora</strong> (el 75 % con uno a tres años si, siendo autónomo, tienes contratado a un trabajador indefinido con 18 meses de antigüedad). En este régimen se aplica una cotización especial de solidaridad. Puedes ampliar el marco general en <a href="/jubilacion-autonomos/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">jubilación de autónomos</a>.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cómo funciona la jubilación flexible para un Grabador de Datos que ya cobra la pensión y vuelve a trabajar a tiempo parcial?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Con el RD 416/2026 <strong>puedes trabajar a tiempo parcial en una empresa privada</strong> y la pensión se te descuenta en igual medida que la jornada (<a href="/normativa.html#flexible" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">jubilación flexible</a>). Grabar datos por libre solo cabe si no fuiste autónomo en los tres años previos al retiro, con el 25 % de la pensión. Las cotizaciones de ese periodo no mejoran la pensión ya reconocida (art. 7), salvo si vienes de una anticipada involuntaria; si te jubilaste al menos un año después de la edad ordinaria, compárala con la activa, que paga del 45 % al 100 %. Consulta en el INSS cómo se aplica a tu caso.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Puede un Grabador de Datos jubilado hacer proyectos esporádicos de digitalización o etiquetado de datos sin darse de alta en el RETA?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí,</strong> siempre que los ingresos anuales de ese trabajo propio <strong>no superen el SMI anual</strong> (solo por cuenta propia, art. 213.4 TRLGSS). En ese caso <strong>no hay obligación de alta en el RETA ni de cotizar</strong>. <strong>Sí debes declarar esos ingresos en el IRPF</strong>. Si superas el SMI de forma habitual, tendrás que darte de alta, y entonces habrá que ver cómo encaja con la jubilación activa.</div>
+                </details>
+                <h3 class="text-base font-bold uppercase tracking-wide text-blue-700 px-1">Salud, familia y carrera</h3>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Qué ocurre si un Grabador de Datos sufre una enfermedad profesional crónica y se le reconoce una incapacidad permanente?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Depende del grado. En la <strong>incapacidad permanente total</strong> cobras el <strong>55%</strong> de la base reguladora, y es compatible con otro trabajo distinto; desde los 55 años puede ser el <strong>75%</strong> mientras no tengas empleo. En la <strong>absoluta</strong> cobras el <strong>100%</strong>. Al cumplir 67 años, la pensión de incapacidad permanente se convierte en pensión de jubilación. El reconocimiento depende de las limitaciones funcionales acreditadas, no solo del diagnóstico.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Cuáles son las enfermedades profesionales de los Grabadores de Datos y qué responsabilidad tiene la empresa por falta de ergonomía?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">El cuadro del <strong>RD 1299/2006</strong> recoge patologías por posturas forzadas y movimientos repetitivos, entre ellas algunas de mano y muñeca, como el síndrome del túnel carpiano. La fatiga visual se aborda desde la prevención (RD 488/1997, sobre pantallas de visualización). Si la empresa no evaluó riesgos, no respetó pausas o no facilitó mobiliario adecuado, puede tener que asumir un <strong>recargo del 30% al 50%</strong> sobre la prestación, no asegurable.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Qué protección otorga el sistema por maternidad y brecha de género a las Grabadoras de Datos?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">El sistema cubre el riesgo durante el embarazo (100% de la base reguladora, calculada como en contingencias profesionales), el <strong>nacimiento y cuidado de menor</strong> (20 semanas al 100%) y computa como cotizado el <strong>primer trienio de excedencia</strong> por cuidado de hijos. Además, existe el complemento de brecha de género (art. 60 TRLGSS), que se cobra por cada hijo y se actualiza cada año; en <a href="/normativa.html#brecha-genero" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">brecha de género</a> está la cuantía vigente; pueden pedirlo la madre o el padre, y si lo piden los dos se reconoce a quien tenga la pensión más baja.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Permite el servicio militar obligatorio o la prestación social sustitutoria completar la carencia mínima?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7">Solo en parte. El periodo de mili o prestación social sustitutoria cuenta <strong>hasta 1 año</strong> para completar la cotización exigida en las modalidades de <strong>jubilación anticipada</strong>, voluntaria o involuntaria. No sirve para completar los 15 años de carencia de la jubilación ordinaria. Conviene acreditarlo con la documentación militar o de la prestación sustitutoria al solicitar la pensión.</div>
+                </details>
+                <details class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 font-semibold text-slate-900 cursor-pointer text-lg">
+                        <span>¿Pueden los Grabadores de Datos cotizar retroactivamente por antiguos periodos de beca o prácticas formativas?</span>
+                        <span class="plus shrink-0 text-slate-500"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg></span>
+                    </summary>
+                    <div class="px-5 pb-5 text-lg text-slate-600 leading-7"><strong>Sí</strong>: si hiciste prácticas formativas sin remunerar antes de 2024, puedes computar <strong>hasta 1.825 días</strong> con un convenio especial con la TGSS pedido <strong>antes del 31 de diciembre de 2028</strong> (DA 52ª TRLGSS). Tiene un coste que se calcula con las bases y reglas fijadas por la Tesorería, así que conviene simular antes. Esos años pueden ayudar a llegar a los 35 o 38 años y 6 meses que condicionan la anticipada y la edad ordinaria.</div>
+                </details>
+            </div>
+            <p class="mt-5 text-base text-slate-600">
+                Explicación completa del cálculo en
+                <a href="/jubilacion-ordinaria/como-funciona.html" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">Cómo funciona</a>
+                y en las
+                <a href="/jubilacion-ordinaria/preguntas-frecuentes.html" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">preguntas frecuentes generales</a>.
+            </p>
+        </section>
+
+        <section class="calc-arriba calc-final border-blue-600">
+            <h2>¿Lo calculamos con tus datos?</h2>
+            <a href="/jubilacion-ordinaria/">
+                Ir a la calculadora
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M9 4l8 8-8 8"/></svg>
+            </a>
+        </section>
+
+        <section id="normativa-de-referencia" class="bg-white rounded-2xl shadow-sm p-6 md:p-8 mb-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-1">Normativa de referencia</h2>
+            <p class="text-base text-slate-600 mb-4">Revisado en diciembre de 2026 · Fuentes: BOE y Seguridad Social</p>
+            <div class="grid md:grid-cols-2 gap-4">
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900"><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724" target="_blank" rel="noopener noreferrer" class="text-blue-700 underline underline-offset-2 hover:text-blue-900">Ley General de la Seguridad Social</a></h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7"><strong>Real Decreto Legislativo 8/2015, de 30 de octubre.</strong> Regula el encuadramiento en el Régimen General y el RETA, las bases de cotización, la jubilación ordinaria y anticipada, la incapacidad permanente, el recargo de prestaciones y el complemento de brecha de género.</p>
+                </div>
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900">Reformas de pensiones y jubilación activa</h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7"><strong>Real Decreto-ley 2/2023, de 16 de marzo</strong>, sobre cálculo de la base reguladora, lagunas y cómputo del tiempo parcial, y <strong>Real Decreto-ley 11/2024, de 23 de diciembre</strong>, sobre jubilación activa y parcial.</p>
+                </div>
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900">Jubilación flexible y compatibilidad</h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7"><strong>Real Decreto 416/2026</strong> (jubilación flexible)  y el límite del SMI anual para trabajo propio compatible con la pensión.</p>
+                </div>
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900">Coeficientes reductores</h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7"><strong>Real Decreto 402/2025 y Orden PJC/1146/2025.</strong> Establecen el procedimiento general y la <a href="/normativa.html#comision-evaluacion" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">comisión de evaluación</a> para reconocer actividades con coeficiente reductor. No hay hoy ninguno específico para grabadores de datos.</p>
+                </div>
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900">Cotización de autónomos</h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7"><strong>Real Decreto-ley 13/2022, de 26 de julio.</strong> Establece el sistema de cotización por ingresos reales del RETA, aplicable a los grabadores de datos freelance.</p>
+                </div>
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900">Prevención de riesgos y pantallas</h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7"><strong>Ley 31/1995, de 8 de noviembre</strong>, de Prevención de Riesgos Laborales, y <strong>Real Decreto 488/1997, de 14 de abril</strong>, sobre trabajo con pantallas de visualización. El <strong>Real Decreto 1299/2006, de 10 de noviembre</strong>, aprueba el cuadro de enfermedades profesionales.</p>
+                </div>
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-slate-900">Convenio especial de prácticas</h3>
+                    <p class="text-base text-slate-600 mt-2 leading-7"><strong>Disposición adicional 52ª de la LGSS.</strong> Permite computar prácticas formativas no remuneradas anteriores a 2024 mediante convenio especial con la TGSS.</p>
+                </div>
+            </div>
+            <p class="mt-4 text-base text-slate-600">Última revisión normativa: diciembre de 2026.</p>
+        </section>
+
+    </main>
+
+    <section class="max-w-5xl mx-auto px-6 mt-6" style="margin-top:0">
+        <div class="bg-white rounded-2xl shadow-sm p-6 md:p-8">
+            <h2 class="text-xl font-bold text-slate-900 mb-2">¿Nos falta algo? Cuéntanoslo</h2>
+            <p class="text-base text-slate-600 mb-5">¿Tienes una duda, conoces un matiz de tu convenio, o simplemente quieres compartir tu experiencia en este oficio? Verás el comentario publicado tras su revisión.</p>
+            <div id="waline"><div class="cj-cargando" role="status"><span class="cj-rueda" aria-hidden="true"></span>Cargando comentarios…<span style="font-weight:400;font-size:16px;color:#b91c1c">En el móvil puede tardar unos segundos.</span></div></div>
+            <script type="module">
+                // Los comentarios se cargan solo cuando el lector se acerca a esta zona; antes se pedían siempre al abrir la página.
+                const cargarComentarios = async () => {
+                    const hoja = document.createElement('link');
+                    hoja.rel = 'stylesheet';
+                    hoja.href = '/vendor/waline-3.17.0/waline.css';
+                    document.head.appendChild(hoja);
+                    const { init } = await import('/vendor/waline-3.17.0/waline.js');
+                    // La lista de comentarios se pide siempre al servidor (sin copia guardada), para ver al momento los recién aprobados.
+                    const WALINE_SERVER = 'https://calculatujubilacion-comentarios.vercel.app';
+                    const fetchOriginal = window.fetch.bind(window);
+                    window.fetch = (entrada, opciones) => {
+                        try {
+                            const url = typeof entrada === 'string' ? entrada : entrada.url;
+                            const metodo = ((opciones && opciones.method) || (entrada && entrada.method) || 'GET').toUpperCase();
+                            if (url && url.indexOf(WALINE_SERVER) === 0 && metodo === 'GET') {
+                                return fetchOriginal(url + (url.indexOf('?') > -1 ? '&' : '?') + '_=' + Date.now(), Object.assign({}, opciones, { cache: 'no-store' }));
+                            }
+                        } catch (e) {}
+                        return fetchOriginal(entrada, opciones);
+                    };
+                    init({
+                        el: '#waline',
+                        serverURL: 'https://calculatujubilacion-comentarios.vercel.app',
+                        lang: 'es',
+                        meta: ['nick', 'mail', 'link'],
+                        requiredMeta: ['nick'],
+                        login: 'disable',
+                        avatar: 'hide',
+                        imageUploader: false,
+                        search: false,
+                        pageSize: 30,
+                        pageview: false,
+                        copyright: false,
+                        locale: {
+                            nick: 'Nombre o nick',
+                            nickError: 'Por favor, introduce tu nombre o apodo.',
+                            mail: 'Email',
+                            link: 'Profesión y/o ciudad',
+                        },
+                    });
+                    // El campo «Profesión y/o ciudad» es el campo de web de Waline, que convierte el nombre en un enlace.
+                    // Aquí el nombre no es nunca un enlace: ese texto se muestra como texto, junto al nombre.
+                    try {
+                        const contenedor = document.getElementById('waline');
+                        const quitarEnlaces = () => {
+                            contenedor.querySelectorAll('a.wl-nick').forEach((enlace) => {
+                                let texto = (enlace.getAttribute('href') || '').replace(/^(https?:)?\/\//i, '').replace(/\/$/, '');
+                                try { texto = decodeURIComponent(texto); } catch (e) {}
+                                const nombre = document.createElement('span');
+                                nombre.className = enlace.className;
+                                nombre.textContent = enlace.textContent;
+                                enlace.replaceWith(nombre);
+                                if (texto) {
+                                    const extra = document.createElement('span');
+                                    extra.className = 'wl-profesion';
+                                    extra.style.cssText = 'color:#6b7280;font-size:.85em;margin:0 .75em 0 .6em;display:inline-block;';
+                                    extra.textContent = '\u00a0\u00a0·\u00a0' + texto + '\u00a0\u00a0';
+                                    nombre.after(extra);
+                                }
+                            });
+                        };
+                        new MutationObserver(quitarEnlaces).observe(contenedor, { childList: true, subtree: true });
+                        quitarEnlaces();
+                    } catch (e) {}
+                };
+                const zonaComentarios = document.getElementById('waline');
+                if ('IntersectionObserver' in window) {
+                    const vigilante = new IntersectionObserver((entradas) => {
+                        if (entradas.some((e) => e.isIntersecting)) { vigilante.disconnect(); cargarComentarios().catch(() => {}); }
+                    }, { rootMargin: '2500px 0px' });
+                    vigilante.observe(zonaComentarios);
+                } else {
+                    cargarComentarios().catch(() => {});
+                }
+            </script>
+        </div>
+    </section>
+
+    <nav class="max-w-5xl mx-auto px-4 mt-8 pt-5 border-t border-slate-200 text-center" aria-label="Información del proyecto">
+        <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-3 text-lg text-slate-600">
+            <a href="/como-funciona.html" class="hover:text-slate-900 transition-colors">Cómo funciona</a>
+            <span class="text-slate-300">|</span>
+            <a href="/como-tramitar-tu-jubilacion.html" class="hover:text-slate-900 transition-colors">Trámites</a>
+            <span class="text-slate-300">|</span>
+            <a href="/edades-de-jubilacion-por-colectivo.html" class="hover:text-slate-900 transition-colors">Edades de jubilación</a>
+            <span class="text-slate-300">|</span>
+            <a href="/preguntas-frecuentes.html" class="hover:text-slate-900 transition-colors">Preguntas generales</a>
+            <span class="text-slate-300">|</span>
+            <a href="/normativa.html" class="hover:text-slate-900 transition-colors">Normativa general</a>
+            <span class="text-slate-300">|</span>
+            <a href="/privacidad.html" class="hover:text-slate-900 transition-colors">Privacidad</a>
+            <span class="text-slate-300">|</span>
+            <a href="/aviso-legal.html" class="hover:text-slate-900 transition-colors">Aviso legal</a>
+            <span class="text-slate-300">|</span>
+            <a href="/sobre-el-proyecto.html" class="hover:text-slate-900 transition-colors">Sobre el proyecto</a>
+            <span class="text-slate-300">|</span>
+        <a href="/contacto.html" class="hover:text-slate-900 transition-colors">Contacto</a>
+        <span class="text-slate-300">|</span>
+            <a href="https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/Vida+laboral+e+informes/Informes+sobre+tu+situacion+laboral/Informe+de+tu+vida+laboral"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="hover:text-slate-900 transition-colors">Consulta tu vida laboral</a>
+            <span class="text-slate-300">|</span>
+            <a href="https://buy.stripe.com/7sYdRa6twaA1aZiaDT8k800" target="_blank" rel="nofollow noopener noreferrer" class="hover:text-slate-900 transition-colors">☕ Apóyanos</a>
+        </div>
+    </nav>
+    <footer class="border-t border-slate-200 bg-white mt-10">
+        <div class="max-w-5xl mx-auto px-6 py-6 text-center text-lg">
+            <a href="/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#f5262e" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em;margin-right:.3em"><path d="M15 4l-8 8 8 8"/></svg>Todas las profesiones</a>
+            <p class="mt-3 text-base text-slate-600">© 2027 calculatujubilacion.es · <a href="/aviso-legal.html" class="hover:text-slate-900 underline underline-offset-2">Aviso legal</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>

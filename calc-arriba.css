@@ -1,0 +1,38 @@
+/* Calculadora arriba en las fichas que van a la general (diseño aprobado por el usuario el 30-12-2026).
+   El borde lleva el color de la categoría: clase border-<color>-600 en la propia <section>, la misma de la cabecera. */
+.calc-arriba{background:#fff;border-width:3px;border-style:solid;border-radius:16px;box-shadow:0 1px 3px rgba(15,23,42,.15);padding:16px 16px 18px}
+.calc-arriba__texto{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.calc-arriba__texto img{width:66px;height:auto;flex:none}
+.calc-arriba h2{font-size:clamp(19px,5.9vw,24px);line-height:1.15;font-weight:700;color:#0f172a;margin:0 0 4px}
+.calc-arriba p{font-size:18px;line-height:1.35;color:#334155;margin:0;text-wrap:balance}
+.calc-arriba a{display:flex;align-items:center;justify-content:center;gap:8px;background:#0278b5;color:#fff;font-size:clamp(20px,6.2vw,24px);line-height:1.4;font-weight:800;padding:14px;border-radius:12px;text-decoration:none;transition:background-color .15s}
+.calc-arriba a:hover{background:#02659a}
+.calc-arriba a:focus-visible{outline:3px solid #0f172a;outline-offset:3px}
+.calc-arriba svg{width:21px;height:21px;flex:none}
+/* El mismo hueco entre todos los recuadros de la página */
+main.px-6.py-10{padding-top:14px;padding-left:16px;padding-right:16px}
+main>.calc-arriba,main>section.mb-6,main>nav.mb-6{margin-bottom:14px}
+main>.bg-white,main>.bg-slate-900{padding:18px}
+main>.bg-white>:last-child{margin-bottom:0}
+@media(min-width:768px){
+.calc-arriba{display:flex;align-items:center;justify-content:center;gap:clamp(24px,5vw,64px);padding:18px 28px}
+.calc-arriba__texto{gap:20px;margin:0}
+.calc-arriba__texto img{width:80px}
+.calc-arriba h2{font-size:clamp(24px,3.1vw,28px)}
+.calc-arriba p{font-size:19px;max-width:300px}
+.calc-arriba a{flex:none;font-size:clamp(21px,2.6vw,24px);padding:16px clamp(22px,3vw,32px)}
+main.px-6.py-10{padding-top:20px;padding-left:24px;padding-right:24px}
+main>.calc-arriba,main>section.mb-6,main>nav.mb-6{margin-bottom:20px}
+main>.bg-white,main>.bg-slate-900{padding:24px 32px}
+}
+/* El del final de la ficha: mismo recuadro y botón, solo con el título (aprobado por el usuario el 30-12-2026) */
+.calc-final h2{text-align:center;margin:0 0 14px;text-wrap:balance}
+@media(min-width:768px){.calc-final h2{margin:0;text-align:left}}
+/* Fichas con pregunta de sí o no: el mismo hueco, y dos botones en el del final (jueces y fiscales) */
+main>.calc-sino{margin-bottom:14px}
+.calc-final div{display:grid;gap:12px}
+.calc-arriba a{text-align:center;text-wrap:balance}
+@media(min-width:768px){main>.calc-sino{margin-bottom:20px}.calc-final div{display:flex;flex:none}}
+/* Bomberos de aeropuerto: botón rojo, pedido por el usuario */
+.calc-arriba a.rojo{background:#dc2626}
+.calc-arriba a.rojo:hover{background:#b91c1c}

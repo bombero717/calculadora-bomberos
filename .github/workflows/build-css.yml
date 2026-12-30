@@ -1,0 +1,110 @@
+name: Compilar CSS y actualizar caché de assets estáticos
+
+on:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - 'style.css'
+
+# Con dos subidas seguidas: las ejecuciones van en fila, no a la vez.
+concurrency:
+  group: build-css
+  cancel-in-progress: false
+
+jobs:
+  build-css:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout del repositorio
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Instalar dependencias
+        run: npm install
+
+      - name: Compilar CSS con Tailwind
+        run: npm run build
+
+      - name: Actualizar el hash de caché (?v=) de style.css si cambió
+        run: |
+          if ! git diff --quiet -- style.css; then
+            HASH=$(sha256sum style.css | cut -c1-8)
+            echo "style.css cambió, nuevo hash: $HASH"
+            grep -rlE 'href="/style\.css(\?v=[a-f0-9]+)?"' --include="*.html" . \
+              | xargs sed -i -E "s#href=\"/style\.css(\?v=[a-f0-9]+)?\"#href=\"/style.css?v=${HASH}\"#"
+          else
+            echo "style.css sin cambios."
+          fi
+
+      - name: Sincronizar el hash de caché (?v=) de hub-profesiones.js
+        run: |
+          # hub-profesiones.js no se recompila (no hay paso de build para él), así que
+          # comparar el árbol de trabajo recién clonado contra HEAD nunca detecta cambios.
+          # En su lugar, recalculamos su hash real y lo aplicamos siempre: si ya coincide,
+          # el sed es un no-op y no genera diff que commitear.
+          HASH=$(sha256sum hub-profesiones.js | cut -c1-8)
+          echo "hub-profesiones.js hash actual: $HASH"
+          grep -rlE 'src="/hub-profesiones\.js(\?v=[a-f0-9]+)?"' --include="*.html" . \
+            | xargs sed -i -E "s#src=\"/hub-profesiones\.js(\?v=[a-f0-9]+)?\"#src=\"/hub-profesiones.js?v=${HASH}\"#"
+
+      - name: Sincronizar el hash de caché (?v=) de asistente-ia.js
+        run: |
+          # Mismo razonamiento que hub-profesiones.js: no hay paso de build para este
+          # archivo, así que recalculamos y aplicamos el hash real siempre (idempotente).
+          HASH=$(sha256sum asistente-ia.js | cut -c1-8)
+          echo "asistente-ia.js hash actual: $HASH"
+          grep -rlE 'src="/asistente-ia\.js(\?v=[a-f0-9]+)?"' --include="*.html" . \
+            | xargs sed -i -E "s#src=\"/asistente-ia\.js(\?v=[a-f0-9]+)?\"#src=\"/asistente-ia.js?v=${HASH}\"#"
+
+      - name: Sincronizar el hash de caché (?v=) de selector-fecha.js
+        run: |
+          # Igual que hub-profesiones.js y asistente-ia.js: sin paso de build, hash real siempre (idempotente).
+          HASH=$(sha256sum selector-fecha.js | cut -c1-8)
+          echo "selector-fecha.js hash actual: $HASH"
+          grep -rlE 'src="/selector-fecha\.js(\?v=[a-f0-9]+)?"' --include="*.html" . \
+            | xargs sed -i -E "s#src=\"/selector-fecha\.js(\?v=[a-f0-9]+)?\"#src=\"/selector-fecha.js?v=${HASH}\"#"
+
+      - name: Sincronizar el hash de caché (?v=) de calc-sino.css
+        run: |
+          # Hoja del bloque de dos calculadoras: sin paso de build, hash real siempre (idempotente).
+          HASH=$(sha256sum calc-sino.css | cut -c1-8)
+          echo "calc-sino.css hash actual: $HASH"
+          grep -rlE 'href="/calc-sino\.css(\?v=[a-f0-9]+)?"' --include="*.html" . \
+            | xargs sed -i -E "s#href=\"/calc-sino\.css(\?v=[a-f0-9]+)?\"#href=\"/calc-sino.css?v=${HASH}\"#"
+
+      - name: Sincronizar el hash de caché (?v=) de calc-arriba.css
+        run: |
+          # Hoja de la calculadora arriba y del recuadro del final: igual que calc-sino.css.
+          HASH=$(sha256sum calc-arriba.css | cut -c1-8)
+          echo "calc-arriba.css hash actual: $HASH"
+          grep -rlE 'href="/calc-arriba\.css(\?v=[a-f0-9]+)?"' --include="*.html" . \
+            | xargs sed -i -E "s#href=\"/calc-arriba\.css(\?v=[a-f0-9]+)?\"#href=\"/calc-arriba.css?v=${HASH}\"#"
+
+      - name: Commitear cambios si los hay
+        run: |
+          if ! git diff --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add -u
+            git commit -m "chore: actualizar hash de caché de assets estáticos [skip ci]"
+            # Si entre tanto ha entrado otra subida, no es un fallo: su propia ejecución rehace el hash.
+            if ! git push; then
+              git fetch -q --depth=1 origin main
+              if [ "$(git rev-parse FETCH_HEAD)" != "$(git rev-parse HEAD~1)" ]; then
+                echo "Ha entrado otra subida; la actualiza su ejecución."
+              else
+                exit 1
+              fi
+            fi
+          else
+            echo "Sin cambios, nada que commitear."
+          fi

@@ -996,8 +996,8 @@
             const partes = [];
             let soloPct = false;
             if (v && !v0) { if (sigue) partes.push('no llegarías a la voluntaria'); }
-            else if (v && +v.evalDate < +v0.evalDate) partes.push((sigue ? 'la voluntaria ' : '') + 'no te llegaría hasta el ' + formatDate(v0.evalDate));
-            else if (v && v.percentage > v0.percentage) { soloPct = true; partes.push((sigue ? 'la voluntaria ' : '') + 'sería el mismo día, pero con el ' + fmtPct(v0.percentage)); }
+            else if (v && +v.evalDate < +v0.evalDate) partes.push((sigue ? 'la voluntaria ' : 'la pensión ') + 'no te llegaría hasta el ' + formatDate(v0.evalDate) + (sigue ? '' : ', y con el ' + fmtPct(v0.percentage)));
+            else if (v && v.percentage > v0.percentage) { soloPct = true; partes.push((sigue ? 'la voluntaria ' : 'la pensión ') + 'sería el mismo día, pero con el ' + fmtPct(v0.percentage)); }
             if (f && !f0) partes.push('no llegarías a los 15 años que hacen falta para la pensión');
             else if (sigue && f && +f.evalDate < +f0.evalDate) partes.push('la obligatoria no te llegaría hasta el ' + formatDate(f0.evalDate) + ', pidiendo prórroga');
             else if (sigue && f && f.percentage > f0.percentage) partes.push(soloPct ? 'la obligatoria, con el ' + fmtPct(f0.percentage) : 'la obligatoria sería con el ' + fmtPct(f0.percentage));

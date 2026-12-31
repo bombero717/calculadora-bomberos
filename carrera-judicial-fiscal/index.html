@@ -992,14 +992,15 @@
             document.getElementById('ssNoticeTitle').innerText = 'Has sumado ' + fmtTiempoSS(ss) + ' de la Seguridad Social';
             const f = con.forzosa, f0 = sin.forzosa, v0 = sin.voluntaria;
             const v = con.voluntaria;
+            const sigue = document.getElementById('continueActive').checked;
             const partes = [];
             let soloPct = false;
-            if (v && !v0) partes.push('no llegarías a la voluntaria');
-            else if (v && +v.evalDate < +v0.evalDate) partes.push('la voluntaria no te llegaría hasta el ' + formatDate(v0.evalDate));
-            else if (v && v.percentage > v0.percentage) { soloPct = true; partes.push('la voluntaria sería el mismo día, pero con el ' + fmtPct(v0.percentage)); }
+            if (v && !v0) { if (sigue) partes.push('no llegarías a la voluntaria'); }
+            else if (v && +v.evalDate < +v0.evalDate) partes.push((sigue ? 'la voluntaria ' : '') + 'no te llegaría hasta el ' + formatDate(v0.evalDate));
+            else if (v && v.percentage > v0.percentage) { soloPct = true; partes.push((sigue ? 'la voluntaria ' : '') + 'sería el mismo día, pero con el ' + fmtPct(v0.percentage)); }
             if (f && !f0) partes.push('no llegarías a los 15 años que hacen falta para la pensión');
-            else if (f && +f.evalDate < +f0.evalDate) partes.push('la obligatoria no te llegaría hasta el ' + formatDate(f0.evalDate) + ', pidiendo prórroga');
-            else if (f && f.percentage > f0.percentage) partes.push(soloPct ? 'la obligatoria, con el ' + fmtPct(f0.percentage) : 'la obligatoria sería con el ' + fmtPct(f0.percentage));
+            else if (sigue && f && +f.evalDate < +f0.evalDate) partes.push('la obligatoria no te llegaría hasta el ' + formatDate(f0.evalDate) + ', pidiendo prórroga');
+            else if (sigue && f && f.percentage > f0.percentage) partes.push(soloPct ? 'la obligatoria, con el ' + fmtPct(f0.percentage) : 'la obligatoria sería con el ' + fmtPct(f0.percentage));
             const t = !con.voluntaria && !f ? 'Ni sumándolos llegas a los 15 años que hacen falta para la pensión.'
                 : partes.length ? 'Sin sumarlos, ' + partes.join(', y ') + '.'
                 : (v ? v0 : f0) && (v ? v0 : f0).percentage === 100
@@ -1013,7 +1014,6 @@
             // Sin 15 años en la Seguridad Social no hay allí otra jubilación que elegir.
             document.getElementById('ssNoticeElegir').classList.toggle('hidden', ss.meses < 180);
             // Quien ya no sigue en activo puede haber cotizado después a la Seguridad Social: entonces resuelve ella.
-            const sigue = document.getElementById('continueActive').checked;
             document.getElementById('ssNoticeUltimo').classList.toggle('hidden', sigue || (!con.voluntaria && !f));
             document.getElementById('ssNoticeCincoActivo').classList.toggle('hidden', !sigue);
         }
@@ -1118,6 +1118,9 @@
             ['#cuanto-cobrare', 'tramitar-tu-jubilacion.html'].forEach(h => document.querySelector('#resultsWrapper a[href$="' + h + '"]').parentElement.classList.toggle('hidden', sinDerecho));
             // Sin derecho a pensión, las dos tarjetas saldrían vacías.
             ['voluntariaDate', 'forzosaDate'].forEach(id => document.getElementById(id).closest('.rounded-2xl').classList.toggle('hidden', sinDerecho));
+            // Quien ya no sigue no suma más años: una sola tarjeta, la voluntaria o, con los 70 cumplidos, la obligatoria.
+            const ya70 = addYearsAndMonths(birthDate, 70, 0) <= calcDate;
+            if (!continueActive) document.getElementById(ya70 ? 'voluntariaDate' : 'forzosaDate').closest('.rounded-2xl').classList.add('hidden');
 
             // Si no se llega a esa vía, sobra el recuadro del porcentaje y los años.
             document.getElementById('voluntariaPercent').parentElement.parentElement.classList.toggle('hidden', !voluntaria);
@@ -1130,7 +1133,7 @@
                 document.getElementById('voluntariaServicio').innerText = fmtAnios(voluntaria.serviceMonths) + conSS;
                 if (viaVoluntaria === 'general') explica('voluntariaDescription', 'Hacen falta 60 años cumplidos y 30 de servicio.' + (voluntaria && !continueActive ? ' Pídela tú: se cobra desde el mes siguiente.' : ''), 'art. 28.2.b del RDLeg 670/1987');
                 else if (continueActive) explica('voluntariaDescription', 'Desde los 65 basta con 15 años de servicio. Pídela con 6 meses de antelación (art. 386 de la LOPJ).' + (voluntaria.evalDate > forzosaDesde ? ' Como llega después de los 70, solo vale si te conceden la prórroga.' : ''));
-                else explica('voluntariaDescription', 'Desde los 65 basta con 15 años de servicio, pero esta vía es para quien sigue en la carrera (art. 386 de la LOPJ). Si ya la dejaste, tu fecha segura es la de los 70.');
+                else explica('voluntariaDescription', 'Desde los 65 basta con 15 años de servicio (art. 386 de la LOPJ). Si ya dejaste la carrera, pídela tú: no llega sola.', 'disposición adicional 10.ª del RDLeg 670/1987');
             } else {
                 document.getElementById('voluntariaDate').innerText = 'No llegas antes de los 72';
                 document.getElementById('voluntariaAgeExact').innerText = '';
@@ -1147,10 +1150,10 @@
                 document.getElementById('forzosaServicio').innerText = fmtAnios(forzosa.serviceMonths) + conSS;
                 if (+forzosa.evalDate !== +forzosaDesde) {
                     explica('forzosaDescription', 'A los 70 no llegas a los 15 años de servicio. Los completas este día si pides una prórroga: a los 70 tienes que tener ya 12 y ser apto para el servicio.', 'art. 28.2.a del RDLeg 670/1987');
-                } else if (continueActive) {
-                    explica('forzosaDescription', 'A los 70 te jubilan de oficio. Puedes pedir seguir hasta los 72, con 2 meses de antelación (art. 386 de la LOPJ).');
+                } else if (!continueActive) {
+                    explica('forzosaDescription', 'Ya has cumplido los 70. Pídela ya: no llega sola.', 'disposición adicional 10.ª del RDLeg 670/1987');
                 } else {
-                    explica('forzosaDescription', 'Si ya no eres juez, fiscal ni letrado, la pensión no llega sola: ' + (addYearsAndMonths(birthDate, 70, 0) <= calcDate ? 'pídela ya.' : 'pídela en cuanto cumplas los 70.'), 'disposición adicional 10.ª del RDLeg 670/1987');
+                    explica('forzosaDescription', 'A los 70 te jubilan de oficio. Puedes pedir seguir hasta los 72, con 2 meses de antelación (art. 386 de la LOPJ).');
                 }
             } else {
                 document.getElementById('forzosaDate').innerText = '--/--/----';
@@ -1168,7 +1171,7 @@
                 primera === voluntaria ? '' : 'No llegas a los 15 años de servicio antes de los 70.',
                 (ss ? ', sumando lo de la Seguridad Social' + (continueActive ? '' : ', si lo último que cotizaste fue en Clases Pasivas') : '') +
                 (primera && primera !== voluntaria && forzosa.evalDate > forzosaDesde ? ', si pides la prórroga' : '') +
-                (primera === voluntaria && forzosa && forzosa.evalDate > diaPrimera ? '. La obligatoria, el ' + formatDate(forzosa.evalDate) + '.' : ''));
+                (continueActive && primera === voluntaria && forzosa && forzosa.evalDate > diaPrimera ? '. La obligatoria, el ' + formatDate(forzosa.evalDate) + '.' : ''));
         }
 
         function debounce(fn, wait) {

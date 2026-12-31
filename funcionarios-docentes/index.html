@@ -512,9 +512,9 @@
                         <li id="ssNoticeUltimo" class="hidden"><strong>Este resultado solo vale si lo último que cotizaste fue en Clases Pasivas.</strong> Si después cotizaste a la Seguridad Social, lo normal es que tu pensión la lleve ella, con sus propias edades (Real Decreto 691/1991, art. 4.2).</li>
                         <li id="ssNoticeDiferencia"></li>
                         <li id="ssNoticeElegir" class="hidden"><strong>Si los sumas, no podrás cobrar además otra jubilación de la Seguridad Social:</strong> tendrás que elegir una (Real Decreto 691/1991, art. 5).<span class="no-print"> <a href="/funcionarios-docentes/preguntas-frecuentes.html#sumar-seguridad-social" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">Cuándo se pueden cobrar dos pensiones</a></span></li>
-                        <li><strong>No se suman solos:</strong> hay que pedirlo en la solicitud de la jubilación, que trae una casilla para el «cómputo recíproco» (Real Decreto 691/1991, art. 4).</li>
+                        <li id="ssNoticePedir"><strong>No se suman solos:</strong> hay que pedirlo en la solicitud de la jubilación, que trae una casilla para el «cómputo recíproco» (Real Decreto 691/1991, art. 4).</li>
                         <li id="ssNoticeCinco" class="hidden">Como necesitas esos años para llegar a los 30, tus cinco últimos años de servicio tienen que ser de Clases Pasivas (disposición adicional 16.ª del RDLeg 670/1987).<span id="ssNoticeCincoActivo"> Si sigues en activo hasta entonces, lo normal es que ya lo cumplas.</span></li>
-                        <li>Esos años se pagan según el grupo en que cotizaste. Si era más bajo que el tuyo de ahora, <strong>cobrarás menos</strong> de lo que sale con ese porcentaje, y la diferencia crece cuantos más años sumes.</li>
+                        <li id="ssNoticeGrupo">Esos años se pagan según el grupo en que cotizaste. Si era más bajo que el tuyo de ahora, <strong>cobrarás menos</strong> de lo que sale con ese porcentaje, y la diferencia crece cuantos más años sumes.</li>
                     </ul>
                 </div>
                 <div class="no-print text-center text-base">
@@ -988,7 +988,11 @@
             else if (f && +f.evalDate < +f0.evalDate) partes.push('la forzosa no te llegaría hasta el ' + formatDate(f0.evalDate) + ', pidiendo prórroga');
             else if (f && f.percentage > f0.percentage) partes.push(soloPct ? 'la forzosa, con el ' + fmtPct(f0.percentage) : 'la forzosa sería con el ' + fmtPct(f0.percentage));
             const t = partes.length ? 'Sin sumarlos, ' + partes.join(', y ') + '.'
-                : 'Con estos datos, sumarlos no cambia ni la fecha ni el porcentaje: solo cuentan los años completos.';
+                : (v ? v0 : f0) && (v ? v0 : f0).percentage === 100
+                    ? 'No te hace falta sumarlos: sin ellos ya llegas al 100 %, que es el máximo, y en la misma fecha.'
+                    : 'Con estos datos, sumarlos no cambia ni la fecha ni el porcentaje: solo cuentan los años completos.';
+            // Si sumarlos no cambia nada, sobran las condiciones para pedirlo.
+            ['ssNoticePedir', 'ssNoticeGrupo'].forEach(id => document.getElementById(id).classList.toggle('hidden', !partes.length));
             document.getElementById('ssNoticeDiferencia').innerText = t;
             document.getElementById('ssNoticeCinco').classList.toggle('hidden', !(v && v.mesesPropios < 360));
             // Sin 15 años en la Seguridad Social no hay allí otra jubilación que elegir.

@@ -21,6 +21,11 @@
         s.className = inp.className;
         s.style.width = '100%';
         s.style.minWidth = '0';
+        // En el móvil se cortaban el año y el mes: menos relleno, flecha propia más estrecha
+        // que la del navegador y letra algo menor (nunca menos de 16 px) si no hay sitio.
+        s.style.cssText += ';-webkit-appearance:none;appearance:none;padding-left:5px;padding-right:13px;font-size:clamp(16px,7.4cqw,18px);'
+            + 'background-image:url("data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 10 6\' fill=\'none\' stroke=\'%230f172a\' stroke-width=\'1.8\' stroke-linecap=\'round\' stroke-linejoin=\'round\'%3E%3Cpath d=\'M1 1l4 4 4-4\'/%3E%3C/svg%3E");'
+            + 'background-repeat:no-repeat;background-position:right 3px center;background-size:9px auto;';
         s.setAttribute('aria-label', etiqueta + ' (' + (inp.getAttribute('aria-label') || 'fecha') + ')');
         s.appendChild(opcion('', texto));
         return s;
@@ -37,7 +42,7 @@
 
         var wrap = document.createElement('div');
         wrap.className = 'selector-fecha';
-        wrap.style.cssText = 'display:grid;grid-template-columns:1fr 1.5fr 1.2fr;gap:8px;';
+        wrap.style.cssText = 'display:grid;grid-template-columns:1fr 2.42fr 1.5fr;gap:4px;container-type:inline-size;';
 
         var sd = crearSelect(inp, 'Día', 'Día');
         var sm = crearSelect(inp, 'Mes', 'Mes');
@@ -95,7 +100,28 @@
         cargar();
     }
 
+    // Días cotizados: «11.200» es once mil doscientos. En un campo numérico el navegador lo toma por 11,2.
+    // El campo pasa a texto con teclado de números y las páginas leen el número sin el punto de los miles;
+    // de paso, la rueda del ratón ya no lo cambia. Los cálculos de cada página no se tocan.
+    function admitirMiles(inp) {
+        var desc = Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value');
+        if (inp.type !== 'number' || !desc) return;
+        try {
+            Object.defineProperty(inp, 'value', {
+                configurable: true,
+                get: function () { return desc.get.call(inp).trim().replace(/[.,\s](?=\d{3}(?!\d))/g, ''); },
+                set: function (v) { desc.set.call(inp, v); }
+            });
+        } catch (e) { return; }
+        inp.type = 'text';
+        inp.inputMode = 'numeric';
+        inp.autocomplete = 'off';
+        inp.maxLength = 9;
+    }
+
     function iniciar() {
+        var miles = document.querySelectorAll('input[type="number"][id$="DaysTGSS"]');
+        for (var k = 0; k < miles.length; k++) admitirMiles(miles[k]);
         var l = document.querySelectorAll('input[type="date"]');
         for (var i = 0; i < l.length; i++) mejorar(l[i]);
     }

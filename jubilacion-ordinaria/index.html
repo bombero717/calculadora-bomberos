@@ -116,7 +116,7 @@
     </script>
 </head>
 <body class="bg-slate-50 text-slate-800 min-h-screen pb-12">
-<header class="bg-slate-900 text-white relative shadow-xl border-b-4 border-slate-600 no-print overflow-hidden">
+<header class="bg-slate-900 text-white relative shadow-xl border-b-4 border-ordinaria-600 no-print overflow-hidden">
 <button id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="menuPanel" class="absolute top-2 right-2 z-30 w-11 h-11 flex items-center justify-center rounded-lg hover:bg-slate-800 transition-colors">
     <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
 </button>
@@ -289,7 +289,7 @@
 
             <!-- Botón PDF -->
             <button onclick="openPdfModal()"
-                    class="hidden md:flex items-center gap-2 bg-slate-600 hover:bg-slate-700 text-white text-base font-bold px-5 py-3 rounded-xl transition-all shadow-md whitespace-nowrap">
+                    class="hidden md:flex items-center gap-2 bg-ordinaria-600 hover:bg-ordinaria-700 text-white text-base font-bold px-5 py-3 rounded-xl transition-all shadow-md whitespace-nowrap">
                 <i class="fa-solid fa-file-pdf"></i> Generar Informe PDF
             </button>
 
@@ -306,7 +306,7 @@
         <section class="md:col-span-5 bg-white p-5 rounded-2xl shadow-sm border border-slate-200 h-fit no-print">
             <div class="flex items-center justify-between border-b pb-3 mb-4">
                 <h2 class="text-sm font-bold text-slate-900 flex items-center gap-2 uppercase tracking-wider">
-                    <i class="fa-solid fa-user-gear text-slate-600"></i> Datos de Entrada
+                    <i class="fa-solid fa-user-gear text-ordinaria-600"></i> Datos de Entrada
                 </h2>
                 <span class="text-sm font-bold bg-slate-100 text-slate-600 px-2 py-0.5 rounded-full border border-slate-200">A FECHA DE HOY</span>
             </div>
@@ -318,7 +318,7 @@
                         <span>Fecha Nacimiento <span class="text-red-500">*</span></span>
                     </label>
                     <input type="date" id="birthDate"
-                        class="w-full px-3 py-2 border border-slate-300 rounded-lg focus:ring-2 focus:ring-slate-500 outline-none text-slate-900 font-bold text-lg bg-slate-50">
+                        class="w-full px-3 py-2 border border-slate-300 rounded-lg focus:ring-2 focus:ring-ordinaria-500 outline-none text-slate-900 font-bold text-lg bg-slate-50">
                 </div>
 
                 <div class="bg-slate-50 p-3 rounded-xl border border-slate-200 space-y-2.5">
@@ -344,7 +344,7 @@
                             Días cotizados (vienen en tu vida laboral)
                         </label>
                         <input type="number" id="totalDaysTGSS" min="0" max="25000" placeholder="Ej: 11200"
-                            class="w-full px-3 py-1.5 border border-slate-300 rounded-lg focus:ring-2 focus:ring-slate-500 outline-none text-slate-900 font-bold text-lg">
+                            class="w-full px-3 py-1.5 border border-slate-300 rounded-lg focus:ring-2 focus:ring-ordinaria-500 outline-none text-slate-900 font-bold text-lg">
                     </div>
 
                     <div id="ymdInputGroup" class="hidden">
@@ -371,7 +371,7 @@
 
                 <div class="flex items-center space-x-2 pt-1">
                     <input type="checkbox" id="continueActive" checked
-                        class="w-4 h-4 text-slate-600 border-slate-300 rounded focus:ring-slate-500">
+                        class="w-4 h-4 text-ordinaria-600 border-slate-300 rounded focus:ring-ordinaria-500">
                     <label for="continueActive" class="text-base font-medium text-slate-700 cursor-pointer select-none">
                         Seguiré cotizando hasta mi jubilación
                     </label>
@@ -393,7 +393,7 @@
                     </button>
                 </div>
 
-                <button type="button" id="pdfButtonMobile" onclick="openPdfModal()" class="hidden md:hidden w-full items-center justify-center gap-2 bg-slate-700 hover:bg-slate-600 text-white text-base font-bold py-3 rounded-xl transition-all shadow-md">
+                <button type="button" id="pdfButtonMobile" onclick="openPdfModal()" class="hidden md:hidden w-full items-center justify-center gap-2 bg-ordinaria-600 hover:bg-ordinaria-700 text-white text-base font-bold py-3 rounded-xl transition-all shadow-md">
                     <i class="fa-solid fa-file-pdf"></i> Generar Informe PDF
                 </button>
             </form>
@@ -402,7 +402,7 @@
         <section class="md:col-span-7 space-y-4 print-full">
 
             <div id="emptyPrompt" class="bg-white p-10 rounded-2xl shadow-sm border border-slate-200 text-center space-y-3">
-                <div class="w-16 h-16 bg-slate-100 text-slate-600 rounded-full flex items-center justify-center mx-auto text-2xl">
+                <div class="w-16 h-16 bg-ordinaria-50 text-ordinaria-600 rounded-full flex items-center justify-center mx-auto text-2xl">
                     <i class="fa-solid fa-calculator"></i>
                 </div>
                 <h3 id="emptyPromptTitle" class="text-base font-bold text-slate-800">Simulador Preparado</h3>
@@ -434,14 +434,14 @@
                 </div>
 
                 <!-- RESULTADO PRINCIPAL: EDAD ORDINARIA -->
-                <div class="bg-white p-5 rounded-2xl shadow-sm border-l-4 border-l-slate-600 border-y border-r border-slate-200 relative overflow-hidden">
+                <div class="bg-white p-5 rounded-2xl shadow-sm border-l-4 border-l-ordinaria-600 border-y border-r border-slate-200 relative overflow-hidden">
                     <div class="flex flex-col sm:flex-row sm:justify-between sm:items-start gap-1 sm:gap-3 mb-2">
                         <div>
-                            <span class="bg-slate-100 text-slate-900 inline-block text-[13px] font-bold px-2.5 py-0.5 rounded-full uppercase tracking-wide">Edad Ordinaria</span>
+                            <span class="bg-ordinaria-100 text-ordinaria-900 inline-block text-[13px] font-bold px-2.5 py-0.5 rounded-full uppercase tracking-wide">Edad Ordinaria</span>
                             <h3 class="text-base font-bold text-slate-900 mt-1">Fecha de Jubilación Ordinaria</h3>
                         </div>
                         <div class="sm:text-right sm:flex-shrink-0">
-                            <span id="ordDate" class="text-3xl md:text-4xl font-black text-slate-700 block">--/--/----</span>
+                            <span id="ordDate" class="text-3xl md:text-4xl font-black text-ordinaria-600 block">--/--/----</span>
                             <span id="ordAgeExact" class="text-base font-bold text-slate-600">-- años y -- meses</span>
                         </div>
                     </div>
@@ -597,7 +597,7 @@
         <div class="bg-white rounded-2xl max-w-md w-full p-6 shadow-2xl border border-slate-100 space-y-4">
             <div class="flex items-center justify-between border-b pb-3">
                 <h3 class="font-bold text-slate-900 text-sm flex items-center gap-2">
-                    <i class="fa-solid fa-file-pdf text-slate-600"></i> Encabezado del Informe PDF
+                    <i class="fa-solid fa-file-pdf text-ordinaria-600"></i> Encabezado del Informe PDF
                 </h3>
                 <button onclick="closePdfModal()" class="text-slate-400 hover:text-slate-600 text-sm"><i class="fa-solid fa-xmark"></i></button>
             </div>
@@ -606,13 +606,13 @@
             <div class="space-y-3">
                 <div>
                     <label class="block text-base font-bold uppercase tracking-wider text-slate-600 mb-1">Nombre y Apellidos</label>
-                    <input type="text" id="pdfNameInput" placeholder="Ej: Juan Pérez" class="w-full px-3 py-2 border border-slate-300 rounded-lg text-base font-semibold focus:ring-2 focus:ring-slate-500 outline-none">
+                    <input type="text" id="pdfNameInput" placeholder="Ej: Juan Pérez" class="w-full px-3 py-2 border border-slate-300 rounded-lg text-base font-semibold focus:ring-2 focus:ring-ordinaria-500 outline-none">
                 </div>
             </div>
 
             <div class="flex gap-2 pt-2">
                 <button onclick="closePdfModal()" class="w-1/2 py-2 text-base font-bold text-slate-600 bg-slate-100 rounded-xl hover:bg-slate-200">Cancelar</button>
-                <button onclick="triggerPdfPrint()" class="w-1/2 py-2 text-base font-bold text-white bg-slate-700 rounded-xl hover:bg-slate-800 shadow-md">Imprimir / PDF</button>
+                <button onclick="triggerPdfPrint()" class="w-1/2 py-2 text-base font-bold text-white bg-ordinaria-600 rounded-xl hover:bg-ordinaria-700 shadow-md">Imprimir / PDF</button>
             </div>
         </div>
     </div>

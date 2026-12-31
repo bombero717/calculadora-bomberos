@@ -9,6 +9,15 @@ module.exports = {
         // el CDN de Tailwind. Cada una tenía el nombre "custom" en su
         // propia página; aquí se renombran a un nombre único porque
         // ahora comparten un único style.css compilado para todo el sitio.
+        ordinaria: {
+          // jubilacion-ordinaria: 600 y 700, el azul de «Ir a la calculadora» (calc-arriba.css)
+          50: '#eff8fd',
+          100: '#dbeef9',
+          500: '#0a8fd3',
+          600: '#0278b5',
+          700: '#02659a',
+          900: '#0a3f5e',
+        },
         marina: {
           // jubilacion-marina-mercante (Azul Marino / Océano)
           50: '#f0f9ff',

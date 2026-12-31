@@ -1131,9 +1131,10 @@
                 document.getElementById('voluntariaAgeExact').innerText = fmtEdad(age);
                 document.getElementById('voluntariaPercent').innerText = fmtPct(voluntaria.percentage);
                 document.getElementById('voluntariaServicio').innerText = fmtAnios(voluntaria.serviceMonths) + conSS;
-                if (viaVoluntaria === 'general') explica('voluntariaDescription', 'Hacen falta 60 años cumplidos y 30 de servicio.' + (voluntaria && !continueActive ? ' Pídela tú: se cobra desde el mes siguiente.' : ''), 'art. 28.2.b del RDLeg 670/1987');
-                else if (continueActive) explica('voluntariaDescription', 'Desde los 65 basta con 15 años de servicio. Pídela con 6 meses de antelación (art. 386 de la LOPJ).' + (voluntaria.evalDate > forzosaDesde ? ' Como llega después de los 70, solo vale si te conceden la prórroga.' : ''));
-                else explica('voluntariaDescription', 'Desde los 65 basta con 15 años de servicio (art. 386 de la LOPJ). Si ya dejaste la carrera, pídela tú: no llega sola.', 'disposición adicional 10.ª del RDLeg 670/1987');
+                const hijos = ' Si tienes hijos, con esta jubilación no se cobra el complemento por hijos.';
+                if (viaVoluntaria === 'general') explica('voluntariaDescription', 'Hacen falta 60 años cumplidos y 30 de servicio.' + (voluntaria && !continueActive ? ' Pídela tú: se cobra desde el mes siguiente.' : '') + hijos, 'art. 28.2.b y disposición adicional 18.ª del RDLeg 670/1987');
+                else if (continueActive) explica('voluntariaDescription', 'Desde los 65 basta con 15 años de servicio. Pídela con 6 meses de antelación (art. 386 de la LOPJ).' + (voluntaria.evalDate > forzosaDesde ? ' Como llega después de los 70, solo vale si te conceden la prórroga.' : '') + hijos, 'disposición adicional 18.ª del RDLeg 670/1987');
+                else explica('voluntariaDescription', 'Desde los 65 basta con 15 años de servicio (art. 386 de la LOPJ). Si ya dejaste la carrera, pídela tú: no llega sola.' + hijos, 'disposiciones adicionales 10.ª y 18.ª del RDLeg 670/1987');
             } else {
                 document.getElementById('voluntariaDate').innerText = 'No llegas antes de los 72';
                 document.getElementById('voluntariaAgeExact').innerText = '';

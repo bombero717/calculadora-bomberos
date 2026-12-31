@@ -1115,7 +1115,7 @@
             // Si no se llega a esa vía, sobra el recuadro del porcentaje y los años.
             document.getElementById('voluntariaPercent').parentElement.parentElement.classList.toggle('hidden', !voluntaria);
             document.getElementById('forzosaPercent').parentElement.parentElement.classList.toggle('hidden', !forzosa);
-            explica('voluntariaDescription', 'Hacen falta 60 años cumplidos y 30 de servicio.' + (voluntaria && !continueActive ? ' Pide tú la pensión: se cobra desde el mes siguiente.' : ''), 'art. 28.2.b del RDLeg 670/1987');
+            explica('voluntariaDescription', 'Hacen falta 60 años cumplidos y 30 de servicio.' + (voluntaria && !continueActive ? ' Pide tú la pensión: se cobra desde el mes siguiente.' : '') + (voluntaria ? ' Si tienes hijos, con este retiro no se cobra el complemento por hijos.' : ''), 'art. 28.2.b' + (voluntaria ? ' y disposición adicional 18.ª' : '') + ' del RDLeg 670/1987');
             if (voluntaria) {
                 const age = ageAtDate(birthDate, voluntaria.evalDate);
                 document.getElementById('voluntariaDate').innerText = formatDate(voluntaria.evalDate);

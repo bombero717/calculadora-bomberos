@@ -1105,7 +1105,7 @@
             if (!continueActive && voluntaria) document.getElementById(addYearsAndMonths(birthDate, 65, 0) <= calcDate ? 'voluntariaDate' : 'forzosaDate').closest('.rounded-2xl').classList.add('hidden');
 
             explica('voluntariaDescription', 'Hacen falta 60 años cumplidos y 30 de servicio.' +
-                (voluntaria && forzosa && voluntaria.evalDate > forzosa.evalDate ? ' Los completas después de los 65: solo te vale si te conceden seguir en activo.' : '') + (voluntaria && !continueActive ? ' Pídela tú: se cobra desde el mes siguiente.' : ''), 'art. 28.2.b del RDLeg 670/1987');
+                (voluntaria && forzosa && voluntaria.evalDate > forzosa.evalDate ? ' Los completas después de los 65: solo te vale si te conceden seguir en activo.' : '') + (voluntaria && !continueActive ? ' Pídela tú: se cobra desde el mes siguiente.' : '') + (voluntaria ? ' Si tienes hijos, con esta jubilación no se cobra el complemento por hijos.' : ''), 'art. 28.2.b' + (voluntaria ? ' y disposición adicional 18.ª' : '') + ' del RDLeg 670/1987');
             // Si no se llega a esa vía, sobra el recuadro del porcentaje y los años.
             document.getElementById('voluntariaPercent').parentElement.parentElement.classList.toggle('hidden', !voluntaria);
             document.getElementById('forzosaPercent').parentElement.parentElement.classList.toggle('hidden', !forzosa);

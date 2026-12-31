@@ -510,9 +510,11 @@
                     <h3 id="ssNoticeTitle" class="text-base font-bold text-slate-900 mb-2"></h3>
                     <ul class="list-disc pl-5 space-y-1.5">
                         <li id="ssNoticeUltimo" class="hidden"><strong>Este resultado solo vale si lo último que cotizaste fue en Clases Pasivas.</strong> Si después cotizaste a la Seguridad Social, lo normal es que tu pensión la lleve ella, con sus propias edades (Real Decreto 691/1991, art. 4.2).</li>
+                        <li id="ssNoticeFecha" class="hidden"><strong>¿Ya dejaste el servicio al Estado?</strong> Pon tu tiempo en «Años / Meses / Días»: con la fecha de ingreso se cuenta hasta hoy.</li>
                         <li id="ssNoticeDiferencia"></li>
                         <li id="ssNoticeElegir" class="hidden"><strong>Si los sumas, no podrás cobrar además otra jubilación de la Seguridad Social:</strong> tendrás que elegir una (Real Decreto 691/1991, art. 5).<span class="no-print"> <a href="/funcionarios-docentes/preguntas-frecuentes.html#sumar-seguridad-social" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">Cuándo se pueden cobrar dos pensiones</a></span></li>
                         <li id="ssNoticePedir"><strong>No se suman solos:</strong> hay que pedirlo en la solicitud de la jubilación, que trae una casilla para el «cómputo recíproco» (Real Decreto 691/1991, art. 4).</li>
+                        <li id="ssNoticePrevios">Si algunos de esos años ya te cuentan para los trienios (de interino o de laboral en la Administración), mira también la casilla <strong>«Servicios previos»</strong> de la solicitud: se marca solo si <strong>no</strong> quieres que se cuenten, para que la pensión sea compatible con la de la Seguridad Social.</li>
                         <li id="ssNoticeCinco" class="hidden">Como necesitas esos años para llegar a los 30, tus cinco últimos años de servicio tienen que ser de Clases Pasivas (disposición adicional 16.ª del RDLeg 670/1987).<span id="ssNoticeCincoActivo"> Si sigues en activo hasta entonces, lo normal es que ya lo cumplas.</span></li>
                         <li id="ssNoticeGrupo">Esos años se pagan según el grupo en que cotizaste. Si era más bajo que el tuyo de ahora, <strong>cobrarás menos</strong> de lo que sale con ese porcentaje, y la diferencia crece cuantos más años sumes.</li>
                     </ul>
@@ -978,7 +980,9 @@
             document.getElementById('ssNotice').classList.toggle('hidden', !ss);
             if (!ss) return;
             document.getElementById('ssNoticeTitle').innerText = 'Has sumado ' + fmtTiempoSS(ss) + ' de la Seguridad Social';
-            const v = con.voluntaria, v0 = sin.voluntaria, f = con.forzosa, f0 = sin.forzosa;
+            const f = con.forzosa, f0 = sin.forzosa, v0 = sin.voluntaria;
+            // Una voluntaria posterior a la forzosa no se da por alcanzada: depende de que concedan seguir en activo.
+            const v = con.voluntaria && f && +con.voluntaria.evalDate > +f.evalDate ? null : con.voluntaria;
             const partes = [];
             let soloPct = false;
             if (v && !v0) partes.push('no llegarías a tiempo a la voluntaria');
@@ -987,20 +991,22 @@
             if (f && !f0) partes.push('no llegarías a los 15 años que hacen falta para la pensión');
             else if (f && +f.evalDate < +f0.evalDate) partes.push('la forzosa no te llegaría hasta el ' + formatDate(f0.evalDate) + ', pidiendo prórroga');
             else if (f && f.percentage > f0.percentage) partes.push(soloPct ? 'la forzosa, con el ' + fmtPct(f0.percentage) : 'la forzosa sería con el ' + fmtPct(f0.percentage));
-            const t = partes.length ? 'Sin sumarlos, ' + partes.join(', y ') + '.'
+            const t = !con.voluntaria && !f ? 'Ni sumándolos llegas a los 15 años que hacen falta para la pensión.'
+                : partes.length ? 'Sin sumarlos, ' + partes.join(', y ') + '.'
                 : (v ? v0 : f0) && (v ? v0 : f0).percentage === 100
                     ? 'No te hace falta sumarlos: sin ellos ya llegas al 100 %, que es el máximo, y en la misma fecha.'
                     : 'Con estos datos, sumarlos no cambia ni la fecha ni el porcentaje: solo cuentan los años completos.';
             // Si sumarlos no cambia nada, sobran las condiciones para pedirlo.
-            ['ssNoticePedir', 'ssNoticeGrupo'].forEach(id => document.getElementById(id).classList.toggle('hidden', !partes.length));
+            ['ssNoticePedir', 'ssNoticePrevios', 'ssNoticeGrupo'].forEach(id => document.getElementById(id).classList.toggle('hidden', !partes.length));
             document.getElementById('ssNoticeDiferencia').innerText = t;
-            document.getElementById('ssNoticeCinco').classList.toggle('hidden', !(v && v.mesesPropios < 360));
+            document.getElementById('ssNoticeCinco').classList.toggle('hidden', !(con.voluntaria && con.voluntaria.mesesPropios < 360));
             // Sin 15 años en la Seguridad Social no hay allí otra jubilación que elegir.
             document.getElementById('ssNoticeElegir').classList.toggle('hidden', ss.meses < 180);
             // Quien ya no sigue en activo puede haber cotizado después a la Seguridad Social: entonces resuelve ella.
             const sigue = document.getElementById('continueActive').checked;
             document.getElementById('ssNoticeUltimo').classList.toggle('hidden', sigue);
             document.getElementById('ssNoticeCincoActivo').classList.toggle('hidden', !sigue);
+            document.getElementById('ssNoticeFecha').classList.toggle('hidden', sigue || serviceInputMode !== 'entry');
         }
 
         function calculate() {
@@ -1075,6 +1081,8 @@
             const sinDerecho = !forzosa;
             document.getElementById('carenciaNotice').classList.toggle('hidden', !sinDerecho);
 
+            document.getElementById('voluntariaDescription').innerText = 'Primer día en que cumples ambos requisitos: 60 años de edad y 30 años de servicios efectivos al Estado (art. 28.2.b RDLeg 670/1987).' +
+                (voluntaria && forzosa && voluntaria.evalDate > forzosa.evalDate ? ' Como llega después de la forzosa, solo vale si te conceden seguir en activo hasta entonces.' : '');
             if (voluntaria) {
                 const age = ageAtDate(birthDate, voluntaria.evalDate);
                 document.getElementById('voluntariaDate').innerText = formatDate(voluntaria.evalDate);

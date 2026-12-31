@@ -1137,6 +1137,8 @@
         });
 
         setServiceMode('entry');
+        // Al volver atrás, el navegador deja la casilla marcada: se abre su bloque para que se vea si falta el tiempo.
+        window.addEventListener('pageshow', () => { mostrarSS(); calculate(); });
 
         if ('serviceWorker' in navigator) {
             window.addEventListener('load', () => {

@@ -4228,6 +4228,15 @@ const HUB_PROFESIONES = [
     "alias": "montador de cableado, montadora de cableado, montador de cableado eléctrico, montadora de cableado eléctrico, montador de mazos de cables, montadora de mazos de cables, montador de arneses, cableador, cableadora, cableador industrial, operario de cableado, operaria de cableado, operario de mazos, operaria de mazos, confeccionador de mazos de cables, confeccionadora de mazos de cables, ensamblador de cables, ensambladora de cables, ensamblador de arneses, mazos de cables, mazo de cables, arneses eléctricos, arnés de cables, crimpador, crimpadora, engastador de terminales, fábrica de cableado"
   },
   {
+    "nombre": "Montadores de Cuadros Eléctricos",
+    "slug": "montadores-cuadros-electricos",
+    "propia": false,
+    "categoria": "Industria, Metal y Mantenimiento",
+    "color": "zinc",
+    "cotizacion": "Empleado",
+    "alias": "cuadrista, cuadristas, montador de cuadros, montadora de cuadros, montador de cuadros eléctricos, montadora de cuadros eléctricos, montadores de cuadros, montador de armarios eléctricos, montadora de armarios eléctricos, cableador de cuadros, cableadora de cuadros, cableador de armarios eléctricos, cuadrista eléctrico, electricista cuadrista, electricista de cuadros, oficial cuadrista, montador de cuadros de control, montador de cuadros de maniobra, montador de cuadros de distribución, montador de cuadros de automatización, ensamblador de cuadros eléctricos, ensambladora de cuadros eléctricos, taller de cuadros eléctricos"
+  },
+  {
     "nombre": "Operarios de Línea de Montaje de Automoción",
     "slug": "operarios-linea-montaje-automocion",
     "propia": false,

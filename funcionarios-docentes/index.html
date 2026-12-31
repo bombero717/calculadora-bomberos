@@ -463,7 +463,7 @@
 
                 <!-- AVISO: no se alcanza la carencia mínima -->
                 <div id="carenciaNotice" class="hidden bg-violet-50 border border-violet-200 rounded-2xl p-4 text-sm text-violet-900 leading-relaxed">
-                    <strong>Sin derecho a pensión:</strong> con los datos introducidos no llegas al mínimo de <strong>15 años</strong> de servicios efectivos (art. 29 de la Ley de Clases Pasivas). A los 65 años solo se puede pedir prórroga para completarlos si ya tienes 12 (art. 28.2.a). Revisa los datos introducidos.
+                    <strong>Sin derecho a pensión:</strong> con los datos introducidos no llegas al mínimo de <strong>15 años</strong> de servicios efectivos (art. 29 de la Ley de Clases Pasivas). Si sigues en la enseñanza pública, a los 65 años puedes pedir prórroga para completarlos, pero solo si ya tienes 12 (art. 28.2.a). Revisa los datos introducidos.
                 </div>
 
                 <div id="avisoFecha" class="hidden bg-amber-50 border border-amber-300 rounded-2xl p-4 text-base text-amber-900 leading-relaxed">
@@ -522,7 +522,7 @@
                         <li id="ssNoticeGrupo">Esos años se pagan según el grupo en que cotizaste. Si era más bajo que el tuyo de ahora, <strong>cobrarás menos</strong> de lo que sale con ese porcentaje, pero no menos que sin sumarlos.</li>
                     </ul>
                 </div>
-                <p class="bg-white p-4 rounded-2xl border border-slate-200 text-base text-slate-700 leading-relaxed"><strong>¿Has pasado de un grupo a otro, por ejemplo de maestro a profesor de secundaria?</strong> Los años en el grupo más bajo se pagan con la cantidad de ese grupo: cobrarás menos de lo que da ese porcentaje aplicado a tu cuerpo de ahora (art. 31.2 del RDLeg 670/1987).</p>
+                <p class="bg-white p-4 rounded-2xl border border-slate-200 text-base text-slate-700 leading-relaxed"><strong>¿Has pasado de un grupo a otro, por ejemplo de maestro a profesor de secundaria?</strong> Los años en el grupo más bajo se pagan, en general, con la cantidad de ese grupo: puedes cobrar menos de lo que da ese porcentaje aplicado a tu cuerpo de ahora (art. 31.2 del RDLeg 670/1987).</p>
                 <div class="no-print text-center text-base">
                     <a href="/funcionarios-docentes/preguntas-frecuentes.html#cuanto-cobrare" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">¿Cuál será la cuantía de tu jubilación? <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></a>
                 </div>
@@ -1108,7 +1108,8 @@
                 document.getElementById('forzosaPercent').innerText = fmtPct(forzosa.percentage);
                 document.getElementById('forzosaServicio').innerText = fmtAnios(forzosa.serviceMonths) + conSS;
                 document.getElementById('forzosaDescription').innerText = (+forzosa.evalDate === +forzosaDesde)
-                    ? 'Se declara de oficio al cumplir los 65 años (art. 28.2.a). En Clases Pasivas sigue siendo a los 65: la subida a los 67 es solo para la Seguridad Social. Puede solicitarse prórroga hasta el fin del curso académico, no calculada aquí.'
+                    ? (continueActive ? 'Se declara de oficio al cumplir los 65 años (art. 28.2.a). En Clases Pasivas sigue siendo a los 65: la subida a los 67 es solo para la Seguridad Social. Puede solicitarse prórroga hasta el fin del curso académico, no calculada aquí.'
+                        : 'Si ya no eres funcionario docente, la pensión no llega sola: tienes que pedirla tú a partir de esa fecha (disposición adicional 10.ª del RDLeg 670/1987). Si lo sigues siendo, la jubilación se declara de oficio al cumplir los 65 años (art. 28.2.a).')
                     : 'A los 65 años aún no llegas a los 15 de servicio. Esta es la fecha en que los completas si pides la prórroga: hay que solicitarla, tener ya 12 años de servicio y ser apto (art. 28.2.a del RDLeg 670/1987).';
             } else {
                 document.getElementById('forzosaDate').innerText = '--/--/----';

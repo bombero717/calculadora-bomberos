@@ -463,7 +463,7 @@
 
                 <!-- AVISO: no se alcanza la carencia mínima -->
                 <div id="carenciaNotice" class="hidden bg-violet-50 border border-violet-200 rounded-2xl p-4 text-sm text-violet-900 leading-relaxed">
-                    <strong>Sin derecho a pensión:</strong> con los datos introducidos no llegas al mínimo de <strong>15 años</strong> de servicios efectivos (art. 29 de la Ley de Clases Pasivas). A los 70 años solo se puede pedir prórroga para completarlos si ya tienes 12 (art. 28.2.a). Revisa los datos introducidos.
+                    <strong>Sin derecho a pensión:</strong> con los datos introducidos no llegas al mínimo de <strong>15 años</strong> de servicios efectivos (art. 29 de la Ley de Clases Pasivas). Si sigues en la carrera, a los 70 años puedes pedir prórroga para completarlos, pero solo si ya tienes 12 (art. 28.2.a). Revisa los datos introducidos.
                 </div>
 
                 <div id="avisoFecha" class="hidden bg-amber-50 border border-amber-300 rounded-2xl p-4 text-base text-amber-900 leading-relaxed">
@@ -1138,7 +1138,8 @@
                 document.getElementById('forzosaPercent').innerText = fmtPct(forzosa.percentage);
                 document.getElementById('forzosaServicio').innerText = fmtAnios(forzosa.serviceMonths) + conSS;
                 document.getElementById('forzosaDescription').innerText = (+forzosa.evalDate === +forzosaDesde)
-                    ? 'Se declara de oficio al cumplir los 70 años (art. 386.1 LOPJ). Puede solicitarse prórroga hasta los 72, con 2 meses de antelación — no calculada aquí, es a petición del interesado.'
+                    ? (continueActive ? 'Se declara de oficio al cumplir los 70 años (art. 386.1 LOPJ). Puede solicitarse prórroga hasta los 72, con 2 meses de antelación — no calculada aquí, es a petición del interesado.'
+                        : 'Si ya no eres juez, fiscal o letrado de la Administración de Justicia, la pensión no llega sola: tienes que pedirla tú a partir de esa fecha (disposición adicional 10.ª del RDLeg 670/1987). Si lo sigues siendo, la jubilación se declara de oficio al cumplir los 70 años (art. 386.1 LOPJ).')
                     : 'A los 70 años aún no llegas a los 15 de servicio. Esta es la fecha en que los completas si pides la prórroga: hay que solicitarla, tener ya 12 años de servicio y ser apto (art. 28.2.a del RDLeg 670/1987).';
             } else {
                 document.getElementById('forzosaDate').innerText = '--/--/----';

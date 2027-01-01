@@ -26,16 +26,17 @@ const HUB_PROFESIONES = [
     "nombre": "Policía Nacional",
     "slug": "policia-nacional",
     "propia": true,
-    "badge": "Clases Pasivas",
-    "badgeColor": "slate",
-    "alias": "agente de policía, inspector de policía"
+    "badge": "Funcionario",
+    "badgeColor": "indigo",
+    "alias": "clases pasivas, agente de policía, inspector de policía"
   },
   {
     "nombre": "Guardia Civil",
     "slug": "guardia-civil",
     "propia": true,
-    "badge": "Clases Pasivas",
-    "badgeColor": "slate"
+    "badge": "Empleado público",
+    "badgeColor": "lime",
+    "alias": "clases pasivas"
   },
   {
     "nombre": "Ertzaintza",
@@ -76,33 +77,33 @@ const HUB_PROFESIONES = [
     "nombre": "Funcionarios Docentes",
     "slug": "funcionarios-docentes",
     "propia": true,
-    "badge": "Clases Pasivas",
-    "badgeColor": "slate",
-    "alias": "profesor, profesores, profesora, maestro, maestra, docente, docentes, maestro de educación primaria, maestro de educación infantil"
+    "badge": "Empleado público",
+    "badgeColor": "lime",
+    "alias": "clases pasivas, profesor, profesores, profesora, maestro, maestra, docente, docentes, maestro de educación primaria, maestro de educación infantil"
   },
   {
     "nombre": "Administración General del Estado",
     "slug": "administracion-general-estado",
     "propia": true,
-    "badge": "Clases Pasivas",
-    "badgeColor": "slate",
-    "alias": "técnico de prestaciones, funcionario, funcionaria, funcionarios, funcionario del Estado, funcionaria del Estado"
+    "badge": "Funcionario",
+    "badgeColor": "indigo",
+    "alias": "clases pasivas, técnico de prestaciones, funcionario, funcionaria, funcionarios, funcionario del Estado, funcionaria del Estado"
   },
   {
     "nombre": "Carrera Judicial y Fiscal",
     "slug": "carrera-judicial-fiscal",
     "propia": true,
-    "badge": "Clases Pasivas",
-    "badgeColor": "slate",
-    "alias": "carrera judicial, carrera fiscal"
+    "badge": "Funcionario",
+    "badgeColor": "indigo",
+    "alias": "clases pasivas, carrera judicial, carrera fiscal"
   },
   {
     "nombre": "Fuerzas Armadas",
     "slug": "fuerzas-armadas",
     "propia": true,
-    "badge": "Clases Pasivas",
-    "badgeColor": "slate",
-    "alias": "militar, militares, militar de carrera, oficial del ejército, suboficial"
+    "badge": "Empleado público",
+    "badgeColor": "lime",
+    "alias": "clases pasivas, militar, militares, militar de carrera, oficial del ejército, suboficial"
   },
   {
     "nombre": "Minería",

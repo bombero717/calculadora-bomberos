@@ -421,7 +421,7 @@
                     <p id="resumenIntro" class="text-lg font-semibold text-slate-900"></p>
                     <p id="resumenFecha" class="font-black tracking-tight text-emerald-700 leading-tight" style="font-size:clamp(1.15rem,5.7vw,2rem);white-space:nowrap"></p>
                     <p id="resumenEdad" class="text-lg text-slate-700"></p>
-                    <p id="resumenIngreso" class="hidden mt-2 text-base font-semibold text-amber-900">¿Ingresaste desde 2011 sin ser antes militar, alumno ni funcionario? Pulsa «Fecha de ingreso».</p>
+                    <p id="resumenIngreso" class="hidden mt-2 text-base font-semibold text-amber-900">¿Ingresaste desde 2011? Esta fecha solo vale si en 2010 ya eras militar, alumno de la academia o funcionario del Estado. Si no, pulsa «Fecha de ingreso».</p>
                     <button type="button" onclick="verResultado()" class="mt-3 w-full inline-flex items-center justify-center gap-2 bg-emerald-700 text-white text-lg font-bold py-3 px-3 rounded-xl">
                         Ver el resultado completo
                         <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3.6" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 8l8 8 8-8"/></svg>
@@ -460,12 +460,12 @@
 
                 <!-- Con «Años / Meses / Días» no se sabe cuándo ingresó -->
                 <div id="avisoIngreso" class="hidden no-print bg-amber-50 border border-amber-300 rounded-2xl p-4 text-base text-amber-900 leading-relaxed">
-                    <strong>¿Ingresaste desde 2011, sin ser antes militar, alumno de una academia militar ni funcionario?</strong> Este resultado no es el tuyo. Pulsa «Fecha de ingreso» y pon el día en que entraste.
+                    <strong>¿Ingresaste desde 2011?</strong> Esta fecha solo vale si en 2010 ya eras militar, alumno de la academia o funcionario del Estado. Si no, pulsa «Fecha de ingreso».
                 </div>
 
                 <!-- Con fecha de 2011 o después: casos en que el resultado es otro -->
                 <div class="solo-rg hidden no-print bg-amber-50 border border-amber-300 rounded-2xl p-4 text-base text-amber-900 leading-relaxed space-y-2">
-                    <p><strong>¿Antes de 2011 ya eras militar, alumno de una academia militar o funcionario del Estado, sin interrupción desde entonces?</strong> Te tocan otras reglas. Pon el día en que entraste, no el del ascenso. Si eras alumno o funcionario, pon todo tu tiempo en «Años / Meses / Días».</p>
+                    <p><strong>¿En 2010 ya eras militar, alumno de la academia o funcionario del Estado?</strong> Te tocan otras reglas. Pon el día en que entraste, no el del ascenso. Si eras alumno o funcionario, pon todo tu tiempo en «Años / Meses / Días».</p>
                     <p><strong>¿Eres tropa, marinería o complemento con un compromiso temporal?</strong> El tuyo acaba antes de los 65: usa la <a href="/jubilacion-ordinaria/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">calculadora general</a> con los días de tu vida laboral.</p>
                 </div>
 
@@ -1306,7 +1306,7 @@
             const dudaIngreso = serviceInputMode === 'ymd' && getServiceMonths() <= completeMonthsBetween(new Date(2011, 0, 1), startOfDay(new Date()));
             ['avisoIngreso', 'resumenIngreso'].forEach(id => document.getElementById(id).classList.toggle('hidden', !dudaIngreso));
             const avisoMovil = document.getElementById('resumenIngreso');
-            avisoMovil.textContent = general ? '¿Antes de 2011 ya eras militar? Pon el día en que entraste, no el del ascenso.' : '¿Ingresaste desde 2011 sin ser antes militar, alumno ni funcionario? Pulsa «Fecha de ingreso».';
+            avisoMovil.textContent = general ? '¿En 2010 ya eras militar? Pon el día en que entraste, no el del ascenso.' : '¿Ingresaste desde 2011? Esta fecha solo vale si en 2010 ya eras militar, alumno de la academia o funcionario del Estado. Si no, pulsa «Fecha de ingreso».';
             if (general) { avisoMovil.classList.remove('hidden'); calcularGeneral(); return; }
             const birthDateVal = document.getElementById('birthDate').value;
             if (!birthDateVal) {

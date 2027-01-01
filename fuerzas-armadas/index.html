@@ -324,8 +324,8 @@
                         </label>
                         <input type="date" id="entryDate"
                             class="w-full px-3 py-1.5 border border-slate-300 rounded-lg focus:ring-2 focus:ring-fuerzas-500 outline-none text-slate-900 font-bold text-lg bg-white">
-                        <p id="ayudaIngreso" class="text-base text-slate-600 mt-1">O introduce el tiempo de servicio en <strong>Años / Meses / Días</strong> (elige este campo si ya lo dejaste). <a href="/fuerzas-armadas/como-funciona.html#que-tiempo-cuenta" target="_blank" rel="noopener noreferrer" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">Lo que duraba la mili no cuenta</a></p>
-                        <p class="solo-rg hidden text-base text-slate-600 mt-1">Pon el día en que entraste, aunque fuera en una academia militar: allí ya se cotiza.</p>
+                        <p class="text-base text-slate-600 mt-1">Pon el día en que entraste, no el del ascenso.</p>
+                        <p class="text-base text-slate-600 mt-1">Si antes de 2011 eras alumno de la academia o funcionario, o si ya lo dejaste, usa <strong>Años / Meses / Días</strong>. <a href="/fuerzas-armadas/como-funciona.html#que-tiempo-cuenta" target="_blank" rel="noopener noreferrer" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">Lo que duraba la mili no cuenta</a></p>
                     </div>
 
                     <div id="ymdInputGroup" class="hidden">
@@ -346,7 +346,7 @@
                                     class="w-full px-2 py-1.5 border border-slate-300 rounded-lg text-lg text-center font-bold text-slate-800">
                             </div>
                         </div>
-                        <p class="text-sm text-slate-500 mt-1">Tal como figuran en tu expediente.</p>
+                        <p class="text-sm text-slate-500 mt-1">Solo si antes de 2011 ya eras militar, alumno o funcionario. Tal como figuran en tu expediente.</p>
                     </div>
                 </div>
 
@@ -421,7 +421,6 @@
                     <p id="resumenIntro" class="text-lg font-semibold text-slate-900"></p>
                     <p id="resumenFecha" class="font-black tracking-tight text-emerald-700 leading-tight" style="font-size:clamp(1.15rem,5.7vw,2rem);white-space:nowrap"></p>
                     <p id="resumenEdad" class="text-lg text-slate-700"></p>
-                    <p id="resumenIngreso" class="hidden mt-2 text-base font-semibold text-amber-900">¿Ingresaste desde 2011? Esta fecha solo vale si en 2010 ya eras militar, alumno de la academia o funcionario del Estado. Si no, pulsa «Fecha de ingreso».</p>
                     <button type="button" onclick="verResultado()" class="mt-3 w-full inline-flex items-center justify-center gap-2 bg-emerald-700 text-white text-lg font-bold py-3 px-3 rounded-xl">
                         Ver el resultado completo
                         <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3.6" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 8l8 8 8-8"/></svg>
@@ -458,14 +457,8 @@
                     <div id="printHeaderMeta" class="text-base mt-3 pt-2 border-t border-slate-200 flex justify-between font-mono text-slate-800 bg-slate-50 p-2 rounded"></div>
                 </div>
 
-                <!-- Con «Años / Meses / Días» no se sabe cuándo ingresó -->
-                <div id="avisoIngreso" class="hidden no-print bg-amber-50 border border-amber-300 rounded-2xl p-4 text-base text-amber-900 leading-relaxed">
-                    <strong>¿Ingresaste desde 2011?</strong> Esta fecha solo vale si en 2010 ya eras militar, alumno de la academia o funcionario del Estado. Si no, pulsa «Fecha de ingreso».
-                </div>
-
-                <!-- Con fecha de 2011 o después: casos en que el resultado es otro -->
+                <!-- Con fecha de 2011 o después y compromiso temporal: el resultado es otro -->
                 <div class="solo-rg hidden no-print bg-amber-50 border border-amber-300 rounded-2xl p-4 text-base text-amber-900 leading-relaxed space-y-2">
-                    <p><strong>¿En 2010 ya eras militar, alumno de la academia o funcionario del Estado?</strong> Te tocan otras reglas. Pon el día en que entraste, no el del ascenso. Si eras alumno o funcionario, pon todo tu tiempo en «Años / Meses / Días».</p>
                     <p><strong>¿Eres tropa, marinería o complemento con un compromiso temporal?</strong> El tuyo acaba antes de los 65: usa la <a href="/jubilacion-ordinaria/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">calculadora general</a> con los días de tu vida laboral.</p>
                 </div>
 
@@ -1020,12 +1013,10 @@
             document.querySelectorAll('.solo-cp').forEach(e => e.classList.toggle('hidden', general));
             document.querySelectorAll('.solo-rg').forEach(e => e.classList.toggle('hidden', !general));
             const poner = (id, t) => { document.getElementById(id).textContent = t; };
-            poner('entryLabel', general ? 'Fecha de ingreso en las Fuerzas Armadas' : 'Fecha de ingreso como militar profesional');
             poner('ssCheckLabel', general ? 'También he cotizado en otros trabajos' : 'También he cotizado a la Seguridad Social antes o después de ser militar');
             poner('ssDaysLabel', general ? 'Total de días cotizados, con los de militar' : 'Días cotizados');
             document.getElementById('ssDaysTGSS').placeholder = general ? 'Ej: 6500' : 'Ej: 1500';
             document.getElementById('ssYMDLabel').classList.toggle('hidden', !general);
-            document.getElementById('ayudaIngreso').classList.toggle('hidden', general);
             poner('continueLabel', general ? 'Seguiré cotizando, en activo o en la reserva, hasta mi retiro' : 'Seguiré en activo o en la reserva hasta mi retiro');
         }
 
@@ -1302,12 +1293,7 @@
         function calculate() {
             const general = ingresoDesde2011();
             mostrarRegimen(general);
-            // Con más servicio del que cabe desde 2011, seguro que ingresó antes: sobra el aviso.
-            const dudaIngreso = serviceInputMode === 'ymd' && getServiceMonths() <= completeMonthsBetween(new Date(2011, 0, 1), startOfDay(new Date()));
-            ['avisoIngreso', 'resumenIngreso'].forEach(id => document.getElementById(id).classList.toggle('hidden', !dudaIngreso));
-            const avisoMovil = document.getElementById('resumenIngreso');
-            avisoMovil.textContent = general ? '¿En 2010 ya eras militar? Pon el día en que entraste, no el del ascenso.' : '¿Ingresaste desde 2011? Esta fecha solo vale si en 2010 ya eras militar, alumno de la academia o funcionario del Estado. Si no, pulsa «Fecha de ingreso».';
-            if (general) { avisoMovil.classList.remove('hidden'); calcularGeneral(); return; }
+            if (general) { calcularGeneral(); return; }
             const birthDateVal = document.getElementById('birthDate').value;
             if (!birthDateVal) {
                 showEmptyState('Simulador Preparado', 'Introduce la fecha de nacimiento y los servicios efectivos al Estado para obtener los escenarios de jubilación.');

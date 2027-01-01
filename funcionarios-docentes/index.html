@@ -340,7 +340,12 @@
                                     class="w-full px-2 py-1.5 border border-slate-300 rounded-lg text-lg text-center font-bold text-slate-800">
                             </div>
                         </div>
-                        <p class="text-sm text-slate-500 mt-1">Solo si entraste antes de 2011; si fue después, pon la fecha de ingreso. Los años de interino van en la casilla de abajo.</p>
+                        <div class="flex items-center space-x-2 mt-3">
+                            <input type="checkbox" id="antes2011" checked aria-describedby="antes2011Nota"
+                                class="w-4 h-4 shrink-0 text-slate-700 border-slate-300 rounded focus:ring-slate-500">
+                            <label for="antes2011" class="text-base font-medium text-slate-700 cursor-pointer select-none">Antes de 2011 ya era funcionario, de carrera o en prácticas</label>
+                        </div>
+                        <p id="antes2011Nota" class="text-base text-slate-600 mt-1">Desmárcala si entraste después. Los años de interino van en la casilla de abajo.</p>
                     </div>
                 </div>
 
@@ -561,7 +566,7 @@
 
                 <!-- NOTA EXPLICATIVA SOBRE CÓMPUTO LEGAL -->
                 <p class="solo-cp no-print px-1 text-base text-slate-600 leading-relaxed">Para maestros y profesores funcionarios que ingresaron antes de 2011, o después si ya estaban en Clases Pasivas. Si no es tu caso, pon tu «Fecha de ingreso» y te sale la tuya. Si eres docente del País Vasco y cotizas a la Seguridad Social, usa la <a href="/jubilacion-ordinaria/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">calculadora general</a>, entraras cuando entraras. <a href="/funcionarios-docentes/preguntas-frecuentes.html#universidad" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">¿Eres profesor universitario?</a> El resultado es orientativo: la pensión la reconoce el INSS, con <a href="/funcionarios-docentes/normativa.html" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">estas normas</a>.</p>
-                <p class="solo-rg hidden no-print px-1 text-base text-slate-600 leading-relaxed"><span id="notaSinParar">Contamos que has cotizado sin parar desde que ingresaste. Si has tenido una excedencia o ya no eres funcionario, usa la <a href="/jubilacion-ordinaria/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">calculadora general</a> con los días de tu vida laboral. </span><a href="/funcionarios-docentes/preguntas-frecuentes.html#universidad" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">¿Eres profesor universitario?</a> El resultado es orientativo: la pensión la reconoce el INSS, con <a href="/funcionarios-docentes/normativa.html#desde-2011" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">estas normas</a>.</p>
+                <p class="solo-rg hidden no-print px-1 text-base text-slate-600 leading-relaxed"><span id="notaSinParar">Contamos que has cotizado sin parar desde que ingresaste. Si has tenido una excedencia o ya no eres funcionario, pon solo tu tiempo de funcionario en <strong>Años / Meses / Días</strong>. </span><a href="/funcionarios-docentes/preguntas-frecuentes.html#universidad" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">¿Eres profesor universitario?</a> El resultado es orientativo: la pensión la reconoce el INSS, con <a href="/funcionarios-docentes/normativa.html#desde-2011" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">estas normas</a>.</p>
                 <div class="solo-rg hidden solo-informe p-3 bg-slate-100 rounded-xl text-base text-slate-500 leading-normal border border-slate-200">
                     <p><strong>Criterio legal aplicado:</strong> quien ingresó desde 2011 sin venir de Clases Pasivas está en el Régimen General (Ley General de la Seguridad Social, disposición adicional 3.ª). El porcentaje sale de su artículo 210. La edad de la jubilación forzosa es la misma en que puedes cobrar la pensión sin recorte (Estatuto Básico del Empleado Público, art. 67.4). Resultado orientativo: no sustituye el reconocimiento oficial de la Seguridad Social.</p>
                 </div>
@@ -647,7 +652,12 @@
         let serviceInputMode = 'entry';
 
         function setServiceMode(mode) {
-            if (serviceInputMode === 'entry') syncFromEntryDate();
+            if (serviceInputMode === 'entry') {
+                syncFromEntryDate();
+                // Con fecha de ingreso ya se sabe: la casilla sale como corresponde.
+                const ingreso = mode === 'ymd' && getServiceStartDate();
+                if (ingreso) document.getElementById('antes2011').checked = ingreso < new Date(2011, 0, 1);
+            }
             serviceInputMode = mode;
             const entryGroup = document.getElementById('entryInputGroup');
             const ymdGroup = document.getElementById('ymdInputGroup');
@@ -766,8 +776,8 @@
                 if (ingresoDesde2011()) return [
                     ['Titular', v('pdfNameInput').trim(), true],
                     ['Fecha de nacimiento', formatDate(new Date(v('birthDate') + 'T00:00:00')), true],
-                    ['Ingreso como funcionario', formatDate(new Date(v('entryDate') + 'T00:00:00')), true],
-                    ['Cotizado hasta hoy', fmtAnios(mesesHastaHoy(getCotizado())) + (getTiempoSS() ? ', con lo de funcionario y lo de otros trabajos' : ', contando sin parar desde tu ingreso'), true],
+                    serviceInputMode === 'entry' ? ['Ingreso como funcionario', formatDate(new Date(v('entryDate') + 'T00:00:00')), true] : ['Ingreso', 'desde 2011', true],
+                    ['Cotizado hasta hoy', fmtAnios(mesesHastaHoy(getCotizado())) + (getTiempoSS() ? ', con lo de funcionario y lo de otros trabajos' : serviceInputMode === 'entry' ? ', contando sin parar desde tu ingreso' : ''), true],
                     ['Hasta jubilarte', document.getElementById('continueActive').checked ? 'sigues cotizando' : 'no se cuenta cotización futura', true]
                 ];
                 return [
@@ -975,8 +985,9 @@
         }
 
         // Ingreso a partir del 1-1-2011: el funcionario cotiza en el Régimen General, no en Clases Pasivas.
-        // Solo se sabe con la fecha de ingreso (no con años/meses/días). Entonces calcula calcularGeneral().
+        // Se sabe por la fecha de ingreso o, con años, meses y días, por la casilla. Entonces calcula calcularGeneral().
         function ingresoDesde2011() {
+            if (serviceInputMode === 'ymd') return !document.getElementById('antes2011').checked;
             const campo = document.getElementById('entryDate');
             const grupo = document.getElementById('entryInputGroup');
             if (!campo || !campo.value || (grupo && grupo.classList.contains('hidden'))) return false;
@@ -988,7 +999,7 @@
         let regimenAnterior = null;
         function mostrarRegimen(general) {
             // Lo escrito en la casilla significa otra cosa en cada régimen (total, o solo lo de fuera): al cambiar, se vacía.
-            if (document.getElementById('entryDate').value) {
+            if (document.getElementById('entryDate').value || serviceInputMode === 'ymd') {
                 if (regimenAnterior !== null && regimenAnterior !== general) ['ssDaysTGSS', 'ssYears', 'ssMonths', 'ssDays'].forEach(id => { document.getElementById(id).value = ''; });
                 regimenAnterior = general;
             }
@@ -1029,10 +1040,11 @@
                     : { meses: leerNumero('ssYears') * 12 + leerNumero('ssMonths'), dias: leerNumero('ssDays') };
                 if (c.meses || c.dias) return c;
             }
+            if (serviceInputMode === 'ymd') return { meses: getServiceMonths(), dias: leerNumero('serviceDays') };
             return { meses: null, dias: diasDeServicio() };
         }
         function diasDeServicio() {
-            return Math.round((startOfDay(new Date()) - new Date(document.getElementById('entryDate').value + 'T00:00:00')) / 86400000);
+            return Math.round((startOfDay(new Date()) - getServiceStartDate()) / 86400000);
         }
         // Meses cotizados el día «hasta», si se cotiza sin parar entre «desde» y «hasta».
         // En días, 365 = 1 año, como la Seguridad Social; en años, meses y días, meses naturales.
@@ -1075,6 +1087,8 @@
             const mesesHoy = mesesHastaHoy(c);
             const conOtros = !!getTiempoSS();
             const sigue = document.getElementById('continueActive').checked;
+            // Con más años de los que han pasado desde 2011 (y un mes de margen), la casilla no puede ir desmarcada.
+            if (serviceInputMode === 'ymd' && getServiceStartDate() < new Date(2010, 11, 1)) return showEmptyState('Revisa los datos introducidos', 'Desde 2011 no caben tantos años. Si entraste antes, marca la casilla «' + document.querySelector('label[for="antes2011"]').textContent + '». Lo de otros trabajos va en la casilla de abajo.');
             const aviso = datosImposibles(birthDate, calcDate, mesesHoy, 0);
             if (aviso) return showEmptyState('Revisa los datos introducidos', aviso);
             // Un mes de margen: el informe puede ser de hace unas semanas.
@@ -1140,7 +1154,7 @@
             ver('carenciaGeneralOtros', !conOtros);
             ver('ordinariaCard', ordinaria);
             ver('anticipadaCard', anticipada);
-            ver('notaSinParar', !conOtros);
+            ver('notaSinParar', !conOtros && serviceInputMode === 'entry');
             ['cuanto-cobrare', 'tramitar-tu-jubilacion.html'].forEach(h => document.querySelectorAll('#resultsWrapper a[href$="' + h + '"]').forEach(a => {
                 if (!a.parentElement.classList.contains('solo-cp')) a.parentElement.classList.toggle('hidden', !ordinaria);
             }));
@@ -1151,7 +1165,7 @@
                 poner('ordinariaAgeExact', fmtEdad(ageAtDate(birthDate, d)));
                 poner('ordinariaPercent', fmtPct(porcentajeGeneral(m)));
                 poner('ordinariaCotizado', fmtAnios(m));
-                poner('ordinariaHoy', fmtAnios(mesesHoy) + (conOtros ? ', con lo de funcionario y lo de otros trabajos' : ', contando desde tu ingreso'));
+                poner('ordinariaHoy', fmtAnios(mesesHoy) + (conOtros ? ', con lo de funcionario y lo de otros trabajos' : serviceInputMode === 'entry' ? ', contando desde tu ingreso' : ''));
                 const porque = +d === +calcDate ? 'Ya cumples la edad y los años cotizados.'
                     : +d === +cumple65 ? 'Llegas a los 65 con 38 años y 6 meses cotizados o más.'
                     : d < cumple67 ? 'Ese día completas 38 años y 6 meses cotizados.'

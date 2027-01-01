@@ -146,7 +146,7 @@
 <script src="/selector-fecha.js?v=3b34169a" defer></script>
 <script src="/hub-profesiones.js?v=d6f1a145" defer></script>
 <script src="/asistente-ia.js?v=473fc42f" defer></script>
-<script src="/cuenta-atras-menu.js?v=5" data-fechas="voluntariaDate,forzosaDate" defer></script>
+<script src="/cuenta-atras-menu.js?v=5" data-fechas="voluntariaDate,forzosaDate,ordinariaDate,anticipadaDate" defer></script>
 <script src="/informe-pdf.js?v=8" defer></script>
 <script>
     (function () {
@@ -252,7 +252,7 @@
                 Simulador de Retiro de Militares de Carrera
             </h1>
             <p class="text-base md:text-lg text-slate-400 font-medium mt-1">
-                Régimen de Clases Pasivas — Retiro Voluntario y Forzoso
+                Clases Pasivas (antes&nbsp;de&nbsp;2011) y Rég.&nbsp;General&nbsp;(desde&nbsp;2011)
             </p>
         </div>
 
@@ -265,7 +265,7 @@
                 <i class="fa-solid fa-file-pdf"></i> Generar Informe PDF
             </button>
 
-            <div class="flex items-center justify-center w-[95px] h-[95px] md:w-[140px] md:h-[140px] shrink-0 pointer-events-none text-fuerzas-400" aria-hidden="true">
+            <div class="flex items-center justify-center w-[75px] h-[95px] md:w-[140px] md:h-[140px] shrink-0 pointer-events-none text-fuerzas-400" aria-hidden="true">
                 <svg class="w-20 h-20 md:w-28 md:h-28 drop-shadow-md" fill="none" viewBox="0 0 24 24" stroke-width="1" stroke="currentColor">
                 <!-- Escudo base -->
                 <path stroke-linecap="round" stroke-linejoin="round" d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
@@ -319,12 +319,13 @@
                     </div>
 
                     <div id="entryInputGroup">
-                        <label class="block text-sm font-semibold text-slate-600 mb-1">
+                        <label for="entryDate" id="entryLabel" class="block text-sm font-semibold text-slate-600 mb-1">
                             Fecha de ingreso como militar profesional
                         </label>
                         <input type="date" id="entryDate"
                             class="w-full px-3 py-1.5 border border-slate-300 rounded-lg focus:ring-2 focus:ring-fuerzas-500 outline-none text-slate-900 font-bold text-lg bg-white">
-                        <p class="text-base text-slate-600 mt-1">O introduce el tiempo de servicio en <strong>Años / Meses / Días</strong> (elige este campo si ya lo dejaste). <a href="/fuerzas-armadas/como-funciona.html#que-tiempo-cuenta" target="_blank" rel="noopener noreferrer" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">Lo que duraba la mili no cuenta</a></p>
+                        <p id="ayudaIngreso" class="text-base text-slate-600 mt-1">O introduce el tiempo de servicio en <strong>Años / Meses / Días</strong> (elige este campo si ya lo dejaste). <a href="/fuerzas-armadas/como-funciona.html#que-tiempo-cuenta" target="_blank" rel="noopener noreferrer" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">Lo que duraba la mili no cuenta</a></p>
+                        <p class="solo-rg hidden text-base text-slate-600 mt-1">Pon el día en que entraste, aunque fuera en una academia militar: allí ya se cotiza.</p>
                     </div>
 
                     <div id="ymdInputGroup" class="hidden">
@@ -353,7 +354,7 @@
                     <div class="flex items-center space-x-2">
                         <input type="checkbox" id="ssCheck" onchange="mostrarSS()" aria-controls="ssBlock" aria-expanded="false"
                             class="w-4 h-4 shrink-0 text-fuerzas-700 border-slate-300 rounded focus:ring-fuerzas-500">
-                        <label for="ssCheck" class="text-base font-medium text-slate-700 cursor-pointer select-none">
+                        <label for="ssCheck" id="ssCheckLabel" class="text-base font-medium text-slate-700 cursor-pointer select-none">
                             También he cotizado a la Seguridad Social antes o después de ser militar
                         </label>
                     </div>
@@ -372,13 +373,14 @@
 
                         <div id="ssDaysGroup">
                             <div class="block text-sm font-semibold text-slate-600 mb-1">
-                                <label for="ssDaysTGSS">Días cotizados</label> (<a href="https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/Vida+laboral+e+informes/Informes+sobre+tu+situacion+laboral/Informe+de+tu+vida+laboral" target="_blank" rel="noopener noreferrer" class="text-blue-700 hover:text-blue-900 underline underline-offset-2">vienen en tu vida laboral</a>)
+                                <label for="ssDaysTGSS" id="ssDaysLabel">Días cotizados</label> (<a href="https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/Vida+laboral+e+informes/Informes+sobre+tu+situacion+laboral/Informe+de+tu+vida+laboral" target="_blank" rel="noopener noreferrer" class="text-blue-700 hover:text-blue-900 underline underline-offset-2">vienen en tu vida laboral</a>)
                             </div>
                             <input type="text" inputmode="numeric" autocomplete="off" id="ssDaysTGSS" maxlength="9" placeholder="Ej: 1500"
                                 class="w-full px-3 py-1.5 border border-slate-300 rounded-lg focus:ring-2 focus:ring-fuerzas-500 outline-none text-slate-900 font-bold text-lg">
                         </div>
 
                         <div id="ssYMDGroup" class="hidden">
+                            <p id="ssYMDLabel" class="hidden text-sm font-semibold text-slate-600 mb-1">Todo lo cotizado, con tus años de militar incluidos</p>
                             <div class="grid grid-cols-3 gap-2">
                                 <div>
                                     <label for="ssYears" class="block text-sm font-semibold text-slate-500 mb-0.5">Años</label>
@@ -404,7 +406,7 @@
                 <div class="flex items-center space-x-2 pt-1">
                     <input type="checkbox" id="continueActive" checked
                         class="w-4 h-4 text-fuerzas-700 border-slate-300 rounded focus:ring-fuerzas-500">
-                    <label for="continueActive" class="text-base font-medium text-slate-700 cursor-pointer select-none">
+                    <label for="continueActive" id="continueLabel" class="text-base font-medium text-slate-700 cursor-pointer select-none">
                         Seguiré en activo o en la reserva hasta mi retiro
                     </label>
                 </div>
@@ -419,6 +421,7 @@
                     <p id="resumenIntro" class="text-lg font-semibold text-slate-900"></p>
                     <p id="resumenFecha" class="font-black tracking-tight text-emerald-700 leading-tight" style="font-size:clamp(1.15rem,5.7vw,2rem);white-space:nowrap"></p>
                     <p id="resumenEdad" class="text-lg text-slate-700"></p>
+                    <p id="resumenIngreso" class="hidden mt-2 text-base font-semibold text-amber-900">¿Ingresaste desde 2011 sin ser antes militar, alumno ni funcionario? Pulsa «Fecha de ingreso».</p>
                     <button type="button" onclick="verResultado()" class="mt-3 w-full inline-flex items-center justify-center gap-2 bg-emerald-700 text-white text-lg font-bold py-3 px-3 rounded-xl">
                         Ver el resultado completo
                         <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3.6" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 8l8 8 8-8"/></svg>
@@ -443,20 +446,6 @@
                 </p>
             </div>
 
-            <div id="avisoRegimenGeneral" class="hidden bg-white p-8 rounded-2xl shadow-sm border border-slate-200 text-center space-y-4">
-                <div class="w-16 h-16 bg-fuerzas-50 text-fuerzas-700 rounded-full flex items-center justify-center mx-auto text-2xl">
-                    <i class="fa-solid fa-circle-info"></i>
-                </div>
-                <h3 class="text-xl font-bold text-slate-900">Con ingreso desde 2011, tu régimen es el General</h3>
-                <p class="text-lg text-slate-700 max-w-md mx-auto leading-relaxed">
-                    Quien entró en las Fuerzas Armadas a partir del 1 de enero de 2011 no está en Clases Pasivas, sino en el Régimen General de la Seguridad Social. Esta calculadora no es la tuya.
-                </p>
-                <p class="text-lg text-slate-700 max-w-md mx-auto leading-relaxed">
-                    <strong>¿Antes de 2011 ya eras tropa, marinería, complemento o alumno de una academia militar</strong> y has seguido sin interrupción? Sigues en Clases Pasivas, aunque te hicieras militar de carrera después: pon la fecha en que entraste. Si eras alumno, pon tu tiempo en «Años / Meses / Días».
-                </p>
-                <a href="/jubilacion-ordinaria/" class="inline-block bg-fuerzas-700 hover:bg-fuerzas-800 text-white font-bold text-lg px-6 py-3 rounded-xl transition-colors">Ir a la calculadora de jubilación ordinaria</a>
-            </div>
-
             <div id="resultsWrapper" class="hidden space-y-4" style="scroll-margin-top:1rem">
 
                 <div class="hidden print:block border-b-2 border-slate-900 pb-3 mb-4">
@@ -469,13 +458,24 @@
                     <div id="printHeaderMeta" class="text-base mt-3 pt-2 border-t border-slate-200 flex justify-between font-mono text-slate-800 bg-slate-50 p-2 rounded"></div>
                 </div>
 
+                <!-- Con «Años / Meses / Días» no se sabe cuándo ingresó -->
+                <div id="avisoIngreso" class="hidden no-print bg-amber-50 border border-amber-300 rounded-2xl p-4 text-base text-amber-900 leading-relaxed">
+                    <strong>¿Ingresaste desde 2011, sin ser antes militar, alumno de una academia militar ni funcionario?</strong> Este resultado no es el tuyo. Pulsa «Fecha de ingreso» y pon el día en que entraste.
+                </div>
+
+                <!-- Con fecha de 2011 o después: casos en que el resultado es otro -->
+                <div class="solo-rg hidden no-print bg-amber-50 border border-amber-300 rounded-2xl p-4 text-base text-amber-900 leading-relaxed space-y-2">
+                    <p><strong>¿Antes de 2011 ya eras militar, alumno de una academia militar o funcionario del Estado, sin interrupción desde entonces?</strong> Te tocan otras reglas. Pon el día en que entraste, no el del ascenso. Si eras alumno o funcionario, pon todo tu tiempo en «Años / Meses / Días».</p>
+                    <p><strong>¿Eres tropa, marinería o complemento con un compromiso temporal?</strong> El tuyo acaba antes de los 65: usa la <a href="/jubilacion-ordinaria/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">calculadora general</a> con los días de tu vida laboral.</p>
+                </div>
+
                 <!-- AVISO: no se alcanza la carencia mínima -->
-                <div id="carenciaNotice" class="hidden bg-violet-50 border border-violet-200 rounded-2xl p-4 text-base text-violet-900 leading-relaxed">
+                <div id="carenciaNotice" class="solo-cp hidden bg-violet-50 border border-violet-200 rounded-2xl p-4 text-base text-violet-900 leading-relaxed">
                     <strong>Con estos años no llegas a la pensión:</strong> hacen falta 15 de servicio.<span id="carenciaSS"> Si también cotizaste a la Seguridad Social, marca la casilla: puede sumarse.</span>
                 </div>
 
                 <!-- OPCIÓN 1: Jubilación voluntaria (60 años + 30 de servicio) -->
-                <div class="bg-white p-5 rounded-2xl shadow-sm border-l-4 border-l-amber-500 border-y border-r border-slate-200 relative overflow-hidden">
+                <div class="solo-cp bg-white p-5 rounded-2xl shadow-sm border-l-4 border-l-amber-500 border-y border-r border-slate-200 relative overflow-hidden">
                     <div class="flex flex-col sm:flex-row sm:justify-between sm:items-start gap-1 sm:gap-3 mb-2">
                         <div>
                             <h3 class="text-lg font-bold text-slate-900">Retiro voluntario</h3>
@@ -494,7 +494,7 @@
                 </div>
 
                 <!-- OPCIÓN 2: Jubilación forzosa (65 años) -->
-                <div class="bg-white p-5 rounded-2xl shadow-sm border-l-4 border-l-emerald-500 border-y border-r border-slate-200">
+                <div class="solo-cp bg-white p-5 rounded-2xl shadow-sm border-l-4 border-l-emerald-500 border-y border-r border-slate-200">
                     <div class="flex flex-col sm:flex-row sm:justify-between sm:items-start gap-1 sm:gap-3 mb-2">
                         <div>
                             <h3 class="text-lg font-bold text-slate-900">Retiro obligatorio</h3>
@@ -512,7 +512,7 @@
                     </div>
                 </div>
                 <!-- Solo si se suma lo cotizado a la Seguridad Social -->
-                <div id="ssNotice" class="hidden bg-white p-5 rounded-2xl shadow-sm border border-slate-200 text-base text-slate-700 leading-relaxed">
+                <div id="ssNotice" class="solo-cp hidden bg-white p-5 rounded-2xl shadow-sm border border-slate-200 text-base text-slate-700 leading-relaxed">
                     <h3 id="ssNoticeTitle" class="text-base font-bold text-slate-900 mb-2"></h3>
                     <ul class="list-disc pl-5 space-y-1.5">
                         <li id="ssNoticeUltimo" class="hidden"><strong>Este resultado solo vale si lo último que cotizaste fue en Clases Pasivas.</strong> Si después cotizaste a la Seguridad Social, lo normal es que tu pensión la lleve ella, con sus propias edades (Real Decreto 691/1991, art. 4.2).</li>
@@ -525,21 +525,75 @@
                         <li id="ssNoticeGrupo" class="solo-informe">Esos años se pagan según el grupo en que cotizaste. Si era más bajo que el tuyo de ahora, <strong>cobrarás menos</strong> de lo que sale con ese porcentaje, pero no menos que sin sumarlos.</li>
                     </ul>
                 </div>
-                <p class="solo-informe bg-white p-4 rounded-2xl border border-slate-200 text-base text-slate-700 leading-relaxed"><strong>¿Has pasado de un grupo a otro, por ejemplo de tropa a suboficial?</strong> Los años en el grupo más bajo se pagan, en general, con la cantidad de ese grupo: puedes cobrar menos de lo que da ese porcentaje aplicado a tu empleo de ahora (art. 31.2 del RDLeg 670/1987).</p>
-                <div class="no-print text-center text-base">
+                <p class="solo-cp solo-informe bg-white p-4 rounded-2xl border border-slate-200 text-base text-slate-700 leading-relaxed"><strong>¿Has pasado de un grupo a otro, por ejemplo de tropa a suboficial?</strong> Los años en el grupo más bajo se pagan, en general, con la cantidad de ese grupo: puedes cobrar menos de lo que da ese porcentaje aplicado a tu empleo de ahora (art. 31.2 del RDLeg 670/1987).</p>
+                <!-- INGRESO DESDE 2011 (Régimen General): jubilación ordinaria y anticipada voluntaria -->
+                <div id="carenciaGeneral" class="solo-rg hidden bg-violet-50 border border-violet-200 rounded-2xl p-4 text-base text-violet-900 leading-relaxed">
+                    <strong>Con estos años no llegas a la pensión:</strong> hacen falta 15 cotizados.<span id="carenciaGeneralOtros" class="no-print"> Si también cotizaste en otros trabajos, marca la casilla y pon el total de tu vida laboral.</span>
+                </div>
+                <div id="ordinariaCard" class="solo-rg hidden bg-white p-5 rounded-2xl shadow-sm border-l-4 border-l-emerald-500 border-y border-r border-slate-200">
+                    <div class="flex flex-col sm:flex-row sm:justify-between sm:items-start gap-1 sm:gap-3 mb-2">
+                        <div>
+                            <h3 class="text-lg font-bold text-slate-900">Jubilación ordinaria</h3>
+                        </div>
+                        <div class="sm:text-right sm:flex-shrink-0">
+                            <span id="ordinariaDate" class="text-3xl md:text-4xl font-black text-emerald-600 block">--/--/----</span>
+                            <span id="ordinariaAgeExact" class="text-base font-bold text-slate-600"></span>
+                        </div>
+                    </div>
+                    <p id="ordinariaDescription" class="text-base text-slate-600 mb-3 leading-relaxed"></p>
+                    <div class="grid grid-cols-2 gap-2 text-base bg-slate-50 p-3 rounded-xl border border-slate-100">
+                        <div><span class="text-slate-500">Porcentaje de pensión:</span> <strong id="ordinariaPercent" class="text-emerald-700 font-bold">--</strong></div>
+                        <div><span class="text-slate-500">Años cotizados ese día:</span> <strong id="ordinariaCotizado" class="text-slate-800">--</strong></div>
+                        <div class="col-span-2 no-print"><span class="text-slate-500">Cotizado hasta hoy:</span> <strong id="ordinariaHoy" class="text-slate-800">--</strong></div>
+                    </div>
+                </div>
+                <div id="avisoDosAnios" class="solo-rg hidden bg-amber-50 border border-amber-300 rounded-2xl p-4 text-base text-amber-900 leading-relaxed">
+                    <strong>Si no vuelves a cotizar, puedes quedarte sin pensión.</strong> Dos de tus años cotizados tienen que estar dentro de los 15 anteriores a jubilarte (art. 205 de la Ley General de la Seguridad Social).
+                </div>
+                <!-- A los 65 el retiro es forzoso aunque todavía no haya derecho a la pensión -->
+                <div id="avisoHueco" class="solo-rg hidden bg-amber-50 border border-amber-300 rounded-2xl p-4 text-base text-amber-900 leading-relaxed">
+                    <strong>A los 65 te retiran, pero esta pensión no llega hasta los 67.</strong> El retiro es obligatorio aunque aún no puedas cobrarla (art. 114 de la Ley 39/2007).<span id="avisoHuecoAnticipada"> Para cobrar antes tienes la anticipada, con recorte. Pídela como tarde para el día del retiro: después, si no estás de alta, la puedes perder.</span><span id="avisoHuecoTrabajo"> Si después cotizas en otro trabajo, puede llegar antes.</span>
+                </div>
+                <div id="anticipadaCard" class="solo-rg hidden bg-white p-5 rounded-2xl shadow-sm border-l-4 border-l-amber-500 border-y border-r border-slate-200">
+                    <div class="flex flex-col sm:flex-row sm:justify-between sm:items-start gap-1 sm:gap-3 mb-2">
+                        <div>
+                            <h3 class="text-lg font-bold text-slate-900">Jubilación anticipada, cobrando menos</h3>
+                        </div>
+                        <div class="sm:text-right sm:flex-shrink-0">
+                            <span id="anticipadaDate" class="text-3xl md:text-4xl font-black text-amber-600 block">--/--/----</span>
+                            <span id="anticipadaAgeExact" class="text-base font-bold text-slate-600"></span>
+                        </div>
+                    </div>
+                    <p class="text-base text-slate-600 mb-3 leading-relaxed">Es lo más pronto que puedes cobrar la pensión. El recorte es para siempre y baja con cada mes que esperes. Solo la conceden si lo que te queda supera la pensión mínima y si ese día estás de alta en la Seguridad Social: como militar, en otro trabajo o con un convenio especial, por ejemplo.<span class="solo-informe"> (arts. 165 y 208 de la Ley General de la Seguridad Social)</span></p>
+                    <div class="grid grid-cols-2 gap-2 text-base bg-slate-50 p-3 rounded-xl border border-slate-100">
+                        <div><span class="text-slate-500">Recorte de la pensión:</span> <strong id="anticipadaRecorte" class="text-red-700 font-bold">--</strong></div>
+                        <div><span class="text-slate-500">Años cotizados ese día:</span> <strong id="anticipadaCotizado" class="text-slate-800">--</strong></div>
+                    </div>
+                </div>
+                <div class="solo-rg hidden bg-white p-5 rounded-2xl shadow-sm border border-slate-200 text-base text-slate-700 leading-relaxed space-y-3">
+                    <p><strong>No tienes rebaja de edad.</strong> Defensa la pidió en 2026, pero <a href="/fuerzas-armadas/normativa.html#coeficiente" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">no hay nada aprobado</a>.</p>
+                </div>
+                <div class="solo-cp no-print text-center text-base">
                     <a href="/fuerzas-armadas/preguntas-frecuentes.html#cuanto-cobrare" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">¿Cuál será la cuantía de tu jubilación? <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></a>
                 </div>
 
+                <div class="solo-rg hidden no-print text-center text-base">
+                    <a href="/jubilacion-ordinaria/preguntas-frecuentes.html#cuanto-cobrare" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">¿Cuál será la cuantía de tu jubilación? <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></a>
+                </div>
                 <div class="no-print text-center text-base">
                     <a href="/como-tramitar-tu-jubilacion.html" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">¿Qué trámites tengo que hacer ahora? <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1em;height:1em;vertical-align:-0.15em"><path d="M9 4l8 8-8 8"/></svg></a>
                 </div>
 
                 <!-- NOTA EXPLICATIVA SOBRE CÓMPUTO LEGAL -->
-                <p class="no-print px-1 text-base text-slate-600 leading-relaxed">Para quien ingresó antes de 2011. <a href="/fuerzas-armadas/preguntas-frecuentes.html#desde-2011" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">¿Entraste después?</a> <a href="/fuerzas-armadas/preguntas-frecuentes.html#tropa-marineria" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">¿Eres o fuiste tropa?</a> El resultado es orientativo: la pensión la reconoce el INSS, con <a href="/fuerzas-armadas/normativa.html" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">estas normas</a>.</p>
-                <div class="solo-informe p-3 bg-slate-100 rounded-xl text-base text-slate-500 leading-normal border border-slate-200">
-                    <p><strong>Criterio Legal Aplicado:</strong> esta calculadora aplica el Régimen de Clases Pasivas (RDLeg 670/1987), a través de la remisión expresa del art. 114.2.c) de la Ley 39/2007, de la Carrera Militar. Válida para militares de carrera que ya estaban en las Fuerzas Armadas antes del 1 de enero de 2011. El porcentaje sobre el haber regulador se calcula con la escala propia del art. 31.1 del RDLeg 670/1987 (26,92 % a los 15 años de servicios, hasta el 100 % a los 35). La Ley 21/2021 solo extendió a Clases Pasivas el incentivo por jubilación demorada del art. 210.2 de la LGSS (disposición adicional decimoséptima). Requiere un mínimo de 15 años de servicios efectivos (art. 29).</p>
-                    <p class="mt-2"><strong>Importante:</strong> si entraste en las Fuerzas Armadas a partir del 1 de enero de 2011, estás en el Régimen General de la Seguridad Social, no en Clases Pasivas — usa la <a href="/jubilacion-ordinaria/" class="underline hover:text-slate-700">calculadora de jubilación ordinaria</a>. Si fuiste tropa o marinería sin llegar a ser militar de carrera, <a href="/fuerzas-armadas/preguntas-frecuentes.html#tropa-marineria" class="underline hover:text-slate-700">mira en qué casos te sirve</a>.</p>
-                    <p class="mt-2"><strong>Importante:</strong> los resultados de esta calculadora son orientativos y no sustituyen el reconocimiento oficial por parte de Clases Pasivas.</p>
+                <p class="solo-cp no-print px-1 text-base text-slate-600 leading-relaxed">Para quien ingresó antes de 2011, o después si ya era militar, alumno de una academia militar o funcionario. Si no es tu caso, pon tu «Fecha de ingreso» y te sale la tuya. <a href="/fuerzas-armadas/preguntas-frecuentes.html#tropa-marineria" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">¿Eres o fuiste tropa?</a> El resultado es orientativo: la pensión la reconoce el INSS, con <a href="/fuerzas-armadas/normativa.html" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">estas normas</a>.</p>
+                <p class="solo-rg hidden no-print px-1 text-base text-slate-600 leading-relaxed"><span id="notaSinParar">Contamos que has cotizado sin parar desde que ingresaste. Si has tenido una excedencia o ya dejaste las Fuerzas Armadas, usa la <a href="/jubilacion-ordinaria/" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">calculadora general</a> con los días de tu vida laboral. </span>El resultado es orientativo: la pensión la reconoce el INSS, con <a href="/fuerzas-armadas/normativa.html#desde-2011" class="font-semibold text-blue-700 hover:text-blue-900 underline underline-offset-2">estas normas</a>.</p>
+                <div class="solo-rg hidden solo-informe p-3 bg-slate-100 rounded-xl text-base text-slate-500 leading-normal border border-slate-200">
+                    <p><strong>Criterio legal aplicado:</strong> quien ingresó desde 2011 sin venir de Clases Pasivas está en el Régimen General (Ley General de la Seguridad Social, disposición adicional 3.ª). El porcentaje sale de su artículo 210. Como militar se cotiza, como mucho, hasta los 65 años, la edad del retiro (Ley 39/2007, art. 114.2.a). Resultado orientativo: no sustituye el reconocimiento oficial de la Seguridad Social.</p>
+                </div>
+                <div class="solo-cp solo-informe p-3 bg-slate-100 rounded-xl text-base text-slate-500 leading-normal border border-slate-200">
+                    <p><strong>Criterio Legal Aplicado:</strong> esta calculadora aplica el Régimen de Clases Pasivas (RDLeg 670/1987), a través de la remisión expresa del art. 114.2.c) de la Ley 39/2007, de la Carrera Militar. Válido para militares de carrera que ya estaban en las Fuerzas Armadas antes del 1 de enero de 2011, o que en esa fecha estaban en Clases Pasivas por otro cuerpo y pasaron a ellas sin interrupción. El porcentaje sobre el haber regulador se calcula con la escala propia del art. 31.1 del RDLeg 670/1987 (26,92 % a los 15 años de servicios, hasta el 100 % a los 35). La Ley 21/2021 solo extendió a Clases Pasivas el incentivo por jubilación demorada del art. 210.2 de la LGSS (disposición adicional decimoséptima). Requiere un mínimo de 15 años de servicios efectivos (art. 29).</p>
+                    <p class="mt-2"><strong>Importante:</strong> si entraste en las Fuerzas Armadas a partir del 1 de enero de 2011 sin venir de Clases Pasivas, estás en el Régimen General de la Seguridad Social: pon en esta misma calculadora tu fecha de ingreso y te sale el resultado que te toca. Si fuiste tropa o marinería sin llegar a ser militar de carrera, <a href="/fuerzas-armadas/preguntas-frecuentes.html#tropa-marineria" class="underline hover:text-slate-700">mira en qué casos te sirve</a>.</p>
+                    <p class="mt-2"><strong>Importante:</strong> los resultados de esta calculadora son orientativos y no sustituyen el reconocimiento oficial, que hace el INSS.</p>
                 </div>
 
                 <div class="no-print text-center text-base text-slate-600">
@@ -676,9 +730,12 @@
         function getTiempoSS() {
             return document.getElementById('ssCheck').checked ? leerTiempoSS() : null;
         }
+        // «1.500» es mil quinientos: se quitan los puntos de los miles antes de leer.
+        function leerNumero(id) {
+            return Math.max(0, parseInt(document.getElementById(id).value.replace(/[.,\s](?=\d{3}(\D|$))/g, '')) || 0);
+        }
         function leerTiempoSS() {
-            // «1.500» es mil quinientos: se quitan los puntos de los miles antes de leer.
-            const n = id => Math.max(0, parseInt(document.getElementById(id).value.replace(/[.,\s](?=\d{3}(\D|$))/g, '')) || 0);
+            const n = leerNumero;
             let meses, dias;
             if (ssInputMode === 'days') {
                 // 365 días = 1 año, como en las demás calculadoras. El pico de días se redondea hacia abajo,
@@ -727,10 +784,17 @@
         // Datos de la primera hoja del informe PDF (lo monta /informe-pdf.js con lo que ya se ve en pantalla).
         window.INFORME = {
             titulo: 'Informe de retiro de militares de carrera',
-            subtitulo: 'Clases Pasivas (RDLeg 670/1987) y Ley 39/2007',
+            get subtitulo() { return ingresoDesde2011() ? 'Régimen General de la Seguridad Social' : 'Clases Pasivas (RDLeg 670/1987) y Ley 39/2007'; },
             de: 'de militares de carrera',
             datos: function () {
                 const v = id => document.getElementById(id).value;
+                if (ingresoDesde2011()) return [
+                    ['Titular', v('pdfNameInput').trim(), true],
+                    ['Fecha de nacimiento', formatDate(new Date(v('birthDate') + 'T00:00:00')), true],
+                    ['Ingreso en las Fuerzas Armadas', formatDate(new Date(v('entryDate') + 'T00:00:00')), true],
+                    ['Cotizado hasta hoy', fmtAnios(mesesHastaHoy(getCotizado())) + (getTiempoSS() ? ', con lo de militar y lo de otros trabajos' : ', contando sin parar desde tu ingreso'), true],
+                    ['Hasta jubilarte', document.getElementById('continueActive').checked ? 'sigues cotizando como militar, hasta los 65 como mucho' : 'no se cuenta cotización futura', true]
+                ];
                 return [
                     ['Titular', v('pdfNameInput').trim(), true],
                     ['Fecha de nacimiento', formatDate(new Date(v('birthDate') + 'T00:00:00')), true],
@@ -936,7 +1000,7 @@
         }
 
         // Ingreso a partir del 1-1-2011: el funcionario cotiza en el Régimen General, no en Clases Pasivas.
-        // Solo se puede saber si se ha introducido la fecha de ingreso (no con años/meses/días).
+        // Solo se sabe con la fecha de ingreso (no con años/meses/días). Entonces calcula calcularGeneral().
         function ingresoDesde2011() {
             const campo = document.getElementById('entryDate');
             const grupo = document.getElementById('entryInputGroup');
@@ -945,18 +1009,218 @@
             return !isNaN(ingreso.getTime()) && ingreso >= new Date(2011, 0, 1) && ingreso <= startOfDay(new Date());
         }
 
-        function mostrarAvisoRegimenGeneral(mostrar) {
-            document.getElementById('avisoRegimenGeneral').classList.toggle('hidden', !mostrar);
-            if (!mostrar) return;
-            document.getElementById('emptyPrompt').classList.add('hidden');
-            document.getElementById('resultsWrapper').classList.add('hidden');
-            document.getElementById('pdfButtonMobile').classList.add('hidden');
-            document.getElementById('pdfButtonMobile').classList.remove('flex');
+        // Enseña lo de cada régimen y cambia los textos de las casillas.
+        let regimenAnterior = null;
+        function mostrarRegimen(general) {
+            // Lo escrito en la casilla significa otra cosa en cada régimen (total, o solo lo de fuera): al cambiar, se vacía.
+            if (document.getElementById('entryDate').value) {
+                if (regimenAnterior !== null && regimenAnterior !== general) ['ssDaysTGSS', 'ssYears', 'ssMonths', 'ssDays'].forEach(id => { document.getElementById(id).value = ''; });
+                regimenAnterior = general;
+            }
+            document.querySelectorAll('.solo-cp').forEach(e => e.classList.toggle('hidden', general));
+            document.querySelectorAll('.solo-rg').forEach(e => e.classList.toggle('hidden', !general));
+            const poner = (id, t) => { document.getElementById(id).textContent = t; };
+            poner('entryLabel', general ? 'Fecha de ingreso en las Fuerzas Armadas' : 'Fecha de ingreso como militar profesional');
+            poner('ssCheckLabel', general ? 'También he cotizado en otros trabajos' : 'También he cotizado a la Seguridad Social antes o después de ser militar');
+            poner('ssDaysLabel', general ? 'Total de días cotizados, con los de militar' : 'Días cotizados');
+            document.getElementById('ssDaysTGSS').placeholder = general ? 'Ej: 6500' : 'Ej: 1500';
+            document.getElementById('ssYMDLabel').classList.toggle('hidden', !general);
+            document.getElementById('ayudaIngreso').classList.toggle('hidden', general);
+            poner('continueLabel', general ? 'Seguiré cotizando, en activo o en la reserva, hasta mi retiro' : 'Seguiré en activo o en la reserva hasta mi retiro');
+        }
+
+        // ===== INGRESO DESDE 2011: Régimen General. Las mismas reglas que /jubilacion-ordinaria/, con una
+        // diferencia: a los 65 el retiro es forzoso aunque no haya derecho a la pensión (art. 114.2.a de la
+        // Ley 39/2007 y disposición adicional 3.ª.2 LGSS), así que desde ese día ya no se cotiza. =====
+        // Coeficientes de la anticipada voluntaria (art. 208 LGSS), por meses de adelanto.
+        // Columnas: menos de 38 años y 6 meses | hasta 41 y 6 | hasta 44 y 6 | 44 y 6 o más.
+        const TABLA_VOLUNTARIA = {
+            24: [21.00, 19.00, 17.00, 13.00], 23: [17.60, 16.50, 15.00, 12.00],
+            22: [14.67, 14.00, 13.33, 11.00], 21: [12.57, 12.00, 11.43, 10.00],
+            20: [11.00, 10.50, 10.00, 9.20],  19: [9.78, 9.33, 8.89, 8.40],
+            18: [8.80, 8.40, 8.00, 7.60],     17: [8.00, 7.64, 7.27, 6.91],
+            16: [7.33, 7.00, 6.67, 6.33],     15: [6.77, 6.46, 6.15, 5.85],
+            14: [6.29, 6.00, 5.71, 5.43],     13: [5.87, 5.60, 5.33, 5.07],
+            12: [5.50, 5.25, 5.00, 4.75],     11: [5.18, 4.94, 4.71, 4.47],
+            10: [4.89, 4.67, 4.44, 4.22],     9: [4.63, 4.42, 4.21, 4.00],
+            8: [4.40, 4.20, 4.00, 3.80],      7: [4.19, 4.00, 3.81, 3.62],
+            6: [4.00, 3.82, 3.64, 3.45],      5: [3.83, 3.65, 3.48, 3.30],
+            4: [3.67, 3.50, 3.33, 3.17],      3: [3.52, 3.36, 3.20, 3.04],
+            2: [3.38, 3.23, 3.08, 2.92],      1: [3.26, 3.11, 2.96, 2.81]
+        };
+
+        // Lo cotizado hasta hoy: { dias } o { meses, dias }. Con la casilla marcada, el total de la vida
+        // laboral, que ya trae los años de militar; sin marcar, los días desde el ingreso.
+        function getCotizado() {
+            if (document.getElementById('ssCheck').checked) {
+                const c = ssInputMode === 'days' ? { meses: null, dias: leerNumero('ssDaysTGSS') }
+                    : { meses: leerNumero('ssYears') * 12 + leerNumero('ssMonths'), dias: leerNumero('ssDays') };
+                if (c.meses || c.dias) return c;
+            }
+            return { meses: null, dias: diasDeServicio() };
+        }
+        function diasDeServicio() {
+            return Math.round((startOfDay(new Date()) - new Date(document.getElementById('entryDate').value + 'T00:00:00')) / 86400000);
+        }
+        // Meses cotizados el día «hasta», si se cotiza sin parar entre «desde» y «hasta».
+        // En días, 365 = 1 año, como la Seguridad Social; en años, meses y días, meses naturales.
+        function mesesCotizados(c, desde, hasta) {
+            if (c.meses === null) return Math.floor((c.dias + Math.max(0, Math.round((hasta - desde) / 86400000))) / 30.41666667 + 0.001);
+            const inicio = addNaturalMonths(desde, -c.meses);
+            inicio.setDate(inicio.getDate() - c.dias);
+            return Math.max(c.meses, completeMonthsBetween(inicio, hasta));
+        }
+        function mesesHastaHoy(c) {
+            const hoy = startOfDay(new Date());
+            return c.meses === null ? mesesCotizados(c, hoy, hoy) : c.meses;
+        }
+        // Porcentaje de la pensión desde 2027 (art. 210 y disposición transitoria 9.ª LGSS).
+        function porcentajeGeneral(meses) {
+            if (meses >= 444) return 100;
+            if (meses < 180) return 0;
+            const extra = meses - 180;
+            return Math.min(100, Number((50 + Math.min(extra, 248) * 0.19 + Math.max(0, extra - 248) * 0.18).toFixed(4)));
+        }
+        // Edad ordinaria desde la que se cuenta el adelanto: la que tendrías si siguieras cotizando (art. 208.2 LGSS).
+        // «fin» es el último día cotizado; entre él y el día elegido no se ha cotizado, y por eso se descuenta.
+        function edadLegalAnticipada(birthDate, calcDate, dia, c, fin) {
+            const minima = addYearsAndMonths(birthDate, 65, 0), maxima = addYearsAndMonths(birthDate, 67, 0);
+            const desde = new Date(calcDate.getFullYear(), calcDate.getMonth(), calcDate.getDate() + Math.max(0, Math.round((dia - fin) / 86400000)));
+            const llega = f => mesesCotizados(c, desde, f) >= 462;
+            if (llega(minima)) return minima;
+            if (!llega(maxima)) return maxima;
+            let a = 0, b = Math.round((maxima - minima) / 86400000);
+            const n = k => new Date(minima.getFullYear(), minima.getMonth(), minima.getDate() + k);
+            while (b - a > 1) { const m = Math.floor((a + b) / 2); if (llega(n(m))) b = m; else a = m; }
+            return n(b);
+        }
+
+        function calcularGeneral() {
+            const vacio = () => showEmptyState('Simulador Preparado', 'Introduce la fecha de nacimiento y los servicios efectivos al Estado para obtener los escenarios de jubilación.');
+            const birthDateVal = document.getElementById('birthDate').value;
+            if (!birthDateVal) return vacio();
+            const birthDate = new Date(birthDateVal + 'T00:00:00');
+            const calcDate = startOfDay(new Date());
+            const c = getCotizado();
+            const mesesHoy = mesesHastaHoy(c);
+            const conOtros = !!getTiempoSS();
+            const sigue = document.getElementById('continueActive').checked;
+            const aviso = datosImposibles(birthDate, calcDate, mesesHoy, 0);
+            if (aviso) return showEmptyState('Revisa los datos introducidos', aviso);
+            // Un mes de margen: el informe puede ser de hace unas semanas.
+            if (conOtros && mesesHoy < Math.floor(diasDeServicio() / 30.41666667) - 1) {
+                showEmptyState('Revisa los datos introducidos', 'Es menos tiempo del que llevas de militar. Pon el total que sale en tu vida laboral, que ya incluye el de militar. Si has tenido una excedencia, usa la ');
+                ['emptyPromptText', 'calculoStatusText'].forEach(id => {
+                    const enlace = document.createElement('a');
+                    enlace.href = '/jubilacion-ordinaria/';
+                    enlace.className = 'underline underline-offset-2';
+                    enlace.textContent = 'calculadora general';
+                    document.getElementById(id).append(enlace, '.');
+                });
+                return;
+            }
+            if (!c.meses && !c.dias) return vacio();
+
+            const cumple65 = addYearsAndMonths(birthDate, 65, 0), cumple67 = addYearsAndMonths(birthDate, 67, 0);
+            // Último día cotizado: hoy, si no sigue; si sigue, los 65, cuando le retiran.
+            const fin = sigue && cumple65 > calcDate ? cumple65 : calcDate;
+            const meses = f => fin > calcDate ? mesesCotizados(c, calcDate, f < fin ? f : fin) : mesesHoy;
+            const cumple75 = addYearsAndMonths(birthDate, 75, 0);
+            const tope = cumple75 > calcDate ? cumple75 : addYearsAndMonths(calcDate, 1, 0);
+
+            // ORDINARIA: el primer día con 65 años y 38 años y 6 meses cotizados, o con 67, y con 15 cotizados.
+            let ordinaria = null;
+            for (let d = new Date(Math.max(calcDate, cumple65)); d <= tope; d.setDate(d.getDate() + 1)) {
+                const m = meses(d);
+                if ((m >= 462 || d >= cumple67) && m >= 180) { ordinaria = { dia: new Date(d), meses: m }; break; }
+            }
+
+            // ANTICIPADA VOLUNTARIA: 35 años cotizados y, como mucho, 24 meses antes de la ordinaria.
+            let anticipada = null;
+            for (let d = new Date(Math.max(calcDate, addYearsAndMonths(birthDate, 62, 0))); ordinaria && d < ordinaria.dia; d.setDate(d.getDate() + 1)) {
+                const m = meses(d);
+                if (m < 420) continue;
+                const legal = edadLegalAnticipada(birthDate, calcDate, d, c, fin);
+                if (d >= legal) break;
+                const enteros = completeMonthsBetween(d, legal);
+                const adelanto = enteros + (addNaturalMonths(d, enteros) < legal ? 1 : 0); // la fracción cuenta como un mes
+                if (adelanto > 24) continue;
+                anticipada = { dia: new Date(d), meses: m, recorte: TABLA_VOLUNTARIA[adelanto][m >= 534 ? 3 : m >= 498 ? 2 : m >= 462 ? 1 : 0] };
+                break;
+            }
+
+            // Sin cotizar más, a los 13 años ya no quedan 2 cotizados dentro de los 15 anteriores (art. 205.1.b LGSS).
+            const dosAnios = !!ordinaria && !sigue && ordinaria.dia > addYearsAndMonths(calcDate, 13, 0);
+
+            const ver = (id, si) => document.getElementById(id).classList.toggle('hidden', !si);
+            const poner = (id, x) => { document.getElementById(id).innerText = x; };
+            ver('emptyPrompt', false);
+            ver('resultsWrapper', true);
+            const pdf = document.getElementById('pdfButtonMobile');
+            pdf.classList.remove('hidden');
+            pdf.classList.add('flex');
             const estado = document.getElementById('calculoStatusBox');
-            estado.className = 'w-full flex items-center justify-center gap-2 bg-slate-100 text-slate-600 text-base font-bold py-3 rounded-xl border-2 border-dashed border-slate-300 transition-all';
-            estado.querySelector('i').className = 'fa-solid fa-circle-notch';
-            document.getElementById('calculoStatusText').innerText = 'Con ingreso desde 2011 no aplica esta calculadora';
-            document.getElementById('resumenMovil').classList.add('hidden');
+            estado.className = 'w-full flex items-center justify-center gap-2 bg-emerald-50 text-emerald-700 text-base font-bold py-3 rounded-xl border-2 border-emerald-300 transition-all';
+            estado.querySelector('i').className = 'fa-solid fa-circle-check';
+            poner('calculoStatusText', 'Datos completos');
+            ver('carenciaGeneral', !ordinaria);
+            ver('avisoDosAnios', dosAnios);
+            const hueco = !!ordinaria && fin > calcDate && ordinaria.dia > fin;
+            ver('avisoHueco', hueco);
+            ver('avisoHuecoAnticipada', anticipada);
+            ver('avisoHuecoTrabajo', meses(fin) >= 438); // en dos años más llegaría a los 38 años y 6 meses
+            ver('carenciaGeneralOtros', !conOtros);
+            ver('ordinariaCard', ordinaria);
+            ver('anticipadaCard', anticipada);
+            ver('notaSinParar', !conOtros);
+            ['cuanto-cobrare', 'tramitar-tu-jubilacion.html'].forEach(h => document.querySelectorAll('#resultsWrapper a[href$="' + h + '"]').forEach(a => {
+                if (!a.parentElement.classList.contains('solo-cp')) a.parentElement.classList.toggle('hidden', !ordinaria);
+            }));
+
+            if (ordinaria) {
+                const d = ordinaria.dia, m = ordinaria.meses;
+                poner('ordinariaDate', formatDate(d));
+                poner('ordinariaAgeExact', fmtEdad(ageAtDate(birthDate, d)));
+                poner('ordinariaPercent', fmtPct(porcentajeGeneral(m)));
+                poner('ordinariaCotizado', fmtAnios(m));
+                poner('ordinariaHoy', fmtAnios(mesesHoy) + (conOtros ? ', con lo de militar y lo de otros trabajos' : ', contando desde tu ingreso'));
+                const porque = +d === +calcDate ? 'Ya cumples la edad y los años cotizados.'
+                    : +d === +cumple65 ? 'Llegas a los 65 con 38 años y 6 meses cotizados o más.'
+                    : 'Para irte a los 65 hacen falta 38 años y 6 meses cotizados, y no llegas.';
+                const hoyMismo = +d === +calcDate;
+                explica('ordinariaDescription', porque + (sigue && !hoyMismo && +d === +cumple65 ? ' A esa edad te retiran aunque no lo pidas.' : ''),
+                    'art. 205 de la Ley General de la Seguridad Social' + (sigue ? ' y art. 114 de la Ley 39/2007' : ''));
+                // Pase a la reserva (61 años como tarde) sin 20 años de militar: retiro directo (art. 113.6 de la Ley 39/2007).
+                const cumple61 = addYearsAndMonths(birthDate, 61, 0);
+                if (sigue && calcDate < cumple61 && completeMonthsBetween(new Date(document.getElementById('entryDate').value + 'T00:00:00'), cumple61) < 240) {
+                    const e = document.createElement('span');
+                    e.textContent = ' Ojo: si al pasar a la reserva no llevas 20 años de militar, te retiran ese día y cotizas menos de lo que sale aquí (art. 113 de la Ley 39/2007).';
+                    document.getElementById('ordinariaDescription').append(e);
+                }
+                if (!conOtros && d > cumple65 && !hoyMismo) {
+                    const e = document.createElement('span');
+                    e.className = 'no-print';
+                    e.textContent = document.getElementById('ssCheck').checked ? ' Falta poner el total de tu vida laboral: puede ser antes.' : ' Si cotizaste en otros trabajos, marca la casilla: puede ser antes.';
+                    document.getElementById('ordinariaDescription').append(e);
+                }
+            }
+            if (anticipada) {
+                poner('anticipadaDate', formatDate(anticipada.dia));
+                poner('anticipadaAgeExact', fmtEdad(ageAtDate(birthDate, anticipada.dia)));
+                poner('anticipadaRecorte', fmtPct(anticipada.recorte));
+                poner('anticipadaCotizado', fmtAnios(anticipada.meses));
+            }
+
+            // Resumen del móvil.
+            const ya = ordinaria && ordinaria.dia <= calcDate;
+            const linea = (id, x) => { poner(id, x); ver(id, x); };
+            linea('resumenIntro', !ordinaria ? 'Con estos datos no llegas a los 15 años cotizados que hacen falta para la pensión.' : ya ? 'Como militar de carrera,' : hueco ? 'Como militar de carrera, te retiran a los 65 y cobras la pensión desde el' : 'Como militar de carrera, te jubilas el');
+            linea('resumenFecha', !ordinaria ? '' : ya ? 'ya puedes jubilarte' : ordinaria.dia.getDate() + ' de ' + ordinaria.dia.toLocaleDateString('es-ES', { month: 'long' }) + ' de ' + ordinaria.dia.getFullYear());
+            linea('resumenEdad', !ordinaria ? '' : dosAnios ? 'si cotizas al menos 2 años en los 15 anteriores.' : 'con ' + fmtEdad(ageAtDate(birthDate, ordinaria.dia)) + (anticipada && (sigue || anticipada.dia <= calcDate) ? '. Cobrando menos, desde el ' + formatDate(anticipada.dia) + '.' : ''));
+            document.getElementById('resumenFecha').style.color = '';
+            document.getElementById('resumenMovil').className = 'md:hidden w-full rounded-xl border-2 py-3 px-2 text-center ' + (ordinaria && !dosAnios ? 'bg-emerald-50 border-emerald-300' : 'bg-amber-50 border-amber-300');
+            estado.classList.remove('flex');
+            estado.classList.add('hidden', 'md:flex');
         }
 
         // Avisos por datos imposibles: se comprueban antes de calcular.
@@ -1036,8 +1300,14 @@
         }
 
         function calculate() {
-            if (ingresoDesde2011()) { mostrarAvisoRegimenGeneral(true); return; }
-            mostrarAvisoRegimenGeneral(false);
+            const general = ingresoDesde2011();
+            mostrarRegimen(general);
+            // Con más servicio del que cabe desde 2011, seguro que ingresó antes: sobra el aviso.
+            const dudaIngreso = serviceInputMode === 'ymd' && getServiceMonths() <= completeMonthsBetween(new Date(2011, 0, 1), startOfDay(new Date()));
+            ['avisoIngreso', 'resumenIngreso'].forEach(id => document.getElementById(id).classList.toggle('hidden', !dudaIngreso));
+            const avisoMovil = document.getElementById('resumenIngreso');
+            avisoMovil.textContent = general ? '¿Antes de 2011 ya eras militar? Pon el día en que entraste, no el del ascenso.' : '¿Ingresaste desde 2011 sin ser antes militar, alumno ni funcionario? Pulsa «Fecha de ingreso».';
+            if (general) { avisoMovil.classList.remove('hidden'); calcularGeneral(); return; }
             const birthDateVal = document.getElementById('birthDate').value;
             if (!birthDateVal) {
                 showEmptyState('Simulador Preparado', 'Introduce la fecha de nacimiento y los servicios efectivos al Estado para obtener los escenarios de jubilación.');
